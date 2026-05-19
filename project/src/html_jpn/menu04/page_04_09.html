@@ -1,0 +1,158 @@
+
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "都心空港リワード",
+                    menu01: "お客様サービス",
+                    menu02: "都心空港リワード",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 20260211 수정 -->
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    都心空港リワードプログラムは、空港鉄道（AREX）の公式ホームページを通じて直通列車の乗車券を購入し、ソウル駅都心空港ターミナルを利用されるお客様を対象に、リワード（直通列車無料乗車券）を支給するプログラムです。
+                                </div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>リワードのご案内</h2>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>1. 特典</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    リワード支給条件を満たした場合、直通列車無料乗車券1枚を支給（年1回）
+                                </p>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>支給条件</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">空港鉄道ホームページで直通列車を購入後、ソウル駅都心空港ターミナルを利用されたお客様<br>（統合会員への加入および第三者マーケティング情報の提供に同意した会員に限る）</li>
+                                    <li class="listItem">ソウル駅都心空港ターミナルの利用開始日を基準に、1年間に3回以上利用されたお客様</li>
+                                </ul>
+                            </div>
+                            <span class="pubRefer bold">※（例）2026年1月23日にソウル駅都心空港ターミナルを初めて利用した場合（’26.1.23.～’27.1.22.）</span>
+
+                            
+                            <div class="comTitH3">
+                                <h3>2. 運営期間</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    ソウル駅都心空港ターミナルの利用開始日から1年間
+                                </p>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>3. 進呈時期</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    条件達成の翌日にリワードを自動支給
+                                </p>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>4. 確認方法</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    『My AREX – Myクーポン』より確認
+                                </p>
+                            </div>
+
+                            
+                            <div class="comTitH2">
+                                <h2>プログラム運営の流れ</h2>
+                            </div>
+                            <div class="comStepInfo">
+                                <ul class="stepList">
+                                    <li class="stepItem icon001"><i class="eyebrow">STEP 1</i> <em class="tit">予約発売システム<br>会員登録</em></li>
+                                    <li class="stepItem icon010"><i class="eyebrow">STEP 2</i> <em class="tit">直通列車<br>乗車券購入</em></li>
+                                    <li class="stepItem icon011"><i class="eyebrow">STEP 3</i> <em class="tit">ソウル駅都心空港ターミナル<br>利用</em></li>
+                                    <li class="stepItem icon012"><i class="eyebrow">STEP 4</i> <em class="tit">利用実績の条件達成時、<br>直通列車無料乗車券を自動支給</em></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>5. リワードの積立方法</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">都心空港ターミナル入場専用ゲートで直通列車の乗車券をスキャンすると、利用回数がカウントされ、自動的にリワードが積み立てられます。</li>
+                                </ul>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>6. 注意事項</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">都心空港ターミナルの利用後、直通列車出発時間の変更により乗車券を変更した場合でも、利用回数は有効です。</li>
+                                    <li class="listItem">都心空港ターミナルを同日に再入場する場合、積立は1回のみとなります（積立回数：1日1回に制限）。</li>
+                                    <li class="listItem">リワード特典は年1回のみ提供され、運営期間（初回利用日から1年間）の終了後から再積立が可能になります。</li>
+                                </ul>
+                            </div>
+                            <span class="pubRefer bold">※（例）2026年1月23日にソウル駅都心空港ターミナル初回利用、11月23日に条件達成、11月24日にリワード支給が完了した場合<br>
+                                  → 次回の積立開始日：2027年1月22日</span>
+                                
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">マイ利用履歴確認</button>
+                                        <button type="button" class="btn blue lg">マイクーポンボックス</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- //20260211 수정 -->
+
+                        </div>
+                    </div>
+
+                </div>
+                        
+            </div>
+        </div>
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

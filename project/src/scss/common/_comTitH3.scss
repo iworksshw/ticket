@@ -1,0 +1,49 @@
+/* --------------------------- H3타이틀 --------------------------- */
+.comTitH3 {
+    width: 100%; margin-top: 40px;
+    &:first-child {margin-top: 0;}
+    h3 {
+        @extend .varTitle2;
+    }
+    &.step {
+        margin-top: 32px;
+        &:first-child {margin-top: 0;}
+        h3 {
+            @extend .varTitle3; font-weight: 600;
+            em {@extend .varTitle3; color: var(--text-color-B500, #107AF2);}
+        }
+    }
+
+    &.tableType {
+        display:flex; flex-flow: row nowrap; align-items: center; justify-content: space-between;
+        > p {
+            font-size:rem(18px); font-weight:400; line-height:160%;
+            span {
+                color:var(--color-danger-500);
+            }
+        }
+    }
+    
+    //예외
+    & + .comImgWrap.imgTxtBox2 {margin-top: 12px;}
+
+    // 좌우분할 (버튼 추가의 케이스)
+    &.withBtn {
+        display:flex; flex-flow: row nowrap; align-items: center; justify-content: space-between;
+
+        button {
+            //카드추가
+            &.newCard {
+                padding-left:28px; position:relative; font-size:rem(16px); font-weight:400; line-height:160%; color:var(--text-color-G700);
+
+                &::before {
+                    content:''; position:absolute; top:50%; left:0; width:24px; height:24px; transform:translateY(-50%); background:url(/common/images/common/ic_24_plus.svg)50% 50% no-repeat;
+                }
+
+                @include media ('mobile') {
+                    font-size:rem(15px);
+                }
+            }
+        }
+    }
+}

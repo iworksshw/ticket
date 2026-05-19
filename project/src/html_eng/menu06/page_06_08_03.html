@@ -1,0 +1,143 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원탈퇴",
+                    menu01: "마이페이지",
+                    menu02: "회원탈퇴",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>Please read the precautions before proceeding with membership withdrawal.</h2>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">Notice Regarding ID (Email Address) Deletion and Recovery</label></div> <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            After you withdraw, your ID (email address) will be immediately deleted and cannot be recovered afterward. Please choose carefully. <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">Notice Regarding Reservation History Retention</label></div>
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            Reservation records will be retained for 5 years after membership withdrawal in accordance with Article 6 of the Act on Consumer Protection in Electronic Commerce.
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH2">
+                                <h2>Enter your password below or use SNS authentication, then click the Withdraw button.</h2>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>국적, 출생년도, 성별, 전화번호에 관한 표</caption>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>Password</th>
+                                            <td>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="비밀번호 입력 란">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <ul class="snsList">
+                                    <li class="snsItem naver"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Naver</a></li>
+                                    <li class="snsItem google"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Google</a></li>
+                                    <li class="snsItem kakao"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Kakao</a></li>
+                                    <li class="snsItem apple"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Apple</a></li>
+                                </ul>  
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">Withdraw</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

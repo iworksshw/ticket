@@ -1,0 +1,34 @@
+
+<%- include('_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../",
+    page: "加载页面"
+}) %>
+
+<div class="lytLayout main">
+    <div class="layoutArea">
+        
+        <div class="cptMain">
+            
+            <div class="layoutTop">
+                
+                <%- include('_ejs/gnb.ejs', {
+                    url: "../"
+                }) %>
+            </div>
+            
+
+            <div class="cptLoading">
+                <div class="loadingArea">
+                    <div class="loadingBox4">
+                        <div class="boxArea"><img src="/common/images/contents/loading.png" alt="arex列车图标" /><p class="tit">页面<br>加载中</p>
+                            <p class="subTit">请稍候!</p>
+                        </div>
+                        <div class="loader"><span></span> <span></span> <span></span> <span></span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

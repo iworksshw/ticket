@@ -1,0 +1,99 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "자전거 휴대승차 예약완료",
+                    menu01: "고객서비스",
+                    menu02: "자전거 휴대승차",
+                    menu03: "자전거 휴대승차 예약하기",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comComplete chkIco">
+                                <div class="completeTxt">
+                                    <p class="title">
+                                        자전거 휴대승차 예약신청이 완료되었습니다.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn dkLine lg">메인으로 이동</button>
+                                        <button type="button" class="btn blue lg">자전거 휴대승차 예약내역</button>
+                                    </div>
+                                </div>
+                            </div>                     
+                        </div>
+                    </div>
+                    <!--//이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

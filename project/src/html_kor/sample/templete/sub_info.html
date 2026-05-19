@@ -1,0 +1,250 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../../_ejs/gnb.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../../_ejs/sub_top.ejs', {
+                    subTitle: "각종 정보박스",
+                    menu01: "직통열차",
+                    menu02: "직통열차 소개",
+                    url: "../../../",
+                }) %>
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+                    
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    <em>인천국제공항과 서울역 간 무정차(논스톱)로 가장 안전하고 빠르게 연결</em>하며, ​공항 이용객을 위한 특화된 서비스와 편의 시설을 제공하는 고급형 열차입니다.
+                                </div>
+                            </div>
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem">운영목적 : 공항철도 이용 중 느끼셨던 불편 및 개선사항 등 이용객 의견을 수렴하여 더 나은 서비스를 제공하는데 적극 활용하고자 합니다.</li>
+                                    <li class="descItem">고객의 소리는 평일(09:00~18:00) 중에 접수되므로 주말 및 공휴일에는 처리가 다소 지연될 수 있습니다.</li>
+                                    <li class="descItem">상업적 광고, 타인을 비방하거나 음해하는 내용, 비속어 표현, 반복성 게시물 등 고객의 소리 운영 목적에 부합하지 않을 경우 작성자에게 통보 없이 삭제될 수 있습니다.</li>
+                                    <li class="descItem">온도조절 및 계도요청 등 즉각적인 조치가 필요한 경우 콜센터(1599-7788, 운영시간 06:30~23:00)를 이용해주시기 바랍니다.</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>각종 정보박스</h2>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon001">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>직통열차 내 무료 와이파이(Wi-Fi) 서비스​</em></dt>
+                                            <dd class="desc">직통열차 내에서는 무료로 초고속 와이파이를 이용하여 인터넷 접속을 하실 수 있습니다.
+                                                <br>(이용방법 : 무선 네트워크 검색 > AREX Free Wi-Fi 선택 > 인터넷 접속)</dd>
+                                        </dl>
+                                    </div>
+                                    <!-- <div class="infoBtn">
+                                        <a href="#" target="_blank" class="btn gLine icon">직통열차 예약발매</a>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon002">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 1</em> 직통열차 예약발매시스템 접속</dt>
+                                            <dd class="desc">제휴사(홈페이지 배너 및 QR코드 등)를 통해 직통열차 예약발매시스템 접속</dd>
+                                        </dl>
+                                    </div>
+                                    <div class="infoBtn">
+                                        <a href="#" target="_blank" class="btn gLine">직통열차 예약발매</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="comInfoBox">
+                                <div class="boxArea icon014">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>경찰청 유실물 통합포털</em></dt>
+                                            <dd class="desc">‘24.3.1.일부터 공항철도 유실물 시스템이 LOST112로 통합 운영됩니다.</dd>
+                                        </dl>
+                                    </div>
+                                    <!-- 20250930 수정 -->
+                                    <div class="infoBtn">
+                                        <a href="#" target="_blank" class="btn blue">LOST112 바로가기​</a>
+                                    </div>
+                                    <!-- <div class="comBtnGroup">
+                                        <div class="alignC">
+                                            <div class="btnBox cta oneOne">
+                                                <button type="button" class="btn blue lg">LOST112 바로가기​</button>
+                                            </div>
+                                        </div>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon003">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 2</em> 직통열차 승차권 예매</dt>
+                                            <dd class="desc">
+                                                예약발매시스템 회원가입 후 승차권 예약·발매(자동 할인 적용)
+                                                <span class="pubCaption">예약 중 페이지를 벗어날 경우 할인이 미적용 될 수 있습니다.</span>
+                                                <span class="pubCaption">운임할인이 적용되지 않을 경우 제휴사를 통해 다시 접속하여 주세요.</span>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                    <!-- <div class="infoBtn">
+                                        <a href="#" target="_blank" class="btn gLine icon">직통열차 예약발매</a>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon004">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 3</em> 직통열차 승차</dt>
+                                            <dd class="desc">승차권 QR코드를 직통열차 게이트에 스캔 후 승강장 이동</dd>
+                                        </dl>
+                                    </div>
+                                    <!-- <div class="infoBtn">
+                                        <a href="#" target="_blank" class="btn gLine icon">직통열차 예약발매</a>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon005">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit">서울역 도심공항터미널</dt>
+                                            <dd class="desc">
+                                                <ul class="descList">
+                                                    <li class="descItem">얼리 체크인 가능 출국 당일 원하는 시간에 방문하여 사전 탑승수속 가능​
+                                                        <span class="pubCaption">인천공항 항공기 T1 출발 기준 3시간 전, T2 출발 기준 3시간 20분전 마감</span>
+                                                    </li>
+                                                    <li class="descItem">도심공항터미널에서 출국심사 완료 시 인천공항 전용 출국통로를 이용하여 빠르고 편리하게 출국장으로 이동​​</li>
+                                                </ul>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 회색 정보상자 -->
+                            <div class="comGrayBox">
+                                <dl class="boxGroup">
+                                    <dt class="boxTitle">
+                                        <em>신청방법</em>
+                                        <span>공항철도 홈페이지 신청</span>
+                                    </dt>
+                                    <dd class="boxCont">
+                                        1. 원하는 날짜 및 체험학습 코스 선택하여 예약 신청 (희망일 10일전 예약 필수)<br>
+                                        2. 참가학생들의 명단 작성 후, 공항철도 담당자에게 메일로 회신​
+                                        <span class="pubRefer bold">※ 희망일 10일 전에 상세일정 및 명단양식을 메일로 받아보실 수 있습니다. 단, 참가 7일 전까지 명단 미확정 시 모의여권 및 항공권 제공 불가합니다.</span>
+                                    </dd>
+                                </dl>
+                            </div>
+
+                            <!-- 회색 정보상자2 -->
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>이용안내</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item">보유한 쿠폰은 공항철도 직통열차 승차권을 예약 할 때 사용할 수 있습니다.</li>
+                                        <li class="item">쿠폰을 사용한 주문을 취소/반환하여 쿠폰 사용이 취소된 경우, 쿠폰은 반환되며 유효기간 내에서 재사용 할 수 있습니다. </li>
+                                        <li class="item">쿠폰의 유효기간은 승차권의 ‘탑승일자’를 기준으로 적용됩니다.</li>
+                                        <li class="item">보유하신 쿠폰번호는 &lt;보유쿠폰 등록&gt;에서 등록하고 사용하실 수 있습니다.</li>
+                                    </ul>
+                                </div>
+                            </div> 
+                            
+                            <!-- 회색 정보상자3 -->
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="listWrap">
+                                        <ul class="boxList">
+                                            <li class="item">법인카드는 기명식(개인성명 명기)과 무기명식(회사명 명기)으로 구분됩니다.</li>
+                                            <li class="item">기명식 법인카드는 생년월일로 인증가능하며, 무기명식 법인카드는 사업자 등록번호로 인증이 가능합니다.</li>
+                                            <li class="item">안전한 온라인 결제를 처리하기 위한 위변조체크정보가 생성되었습니다.</li>
+                                            <li class="item">결제 진행 시 문제가 있을 경우 KG 이니시스 기술 지원 내용을 확인 바랍니다.</li>
+                                        </ul>   
+                                        <div class="infoBtn">
+                                            <a href="#" target="_blank" class="btn gLine">INIpay 마법사 바로가기</a>
+                                        </div>                                                                             
+                                    </div>
+                                </div>
+                            </div>                             
+
+                            <div class="comSubBtm">
+                                <div class="subBtmArea">
+                                    <dl class="manager">
+                                        <dt>담당부서</dt>
+                                        <dd>
+                                            <ul>
+                                                <li>영업계획처</li>
+                                            </ul>
+                                        </dd>
+                                    </dl>
+                                    <ul class="btmList">
+                                        <li class="phone">1599-7788</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../../_ejs/footer.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

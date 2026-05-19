@@ -1,0 +1,364 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "도심공항터미널 이용절차​",
+                    menu01: "직통열차",
+                    menu02: "도심공항터미널",
+                    menu03: "도심공항터미널 이용절차",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 도심공항터미널 이용절차 -->
+                    <div class="cptProcess">
+                        <div class="processArea">
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_001.jpg" alt="도심공항터미널 동선안내" aria-describedby="cont_02_05_001"><!-- 20251217 수정 -->
+                                        <p id="cont_02_05_001" class="blind">
+                                            동쪽에 주차장과 에스컬레이터(하행, 상행)이 있고, 서쪽에 에스컬레이터(하행, 상행)이 있습니다. 주차장 위쪽으로는 엘레베이터와 남녀화장실이 있습니다. 주차장에서 에스컬레이터(상행)를 타고 올라오면 발매기로 이동할 수 있습니다. 1번 동선에는 발매기에서 발권 이 가능하고, 2번 동선으로는 발권 후 바로 체크인카운터로 갈 수 있습니다. 3번 동선으로 이후 출국심사로 갈 수 있고, 4번 동선으로 직통열차 타는 곳과 고객안내센터로 이동할 수 있습니다.
+                                        </p>
+                                    </div>
+                                </div>                              
+                            </div>
+                            <div class="comTitH2">
+                                <h2>이용절차 안내​</h2>
+                            </div> 
+                            <div class="stepBox">
+                                <div class="stepBoxArea">
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_ticket.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 1.</em> 직통열차 승차권 구입</dt>
+                                                <dd class="desc">
+                                                    <ul class="descArea">
+                                                        <li class="item">상단 ｢승차권 예약｣ 메뉴에서 온라인 사전예매</li> <!-- 20260128 수정-->
+                                                        <li class="item">서울역 지하2층 자동발매기를 통해 승차권 구매​</li>
+                                                        <li class="item">최소 30분 후 출발 직통열차 승차권 구입 추천</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_002.jpg" alt="arex 홈페이지 예매페이지 이미지">
+                                                        <p class="imgTxt"><a href="https://www.airportrailroad.com" target="_blank" title="새 창 열림">www.airportrailroad.com​</a> 접속</p> <!-- 20251208 링크수정-->
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_003.jpg" alt="arex 발매기 이미지">
+                                                        <p class="imgTxt">서울역 지하2층 자동발매기</p>
+                                                    </div>                                                
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_baggage.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 2.</em> 항공기 탑승 수속</dt>
+                                                <dd class="desc">
+                                                    항공사 카운터에서 좌석배정, 수하물 탁송 등의 탑승수속 서비스를 빠르고 편리하게 받으실 수 있습니다.​
+                                                    <ul class="descArea">
+                                                        <li class="item"><em>이용시간</em> : 05:20 ~ 19:00​ </li>
+                                                        <li class="item"><em>수속마감시간</em> : 인천공항 항공기 출발 3시간 전(1터미널), 3시간 20분 전(2터미널) 마감
+                                                            <span>(예시)인천공항 17:00 출발 항공기의 경우 T1 출발 시 05:20 ~ 14:00, T2 출발 시 05:20 ~ 13:40 전까지 탑승수속 가능</span>
+                                                        </li>
+                                                        <li class="item"><em>수하물 탁송</em> : 서울역 도심공항터미널에서 탑승수속 및 보안검색을 받은 수하물은 인천공항이 아닌 도착지 공항에서 찾으시면 됩니다.</li>
+                                                        <li class="item"><em>이용시 참고사항</em> : 수하물 탁송 가능 규격은 항공사 규격 내 수하물, 골프백 (150cm) 이하 입니다.<br>
+                                                        수하물이 보안 검색대를 통과 후 확인이 종료될 때까지 잠시 대기하여 주시기 바랍니다.
+                                                        </li>
+                                                        <li class="item"><em>수화물 규격 및 주의사항</em> : <a href="https://www.airport.kr/ap_ko/906/subview.do" target="_blank" title="새 창 열림" class="underline">수하물 제한물품 자세히 보기</a></li> <!-- 20260128 수정-->
+                                                    </ul>
+                                                </dd>
+                                            </dl>                                            
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_004.jpg" alt="아시아나 체크인 카운터 수속 진행 이미지">
+                                                        <p class="imgTxt"></p>
+                                                    </div>                                             
+                                                </div>
+                                            </div>
+                                            <div class="comDataTable md">
+                                                <table class="basic">
+                                                    <caption>항공사 전화번호 표(항공사명, 대표연락처, 인천공항 연락처, 웹사이트로 구성)</caption>
+                                                    <!-- 20251217 수정 -->
+                                                    <colgroup>
+                                                        <col>
+                                                        <col>
+                                                        <col>
+                                                        <col>
+                                                    </colgroup>
+                                                    <!--// 20251217 수정 -->
+                                                    <thead>
+                                                        <tr>
+                                                            <th>항공사명</th>
+                                                            <th>대표연락처</th>
+                                                            <th>인천공항 연락처</th>
+                                                            <th>웹사이트</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <!-- thead 있을때 -->
+                                                        <tr>
+                                                            <td>대한항공</td>
+                                                            <td>1588-2001</td>
+                                                            <td>1588-2001</td>
+                                                            <td><a href="http://kr.koreanair.com" target="_blank" title="새 창 열림">kr.koreanair.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>        
+                                                        <tr>
+                                                            <td>아시아나항공</td>
+                                                            <td>1588-8000</td>
+                                                            <td>032-744–2000</td>
+                                                            <td><a href="http://www.flyasiana.com" target="_blank" title="새 창 열림">www.flyasiana.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>
+                                                        <tr>
+                                                            <td>제주항공</td>
+                                                            <td>1599-1500</td>
+                                                            <td>070-7420–1701</td>
+                                                            <td><a href="http://www.jejuair.net" target="_blank" title="새 창 열림">www.jejuair.net</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>
+                                                        <tr>
+                                                            <td>티웨이항공</td>
+                                                            <td>1688-8686</td>
+                                                            <td>1688–8686</td>
+                                                            <td><a href="http://www.twayair.com" target="_blank" title="새 창 열림">www.twayair.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>
+                                                        <tr>
+                                                            <td>에어서울</td>
+                                                            <td>1800-8100</td>
+                                                            <td>032-744-6532</td>
+                                                            <td><a href="https://flyairseoul.com" target="_blank" title="새 창 열림">flyairseoul.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>
+                                                        <tr>
+                                                            <td>에어부산</td>
+                                                            <td>1566-3060</td>
+                                                            <td>032-743-3385</td>
+                                                            <td><a href="https://www.airbusan.com/" target="_blank" title="새 창 열림">www.airbusan.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>
+                                                        <tr>
+                                                            <td>진에어</td>
+                                                            <td>1600-6200</td>
+                                                            <td>032-743-1504</td>
+                                                            <td><a href="http://www.jinair.com" target="_blank" title="새 창 열림">kr.www.jinair.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>
+                                                        <tr>
+                                                            <td>이스타항공</td>
+                                                            <td>1544-0080</td>
+                                                            <td>070-8660-8174</td>
+                                                            <td><a href="https://www.eastarjet.com" target="_blank" title="새 창 열림">www.eastarjet.com</a></td> <!-- 20251208 링크수정-->
+                                                        </tr>                                                        
+                                                    </tbody>
+                                                </table>                                                
+                                            </div>         
+                                            <span class="pubCaption">항공사 전화번호는 변경될 수 있으니 자세한 사항은 항공사 홈페이지를 통해 확인하세요.</span>                                                                      
+                                        </div>
+                                    </div>     
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_ticket02.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 3.</em> 출국심사</dt>
+                                                <dd class="desc">
+                                                    탑승 수속을 마친 후 법무부 출입국관리사무소에서 빠르고 간편하게 출국심사를 받으실 수 있습니다.
+                                                    <ul class="descArea">
+                                                        <li class="item"><em>이용시간</em> : 05:30 ~ 19:00</li>
+                                                        <li class="item"><em>구비서류</em> : 탑승권, 여권​</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_005.jpg" alt="출입국관리사무소 입구 이미지">
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_006.jpg" alt="직원과 상담하는 남녀 이미지">
+                                                    </div>                                                
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>       
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_subway.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 4.</em> 직통열차 승차</dt>
+                                                <dd class="desc">
+                                                    <ul class="descArea">
+                                                        <li class="item">직통열차를 이용하시면 인천공항까지 빠르고 편안하게 이동하실 수 있습니다.</li>
+                                                        <li class="item">서울역 도심공항터미널 이용에 상관없이 직통열차를 이용하실 수 있습니다.​</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comTitH4">
+                                                <h4>소요시간</h4>
+                                            </div>
+                                            <div class="comBasicText">
+                                                <ul class="bList">
+                                                    <li class="listItem"><em>직통열차 소요시간</em> : 43분 (서울역-인천공항1터미널), 51분 (서울역-인천공항2터미널)</li>
+                                                    <li class="listItem"><em>직통열차 운행간격</em> : 약 40분 </li>
+                                                </ul>
+                                            </div>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_007.jpg" alt="arex 열차 이미지">
+                                                    </div>                                          
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>    
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_escalator.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 5.</em> 인천공항역 도착 및 출국장 이동</dt>
+                                                <dd class="desc">
+                                                    인천공항1터미널의 경우, 전동카트를 이용하시면 출국장과 바로 연결되는 엘리베이터까지 빠르고 편리하게 이동하실 수 있습니다. (무료 이용)
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_008.jpg" alt="인천공항 도착 및 출국장 이동 경로" aria-describedby="cont_02_05_009"><!-- 20251217 수정 -->
+                                                        <p id="cont_02_05_009" class="blind">
+                                                            인천공항역에서 여객터미널로 이동하는 경로 안내도입니다.
+                                                            열차 승강장(지하 1층)에서 에스컬레이터를 타고 나오면 전동카트 탑승장과 연결됩니다.
+                                                            전동카트를 타고 무빙워크를 지나 에스컬레이터를 타고 3층 출국장에 있는 여객터미널로 이동할 수 있습니다.
+                                                            여객터미널에서는 지하 1층, 1층 입국장, 2층, 3층 출국장으로 엘리베이터를 통해 이동 가능합니다.
+                                                        </p>
+                                                    </div>                                             
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>                
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_carrier.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 6.</em> 출국장 전용 통로 이동</dt>
+                                                <dd class="desc">
+                                                    서울역 도심공항터미널에서 탑승수속과 출국심사까지 완료한 고객은 인천공항 3층 출국장의 전용 출국통로를 통하여 빠르고 편리하게 출국하실 수 있습니다.
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_01_001.jpg" alt="인천공항1터미널 전용 출국통로 입구로 들어가는 4인가족(엄마,아빠,아들,딸)의 모습"> <!-- 20260225 수정 -->
+                                                        <p class="imgTxt">인천공항1터미널 전용 출국통로</p>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_010.jpg" alt="인천공항 승무원,도심공항 1B 입구 이미지">
+                                                        <p class="imgTxt">인천공항2터미널 전용 출국통로</p>
+                                                    </div>                                                                                                                                                 
+                                                </div>
+                                            </div>    
+                                            
+                                            <!-- 20260119 삭제 <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_011.jpg" alt="인천공항1터미널 출국장 안내도" aria-describedby="cont_02_05_011">
+                                                        <p id="cont_02_05_011" class="blind">
+                                                            인천공항1터미널 교통센터 B1층 안내도입니다.
+                                                            첫번째 줄에는 동쪽부터 서쪽 방향으로 A에서 F까지 입국장과 1번부터 14번까지 출입구가 있습니다. 여기서 B,C,D,E에는 안내데스크가 있습니다.
+                                                            건너편인 두번째줄에는 동쪽부터 서쪽 방향으로 지역이 구분되어 있는데, 비상용, 인천, 서울, 경기, 지방, 비상용 버스 구역으로 구분되어 있고 1B부터 14A까지 번호가 배정되어 있습니다. 여기서 서울 지역에 매표소가 4개 존재하며, 경기쪽에는 매표소가 2개 존재하고, 지방과 인천에 매표소가 각각 1개씩 있습니다.
+                                                            버스 전용 도로를 건너면, 세번째줄이 있습니다. 이 구역은 동쪽부터 서쪽 방향으로 단체버스, 호텔&승무원 버스, 장기주차장행 셔틀버스, 인터내셔널 택시, 택시, 단체버스, 단체버스, 장기주차장행 셔틀버스, 단체버스, 호텔&승무원 버스 구역이 있습니다. 건너편에는 택시 전용 도로가 있습니다.
+                                                            택시 전용도로 건너편인 네번째줄에는 중앙에 교통센터가 있으며, 동쪽에는 A,D(일반)로 구분되어 있고, 서쪽에는 H,C(직통/KTX)로 구분되어 있습니다.
+                                                        </p>
+                                                        <p class="imgTxt">인천공항1터미널 출국장</p>
+                                                    </div>        
+                                                </div>
+                                            </div>
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">     
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_012.jpg" alt="인천공항2터미널 출국장 안내도" aria-describedby="cont_02_05_012">
+                                                        <p id="cont_02_05_012" class="blind">
+                                                            인천공항2터미널 교통센터 B1층 안내도입니다.
+                                                            1층에는 서쪽부터 동쪽 방향으로 1번부터 6번까지 출입구와 연결되며, 2,5번에는 안내데스크가 각각 1개씩 있습니다.
+                                                            또한 서쪽부터 동쪽 방향으로 단체버스, 인천버스, 항공사&호텔버스, 단체버스, 순환버스, 단체버스, 항공사&호텔버스, 인천버스, 단체버스 지역으로 구분되어 있습니다.
+                                                            이 구역에는 버스 전용 도로가 있으며, 길 건너편에는 서쪽부터 동쪽 방향으로 인터내셔널, 영종도, 인천, 경기, 서울, 모범, 대형, 콜벤 지역으로 구분되어 있습니다. 또한 이 건너편에 택시 전용 도로가 있습니다.
+                                                            지하 1층(교통센터)에는 중앙에 버스 대합실이 있으며, 직통, 일반, KTX 탑승장이 연결됩니다. 여기서 직통쪽에는 무인 발권기가 2대 존재합니다. 이를 기준으로 동쪽에는 동편주차장(단기) 1층과 경기버스 구역과 매표소가 있고, 서쪽에는 서편주차장(단기) 지하1층과 지방버스 구역과 매표소가 있고, 중앙에는 서울버스 구역이 있습니다. 또한 엘리베이터와 에스컬레이터로 1층 터미널과 연결됩니다.
+
+                                                        </p>
+                                                        <p class="imgTxt">인천공항2터미널 출국장</p>
+                                                    </div>      
+                                                </div>
+                                            </div>  -->
+                                        </div>
+                                    </div>                                                                                                                                                            
+                                </div>
+                            </div>
+
+                        </div>      
+                    </div>
+                    <!--// 도심공항터미널 이용절차 -->
+                            
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->              
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

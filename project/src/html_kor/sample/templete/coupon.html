@@ -1,0 +1,139 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../../_ejs/gnb.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../../_ejs/sub_top.ejs', {
+                    subTitle: "나의 쿠폰함",
+                    menu01: "마이페이지",
+                    menu02: "나의 쿠폰함",
+                    url: "../../../",
+                }) %>
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comCoupon">
+                                <!-- 보유쿠폰 -->
+                                <div class="couponBox">
+                                    <div class="imgWrap">
+                                        <span class="img" aria-hidden="true"></span>
+                                        <span class="blind">쿠폰 arex</span>
+                                    </div>
+                                    <div class="txt">
+                                        <p class="tit">2025년 도심공항터미널 우수 이용고객 리워드</p>
+                                        <p class="discount">10,000원 할인</p>
+                                        <div class="date">
+                                            <p class="dateTxt">
+                                                유효기간 <span class="dateNum">2025-11-01 까지</span>
+                                            </p>                                            
+                                        </div>
+                                    </div>
+                                    <div class="present">
+                                        <span class="imgCoupon"></span><!-- imgCoupon => 쿠폰 아이콘 이미지 / imgExpiration => 쿠폰 사용,만료 이미지 -->
+                                        <span class="blueTxt">쿠폰선물</span><!-- blueTxt => 블루 컬러 텍스트 / grayTxt => 회색 컬러 테스트 -->
+                                    </div>
+                                </div>
+                                <!-- 사용 -->
+                                <div class="couponBox">
+                                    <div class="imgWrap">
+                                        <span class="img" aria-hidden="true"></span>
+                                        <span class="blind">쿠폰 arex</span>
+                                    </div>
+                                    <div class="txt">
+                                        <p class="tit">2025년 도심공항터미널 우수 이용고객 리워드</p>
+                                        <p class="discount">10,000원 할인</p>
+                                        <div class="date">
+                                            <p class="dateTxt">
+                                                유효기간 <span class="dateNum">2025-11-01 까지</span>
+                                            </p> 
+                                            <p class="dateTxt">
+                                                내역 <span class="dateNum">승차권 예약(2025-11-01, 3호차 8A)</span>
+                                            </p>                                             
+                                        </div>
+                                    </div>
+                                    <div class="present">
+                                        <span class="imgExpiration"></span><!-- imgCoupon => 쿠폰 아이콘 이미지 / imgExpiration => 쿠폰 사용,만료 이미지 -->
+                                        <span class="grayTxt">사용/만료</span><!-- blueTxt => 블루 컬러 텍스트 / grayTxt => 회색 컬러 테스트 -->
+                                    </div>
+                                </div>
+                                <!-- 만료 -->
+                                <div class="couponBox">
+                                    <div class="imgWrap">
+                                        <span class="img" aria-hidden="true"></span>
+                                        <span class="blind">쿠폰 arex</span>
+                                    </div>
+                                    <div class="txt">
+                                        <p class="tit">2025년 도심공항터미널 우수 이용고객 리워드</p>
+                                        <p class="discount">10,000원 할인</p>
+                                        <div class="date">
+                                            <p class="dateTxt">
+                                                유효기간 <span class="dateNum">2025-11-01 까지</span>
+                                            </p> 
+                                            <p class="dateTxt">
+                                                내역 <span class="dateNum">유효기간 만료</span>
+                                            </p>                                             
+                                        </div>
+                                    </div>
+                                    <div class="present">
+                                        <span class="imgExpiration"></span><!-- imgCoupon => 쿠폰 아이콘 이미지 / imgExpiration => 쿠폰 사용,만료 이미지 -->
+                                        <span class="grayTxt">사용/만료</span><!-- blueTxt => 블루 컬러 텍스트 / grayTxt => 회색 컬러 테스트 -->
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../../_ejs/footer.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

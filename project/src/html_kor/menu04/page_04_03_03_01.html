@@ -1,0 +1,521 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 예약하기",
+                    menu01: "고객서비스",
+                    menu02: "회의실",
+                    menu03: "회의실 예약하기",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>회의실 예약 신청서</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>회의실 정보</h3>
+                            </div>
+
+                            <div class="comDataTable tablePc"><!-- 20251128 수정 -->
+                                <table>
+                                    <caption>회의실 정보_회의실, 예약일, 이용시간, 총 이용료, 할인율, 할인 이용료를 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col span="6" style="width:16.666%;">
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>회의실</th>
+                                            <th>예약일</th>
+                                            <th>이용시간</th>
+                                            <th>총 이용료</th>
+                                            <th>할인율</th>
+                                            <th>할인 이용료</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <span>AREX B1-1</span>
+                                            </td>
+                                            <td>
+                                                <span>2025-08-07</span>
+                                            </td>
+                                            <td>
+                                                <span>16:00 ~ 18:00</span>
+                                                (<span>2</span>시간)
+                                            </td>
+                                            <td class="price"><!-- 20251128 수정 -->
+                                                ￦ <span>90,000</span> 원
+                                            </td>
+                                            <td class="minus">
+                                                <span>0</span>%
+                                            </td>
+                                            <td class="plus">
+                                                ￦ <span>90,000</span> 원
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <!-- 20251128 수정 -->
+                            <div class="comDataTable tableMo1">
+                                <table>
+                                    <caption>회의실 정보_회의실, 예약일, 이용시간, 총 이용료, 할인율, 할인 이용료를 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:120px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>회의실</th>
+                                            <td>
+                                                <span>AREX B1-1</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>예약일</th>
+                                            <td>
+                                                <span>2025-08-07</span>
+                                            </td>                                            
+                                        </tr>
+                                        <tr>
+                                            <th>이용시간​</th>
+                                            <td>
+                                                <span>16:00 ~ 18:00 (2시간)</span>
+                                            </td>                                            
+                                        </tr>
+                                        <tr>
+                                            <th>총 이용료</th>
+                                            <td class="price">
+                                                <span>￦ 90,000 원</span>
+                                            </td>                                            
+                                        </tr>
+                                        <tr>
+                                            <th>할인율</th>
+                                            <td class="minus">
+                                                <span>0%</span>
+                                            </td>                                            
+                                        </tr>                                        
+                                        <tr>
+                                            <th>할인 이용료</th>
+                                            <td class="plus">
+                                                <span>￦ 90,000 원</span>
+                                            </td>                                            
+                                        </tr>                                        
+                                    </tbody>
+                                </table>
+                            </div>
+                            <!--// 20251128 수정 -->
+
+                            <div class="comTitH3 tableType">
+                                <h3>신청자 정보</h3>
+                                <p>
+                                    <span class="required">*</span>필수입력
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <caption>신청자 정보_신청자명, 휴대폰번호, 이메일, 사업자명, 회의명, 사용인원, 요청사항, 결제총금액을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>신청자명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>신청자명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="신청자명 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>휴대폰 번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>휴대폰 번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                                <div class="infoText red">
+                                                    ※ 회의 당일 30분전 도어락 비밀번호 4자리가 발송되어니 실제 이용자의 휴대전화번호를 필히 입력하시기 바랍니다.
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이메일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이메일
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>사업자명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>사업자명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="사업자명 입력">
+                                                </div>
+                                                <div class="infoText">
+                                                    ※ 회의실 입구 디지털 사이니지 안내용
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>회의명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>회의명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="회의명 입력">
+                                                </div>
+                                                <div class="infoText">
+                                                    ※ 회의실 입구 디지털 사이니지 안내용
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>사용인원
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>사용인원
+                                                </div>
+                                                <div class="frmGroup gap08 moFull">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="사용예정 인원 입력">
+                                                    </div>
+                                                    <span class="mR32">명</span>
+                                                </div>
+                                                <div class="infoText">
+                                                    ※ 최대 00명
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                요청사항
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    요청사항
+                                                </div>
+                                                <textarea class="iptTextArea" placeholder="요청 사항을 입력해 주세요." title="요청사항 입력"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>결제 총금액
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>결제 총금액
+                                                </div>
+                                                <div class="infoText blue">
+                                                    ￦ <span>90,000</span> 원
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <!-- 20251128 수정 -->
+                                <span class="pubRefer">※ daum, hanmail 의 경우 스팸처리 되거나 전송이 되지 않을 수 있습니다. daum외 다른 메일주소로 등록하여 주시기 바랍니다.​</span>
+                                <span class="pubRefer">※ 회의명 등은 이용 고객 편의를 위해 당일 회의 알림에 활용됩니다.​</span>
+                                <span class="pubRefer">※ 하단 주의사항을 반드시 확인하시고, 모두 체크해 주시기 바랍니다.</span>
+                                <!--// 20251128 수정 -->                                
+                            </div>
+                            
+                            <div class="comAgreement type02">
+                                <div class="agAll">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                                            <label for="agreeAll" class="iptLbl">전체동의</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 251120 수정 -->
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">회의실 기본 이용수칙</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <!-- 20251208 수정 -->
+                                        <div class="descBox">
+① 회의실 이용시간은 준비 및 정리정돈 시간 포함입니다.(이를 감안하여 예약 진행하여 주시기 바랍니다.)<br>
+추가 준비 및 정리정돈 시간이 필요하신 고객은 다른 회의에 지장이 없는 경우에 한해 별도의 임대료를 지불 후 이용하셔야 합니다.<br>
+또한, 식사 등으로 회의 중간에 자리를 이석하는 경우에도 비용을 지불하셔야 합니다.<br>
+이를 지키지 못해 회의실 담당자가 조치한 사항에 대해서는 이의를 제기할 수 없습니다.<br><br>
+
+② 회의실 비품은 기존에 배치된 상태로만 사용하셔야 합니다.<br>
+회의 테이블의 이동 배치는 승인해 드릴 수 없습니다.<br><br>
+
+③ 회의 시 고객님의 과실로 임대하신 부대장비가 훼손된 경우에는 배상하셔야 합니다.<br><br>
+
+④ 음식물 냄새에 따른 고객민원으로 인하여 도시락 반입 시 공기청정기를 필히 틀어주시고,<br>
+음식물 쓰레기는 다음 회의에 지장이 없도록 정리정돈하여 쓰레기통 옆에 놓아주시기 바랍니다.<br>
+이를 지키지 못해 회의실 담당자가 조치한 사항에 대해서는 이의를 제기할 수 없습니다.<br><br>
+
+⑤ 퇴실 전 개인물품은 다시 한번 잘 확인하시고, 도난 및 분실 시에는 책임지지 않습니다.<br>
+                                        </div>
+                                        <!--// 20251208 수정 -->
+                                    </div>
+                                </div>
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">회의실 이용에 대한 약관</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <!-- 20251208 수정 -->
+                                        <div class="descBox">
+누리집 이용약관 「제5장 회의실 이용」<br>
+회의실 이용 시 회사와 이용자 간 계약과 관련한 사항은 아래 제5장 회의실 이용에서 규정한 바를 따른다.<br><br>
+
+제30조(회의실 이용 서비스 계약의 성립)<br>
+본 계약은 이용자가 공항철도 누리집 온라인 예약 및 결제, 또는 현장에서 사용료를 결제함으로써 성립된다.<br><br>
+
+제31조(계약 목적물)<br>
+이용자가 공항철도 누리집에서 예약한 회의실을 지칭한다.<br><br>
+
+제32조(회의실 사용시간)<br>
+이용자가 온라인 예약 시 누리집에서 선택한 시간과 현장에서 연장 요청하여 결제한 시간을 포함한다.<br><br>
+
+제33조(회의실 사용료)<br>
+① 사용료(부대장비사용료 포함)는 회의실운영에 관한 지침 또는 회사 누리집(www.arex.or.kr)의 회의실 이용안내에 명시된 금액으로 한다.<br>
+② 초과 사용 시 1시간 단위로 연장 사용이 가능하며, 추가 사용요금 결제 후 이용할 수 있다.<br><br>
+
+제34조(계약의 취소 및 변경요청)<br>
+① 이용자가 계약을 취소하는 경우 납부금액을 기준으로 다음 각 호에 따라 취소수수료를 수수한다.<br>
+   1. 사용개시 7일전까지 : 100% 환불<br>
+   2. 사용개시 6일 ~ 3일전까지 : 10% 공제한 금액<br>
+   3. 사용개시 2일전부터 당일까지 : 환불 없음<br>
+② 사용일 또는 회의실 변경 등을 요청한 때, 사용 가능한 회의실이 있는 경우는 사용 1일 전까지 수수료 없이 변경할 수 있다.<br>
+   다만, 사용일을 연기하거나 사용시간을 단축할 때는 취소수수료 기준으로 부과된다.<br><br>
+
+제35조(회의실 시설 및 설비의 보존)<br>
+① 이용자가 선량한 관리자로서 회의실 시설 및 설비의 보존을 위해 책임을 다한다.<br>
+② 이용자의 귀책사유로 인하여 회사의 재산상 손해가 발생하였을 때에는 이용자가 이를 변상함은 물론 모든 책임을 진다.<br><br>
+
+제36조(회의실 이용자의 행위제한)<br>
+이용자는 회사의 허락 없이 다음 행위를 할 수 없다.<br>
+   1. 공중에 대하여 불쾌감을 주거나 또는 통로, 기타 공용시설에 간판, 광고물의 설치, 게시, 부착 또는 각종 기기의 설치 행위<br>
+   2. 폭발물, 위험성 있는 물체 또는 인체에 유해하고 불쾌감을 줄 우려가 있는 물품 반입 및 보관 행위<br>
+   3. 임의로 냉·난방 기기를 반입하거나 사용하는 행위<br>
+   4. 회사의 동의 없이 시설물의 이동· 변경 배치 행위<br>
+   5. 회사의 동의 없이 장비·중량물 반입행위<br>
+   6. 이용자가 신청한 장소를 제외한 역 시설물에 출입하는 행위<br>
+   7. 공공질서 및 미풍양식을 위해하는 행위<br>
+   8. 주류 및 알콜성 음료의 반입, 판매 및 식음행위<br>
+   9. 기타 이 규칙에서 정하는 내용 외에 회사의 필요에 따라 유선 또는 서면으로 통지하는 행위<br><br>
+
+제37조(회의실 이용 계약의 해지)<br>
+다음 각 호의 1에 해당하는 경우에는 언제든지 계약의 전부 또는 일부에 대하여 계약을 취소할 수 있다.<br>
+   1. 회의실 사용과 관련된 제반 계약조건을 위반한 때<br>
+   2. 회사 또는 회의실의 시설물을 파손 또는 훼손한 때<br>
+   3. 제36조를 위반한 때<br><br>
+
+제38조(회의실 사용료의 반환)<br>
+제9조*의 사유로 인하여 계약을 해지한 경우에는 납부한 사용료를 반환하지 아니한다.<br>
+   * 제9조(회원정보의 변경)<br>
+   ① 회원은 회원관리 메뉴를 통하여 언제든지 본인의 개인정보를 열람하고 수정할 수 있다.<br>
+      다만, 서비스 관리를 위해 반드시 필요한 전자우편의 변경을 원하는 경우 탈퇴 후 재가입하여야 한다.<br>
+   ② 원은 가입 시 등록한 정보가 변경되었을 경우 즉시 회원정보 메뉴에서 이를 변경하여야하며,<br>
+      회사는 회원이 회원정보를 변경하지 아니하여 발생한 손해에 대하여 책임을 부담하지 않는다.<br><br>
+
+제39조(회의실 반환)<br>
+이용자는 사용시간이 끝난 후 직원의 확인 하에 시설 및 설비를 원상태로 반환하여야 한다.<br><br>
+
+제40조(회의실 분쟁)<br>
+위 각 조항에 관하여 의문, 쟁의 또는 명시되지 못함으로 인하여 발생하는 분쟁은 당사자 간의 협의로서 해결하도록 한다.<br><br>
+                                        </div>
+                                        <!--// 20251208 수정 -->
+                                    </div>
+                                </div>
+
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk403" type="checkbox" class="iptChk sm"><label for="chk403" class="iptLbl">개인정보 수집 및 이용 동의서</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <!-- 20251208 수정 -->
+                                        <div class="descBox">
+공항철도는 회의실 서비스 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.<br><br>
+
+개인정보의 수집 및 이용 목적<br><br>
+
+공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하지 않습니다.<br>
+- 회의 안내를 위한 회의명 및 예약자 표출 등 업무연락, 고객만족 설문조사, 홍보 DM발송<br><br>
+
+수집하는 개인 정보의 항목<br>
+- 필수: 성명, 전화번호, 이메일 주소(본인 인증)<br><br>
+
+개인정보 보유 기간<br>
+- 5년<br><br>
+
+회사는 원칙적으로 개인정보 수집 및 이용목적이 달성된 후에는 해당 정보를 내부규정에 따라 파기합니다. 단, 관계법령에 의하여 보존할 필요가 있는 경우 회사는 관계법령이 정한 일정한 기간 동안 회원정보를 보관합니다.<br>
+- 계약 또는 청약철회 등에 관한 기록: 5년<br>
+- 대금결제 및 재화 등의 공급에 관한 기록: 5년<br>
+- 소비자의 불만 또는 분쟁처리에 관한 기록: 3년<br><br>
+
+귀하는 위와 같은 개인정보 수집·이용에 동의하지 않으실 수 있습니다. 단, 수집되는 개인정보는 회의실 예약을 위한 필수정보로 미동의 시 해당서비스를 이용하실 수 없습니다.<br>
+                                        </div>
+                                        <!--// 20251208 수정 -->
+                                    </div>
+                                </div>
+                                <!--// 251120 수정 -->
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>주의사항 확인</h3>
+                            </div>
+                            <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk001" type="checkbox" class="iptChk"><label for="chk001" class="iptLbl">24시간이내 결제가 없는 경우 '자동취소' 됩니다.</label></div>
+                            </div>
+                            <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk002" type="checkbox" class="iptChk"><label for="chk002" class="iptLbl">취소수수료 이용일 기준 7일전(전액), 6~3일 전(10%공제), 2일 전(환불없음)</label></div><!-- 20251208 수정 -->
+                            </div>
+                            <!-- <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk003" type="checkbox" class="iptChk"><label for="chk001" class="iptLbl">24시간이내 결제가 없는 경우 ‘자동취소’ 됩니다.</label></div>
+                            </div> --><!-- 20251208 수정 -->
+                            <!-- <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk004" type="checkbox" class="iptChk"><label for="chk001" class="iptLbl">취소수수료 이용일 기준 7일전(전액), 6~3일 전(10%공제), 2일 전(환불 없음)​</label></div>
+                            </div> --><!-- 20251208 수정 -->
+                            <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk005" type="checkbox" class="iptChk"><label for="chk005" class="iptLbl">회의실 이용시간은 준비 및 정리정돈 시간 포함입니다.(도어락 비밀번호는 회의시작 30분전 발송)​</label></div>
+                            </div>
+                            <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk006" type="checkbox" class="iptChk"><label for="chk006" class="iptLbl">회의실 이용시간 초과 시 추가요금 부과됩니다.​</label></div>
+                            </div>
+                            <div class="frmGroup">
+                                <div class="frmChoBox"><input id="chk007" type="checkbox" class="iptChk"><label for="chk007" class="iptLbl">결제 카드 변경은 불가합니다. 홈페이지를 통해 취소 후 다시 결제하셔야 하며 취소수수료가 발생할 수 있습니다.​</label></div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">취소</button>
+                                        <button type="button" class="btn blue lg">등록</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>서울역 회의실</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">032-745-7404</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,281 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "운서",
+                    menu01: "일반열차",
+                    menu02: "역정보",
+                    menu03: "운서",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 서울역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comLocaTab">
+                                <div class="present">
+                                    <a href="javascript:void(0)">
+                                        <span class="stnNum">A08</span>
+                                        <span class="stnNm">Unseo</span>
+                                    </a>
+                                </div>
+
+                                <!--좌우 정차역 있을 경우-->
+                                <div class="stnLink">
+                                    <a href="javascript:void(0)" class="prev">Incheon Int'l Airport Cargo Termina</a>
+                                    <a href="javascript:void(0)" class="next">Yeongjong</a>
+                                </div>
+
+                                <!--좌측 정차역 만 있을 경우-->
+                                <!-- <div class="stnLink jsStart">
+                                    <a href="javascript:void(0)" class="prev">공덕</a>
+                                </div> -->
+
+                                <!--우측 정차역 만 있을 경우-->
+                                <!-- <div class="stnLink jsEnd">
+                                    <a href="javascript:void(0)" class="next">공항화물청사</a>
+                                </div> -->
+                            </div>
+
+                            <div class="modTab">
+                                <div class="tabSwiper swiper-container toMob">
+                                    <ul class="swiper-wrapper tabMenu tab3"><!--5개 탭의 경우 tab5 클래스 사용--><!--그 외 3~4개는 각각 tab3, tab4를 사용한다-->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="선택 된 탭메뉴">열차시각표(평일)</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">열차시각표(휴일)</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="탭메뉴">기본정보</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <!-- 열차시각표(평일) -->
+                                    <div class="tabCont"> <!-- addClass - on : 컨텐츠 노출 -->
+                                        열차시각표(평일)
+                                    </div>
+                                    <!-- 열차시각표(휴일) -->
+                                    <div class="tabCont">
+                                        열차시각표(휴일)
+                                    </div>
+                                    <!-- 기본정보 -->
+                                    <div class="tabCont on">
+                                        <div class="comInfoBox comInfoBoxImg">
+                                            <div class="boxArea">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_03_04_11_01.jpg" alt="운서역 지하철 외관 이미지">
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <dl class="infoBox">
+                                                        <dt class="tit"><em>Unseo</em></dt>
+                                                        <dd class="desc">
+                                                            <div class="comBasicText">
+                                                                <ul class="bList">
+                                                                    <!-- <li class="listItem"><em>Phone No.</em> : +82-1599-7788</li> -->
+                                                                    <li class="listItem"><em>Address</em> : Unseo Station, 26 Huinbawi-ro 59beon-gil, Jung-gu, Incheon (Unseo-dong)</li>
+                                                                    <li class="listItem"><em>Parking Lot</em> : 1,034 units (including 42 units for disabled persons, 37 units for buses; operated by Incheon Facilities Corporation), bicycle rack: 441 units (including 181 units in the parking lot)</li>
+                                                                    <li class="listItem"><em>Transfer Lines</em> : None</li>
+                                                                    <li class="listItem"><em>Description</em> : The gateway to Yeongjong Island, located at the heart of the Airport New City—the hinterland city of Incheon Airport—and Yeongjong Sky City​</li>
+                                                                </ul>
+                                                            </div>
+                                                        </dd>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>Google Street View</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>Unseo</h4>
+                                        </div>                                                                                                     
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_02.jpg" alt="지하철 내부 이미지">
+                                                    <p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4929911,126.4934347,2a,75y,121.16h,79.21t/data=!3m6!1e1!3m4!1sSyETj06N3ccAAARErgIgrQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="새 창 열림">1F Link​</a></p>
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_03.jpg" alt="지하철 스크린도어 이미지">
+                                                    <p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4929292,126.4936079,2a,75y,121.16h,79.21t/data=!3m6!1e1!3m4!1sK4P1uI8HEH0AAARErgIgzA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="새 창 열림">2F Link​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>Facilities</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>Basic Facilities</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>주요시설 안내 표(역사구조, 승강 및 승강장 안전문시설, 주차대수, 자전거보관대, 역무자동화 설비, 기타로 구성)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>Structure of station​</th>
+                                                        <td class="left">Separate platform, 2 underground stories</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>Lift & Platform Screen Door facilities</th>
+                                                        <td class="left">2 elevators, 8 escalators, 64 platform screen doors(Elevator location: 5-2 for Seoul Station–bound trains, 4-3 for Incheon Airport Terminal 2–bound trains)</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>Parking Lot</th>
+                                                        <td class="left">1,034 units</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <th>Bicycle Rack</th>
+                                                        <td class="left">441 units (Gate 1, including 181 units in the parking lot)</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>AFC Equipment</th>
+                                                        <td class="left">3 automatic vending machines, 2 fare adjustment machines, 2 deposit refund machines, 16 automatic gate machines</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>Other​</th>
+                                                        <td class="left">Convenience store, Gongcheol Maru</td> <!-- 20260204 수정 -->
+                                                    </tr>                                                            
+                                                </tbody>
+                                            </table>                                                
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>Facility Information for Disabled​</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>장애인 편의시설 안내 표(지체장애인, 시각장애인으로 구성)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>Physical Disabilities​</th>
+                                                        <td class="left">Ticket gate for wheelchairs, handrails for stairways, exclusive elevator</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>Visual Impairments</th>
+                                                        <td class="left">Safety tiles on the platform, Braille guide tiles, Braille markings on stairway railings, announcements for the visually disabled</td>
+                                                    </tr>                                                             
+                                                </tbody>
+                                            </table>                                                
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>Station Photos</h2>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>Station Photos</h4>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_04.jpg" alt="운서역 지하철 외관 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_05.jpg" alt="운서역으로 걸어가고 있는 직원과 사람들 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_06.jpg" alt="지하철 개찰구를 지나다니는 사람들 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_07.jpg" alt="열차를 타고 있는 사람들 이미지">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>Emergency Evacuation Map</h2>
+                                        </div>
+                                        <div class="comImgWrap">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_11_08.jpg" alt="" aria-describedby="cont_03_04_11_08">
+                                                    <p id="cont_03_04_11_08" class="blind">
+                                                        공항철도 운서역 안내도입니다. 모든 층은 에스컬레이터와 엘레베이터로 이동이 가능합니다.
+                                                        공항철도 승강장 지상2층에는 소화기가 12개가 있고 우측으로 향하면 공항화물청사역 방면, 좌측으로 향하면 영종역 방면입니다.
+                                                        공항철도 대합실 지상1층에는 중앙 아래쪽에 있는 1번출구 근처에 현위치가 표시되고 있고, 그 위쪽에 있는 2번출구는 미개통 상태입니다.
+                                                        소화기는 4개, 고객안내센터, 역무실, 승차권자동발매기 2개가 있습니다.
+                                                        - 문의안내: 공항철도 이용안내 1599-7788, 유실물센터(공항철도 검암역) 032-745-7777, 주의사항: 화재 및 비상시 역직원의 안내에 따라 대피하여 주시기 바랍니다.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="infoBtn">
+                                                    <a href="#" target="_blank" class="btn dkLine downIcon lg">Unseo Station Emergency<br>Evacuation Map DOWNLOAD​</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 서울역 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

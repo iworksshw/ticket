@@ -1,0 +1,100 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout main">
+    <div class="layoutArea">
+
+        <!-- 중단영역 -->
+        <div class="cptMain">
+            <!-- 상단영역 -->
+            <div class="layoutTop">
+                <!-- Top -->
+                <%- include('../_ejs/gnb.ejs', {
+                    url: "../../"
+                }) %>
+            </div>
+            <!-- //상단영역 -->
+
+            <!--main 본문-->
+            <div class="mainInner">
+                <div class="leftBox">
+                    <div class="leftInner">
+
+                    </div>
+                </div>
+                <div class="rightBox">
+                    <div class="rightInner">
+                        <div class="contentsFrame">
+                            <div class="linkArea">
+                                <div class="quickLink">
+                                    <ul>
+                                        <li>간편 냉난방<br>민원접수</li>
+                                        <li>체험학습<br>프로그램</li>
+                                        <li>공항철도<br>회의실 예약</li>
+                                        <li>자전거<br>휴대승차</li>
+                                    </ul>
+                                </div>
+                                <div class="notice">
+                                    <p class="title">공지사항</p>
+                                    <div class="list">
+                                        <ul>
+                                            <li>
+                                                <span class="ntTit">에어부산 인천공항2터미널 이전 안내</span>
+                                                <span class="date">2025.07.28</span>
+                                            </li>
+                                            <li>
+                                                <span class="ntTit">공항철도 열차 내 음식물 휴대제한(반입) 기준 개정안 2025년 버전</span>
+                                                <span class="date">2025.07.28</span>
+                                            </li>
+                                            <li>
+                                                <span class="ntTit">도심공항터미널 이용안내</span>
+                                                <span class="date">2025.07.28</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bannerArea">
+                                <div class="banCover">
+                                    <div class="banInner">
+                                        <ul>
+                                            <li></li>
+                                            <!-- <li></li>
+                                            <li></li> -->
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="optionFrame">
+                            <ul>
+                                <li><a href="javscript:void(0)">간편 지연증명서</a></li>
+                                <li><a href="javscript:void(0)">유실물 센터</a></li>
+                                <li><a href="javscript:void(0)">자주하는 질문</a></li>
+                                <li><a href="javscript:void(0)">고객의 소리</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 하단영역 -->
+                    <div class="layoutFooter">
+                        <!-- Footer -->
+                        <%- include('../_ejs/footer.ejs', {
+                            url: "../../"
+                        }) %>
+                    </div>
+                    <!-- //하단영역 -->
+                </div>
+            </div>
+            <!--main 본문-->
+
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

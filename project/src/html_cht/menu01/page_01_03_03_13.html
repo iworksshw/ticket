@@ -1,0 +1,170 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "車票變更預約/退票",
+                    menu01: "車票",
+                    menu02: "車票變更預約/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="已選的分頁選單">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName on" title="分頁選單">換票</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptDivide">
+                                    <div class="divideArea">
+                                        
+                                        <div class="divideL">
+                                            
+                                            
+                                            <div class="divideGroup">
+                                                <div class="comTicketH3">
+                                                    <h3>預約資訊</h3>
+                                                </div>
+
+                                                <div class="comTicket">
+                                                    <div class="ticketInfo"> 
+                                                        <div class="infoTop">
+                                                            <div class="infoL">
+                                                                <ul class="infoName">
+                                                                    <li class="item"><span>搭乘日期</span><span class="em">2025-10-05</span></li>
+                                                                    <li class="item"><span>列車編號</span><span class="em">A1026</span></li>
+                                                                </ul>
+                                                                <div class="stationBox">
+                                                                    <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">(05:23)</span></div>
+                                                                    <div class="station"><span class="name">首爾站</span> <span class="time">(06:07)</span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="infoCont on">
+                                                            <ul class="infoList">
+                                                                <li class="item">
+                                                                    <dl class="info">
+                                                                        <dt class="tit">搭乘人數</dt>
+                                                                        <dd class="desc">成人3名、兒童2名</dd>
+                                                                    </dl>
+                                                                    <dl class="info">
+                                                                        <dt class="tit">列車座位</dt>
+                                                                        <dd class="desc">5號車廂（5D、6A、6B、6C、6D）</dd>
+                                                                    </dl>
+                                                                </li>
+                                                                <li class="item">
+                                                                    <dl class="info">
+                                                                        <dt class="tit">商品</dt>
+                                                                        <dd class="desc">5,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span>（1個）<br>10,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span> （1個）</dd>
+                                                                    </dl>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="comTicketH3">
+                                                    <h3>付款方式</h3>
+                                                </div>
+                                                <div class="comPay">
+                                                    <ul class="cardList">
+                                                        <li class="item visa"><img src="/common/images/common/ic_240_visa.png" alt=""></li>
+                                                        <li class="item master"><img src="/common/images/common/ic_240_master.png" alt=""></li>
+                                                        <!-- 20260115 삭제 <li class="item jcb"><img src="/common/images/common/ic_240_jcb.png" alt="jcb카드"></li> -->
+                                                    </ul>
+                                                    <p class="payChange"><a href="#">改為以韓元（KRW）付款</a></p>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                        
+                                        <div class="divideR">
+                                            <div class="divideGroup">
+                                                <div class="comTicketH3">
+                                                    <h3>付款資訊</h3>
+                                                </div>
+                                                
+                                                <div class="comTicket sticky">
+                                                    <div class="ticketPriceInfo">
+                                                        <dl class="info">
+                                                            <dt class="tit">付款項目</dt>
+                                                            <dd class="desc">退票手續費</dd>
+                                                        </dl>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">付款金額</dt>
+                                                            <dd class="desc">500韓元</dd>
+                                                        </dl>
+                                                        <div class="comBtnGroup">
+                                                            <div class="alignC">
+                                                                <div class="btnBox cta">
+                                                                    <button type="button" class="btn dkLine lg">取消</button>
+                                                                    <button type="button" class="btn blue lg">結帳</button>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+<script>cardList();</script>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

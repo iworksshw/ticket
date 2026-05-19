@@ -1,0 +1,91 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "車票變更預約/退票",
+                    menu01: "車票",
+                    menu02: "車票變更預約/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName on" title="已選的分頁選單">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName" title="分頁選單">換票</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comComplete chkIco">
+                                            <div class="completeTxt">
+                                                <p class="title">退票已處理完畢。</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta oneTwo">
+                                                    <button type="button" class="btn blue lg">確認</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,28 @@
+.comCardInfomation {
+    display:flex; flex-flow: column; gap:24px;
+
+    > div {
+        margin:0 0 0 0 !important;
+    }
+
+    .frmGroup {
+        gap:32px;
+        .frmBox {
+            display:flex; flex-flow:row nowrap; align-items: center; justify-content: flex-start; gap:8px;
+
+            span {
+                font-size:rem(18px); font-weight:600; line-height:160%; color:var(--text-color-G900);
+
+                @include media ('mobile') {
+                    font-size: rem(17px);
+                }
+            }
+
+            &.frmTini {
+                input {
+                    width:100px;
+                }
+            }
+        }
+    }
+}

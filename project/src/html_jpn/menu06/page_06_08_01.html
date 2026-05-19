@@ -1,0 +1,305 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원정보",
+                    menu01: "마이페이지",
+                    menu02: "회원정보",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>変更したい会員情報を修正できます。</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>会員の基本情報</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>아이디(이메일), 비밀번호에 관한 표</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>ID(Email)</th>
+                                            <td>
+                                                <span class="hglt">id@domain.com</span>
+                                                <button type="button" class="btn gLine detBtn">退会</button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>パスワード</th>
+                                            <td>
+                                                <button type="button" class="btn gLine">パスワード再設定</button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>                          
+
+                            <div class="comTitH3">
+                                <h3>会員の任意情報</h3>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="marketingInfo">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk101" type="checkbox" class="iptChk">
+                                            <label for="chk101" class="iptLbl">[任意] 個人情報の収集および利用に関する同意 <span>/ 同意日 : YYYY-MM-DD</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>                              
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>국적, 출생년도, 성별, 전화번호에 관한 표</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>国籍</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select class="iptSlt frmMd" title="대륙 선택">
+                                                        <option value="">大陸選択</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <select class="iptSlt frmMd" title="국적 선택">
+                                                        <option value="">国籍選択</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>出生年度</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select class="iptSlt frmMd" title="출생년도 선택">
+                                                        <option value="">選択</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>性别</th>
+                                            <td>
+                                                <div class="frmGroup gap32">
+                                                    <div class="frmChoBox"><input id="rdo301" type="radio" class="iptRdo" name="rdo301"><label for="rdo301" class="iptLbl">男性</label></div>
+                                                    <div class="frmChoBox"><input id="rdo302" type="radio" class="iptRdo" name="rdo301"><label for="rdo302" class="iptLbl">女性</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>電話番号</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select class="iptSlt frmMd" title="대륙 선택">
+                                                        <option value="">国番号選択</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" title="전화번호입력란" class="iptText frmMd" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="marketingInfo">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk102" type="checkbox" class="iptChk">
+                                            <label for="chk102" class="iptLbl">[任意] マーケティング活用及び広告性情報受信への同意 <span>/ 同意日 : YYYY-MM-DD</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>                            
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">保存</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH3 withBtn">
+                                <h3>通常利用カードの管理</h3>
+                                <button type="button" class="newCard">カード追加</button>
+                            </div>
+
+                            <div class="comDataTable type02">
+                                <table>
+                                    <caption>
+                                        카드별명, 카드번호에 관한 표
+                                    </caption>
+                                    <colgroup>
+                                        <col width="320px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>ニックネーム</th>
+                                            <th>カード番号</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="noLtPad">My Card</td>
+                                            <td class="flexArrange noLtPad">
+                                                <span>[国内カード]</span>
+                                                <p>0000-****-****-0000</p>
+                                                <button type="button" class="del">
+                                                    <span class="blind">삭제</span>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="noLtPad">会社カード</td>
+                                            <td class="flexArrange noLtPad">
+                                                <span>[海外カード]</span>
+                                                <p>0000-****-****-0000</p>
+                                                <button type="button" class="del">
+                                                    <span class="blind">삭제</span>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <span class="pubRefer">※ よく利用するカードを登録すると便利に決済できます。</span>
+                            </div>
+                            
+
+                            <div class="comTitH3">
+                                <h3>SNSログイン設定</h3>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="loginSet">
+                                    <ul>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo01">
+                                                    <span class="blind">구글</span>
+                                                </span>
+                                                <p>
+                                                    <span class="email">id****@gmail.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span>
+                                                </p>
+                                            </div>
+                                            <!-- <button type="button" class="snsCont connect">연동하기</button> -->
+                                            <button type="button" class="snsCont disconnect">連携解除</button>
+                                        </li>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo02">
+                                                    <span class="blind">네이버</span>
+                                                </span>
+                                                <p>
+                                                    <span class="email">id****@naver.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span>
+                                                </p>
+                                            </div>
+                                            <!-- <button type="button" class="snsCont connect">연동하기</button> -->
+                                            <button type="button" class="snsCont disconnect">連携解除</button>
+                                        </li>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo03">
+                                                    <span class="blind">카카오</span>
+                                                </span>
+                                                <p>
+                                                    <!-- <span class="email">id****@gmail.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span> -->
+                                                    <span class="notConnect">未連動</span><!-- 20260102 수정 -->
+                                                </p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">連携する</button>
+                                            <!-- <button type="button" class="snsCont disconnect">연동해제</button> -->
+                                        </li>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo04">
+                                                    <span class="blind">애플</span>
+                                                </span>
+                                                <p>
+                                                    <!-- <span class="email">id****@gmail.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span> -->
+                                                    <span class="notConnect">未連動</span><!-- 20260102 수정 -->
+                                                </p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">連携する</button>
+                                            <!-- <button type="button" class="snsCont disconnect">연동해제</button> -->
+                                        </li>
+                                    </ul>
+
+                                    <span class="pubRefer">※ SNSログイン設定をすると会員ログインが簡単にできます。</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,137 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원탈퇴",
+                    menu01: "마이페이지",
+                    menu02: "회원탈퇴",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>退会前に注意事項をよくお読みの上、お進みください。</h2>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">会員ID（メールアドレス）の削除および復元不可に関するご案内</label></div> <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            退会後、ID（メールアドレス）は即時削除され、復元できません。慎重にご選択ください。 <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">関係法令に伴う予約内容の退会後5年間保存に関するご案内</label></div>
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            電子商取引等における消費者保護に関する法律第6条(取引記録の保存等)により、予約内容は退会後5年間保存されます。
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH2">
+                                <h2>下の「パスワード」 を入力、又は「SNS認証」を行ってから「退会」ボタンを 押してください。</h2>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>국적, 출생년도, 성별, 전화번호에 관한 표</caption>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>パスワード</th>
+                                            <td>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="비밀번호 입력 란">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">退会</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

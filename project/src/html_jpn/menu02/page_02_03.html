@@ -1,0 +1,188 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "직통열차 운임안내",
+                    menu01: "직통열차",
+                    menu02: "직통열차 운임안내",
+                    url: "../../",
+                }) %>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 직통열차 운임안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>直通列車の基本運賃</h2>
+                            </div>
+
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        大人 : 13,000ウォン
+                                        <span class="pubRefer">※ 普通運賃 : 18,100ウォン (ソウル駅~T1駅), 18,700ウォン (ソウル駅~T2駅)</span>
+                                    </li>
+                                    <li class="listItem">子供 : 9,500ウォン</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>直通列車割引情報</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>할인종류, 할인요금, 적용대상, 비고에 관한 표</caption>
+                                    <colgroup>
+                                        <col style="width:25;">
+                                        <col style="width:25;">
+                                        <col style="width:25;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>種類</th>
+                                            <th>割引料金</th>
+                                            <th>対象</th>
+                                            <th>備考</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <!-- 20260212 수정 -->
+                                        <tr>
+                                            <td>子供</td>
+                                            <td>9,500ウォン</td>
+                                            <td>満6歳以上13歳未満</td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>提携割引</td>
+                                            <td>提携先によって相違</td>
+                                            <td>提携会社の割引アドレスアクセス者 (Website、QRコードなど)</td>
+                                            <td>オンライン専用</td>
+                                        </tr>
+                                        <!-- //20260212 수정 -->
+                                        
+                                    </tbody>
+                                </table>
+                            </div>
+                            <span class="pubCaption">他の割引との併用は不可</span>
+
+                            <div class="comTitH2">
+                                <h2>直通列車割引乗車券の購入・利用方法 </h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>提携割引</h3>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon002">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 1</em> 直通列車の予約発売サイトにアクセス</dt>
+                                            <dd class="desc">提携会社(ホームページのバナー及びQRコードなど)から直通列車の予約発売サイトにアクセス</dd>
+                                        </dl>
+                                    </div>
+                                    <div class="infoBtn">
+                                        <a href="www.airportrailroad.com" target="_blank" class="btn gLine">www.airportrailroad.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon003">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 2</em> 直通列車乗車券の予約</dt>
+                                            <dd class="desc">
+                                                予約サイトに会員登録後、乗車券を予約・発券(自動割引適用)
+                                                <span class="pubCaption">予約中にページを離れると割引が適用されない場合があります。</span>
+                                                <span class="pubCaption">割引が適用されない場合、提携会社を通じて再アクセスしてください。</span>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon004">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 3</em> 直通列車に乗車</dt>
+                                            <dd class="desc">乗車券のQRコードを直通列車の改札でスキャン後、ホームに移動</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <!--// 직통열차 운임안내 -->
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

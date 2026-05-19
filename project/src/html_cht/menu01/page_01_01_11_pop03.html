@@ -1,0 +1,105 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">購買Tmoney（適用於公車+地鐵）</div>
+                    <div class="popCont">
+                        
+
+                        <div class="comTicketBox type03">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">1) 可於列車內領取。</li>
+                                    <li class="item">2) 可立即使用（內含5,000韓元加值金）</li>
+                                    <li class="item">3) 可使用信用卡購買。（其他販售據點多為現金付款，且需另行儲值）</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">離開</button>
+                                <button type="button" class="btn blue">購買</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

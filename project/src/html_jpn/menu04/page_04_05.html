@@ -1,0 +1,150 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "お忘れ物センター",
+                    menu01: "고객서비스",
+                    menu02: "お忘れ物センター",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comCenter">
+                                <div class="comInfoBox">
+                                    <div class="boxArea icon014">
+                                        <!-- 20260130 수정 -->
+                                        <div class="infoCont">
+                                            <dl class="infoBox">
+                                                <dt class="tit">警察庁遺失物統合ポータル</dt>
+                                                <dd class="desc">2026年1月26日より、LOST112は<em>「警察民願24」</em>に統合・運営されます。</dd>
+                                            </dl>
+                                        </div>
+                                        <div class="infoBtn">
+                                            <a href="#" target="_blank" class="btn dkBlue">警察民願24</a>
+                                        </div>
+                                        <!-- //20260130 수정 -->
+                                    </div>
+                                </div>
+                                <div class="comTitH2">
+                                    <h2>空港鉄道お忘れ物センター</h2>
+                                </div>
+                            
+                                <div class="comImgWrap imgTxtBox3">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_04_05.jpg" alt="고객안내센터 이미지">
+                                        </div>
+                                    </div>
+                                    <div class="rightBox">
+                                        <div class="comTitH4">
+                                            <h4>位置</h4>
+                                        </div>
+                                        <div class="comBasicText">
+                                            <p class="bText">
+                                                位置黔岩駅1番出口付近のお客様窓口(Information)
+                                            </p>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>営業時間</h4>
+                                        </div>
+                                        <div class="comBasicText">
+                                            <p class="bText">
+                                                06時30分～23時
+                                            </p>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>連絡先(韓国語のみ対応)</h4>
+                                        </div>
+                                        <div class="comBasicText">
+                                            <p class="bText">
+                                                1599-7788<br/>
+                                                ※ 日本語対応が必要な場合は、(02)1330までお電話ください。
+                                            </p>
+                                        </div>
+                                    </div>                                        
+                                </div>
+                                <div class="comGrayBox">
+                                    <dl class="boxGroup">
+                                        <dt class="boxTitle">
+                                            <em>注意事項</em>
+                                            <span>お忘れ物センター</span>
+                                        </dt>
+                                        <dd class="boxCont">
+                                            <div class="comBasicText">
+                                                <ul class="bList">
+                                                    <li class="listItem">お忘れ物の受け取りはご本人様のみ可能です。宅配サービスは行っておりません​</li>
+                                                    <li class="listItem">受け取りの際は、本人であることが確認できる身分証明書(パスポート、住民登録証など)を必ずご持参ください。​​</li>
+                                                    <li class="listItem">賞味期限切れや目に見える腐敗・変質の確認、またはその恐れがある食品などは処分させていただきます。​​​</li>
+                                                </ul>
+                                            </div>
+                                        </dd>
+                                    </dl>
+                                </div>                                
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 회의실 이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>お忘れ物センター</dt>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

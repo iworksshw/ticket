@@ -1,0 +1,64 @@
+<%
+var url = locals.url ? locals.url : '../../';
+var subTitle = locals.subTitle ? locals.subTitle : '../../';
+var menu01 = locals.menu01 ? locals.menu01 : '';
+var menu02 = locals.menu02 ? locals.menu02 : '';
+var menu03 = locals.menu03 ? locals.menu03 : '';
+%>
+
+<div class="cptSubTop">
+    <div class="subTopArea">
+        <div class="comBreadCrumb">
+            <div class="bcArea">
+                <ul class="bcList">
+                    <li class="bcItem"><a href="/main">首页</a></li>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop"><%= menu01 %></button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">车票</a></li>
+                                    <li><a href="javascript:void(0)">直达列车</a></li>
+                                    <li><a href="javascript:void(0)">普通列车</a></li>
+                                    <li><a href="javascript:void(0)">客户服务</a></li>
+                                    <li><a href="javascript:void(0)">客服中心</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li><% if(menu02 && menu02!=''){ %><li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop"><%= menu02 %></button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">直达列车介绍</a></li>
+                                    <li><a href="javascript:void(0)">直达列车时刻表</a></li>
+                                    <li><a href="javascript:void(0)">直达列车票价指南</a></li>
+                                    <li><a href="javascript:void(0)">直达列车购票指南</a></li>
+                                    <li><a href="javascript:void(0)">都心机场航站楼</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li><% } %> <% if(menu03 && menu03!=''){ %><li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop"><%= menu03 %></button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">直达列车介绍</a></li>
+                                    <li><a href="javascript:void(0)">直达列车时刻表</a></li>
+                                    <li><a href="javascript:void(0)">直达列车票价指南</a></li>
+                                    <li><a href="javascript:void(0)">直达列车购票指南</a></li>
+                                    <li><a href="javascript:void(0)">都心机场航站楼</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li><% } %></ul>
+            </div>
+        </div>
+
+        <div class="comSubTitle">
+            <div class="subTitleArea">
+                <h1><%= subTitle %></h1>
+            </div>
+        </div>
+    </div>
+</div>

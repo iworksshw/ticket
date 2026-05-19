@@ -1,0 +1,428 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../../_ejs/gnb.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../../_ejs/sub_top.ejs', {
+                    subTitle: "신청페이지",
+                    menu01: "직통열차",
+                    menu02: "직통열차 소개",
+                    url: "../../../",
+                }) %>
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            
+                            <div class="comTitH2 tableType">
+                                <h2>체험학습 예약 신청서 작성(단체)</h2>
+                                <p>
+                                    <span class="required">*</span>필수입력
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>체험학습 희망일자</th>
+                                            <td>
+                                                <p class="text">
+                                                    </p><p class="moLabel">
+                                                        체험학습 희망일자
+                                                    </p>
+                                                    <span>2025-08-27 (수)</span>
+                                                <p></p>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>코스(단체)
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>코스(단체)
+                                                </div>
+                                                <select title="년도" class="iptSlt frmMd">
+                                                    <option value="">단체 코스를 선택하세요.</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>시간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>시간
+                                                </div>
+                                                <select title="년도" class="iptSlt frmMd">
+                                                    <option value="">시간을 선택하세요.</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>단체명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>단체명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="단체명 입력">
+                                                </div>
+                                                <div class="infoText">
+                                                    ※ 예시 : 인천광역시 서구 검암동 검암초등학교 1학년
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>참가학생 인원수
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>참가학생 인원수
+                                                </div>
+                                                <div class="frmGroup gap08 moFull">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="참가학생 인원수 입력">
+                                                    </div>
+                                                    <span class="mR32">명</span>
+                                                    <div class="frmChoBox">
+                                                        <input id="chk401" type="checkbox" class="iptChk sm">
+                                                        <label for="chk401" class="iptLbl">특수학급</label>
+                                                    </div>
+                                                </div>
+                                                <div class="infoText">
+                                                    ※ 가능 인원 : 15~40명, 특수학급 : 15명 이하 가능
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>인솔자 인원수
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>인솔자 인원수
+                                                </div>
+                                                <div class="frmGroup gap08 moFull">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="인솔자 인원수 입력">
+                                                    </div>
+                                                    <span>명</span>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>신청자명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>신청자명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="신청자명 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>휴대폰 번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>휴대폰 번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>휴대폰 번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>휴대폰 번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                                <div class="infoText red">
+                                                    ※ 회의 당일 30분전 도어락 비밀번호 4자리가 발송되어니 실제 이용자의 휴대전화번호를 필히 입력하시기 바랍니다.
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>승차일자
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>승차일자
+                                                </div>
+                                                <div class="fnGroupWrap">
+                                                    <div class="frmGroup">                                   
+                                                        <div class="tui-datepicker-input tui-datetime-input tui-has-focus frmMd">
+                                                            <input type="text" id="datepicker-input02" aria-label="Date-Time">
+                                                            <div id="datepicker-container02" style="margin-top: -1px;"><div class="tui-datepicker tui-hidden">      <div class="tui-datepicker-body tui-datepicker-type-date">      <div class="tui-calendar-container"><div class="tui-calendar">    <div class="tui-calendar-header"><div class="tui-calendar-header-inner">      <button class="tui-calendar-btn tui-calendar-btn-prev-month">Prev month</button>      <em class="tui-calendar-title tui-calendar-title-month">September 2025</em>      <button class="tui-calendar-btn tui-calendar-btn-next-month">Next month</button>    </div>    <div class="tui-calendar-header-info">    <p class="tui-calendar-title-today">Today: Tuesday, September 30, 2025</p>  </div></div>    <div class="tui-calendar-body"><table class="tui-calendar-body-inner" cellspacing="0" cellpadding="0">  <caption><span>Dates</span></caption>  <thead class="tui-calendar-body-header">    <tr>      <th class="tui-sun" scope="col">Sun</th>      <th scope="col">Mon</th>      <th scope="col">Tue</th>      <th scope="col">Wed</th>      <th scope="col">Thu</th>      <th scope="col">Fri</th>      <th class="tui-sat" scope="col">Sat</th>    </tr>  </thead>  <tbody>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-prev-month tui-calendar-sun tui-is-selectable" data-timestamp="1756566000000">31</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756652400000">1</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756738800000">2</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756825200000">3</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756911600000">4</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756998000000">5</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1757084400000">6</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1757170800000">7</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757257200000">8</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757343600000">9</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757430000000">10</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757516400000">11</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757602800000">12</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1757689200000">13</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1757775600000">14</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757862000000">15</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757948400000">16</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758034800000">17</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758121200000">18</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758207600000">19</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1758294000000">20</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1758380400000">21</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758466800000">22</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758553200000">23</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758639600000">24</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758726000000">25</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758812400000">26</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1758898800000">27</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1758985200000">28</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1759071600000">29</td>            <td class="tui-calendar-date tui-calendar-today tui-is-selectable tui-is-selected" data-timestamp="1759158000000">30</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759244400000">1</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759330800000">2</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759417200000">3</td>            <td class="tui-calendar-date tui-calendar-next-month tui-calendar-sat tui-is-selectable" data-timestamp="1759503600000">4</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-next-month tui-calendar-sun tui-is-selectable" data-timestamp="1759590000000">5</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759676400000">6</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759762800000">7</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759849200000">8</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759935600000">9</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1760022000000">10</td>            <td class="tui-calendar-date tui-calendar-next-month tui-calendar-sat tui-is-selectable" data-timestamp="1760108400000">11</td>          </tr>      </tbody></table></div></div></div>    </div>  </div></div>
+                                                        </div>
+                                                    </div>
+                                                    <script>
+                                                        // input text datepicker
+                                                        datePicker("datepicker-input02","datepicker-container02");
+                                                    </script>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이용구간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이용구간
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select title="년도" class="iptSlt tiny">
+                                                        <option value="">선택</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select title="년도" class="iptSlt tiny">
+                                                        <option value="">선택</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>추가 전화번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>추가 전화번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="추가전화번호 첫번째 두자리 또는 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="추가전화번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="추가전화번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이메일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이메일
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>열차종별
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>열차종별
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo001" class="iptLbl">직통열차</label></div>
+                                                    <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">일반열차</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>내용
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>내용
+                                                </div>
+                                                <textarea name="" id="" class="iptTextArea" placeholder="요청 사항을 입력해 주세요." title="내용입력"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제출서류
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제출서류
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">파일선택</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                        </div>
+                                                    </div>
+                                                    <a href="javascript:void(0)" class="docDownload">참가자 양식 다운로드</a>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제출서류
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제출서류
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">파일선택</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">첨부파일 추가</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">
+                                                        * 용량제한 5MB
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>결제 총금액
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>결제 총금액
+                                                </div>
+                                                <div class="infoText blue">
+                                                    ￦ <span>90,000</span> 원
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                
+                            <div class="comSubBtm">
+                                <div class="subBtmArea">
+                                    <dl class="manager">
+                                        <dt>담당부서</dt>
+                                        <dd>
+                                            <ul>
+                                                <li>영업계획처</li>
+                                            </ul>
+                                        </dd>
+                                    </dl>
+                                    <ul class="btmList">
+                                        <li class="phone">1599-7788</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div> 
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../../_ejs/footer.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

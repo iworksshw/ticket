@@ -1,0 +1,141 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "使用紀錄/收據查詢",
+                    menu01: "車票",
+                    menu02: "使用紀錄/收據查詢",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">退貨申請紀錄</div>
+                    <div class="popCont">
+                        
+                        <div class="comReturn">
+                            <div class="txtBox">
+                                <p class="tit">僅有未使用過的商品才可辦理<em>換貨/退貨</em>。</p>
+                                <p class="subTit">商品回收後檢驗時若發現問題，將另行聯絡您。</p>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">選擇退貨商品及數量</p>
+                                <div class="comTicket">
+                                    <div class="ticketGoods">
+                                        <ul class="goodsList">
+
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit"><span>5,000元加值交通卡 / </span><span class="colorBlue">長選項內容1、長選項內容2</span></dt>
+                                                    <dd class="desc">
+                                                        <div class="goodsNum">2個</div>
+                                                    </dd>
+                                                </dl>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">退貨原因</p>
+                                <div class="comTicket">
+                                    <div class="ticketDiscount">
+                                        <ul class="discountList">
+                                            <li class="discItem left">
+                                                <div class="returnRes">
+                                                    <p class="txt">其他原因：<span class="detailTxt">填寫退貨原因</span></p>
+                                                </div>
+                                            </li>                                                                                     
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">退貨地點</p>
+                                <div class="comTicket">
+                                    <div class="ticketDiscount">
+                                        <ul class="discountList">
+                                            <li class="discItem center">
+                                                <div class="returnList">
+                                                    <p class="loc">實體 首爾</p>
+                                                    <p class="txt">首爾站實體販售處</p>
+                                                    <p class="tel">客服中心：02-0000-0000</p>
+                                                </div>
+                                            </li>                                                                                     
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">關閉</button>
+                                <button type="button" class="btn blue">取消退貨</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

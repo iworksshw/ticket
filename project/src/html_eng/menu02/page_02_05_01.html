@@ -1,0 +1,292 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "도심공항터미널 이용안내",
+                    menu01: "직통열차",
+                    menu02: "도심공항터미널",
+                    menu03: "도심공항터미널 이용안내",
+                    url: "../../",
+                }) %>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <!-- 도심공항터미널 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    Enjoy convenient travel with no baggage and no lines at Incheon Int’l Airport by making use of services such as flight check-in and immigration procedures at the Seoul Station City Airport Terminal.
+                                </div>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>Benefits of Using the Seoul Station City Airport Terminal</h3>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon005">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit">Seoul Station City airport Terminal</dt>
+                                            <dd class="desc">
+                                                <ul class="descList">
+                                                    <li class="descItem">Early check-in is available! You can check-in any time on your departure day
+                                                        <span class="pubCaption">Closes 3 hours before departure for flights from T1 and 3 hours and 20 minutes before flights from T2</span>
+                                                    </li>
+                                                    <li class="descItem">After completing departure screening at the City Airport Terminal, use the dedicated departure passage at Incheon Airport for quick and convenient access to the departure hall.</li>
+                                                </ul>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>Service Guide</h2>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>Location</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    AREX Seoul Station B2
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Range of Services</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    Flight Check-in, Baggage Consignment, Immigration Procedures (Scope of Use: International flights departing from Incheon Int’l Airport on the same day.)
+                                </p>
+                            </div>
+                            <span class="pubCaption">Available air routes may vary by airline.</span>
+
+                            <div class="comTitH4">
+                                <h4>Service Target</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    Customers who have an express train ticket
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>How to Use</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    Scan the QR code on the express train ticket at the City Airport Terminal gate to enter and receive service.
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Operating Hours</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Flight Check-in (Boarding and Baggage Consignment): 05:20 – 19:00 <em class="colorRed">(Last customer at 18:50)</em>
+                                                        <br>* Terminal 1: Check-in closes 3 hours before flight departure
+                                                        <br>* Terminal 2: Check-in closes 3 hours and 20 minutes before flight departure</li>
+                                    <li class="listItem">Immigration procedures: 05:30 – 19:00</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Example</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    If the departure time at Terminal 1 (Terminal 2) is 17:00, arrive at the Seoul Station City Airport Terminal between 05:20–14:00 (05:20–13:40) on the same day and check in.
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Not Included</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Flight ticketing and checked-baggage services for sports equipment, musical instruments, and oversized items (over 150 cm) that require special handling</li>
+                                    <li class="listItem">Oversized baggage: Over 50 kg or larger than 45 cm X 90 cm X 60 cm</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>Available Airlines</h2>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Only for customers taking international flights from Incheon International Airport on the same day</li>
+                                    <li class="listItem">Please confirm with the airline in advance that check-in at the Seoul Station City Airport Terminal is available for the scheduled flight (regular/irregular, charter flights, etc.).</li>
+                                </ul>
+                            </div>
+                            <span class="pubCaption">For chartered flights, check-in is available only where arrangements have been finalized with Airport Railroad.</span>
+
+                            <div class="comTitH3">
+                                <h3>Incheon Int’l Airport Terminal 1</h3>
+                            </div>
+                            <div class="comDataTable">
+                                <table class="basic">
+                                    <caption>구분 및 내용을 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:40%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Division</th>
+                                            <th>Contents</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_004.png" alt="항공사 로고 : JEJUair"></td>
+                                            <td class="left">Check-in for all flights except for U.S.-bound flights (Guam/Saipan, etc.)</td>
+                                        </tr>   
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_005.png" alt="항공사 로고 : t'way"></td>
+                                            <td class="left">Check-in for all flights except for U.S.- (Guam/Saipan, etc.) and Canada-bound flights
+                                                <br>Code share available (operated by TW)</td>
+                                        </tr>   
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_007.png" alt="항공사 로고 : EASTAR JET"></td>
+                                            <td class="left">Check-in for all flights</td>
+                                        </tr>                                                     
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>Incheon Int’l Airport Terminal 2</h3>
+                            </div>
+                            <div class="comDataTable">
+                                <table class="basic">
+                                    <caption>구분 및 내용을 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:40%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Division</th>
+                                            <th>Contents</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_008.png" alt="항공사 로고 : KOREAN AIR"></td>
+                                            <td class="left">Code share available (operated by KE)</td>
+                                        </tr>  
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_003.png" alt="항공사 로고 : ASIANA AIRLINES"></td>
+                                            <td class="left">Code share available (operated by OZ)</td>
+                                        </tr>    
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_009.png" alt="항공사 로고 : JINAIR"></td>
+                                            <td class="left"><em class="colorRed">Check-in for all flights except for U.S.-bound flights (Guam/Saipan, etc.)
+                                                <br>Code Share Available (operated by LJ)</td>
+                                        </tr>   
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_010.png" alt="항공사 로고 : AIR BUSAN"></td>
+                                            <td class="left">Code share available (operated by BX)</td>
+                                        </tr>    
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_006.png" alt="항공사 로고 : AIR SEOUL"></td>
+                                            <td class="left">Code share available (operated by RS)</td>
+                                        </tr>                                                      
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>Use the Dedicated Departure Lane</h2>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    Use the dedicated departure lane in the departure hall (3rd floor) of Incheon Int’l Airport
+                                </p>
+                            </div>
+
+                            <div class="comImgWrap col2">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_01_001.jpg" alt="인천공항2터미널 전용 출국통로 사진 - 좌측:전용출국통로, 직진:일반출국통로 안내 이미지">
+                                        <p class="imgTxt">Dedicated departure lane at Incheon Airport Terminal 1</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_01_002.jpg" alt="인천공항2터미널 전용 출국통로 사진 - 문 상단 표시 : 승무원,도심공항 1B">
+                                        <p class="imgTxt">Dedicated departure lane at Incheon Airport Terminal 2</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 도심공항터미널 이용안내-->
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!--// 서브 컨텐츠 내용이 들어오는 영역-->
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

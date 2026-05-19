@@ -1,0 +1,215 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订变更/退票",
+                    menu01: "车票",
+                    menu02: "车票预订变更/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="选中的标签菜单">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName on" title="标签菜单">车票改签</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>请点击下方&ldquo;选择优惠&rdquo;按钮选择优惠信息。</h3> 
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <ul class="infoName">
+                                                            <li class="item"><span>乘车日期</span><span class="em">2025-10-05</span></li>
+                                                        </ul>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川国际机场第一航站楼</span> <span class="time">(05:23)</span></div>
+                                                            <div class="station"><span class="name">首尔站</span> <span class="time">(06:07)</span></div>
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">预订号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">乘车人数</dt>
+                                                                <dd class="desc">成人 3名, 儿童 2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车座位号</dt>
+                                                                <dd class="desc">5号车厢（5D、6A、6B、6C、6D）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">车票</dt>
+                                                            <dd class="desc"><span class="bold">50,500韩元</span></dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc"><span class="bold">20,000韩元</span></dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">应付总金额</dt>
+                                                            <dd class="desc"><span class="bold colorBlue">75,500韩元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+
+                                        <div class="comTicketH3">
+                                            <h3>选择车票优惠</h3>
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketDiscount">
+                                                <ul class="discountList">
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL"><span>5号车厢</span> <span>5D</span></div>
+                                                            <div class="alignR"><span class="oldPrice">US $9.37</span> <span class="price"><span class="bold">US $9.01</span> <span class="won">(₩12,500)</span></span></div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine">选择优惠</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL"><span>5号车厢</span> <span>6A</span> <span class="colorBlue">儿童优惠</span></div>
+                                                            <div class="alignR"><span class="oldPrice">13,000韩元</span> <span class="price"><span class="bold">9,500韩元</span></span></div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>不可变更</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL"><span>5号车厢</span> <span>6B</span> <span class="colorBlue">儿童优惠</span></div>
+                                                            <div class="alignR"><span class="oldPrice">13,000韩元</span> <span class="price"><span class="bold">9,500韩元</span></span></div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>不可变更</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL"><span>5号车厢</span> <span>6C</span> <span class="colorBlue">敬老优惠</span></div>
+                                                            <div class="alignR"><span class="oldPrice">13,000韩元</span> <span class="price"><span class="bold">9,500韩元</span></span></div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>不可变更</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL"><span>5号车厢</span> <span>6D</span> <span class="colorBlue">国家有功者优惠</span></div>
+                                                            <div class="alignR"><span class="oldPrice">13,000韩元</span> <span class="price"><span class="bold">9,500韩元</span></span></div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>不可变更</button>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                                
+                                                <ul class="infoList">
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">额外优惠</dt>
+                                                            <dd class="desc"><span class="price"><span class="bold colorBlue">-3,500韩元</span></span></dd>
+                                                        </dl>
+                                                    </li>
+                                                </ul>
+                                                
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn dkLine lg">取消</button>
+                                                    <button type="button" class="btn blue lg">确定</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

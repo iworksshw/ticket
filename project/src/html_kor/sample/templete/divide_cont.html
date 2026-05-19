@@ -1,0 +1,123 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../../_ejs/gnb.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../../_ejs/sub_top.ejs', {
+                    subTitle: "분할 콘텐츠",
+                    menu01: "직통열차",
+                    menu02: "직통열차 소개",
+                    url: "../../../",
+                }) %>
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>공항철도 유실물센터</h2>
+                            </div>
+
+                            <div class="comImgWrap imgTxtBox">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_04_05.jpg" alt="고객안내센터 이미지">
+                                    </div>
+                                </div>
+                                <div class="rightBox">
+                                    <div class="comTitH4">
+                                        <h4>소요시간</h4>
+                                    </div>
+                                    <div class="comBasicText">
+                                        <p class="bText">
+                                            서울역 도심공항터미널 무료 이용, 열차 지정 좌석제, 객실승무원 서비스 제공, 전동카트 서비스, 무료 와이파이 서비스, 무료 생수(요청 시)
+                                        </p>
+                                    </div>
+                                    <div class="comTitH4">
+                                        <h4>운영시각</h4>
+                                    </div>
+                                    <div class="comBasicText">
+                                        <p class="bText">
+                                            06시30분 ~ 23시
+                                        </p>
+                                    </div>
+                                    <div class="comTitH4">
+                                        <h4>연락처</h4>
+                                    </div>
+                                    <div class="comBasicText">
+                                        <p class="bText">
+                                            1599-7788
+                                        </p>
+                                    </div>
+                                </div>                                        
+                            </div>
+                
+                            <div class="comSubBtm">
+                                <div class="subBtmArea">
+                                    <dl class="manager">
+                                        <dt>담당부서</dt>
+                                        <dd>
+                                            <ul>
+                                                <li>영업계획처</li>
+                                            </ul>
+                                        </dd>
+                                    </dl>
+                                    <ul class="btmList">
+                                        <li class="phone">1599-7788</li>
+                                    </ul>
+                                </div>
+                            </div> 
+
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../../_ejs/footer.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

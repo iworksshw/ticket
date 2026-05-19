@@ -1,0 +1,523 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "역 구내매장",
+                    menu01: "일반열차",
+                    menu02: "역 구내매장",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 역 구내매장 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            
+                            <!-- 20260119 수정 -->
+                            <div class="comTitH2 tableType">
+                                <h2>매장현황</h2>
+                                <p>2026.1.1 기준</p>
+                            </div> 
+                            <!-- //20260119 수정 -->
+
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>매장현황-역명, 위치, 순번, 매장상호 및 면적(㎡)를 포함한 표</caption> <!-- 20260225 수정 -->
+                                    <colgroup>
+                                        <col style="width:170px;">
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>역명</th>
+                                            <th>위치</th>
+                                            <th>순번</th>
+                                            <th>매장상호</th>
+                                            <th>전면적(㎡)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td rowspan="12">서울역</td>
+                                            <td rowspan="4">지상2층</td>
+                                            <td>1</td>
+                                            <td>던킨도너츠</td>
+                                            <td>18.5</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>서울연인 단팥빵</td>
+                                            <td>30.1</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>마리짱</td>
+                                            <td>30.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>딩동</td>
+                                            <td>42.6</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="3">지상1층</td>
+                                            <td>5</td>
+                                            <td>복순도가</td>
+                                            <td>43.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>슈크림 서울</td>
+                                            <td>20.3</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td>GS25</td>
+                                            <td>56.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="3">지하2층</td>
+                                            <td>8</td>
+                                            <td>메디컬코리아 지원센터</td>
+                                            <td>216.53</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td>카페 드 스카이</td>
+                                            <td>129.03</td>
+                                        </tr>
+                                        <tr>
+                                            <td>10</td>
+                                            <td>SOL트래블라운지 (신한은행)</td>
+                                            <td>69.9</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">지하3층</td>
+                                            <td>11</td>
+                                            <td>GS25</td>
+                                            <td>45.5</td>
+                                        </tr>
+                                        <tr>
+                                            <td>12</td>
+                                            <td>디저트 박스</td>
+                                            <td>32.5</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td rowspan="5">공덕</td>
+                                            <td rowspan="5">지하3층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>29.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>사무실</td>
+                                            <td>114.01</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>진김밥</td>
+                                            <td>25.38</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td><span class="colorRed">공실</span></td> <!-- 20260119 수정 -->
+                                            <td><span class="colorRed">64.29</span></td> <!-- 20260119 수정 -->
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>블레스드 플라워 마켓</td>
+                                            <td>31.9</td>
+                                        </tr>
+                                        
+                                        <tr>
+                                            <td rowspan="7">홍대입구역</td>
+                                            <td rowspan="7">지하2층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>40.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>델트렌</td>
+                                            <td>21.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td><span class="colorRed">공실</span></td> <!-- 20260119 수정 -->
+                                            <td><span class="colorRed">59.07</span></td> <!-- 20260119 수정 -->
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>던킨도너츠</td>
+                                            <td>34.7</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>미니토이</td>
+                                            <td>30.1</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>짐캐리</td>
+                                            <td>57.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td>칼란디바</td>
+                                            <td>35.4</td>
+                                        </tr>
+                                        
+                                        <tr>
+                                            <td rowspan="7">DMC역</td>
+                                            <td rowspan="7">지하1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>70.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>진김밥</td>
+                                            <td>54.8</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>올리브영</td>
+                                            <td>138.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>미니창고 다락</td>
+                                            <td>52.8</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>던킨도너츠</td>
+                                            <td>56.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>컴포즈커피</td>
+                                            <td>18.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td>블레스드 플라워 마켓</td>
+                                            <td>12.5</td>
+                                        </tr>
+                                        
+                                        <tr>
+                                            <td rowspan="3">마곡나루역</td>
+                                            <td rowspan="3">지하1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>113.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>던킨도너츠</td>
+                                            <td>53.5</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>블레스드 플라워 마켓</td>
+                                            <td>23.5</td>
+                                        </tr>
+                                        
+                                        <tr>
+                                            <td rowspan="3">김포공항역</td>
+                                            <td rowspan="3">지하1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>41.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>공실(사무실)</td>
+                                            <td>122.44</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>더베이크</td>
+                                            <td>38.49</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td rowspan="7">계양역</td>
+                                            <td rowspan="7">지상1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>65.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>와플샵</td>
+                                            <td>32.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>파리바게트</td>
+                                            <td>77.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>마리짱</td>
+                                            <td>64.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>자전거대여소</td>
+                                            <td>40.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td><span class="colorRed">공실</span></td> <!-- 20260119 수정 -->
+                                            <td><span class="colorRed">118.63</span></td> <!-- 20260119 수정 -->
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td><span class="colorRed">공실</span></td> <!-- 20260119 수정 -->
+                                            <td><span class="colorRed">50.17</span></td> <!-- 20260119 수정 -->
+                                        </tr>
+
+                                        <tr>
+                                            <td rowspan="15">검암역</td>
+                                            <td rowspan="15">지상1층</td> <!-- 20260128 수정 -->
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>114.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>커피웨이</td>
+                                            <td>67.5</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>새참</td>
+                                            <td>74.5</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>던킨도너츠</td>
+                                            <td>88.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>자전거대여소</td>
+                                            <td>50.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>오마이스위티</td>
+                                            <td>64.0</td>
+                                        </tr>
+                                        <tr>
+                                            <!-- 20260128 삭제 <td rowspan="9">지상1층</td> -->
+                                            <td>7</td>
+                                            <td>던킨도너츠</td>
+                                            <td>48.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td>소노야</td>
+                                            <td>64.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td>파리바게트</td>
+                                            <td>68.3</td>
+                                        </tr>
+                                        <tr>
+                                            <td>10</td>
+                                            <td>GS25</td>
+                                            <td>68.3</td>
+                                        </tr>
+                                        <tr>
+                                            <td>11</td>
+                                            <td>공차</td>
+                                            <td>55.9</td>
+                                        </tr>
+                                        <tr>
+                                            <td>12</td>
+                                            <td>코코</td>
+                                            <td>55.9</td>
+                                        </tr>
+                                        <tr>
+                                            <td>13</td>
+                                            <td>꼬시다,꽃</td>
+                                            <td>41.9</td>
+                                        </tr>
+                                        <tr>
+                                            <td>14</td>
+                                            <td>미미앤코</td>
+                                            <td>55.9</td>
+                                        </tr>
+                                        <tr>
+                                            <td>15</td>
+                                            <td>윤모드</td>
+                                            <td>55.9</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td rowspan="2">청라역</td>
+                                            <td rowspan="2">지상1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>38.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td><span class="colorRed">공실</span></td> <!-- 20260119 수정 -->
+                                            <td><span class="colorRed">69.01</span></td> <!-- 20260119 수정 -->
+                                        </tr>
+
+                                        <tr>
+                                            <td>영종역</td>
+                                            <td>지상3층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>27.0</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td rowspan="3">운서역</td>
+                                            <td rowspan="3">지상1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>109.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>더베이크</td>
+                                            <td>87.0</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>진김밥</td>
+                                            <td>71.99</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>화물청사역</td>
+                                            <td>지하1층</td>
+                                            <td>1</td>
+                                            <td>GS25</td>
+                                            <td>84.0</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td rowspan="2">인천공항1터미널역</td>
+                                            <td>지하1층</td>
+                                            <td>1</td>
+                                            <td>짐캐리</td>
+                                            <td>85.6</td>
+                                        </tr>
+                                        <tr>
+                                            <td>지하4층</td>
+                                            <td>2</td>
+                                            <td>GS25</td>
+                                            <td>19.0</td>
+                                        </tr>
+                                                                                    
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            
+                            <div class="comTitH2">
+                                <h2>임대제안</h2>
+                            </div> 
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    공항철도 역사 내 임대매장 운영을 희망하시거나 임대매장에 대한 제안(또는 톡톡튀는 아이디어)사항이 있으신 분은 하단의 임대제안서를 작성하여 담당자 이메일로 신청해주시면 담당자가 검토 후 연락드립니다. 소중한 의견 기다리고 있겠습니다.
+                                </p>
+                                <ul class="bList">
+                                    <li class="listItem">담당부서 : 영업운영처 사업운영팀</li>
+                                    <!-- 20260119 삭제 <li class="listItem">연락처 : 032 - 745 - 7345</li> -->
+                                    <li class="listItem">메일 : zieun1318@arex.or.kr</li>
+                                </ul>
+                            </div>
+                            
+                            <!-- 20260119 추가 -->
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="infoBtn">
+                                        <a href="/common/download/임대 제안서.zip" target="_blank" class="btn dkLine downIcon lg">임대 제안서</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- //20260119 추가 -->
+
+                        </div>
+                    </div>
+                    <!--// 역 구내매장 -->
+
+                    <!-- 20251208 수정 -->
+                    <!-- 담당자 -->
+                    <!-- <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업운영처 사업운영팀</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> -->
+                    <!--// 20251208 수정 -->
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,104 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "查看車票",
+                    menu01: "車票",
+                    menu02: "查看車票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName on" title="已選的分頁選單">有效車票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName" title="分頁選單">合作服務</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                         
+                                        <div class="comNoList ticket">
+                                            <p class="listText">尚無預定搭乘的車票紀錄。</p>
+                                            <p class="listText">無法查詢已搭乘完畢的車票。</p> 
+                                        </div>
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta oneTwo">
+                                                    <button type="button" class="btn blue lg">立即預訂車票</button>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>使用指南</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">搭乘直達列車時，須持<em>列印車票</em>或<em>手機QR車票</em>。</li>
+                                                    <li class="item">若已列印網站車票，則需使用印出的車票搭乘。</li>
+                                                    <li class="item">狀態為「網站車票列印完畢」的車票， <em><모바일 QR승차권 재발행>可透過「再次發行手機QR車票」使用新生成的手機QR車票。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

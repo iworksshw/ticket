@@ -1,0 +1,11 @@
+/* --------------------------- 기본 콤포넌트 영역 --------------------------- */
+.cptBasicGroup {
+    width: 100%; position: relative;
+    .basicGroupArea {
+        width: 100%;
+        & + .basicGroupArea {
+            margin-top: 60px; 
+            @include media('tablet') {margin-top: 40px;}
+        }
+    }
+}

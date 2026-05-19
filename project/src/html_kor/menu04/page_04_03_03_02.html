@@ -1,0 +1,187 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 예약완료",
+                    menu01: "고객서비스",
+                    menu02: "회의실",
+                    menu03: "회의실 예약하기",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 예약완료 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comComplete chkIco">
+                                <div class="completeTxt">
+                                    <p class="title">
+                                        회의실 예약신청이 완료되었습니다.​
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="comDataTable tablePc">
+                                <table class="basic">
+                                    <caption>회의실 예약신청 완료 표(예약번호, 위치, 회의실, 예약일, 이용시간, 결제총금액으로 구성)</caption>
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>예약번호</th>
+                                            <th>위치</th>
+                                            <th>회의실</th>
+                                            <th>예약일</th>
+                                            <th>이용시간</th>
+                                            <th>결제 총금액</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>AREX B1-1</td>
+                                            <td>서울역 지하1층</td>
+                                            <td>AREX B1-1</td>
+                                            <td>2025-08-07</td>
+                                            <td>16:00 ~ 18:00 (2시간)</td>
+                                            <td>￦ 90,000 원</td>
+                                        </tr>                                                   
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <!-- 20251128 수정 -->
+                            <div class="comDataTable tableMo1">
+                                <table class="basic">
+                                    <caption>회의실 예약신청 완료 표(예약번호, 위치, 회의실, 예약일, 이용시간, 결제총금액으로 구성)</caption>
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:120px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <th>예약번호</th>
+                                            <td>AREX B1-1</td>
+                                        </tr>   
+                                        <tr>
+                                            <th>위치</th>
+                                            <td>서울역 지하1층</td>
+                                        </tr>  
+                                        <tr>
+                                            <th>회의실</th>
+                                            <td>AREX B1-1</td>
+                                        </tr>  
+                                        <tr>
+                                            <th>예약일</th>
+                                            <td>2025-08-07</td>
+                                        </tr>                                          
+                                        <tr>
+                                            <th>이용시간</th>
+                                            <td>16:00 ~ 18:00 (2시간)</td>
+                                        </tr>  
+                                        <tr>
+                                            <th>결제 총금액</th>
+                                            <td>￦ 90,000 원</td>
+                                        </tr>        
+                                    </tbody>
+                                </table>                                                
+                            </div>                            
+                            <!--// 20251128 수정 -->
+
+                            <div class="comComplete">
+                                <div class="completeTxt">
+                                    <p class="desc">
+                                        회의실 예약 신청 후 24시간 이내에 온라인 결제가 완료 되어야 정상적으로 예약이 완료됩니다.​<br>
+                                        마이페이지에서 회의실 예약내역 확인 후 결제를 진행할 수 있습니다.​​<br>​​​<br>
+                                        <em>만약, 24시간 이내에 온라인 결제가 안되면 예약신청 건은 자동취소 됩니다.</em>​
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta twoOne">
+                                        <button type="button" class="btn dkLine lg">메인으로 이동</button>
+                                        <button type="button" class="btn dkLine lg">회의실 예약내역</button>
+                                        <button type="button" class="btn blue lg">카드결제</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 회의실 예약완료 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>서울역 회의실</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">032-745-7404</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

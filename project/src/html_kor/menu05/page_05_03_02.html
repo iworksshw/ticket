@@ -1,0 +1,260 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "고객의 소리",
+                    menu01: "고객센터",
+                    menu02: "고객의 소리",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 고객의 소리 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem">운영목적 : 공항철도 이용 중 느끼셨던 불편 및 개선사항 등 이용객 의견을 수렴하여 더 나은 서비스를 제공하는데 적극 활용하고자 합니다.</li>
+                                    <li class="descItem">고객의 소리는 평일(09:00~18:00) 중에 접수되므로 주말 및 공휴일에는 처리가 다소 지연될 수 있습니다.</li>
+                                    <li class="descItem">상업적 광고, 타인을 비방하거나 음해하는 내용, 비속어 표현, 반복성 게시물 등 고객의 소리 운영 목적에 부합하지 않을 경우 작성자에게 통보 없이 삭제될 수 있습니다.</li>
+                                    <li class="descItem">온도조절 및 계도요청 등 즉각적인 조치가 필요한 경우 콜센터(1599-7788, 운영시간 06:30~23:00)를 이용해주시기 바랍니다.</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>VOC 처리절차</h2>
+                            </div>
+
+                            <div class="comStepInfo">
+                                <ul class="stepList">
+                                    <li class="stepItem icon001">
+                                        <i class="eyebrow">STEP 1</i>
+                                        <em class="tit">VOC 신청</em>
+                                        <span class="desc">고객</span>
+                                    </li>
+                                    <li class="stepItem icon002">
+                                        <i class="eyebrow">STEP 2</i>
+                                        <em class="tit">VOC 접수</em>
+                                        <span class="desc">주관부서</span>
+                                    </li>
+                                    <li class="stepItem icon003">
+                                        <i class="eyebrow">STEP 3</i>
+                                        <em class="tit">담당부서 배정</em>
+                                        <span class="desc">주관부서</span>
+                                    </li>
+                                    <li class="stepItem icon004">
+                                        <i class="eyebrow">STEP 4</i>
+                                        <em class="tit">검토 및 처리</em>
+                                        <span class="desc">담당부서</span>
+                                    </li>
+                                    <li class="stepItem icon005">
+                                        <i class="eyebrow">STEP 5</i>
+                                        <em class="tit">결과회신</em>
+                                        <span class="desc">주관부서<br>이메일 및 게시글 답변으로 회신</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="comGroupTop">
+                                <div class="alignR">
+                                    <ul class="opList">
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmBox">
+                                                    <select class="iptSlt" title="검색 분류">
+                                                        <option value="">전체</option>
+                                                        <option value="">제목</option>
+                                                        <option value="">내용</option>
+                                                        <option value="">제목 + 내용</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmSearch">
+                                                    <input type="text" class="iptText" placeholder="검색어를 입력해주세요." title="검색어 입력">
+                                                    <button class="btnSearch">검색</button>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="comBoardList">
+                                <table>
+                                    <caption>고객의소리_번호, 제목, 신청인, 등록일, 상태를 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:9%;">
+                                        <col>
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">번호</th>
+                                            <th scope="col">제목</th>
+                                            <th scope="col">신청인</th>
+                                            <th scope="col">등록일</th>
+                                            <th scope="col">상태</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>   
+                                        <tr>
+                                            <th class="bdType"><span class="listType">3</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title">
+                                                        <a href="javascript:void(0)">에어컨이 작동되지 않는 것 같아요.</a>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="name">홍*동</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorOrange">접수</span></td>               
+                                        </tr> 
+                                        <tr>
+                                            <th class="bdType"><span class="listType">2</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title">
+                                                        <a href="javascript:void(0)">열차가 너무 늦게 출발해요.</a>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="name">홍*동</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorBlue">처리중</span></td>           
+                                        </tr>
+                                        <tr>
+                                            <th class="bdType"><span class="listType">1</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title">
+                                                        <a href="javascript:void(0)">열차가 너무 늦게 출발해요.</a>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="name">홍*동</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorGray">처리완료</span></td>          
+                                        </tr> 
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <!-- 페이징 -->
+                            <div class="comPaging forPc"> <!--for pc verstion-->
+                                <a class="start" href="javascript:void(0)">첫페이지로 이동</a>
+                                <a class="prev" href="javascript:void(0)">이전 페이지로 이동</a>
+                                <ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                    <li><a href="javascript:void(0)">6</a></li>
+                                    <li><a href="javascript:void(0)">7</a></li>
+                                    <li><a href="javascript:void(0)">8</a></li>
+                                    <li><a href="javascript:void(0)">9</a></li>
+                                    <li><a href="javascript:void(0)">10</a></li>
+                                </ul>
+                                <a class="next" href="javascript:void(0)">다음 페이지로 이동</a>
+                                <a class="end" href="javascript:void(0)">마지막 페이지로 이동</a>
+                            </div>
+
+                            <div class="comPaging forMo"> <!--for mobile verstion-->
+                                <a class="start" href="javascript:void(0)">첫페이지로 이동</a>
+                                <a class="prev" href="javascript:void(0)">이전 페이지로 이동</a>
+                                <ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                </ul>
+                                <a class="next" href="javascript:void(0)">다음 페이지로 이동</a>
+                                <a class="end" href="javascript:void(0)">마지막 페이지로 이동</a>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">작성하기</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업개발처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!--// 고객의 소리 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

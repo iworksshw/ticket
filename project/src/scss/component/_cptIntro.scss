@@ -1,0 +1,344 @@
+/* 인트로 */
+
+.lytIntro {
+    width: 100%; position: relative;
+    .introTop {
+        width: 100%; position: absolute; left: 0; top: 0; z-index: 10;
+        .introTopCont {
+            width: 100%; max-width: 2560px; height: 144px; padding: 50px 60px; margin: 0 auto; display: flex; justify-content: space-between;
+            .logo {
+                width: 136px; height: 100%; font-size: 0; background: url(/common/images/common/ic_logo_intro.svg) left center / 100% no-repeat;
+            }
+            .lang {
+                position: relative;
+                &.on {
+                    .btnLang {
+                        background: rgba(0, 0, 0, 0.50);
+                    }
+                    .langList {
+                        display: block;
+                    }
+                }
+                .btnLang {
+                    width: 100%; padding: 12px 36px 12px 34px; color: var(--text-color-whtie, #FFF); font-size: rem(15px); font-style: normal; font-weight: 400; line-height: normal; border-radius: 12px; background: rgba(0, 0, 0, 0.30); position: relative;
+                    &::after {
+                        content:""; width: 16px; height: 16px; font-size: 0; background: url(/common/images/common/ic_16_lang.svg) center no-repeat; display: block; position: absolute; left: 16px; top: 13px;
+                    }
+                    &::before {
+                        content:""; width: 14px; height: 14px; font-size: 0; border-radius: 50%; background: var(--color-gray-300, #D6DBE1) url(/common/images/common/ic_14_lang_arr.svg) center 6px no-repeat; display: block; position: absolute; right: 17px; top: 14px;
+                    }
+                }
+                .langList {
+                    width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--border-color-G400, #B9C1C9); background: #fff; box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.20); display: none;
+                    position: absolute; left: 0; top: 42px; z-index: 10;
+                    .langItem {
+                        width: 100%; margin-top: 8px; text-align: center;
+                        &:first-child {margin-top: 0;}
+                        a {
+                            width: 100%; color: var(--text-color-G600, #565B64); font-size: rem(15px); font-style: normal; font-weight: 400; line-height: 160%; text-align: center;
+                            &:hover {
+                                color: var(--text-color-B500, #107AF2);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .introContainer {
+        width: 100%; 
+    }
+    @include media('mobile') {
+        .introTop {
+            position: static;
+            .introTopCont {
+                height: 62px; padding: 12px 16px;
+                .logo {
+                    width: 93px; height: 100%; background: url(/common/images/common/logo_160_ci.svg) left center / 100% no-repeat;
+                }
+                .lang {
+                    &.on {
+                        .btnLang {
+                            background: #fff;
+                        }
+                    }
+                    
+                    .btnLang {
+                        padding: 10px 36px 10px 34px; color: var(--text-color-G600, #565B64); background: #fff;
+                        &::after {
+                            background: url(/common/images/common/ic_16_lang_b.svg) center no-repeat; left: 16px; top: 11px;
+                        }
+                        &::before {
+                            background: var(--color-gray-300, #D6DBE1) url(/common/images/common/ic_14_lang_arr.svg) center 6px no-repeat; right: 17px; top: 12px;
+                        }
+                    }
+                    .langList {
+                        top: 38px;
+                        .langItem {
+                            a {
+                                width: 100%; color: var(--text-color-G600, #565B64); font-size: rem(15px); font-style: normal; font-weight: 400; line-height: 160%; text-align: center;
+                                &:hover {
+                                    color: var(--text-color-B500, #107AF2);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .introContainer {
+            padding: 16px; background: linear-gradient(0deg, var(--bg-color-B100, #EEF7FF) 0%, var(--bg-color-B100, #EEF7FF) 100%), #F3F6FB;
+        }
+    }
+}
+
+.cptIntro {
+    width: 100%; max-width: 2560px; margin: 0 auto; 
+    .introArea {
+        width: 100%; height: 50vw; min-height: 960px; max-height: 1280px; display: flex; justify-content: space-between;
+
+        @include media('tablet') {
+            height: auto; min-height: auto; max-height: none; flex-wrap: wrap;
+        }
+        .introL {
+            width: 100%; height: 100%; position: relative; overflow: hidden;
+            &::before { 
+                content: ""; width: 100%; height: 100%; background: url(/common/images/contents/cont_00_01.jpg) right center no-repeat; background-size: cover; display: block; position: absolute; z-index: 0; transition: all 0.3s;
+            }
+            &:hover::before {
+                transform: scale(1.1);
+            }
+            @include media('1700px') {
+                &::before {
+                    background: linear-gradient(274deg, rgba(42, 51, 61, 0.00) -5.97%, rgba(30, 42, 55, 0.40) 103.73%), rgba(0, 0, 0, 0.10) url(/common/images/contents/cont_00_01.jpg) right center no-repeat; background-size: cover;
+                }
+            }
+            @include media('mobile') {
+                border-radius: 20px; 
+                &::before {
+                    background: linear-gradient(274deg, rgba(42, 51, 61, 0.00) -5.97%, rgba(30, 42, 55, 0.40) 103.73%), rgba(0, 0, 0, 0.10) url(/common/images/contents/cont_00_01.jpg) right center no-repeat; background-size: cover;
+                }
+                &:hover::before {
+                    transform: scale(1);
+                }
+            }
+            .arexGroup {
+                width: 100%; padding: 355px 0 0 80px; display: flex; flex-wrap: wrap; position: relative; z-index: 0;
+                .eyebrow {
+                    width: 100%; color: #FFF; font-size: rem(24px); font-style: normal; font-weight: 500; line-height: 150%;
+                }
+                .title {
+                    width: 100%; margin-top: 2px; color: #FFF; font-size: rem(44px); font-style: normal; font-weight: 700; line-height: 140%;
+                }
+                .text {
+                    width: 100%; margin-top: 16px; color: #FFF; font-size: rem(30px); font-style: normal; font-weight: 500; line-height: 150%;
+                }
+                .more {
+                    width: 64px; height: 64px; margin-top: 24px; font-size: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center no-repeat; backdrop-filter: blur(8.88888931274414px);
+                    &:hover {
+                        background: var(--text-color-B500, #107AF2) url(/common/images/common/ic_20_intro_more.svg) center no-repeat;
+                    }
+                }
+                @include media("pcl") {
+                    padding: 155px 0 0 40px;
+                    .eyebrow {font-size: rem(22px);}
+                    .title {font-size: rem(40px);}
+                    .text {margin-top: 14px; font-size: rem(28px);}
+                    .more {
+                        width: 50px; height: 50px; margin-top: 20px; background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center / 20px no-repeat;
+                        &:hover {
+                            background: var(--text-color-B500, #107AF2) url(/common/images/common/ic_20_intro_more.svg) center / 20px no-repeat;
+                        }
+                    }
+                }
+                @include media("tablet") {
+                    padding: 155px 40px 60px;
+                }
+                @include media("mobile") {
+                    padding: 24px 64px 24px 24px;
+                    .eyebrow {
+                        font-size: rem(13px); line-height: 160%;
+                    }
+                    .title {
+                        margin-top: 0; font-size: rem(20px); font-weight: 600; line-height: 160%;
+                    }
+                    .text {
+                        margin-top: 4px; font-size: rem(14px);
+                    }
+                    .more {
+                        width: 48px; height: 48px; margin: 0; background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center / 14px no-repeat; position: absolute; top: 38px; right: 24px; transform: rotate(180deg);
+                        &:hover {
+                            background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center / 14px no-repeat;
+                        }
+                    }
+                }
+            }
+        }
+        .introR {
+            width: 100%; min-width: 960px; position: relative; overflow: hidden;
+            &::before { 
+                content: ""; width: 100%; height: 100%; background: url(/common/images/contents/cont_00_02.jpg) left center no-repeat; background-size: cover; display: block; position: absolute; z-index: 0; transition: all 0.3s;
+            }
+            &:hover::before {
+                transform: scale(1.1);
+            }
+
+            @include media("pcl") {
+                min-width: auto; height: 960px; 
+                &::before {
+                    background: linear-gradient(251deg, rgba(0, 19, 40, 0.4) 4.02%, rgba(4, 20, 39, 0) 84.5%), rgba(0, 0, 0, 0) url(/common/images/contents/cont_00_02.jpg) left center no-repeat; background-size: cover; 
+                }
+            }
+            @include media("mobile") {
+                min-width: auto; height: auto; margin-top: 16px; border-radius: 20px; 
+                &::before {
+                    background: linear-gradient(141deg, rgba(0, 19, 40, 0.80) 4.02%, rgba(4, 20, 39, 0.00) 84.5%), rgba(0, 0, 0, 0) url(/common/images/contents/cont_00_02.jpg) left center no-repeat; background-size: cover; 
+                }
+                &:hover::before {
+                    transform: scale(1);
+                }
+            }
+
+            .arexGroup {
+                width: 100%; padding: 355px 80px 0 0; display: flex; flex-wrap: wrap; justify-content: flex-end; position: relative; z-index: 0;
+                .eyebrow {
+                    width: 100%; color: #FFF; font-size: rem(24px); font-style: normal; font-weight: 500; line-height: 150%; text-align: right;
+                }
+                .title {
+                    width: 100%; margin-top: 2px; color: #FFF; font-size: rem(44px); font-style: normal; font-weight: 700; line-height: 140%; text-align: right;
+                }
+                .text {
+                    width: 100%; margin-top: 16px; color: #FFF; font-size: rem(30px); font-style: normal; font-weight: 500; line-height: 150%; text-align: right;
+                }
+                .more {
+                    width: 64px; height: 64px; margin-top: 24px; font-size: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center no-repeat; backdrop-filter: blur(8.88888931274414px); transform: rotate(180deg);
+                    &:hover {
+                        background: var(--color-secondary-orange-500, #FF6F3F) url(/common/images/common/ic_20_intro_more.svg) center no-repeat;
+                    }
+                }
+                @include media("pcl") {
+                    padding: 155px 40px 0 0;
+                    .eyebrow {font-size: rem(22px);}
+                    .title {font-size: rem(40px);}
+                    .text {margin-top: 14px; font-size: rem(28px);}
+                    .more {
+                        width: 50px; height: 50px; margin-top: 20px; background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center / 20px no-repeat;
+                        &:hover {
+                            background: var(--color-secondary-orange-500, #FF6F3F) url(/common/images/common/ic_20_intro_more.svg) center / 20px no-repeat;
+                        }
+                    }
+                }
+                @include media("mobile") {
+                    padding: 24px 64px 20px 24px;
+                    .eyebrow {
+                        font-size: rem(13px); line-height: 160%; text-align: left;
+                    }
+                    .title {
+                        margin-top: 0; font-size: rem(20px); font-weight: 600; line-height: 160%; text-align: left;
+                    }
+                    .text {
+                        margin-top: 4px; font-size: rem(14px); text-align: left;
+                    }
+                    .more {
+                        width: 48px; height: 48px; margin: 0; background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center / 14px no-repeat; position: absolute; top: 38px; right: 24px;
+                        &:hover {
+                            background: rgba(0, 0, 0, 0.30) url(/common/images/common/ic_20_intro_more.svg) center / 14px no-repeat;
+                        }
+                    }
+                }
+            }
+            .reservateGroup {
+                width: 100%; padding: 0 90px 80px; position: absolute; right: 0; bottom: 0;
+                @include media("pcl") {padding: 0 40px 80px;}
+                @include media("mobile") {padding: 0 12px 16px; position: relative;}
+                .stationLine {
+                    width: 100%; border-radius: 12px; background: #fff; display: flex; align-items: center; justify-content: flex-start;
+                    .left {
+                        width: 50%; padding: 24px 28px;
+                    }
+                    .center {
+                        width: 0; position: relative;
+                        button {
+                            width: 40px; height: 40px; border-radius: 50%; background: var(--bg-color-G200) url(/common/images/main/main_stn_select.svg) 50% 50% / 18px no-repeat; position: absolute; left: -20px; top: -20px;
+                        }
+                    }
+                    .right {
+                        width: 50%; padding: 24px 28px;
+                    }
+                    label {
+                        display: block; width: 100%; font-size: rem(16px); font-weight: 600; line-height: 1; color: #E32D00; margin-bottom: 8px;
+                    }
+                    input {
+                        display: block; width: 100%; font-size: rem(22px); font-weight: 500; border: 0; padding: 0; line-height: 1; cursor: pointer;
+                    }
+                    @include media("pcl") {
+                        flex-wrap: wrap;
+                        .left {
+                            width: 100%; padding: 20px 24px; border-bottom: 1px solid var(--border-color-G300, #D6DBE1);
+                        }
+                        .center {
+                            width: 100%;
+                            button {
+                                width: 44px; height: 44px; border: 4px solid #fff; left: 70%; top: -22px;
+                            }
+                        }
+                        .right {
+                            width: 100%; padding: 20px 24px;
+                        }
+                    }
+                    @include media("mobile") {
+                        .left {
+                            padding: 16px 20px; border-bottom: 1px solid var(--border-color-G300, #D6DBE1);
+                        }
+                        .right {
+                            padding: 16px 20px;
+                        }
+                        label {
+                            font-size: rem(14px);
+                        }
+                        input {
+                            font-size: rem(18px); font-weight: 600;
+                        }
+                    }
+                }
+                .infoLine {
+                    width: 100%; height: 101px; margin-top: 16px; display: flex; align-items: center; justify-content: flex-start; gap: 16px;
+                    .iptArea {
+                        height: 100%; position: relative; background: #fff; padding: 24px 28px; border-radius: 12px;
+                        
+                        label {
+                            width: 100%; font-size: rem(16px); font-weight: 600; line-height: 1; color: #E32D00; margin-bottom: 8px; display: block;
+                        }
+                        input {
+                            width: 100%; font-size: rem(22px); font-weight: 500; border: 0; padding: 0; line-height: 1; display: block; cursor: pointer;
+                        }
+                    }
+                    .btnArea {
+                        width: 180px; height: 100%; min-width: 180px; color: #FFF; font-size: rem(22px); font-style: normal; font-weight: 700; line-height: normal; border-radius: 12px; background: var(--color-secondary-dark-blue-800, #1A2A3C);
+                        display: flex; box-shadow: 0 10px 16px 0 rgba(0, 0, 0, 0.20); justify-content: center; align-items: center;
+                    }
+                    @include media("pcl") {
+                        height: auto; margin-top: 12px; flex-wrap: wrap; gap: 12px;
+                        .iptArea {
+                            width: 100%; padding: 20px 24px;
+                        }
+                        .btnArea {width: 100%; padding: 20px 30px;}
+                    }
+                    @include media("mobile") {
+                        .iptArea {
+                            padding: 16px 20px;
+                            label {
+                                font-size: rem(14px);
+                            }
+                            input {
+                                font-size: rem(18px); font-weight: 600;
+                        }
+                        }
+                        .btnArea {font-size: rem(18px);}
+                    }
+                }
+            }
+        }
+    }
+}
+

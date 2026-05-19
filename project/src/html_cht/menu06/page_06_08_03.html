@@ -1,0 +1,133 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "註銷會員",
+                    menu01: "我的頁面",
+                    menu02: "註銷會員",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>在註銷會員前，請先詳閱注意事項後再繼續操作。</h2>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">關於ID（電子郵件地址）刪除與恢復之公告</label></div> <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="descArea">
+                                        <div class="descBox">退出後，您的身份識別碼（電子郵件地址）將立即刪除且無法恢復。請謹慎選擇。</div> <!-- 20260114 수정 -->
+                                    </div>
+                                    
+                                </div>
+                            
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">依相關法令，同意預訂紀錄在註銷會員後保存5年</label></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="descArea">
+                                        <div class="descBox">依電子商務等消費者保護法第6條(交易紀錄的保存等)規定，預訂紀錄將於註銷會員後保存5年。</div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH2">
+                                <h2>請於下方輸入密碼，並點擊「註銷會員」鍵。</h2>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>國籍、出生年份、性別、電話號碼相關表格</caption>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>密碼</th>
+                                            <td>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="密碼輸入欄">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">註銷</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

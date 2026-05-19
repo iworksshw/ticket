@@ -1,0 +1,38 @@
+/* --------------------------- H2타이틀 --------------------------- */
+.comTitH2 {
+    width: 100%; margin-top: 60px; display: flex; justify-content: space-between; align-items: center;
+    &:first-child {margin-top: 0;}
+    h2 {
+        @extend .varTitle1;
+    }
+
+    &.tableType {
+        align-items: flex-end;
+        > p {
+            font-size:rem(18px); font-weight:400; line-height:160%;
+            span {
+                color:var(--color-danger-500);
+            }
+        }
+    }
+
+    & + .comAgreement {
+        margin-top:12px;
+    }
+
+    @include media('mobile') {
+        margin-top: 40px; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 12px;
+        &:first-child {margin-top: 0;}
+
+        .fnGroupWrap {
+            width: 100%;
+            .tui-datepicker-input {
+                width: 100%;
+                inpiut {
+                    width: 100%;
+                }
+            }
+        }
+
+    }
+}

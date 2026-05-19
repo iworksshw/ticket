@@ -1,0 +1,158 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "비회원 서비스",
+                    menu01: "승차권",
+                    menu02: "비회원 서비스",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 비회원 서비스 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>メールで確認した<em>「認証番号」</em>を入力し、<em>「乗車券確認番号」</em>を再設定してください。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                メール
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    メール
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일 입력" placeholder="メールアドレスを入力してください。" value="id@domain">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                認証番号
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    認証番号
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="인증번호 입력" placeholder="6桁の数字、30分以内に入力してください。">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                乗車券確認番号
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    乗車券確認番号
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="승차권 확인번호 입력" placeholder="6桁の数字">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                再入力
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    再入力
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="승차권 확인번호 재입력" placeholder="もう一度入力してください。">
+                                                        <span class="errMsg line">入力した確認番号が一致しません。</span>
+                                                    </div>
+                                                </div>
+                                            </td>                                         
+                                        </tr>                                                                                                                        
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">確認</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>ご利用案内</h4></div>
+                                    <div class="boxTitle">[乗車券確認番号] いつ必要ですか？</div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>(モバイルアプリ専用) </em>予約した乗車券を他人に渡すとき... 共有乗車券（URLアドレス）と共に、乗車券確認番号をお知らせください。</li>
+                                        <li class="item"><em>(駅) </em>印刷したホームチケットを紛失したとき... 本人の予約番号と乗車券確認番号で乗車券を再発券してください。（駅員にお問い合わせ、予約番号はe-mailで送信）</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 비회원 서비스 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

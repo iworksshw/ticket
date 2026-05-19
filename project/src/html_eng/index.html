@@ -1,0 +1,364 @@
+<!-- Header -->
+<%- include('_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../",
+    page: "main"
+}) %>
+
+                    <!-- 레이아웃 -->
+                    <div class="lytLayout main">
+                        <div class="layoutArea">
+                            <!-- 중단영역 -->
+                            <div class="cptMain">
+                                <!-- 상단영역 -->
+                                <div class="layoutTop">
+                                    <!-- Top -->
+                                    <%- include('_ejs/gnb.ejs', {
+                                        url: "../"
+                                    }) %>
+                                </div>
+                                <!-- //상단영역 -->
+                                
+                                <!--main 본문-->
+                                <div class="mainInner">
+                                    <div class="leftBox tabExpress">
+                                        <div class="leftInner">
+                                            <div class="trainTab">
+                                                <ul>
+                                                    <li><a href="javascript:void(0);" class="express active" title="선택 된 탭메뉴">Express Train</a></li>
+                                                    <li><a href="javascript:void(0);" class="standard" title="탭메뉴">All-Stop Train</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="tabCont">
+                                                <div class="expressTrain on">
+                                                    <p class="title">
+                                                        <b>From Seoul to the airport</b> in one go!!<br>Start your journey the fastest and most comfortable way.
+                                                    </p>
+
+                                                    <div class="reserveBox">
+                                                        <div class="iptArea flexType">
+                                                            <div class="left">
+                                                                <label for="departure">Departure Stn.</label>
+                                                                <input type="text" id="departure" placeholder="Where are you departing from?">
+                                                            </div>
+                                                            <div class="right">
+                                                                <label for="arrival">Arrival Stn.</label>
+                                                                <input type="text" id="arrival" placeholder="Where would you like to go?">
+                                                                <button type="button" class="stnChange">
+                                                                    <span class="blind">좌우 변경 버튼</span>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                        
+                                                        <div class="iptArea">
+                                                            <label for="pax">Number of Passengers</label>
+                                                            <input type="text" id="pax" placeholder="How many passengers?">
+                                                        </div>
+
+                                                        <div class="iptArea">
+                                                            <label for="date">Date</label>
+                                                            <input type="text" id="date" placeholder="When would you like to depart?">
+                                                        </div>
+
+                                                        <div class="btnArea">
+                                                            <button type="button">Search Trains</button>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="expressOpt">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        Usage Guide
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        My Ticket
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="standardTrain">
+                                                    <p class="title">
+                                                        Seamless transfers
+                                                        <b>anywhere in the metropolitan area!</b> Experience convenient access between the airport and downtown!
+                                                    </p>
+
+                                                    <div class="reserveBox">
+                                                        <div class="iptArea flexType">
+                                                            <div class="left">
+                                                                <label for="departure">Departure Stn.</label>
+                                                                <input type="text" id="departure" placeholder="Where are you departing from?">
+                                                            </div>
+                                                            <div class="right">
+                                                                <label for="arrival">Arrival Stn.</label>
+                                                                <input type="text" id="arrival" placeholder="Where would you like to go?">
+                                                                <button type="button" class="stnChange">
+                                                                    <span class="blind">좌우 변경 버튼</span>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="btnArea">
+                                                            <button type="button">Search Trains</button>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="reserveInfo">
+                                                        <button type="button">
+                                                            Departing today at
+                                                            <span class="time">
+                                                                <span class="hour">10</span>
+                                                                <span class="minute">35</span>
+                                                            </span>
+                                                            <span class="boundary">AM</span>
+                                                        </button>
+                                                    </div>
+
+                                                    <div class="reserveInfo">
+                                                        <div class="reserveInfoStart">
+                                                            <span class="time">Departing : </span>
+                                                            <select class="sltHour" title="시간 선택">
+                                                                <option value="13">13 hours</option>
+                                                                <option value="14">14 hours</option>
+                                                                <option value="15">15 hours</option>
+                                                                <option value="16">16 hours</option>
+                                                                <option value="17">17 hours</option>
+                                                                <option value="18">18 hours</option>
+                                                                <option value="19">19 hours</option>
+                                                                <option value="20">20 hours</option>
+                                                                <option value="21">21 hours</option>
+                                                                <option value="22">22 hours</option>
+                                                                <option value="23">23 hours</option>
+                                                            </select>
+                                                            <select class="sltMinute" title="분 선택">
+                                                                <option value="38">38 minutes</option>
+                                                                <option value="50">50 minutes</option>
+                                                                <option value="59">59 minutes</option>
+                                                            </select>
+                                                        </div>
+                                    
+                                                        <!-- 20260219 추가 -->
+                                                        <div class="reserveInfoNav">
+                                                            <button class="btnPrev" type="button">Back</button>
+                                                            <button class="btnNext" type="button">Next</button>
+                                                        </div>
+                                                        <!-- //20260219 추가 -->
+                                                    </div>
+
+                                                    <!-- 20260219 수정 -->
+                                                    <div class="trainInformation">
+                                                        <div class="basic">
+                                                            <p>
+                                                                <span>67</span>min
+                                                            </p>
+                                                            <p>
+                                                                <span>13</span>stations
+                                                            </p>
+                                                            <p>
+                                                                First train 05:20, Last Train 00:00
+                                                            </p>
+                                                        </div>
+
+                                                        <div class="detail">
+                                                            <ul>
+                                                                <li>
+                                                                    <span class="stnMark arex">Airport</span>
+                                                                    <span class="time">10:37</span>
+                                                                    <span class="stnNm">Seoul Station</span>
+                                                                    <!-- <p>
+                                                                        (First train
+                                                                        <span class="time">
+                                                                            <span class="hour">05</span>
+                                                                            <span class="minute">20</span>
+                                                                        </span>, 
+                                                                        Last Train
+                                                                        <span class="time">
+                                                                            <span class="hour">00</span>
+                                                                            <span class="minute">00</span>
+                                                                        </span>)
+                                                                    </p> -->
+                                                                </li>
+                                                                <li>
+                                                                    <span class="stnMark arex">Airport</span>
+                                                                    <span class="time">11:44</span>
+                                                                    <span class="stnNm">Incheon Airport Terminal 2</span>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+
+                                                        <div class="discount">
+                                                            <span>Regular fare : KRW 5,350, Youth : KRW 3,800, Child : KRW 2,350</span>
+                                                        </div>
+                                                    </div>
+                                                    <!-- //20260219 수정 -->
+
+                                                    <div class="standardOpt">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        Usage Guide
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        RealTime Train
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="rightBox">
+                                        <div class="rightInner">
+                                            <div class="contentsFrame">
+                                                <div class="linkArea">
+                                                    <div class="quickLink">
+                                                        <!--직통열차 메뉴-->
+
+                                                        <ul class="express on">
+                                                            <li><a href="javscript:void(0);">City Airport<br>Terminal</a></li>
+                                                            <li><a href="javscript:void(0);">Educational<br>Programs</a></li>
+                                                            <li><a href="javscript:void(0);">Partner<br>Services</a></li>
+                                                            <li><a href="javscript:void(0);">Express Train<br>Timetable</a></li> <!--20250102 br삭제 -->
+                                                        </ul>
+
+                                                        <!--일반열차 메뉴-->
+
+                                                        <ul class="standard">
+                                                            <li><a href="javscript:void(0);">Bicycles<br>Onboard</a></li>
+                                                            <li class="forPc">
+                                                                <a href="javscript:void(0);">All-Stop Train<br>Fare Information</a>
+                                                            </li>
+                                                            <li class="forMo">
+                                                                <a href="javscript:void(0);">Easy Heating & Cooling Requests</a>
+                                                            </li>
+                                                            <li><a href="javscript:void(0);">Meeting Room<br>Reservations</a></li>
+                                                            <li><a href="javscript:void(0);">Station<br>Facilities<br>Information</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <div class="notice">
+                                                        <p class="title">
+                                                            <span>Notification</span>
+                                                            <a href="javascript:void(0);">
+                                                                <span class="blind">더보기</span>
+                                                            </a>
+                                                        </p>
+                                                        <div class="list">
+                                                            <ul>
+                                                                <li>
+                                                                    <a href="javscript:void(0);">
+                                                                        <span class="ntTit">Notice Regarding Air Busan's Relocation to somewhere blahblahblahblahblahblah</span>
+                                                                        <span class="date">Jul. 28, 2025</span>
+                                                                    </a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="javscript:void(0);">
+                                                                        <span class="ntTit">Food Carriage Restrictions (Bringing Food Operation)</span>
+                                                                        <span class="date">Jul. 28, 2025</span>
+                                                                    </a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="javscript:void(0);">
+                                                                        <span class="ntTit">Guide to Using the City Airport Terminal</span>
+                                                                        <span class="date">Jul. 28, 2025</span>
+                                                                    </a>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="bannerArea">
+                                                    <div class="banCover">
+                                                        <div class="banInner swiper-container">
+                                                            <div class="optionArea">
+                                                                <div class="swiper-pagination"></div>
+                                                                <div class="control">
+                                                                    <button type="button" id="playBtn" title="재생"><span class="blind">play</span></button>
+                                                                    <button type="button" id="pauseBtn" class="on" title="일시정지"><span class="blind">pause</span></button>
+                                                                </div>
+                                                            </div>
+                                                            <ul class="swiper-wrapper">
+                                                                <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide01.jpg" alt=""></a></li>
+                                                                <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide02.jpg" alt=""></a></li>
+                                                                <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide03.jpg" alt=""></a></li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="optionFrame">
+                                                <ul>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_05.svg" alt=""></span><span class="txt">Delay Certificate</span></a></li>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_02.svg" alt=""></span><span class="txt">Lost & Found</span></a></li>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_03.svg" alt=""></span><span class="txt">FAQ</span></a></li>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_04.svg" alt=""></span><span class="txt">VOC</span></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                        <!-- 하단영역 -->
+                                        <div class="layoutFooter">
+                                            <!-- Footer -->
+                                            <div class="cptFooter">
+                                                <div class="footArea">
+                                                    <div class="copyArea">
+                                                        <div class="quickGroup">
+                                                            <ul>
+                                                                <li class="hglt"><a href="javascript:void(0)">Airposrt Railroad</a></li>
+                                                                <li><a href="javascript:void(0)">Passenger Transportation Terms</a></li>
+                                                                <li><a href="javascript:void(0)">Website Terms of Use</a></li>
+                                                                <li><a href="javascript:void(0)">Privacy Policy</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="copyGroup">
+                                                            <div class="infoArea">
+                                                                <ul>
+                                                                    <li class="add">Airport Railroad Co., 46 Geombawi-ro, Seo-gu, Incheon 22694, Korea.</li>
+                                                                    <li class="tel">Tel: <span>+82-1599-7788</span></li>
+                                                                    <li class="fax">Fax: <span>+82-32-745-8899</span></li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="copyBox">
+                                                                <p>Copyright (C) 2026 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="markArea">
+                                                        <ul>
+                                                            <li><img src="/common/images/common/eprivacy.svg" alt=""></li>
+                                                            <li><img src="/common/images/common/wa_mark.svg" alt=""></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- //하단영역 -->
+                                    </div>
+                                </div>
+                                <!--main 본문-->
+
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <!--main 본문-->
+
+        </div>
+    </div>
+</div>

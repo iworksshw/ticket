@@ -1,0 +1,1099 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "직통열차 이용안내",
+                    menu01: "직통열차",
+                    menu02: "직통열차 이용안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 직통열차 이용안내 -->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    ご利用案内ページです。A'REXからの案内事項をご参照ください。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modTab">
+                        <div class="tabSwiper swiper-container toTab">
+                            <ul class="swiper-wrapper tabMenu tab12">
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="선택 된 탭메뉴">乗車券購入案内</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">オンライン乗車券購入</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">券売機での乗車券購入</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">お越しの道順</button></li> <!-- 20260128 수정 -->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">乗車券確認/列車に乗車</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">乗車券再発行</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">乗車券・商品変更</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">乗車券の払戻し</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">商品決済キャンセル</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">商品の返品</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">領収書発行</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+                                <div class="comTitH2">
+                                    <h2>直通列車乗車券のオンライン予約</h2>
+                                </div>
+
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <div class="imgTit">PC・モバイルホームページ</div>
+                                            <img src="/common/images/contents/cont_jpn_02_04_001.png" alt="PC 및 모바일 홈페이지에서 온라인 예매를 할 수 있다고 알려주는 이미지로 PC메인 화면을 보여주고 있다.">
+                                        </div>
+                                        <div class="imgArea">
+                                            <div class="imgTit">A'REX直通列車APP</div>
+                                            <img src="/common/images/contents/cont_02_04_002.png" alt="공항철도 직통열차 APP(App Store, Google Play)에서 온라인 예매를 할 수 있다고 알려주는 이미지로 APP화면들을 보여주고 있다.">
+                                        </div>                                       
+                                    </div>
+                                </div>
+
+                                <!-- 20260128 추가 -->                                
+                                <div class="comTitH2">
+                                    <h2>直通列車乗車券の現地予約</h2>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>自動券売機の利用</h4>
+                                </div>
+                                <div class="comBasicText">
+                                    <ul class="bList">
+                                        <li class="listItem">ソウル駅 : 空港鉄道ソウル駅 地下2階​</li>
+                                        <li class="listItem">仁川空港1ターミナル駅 : 仁川空港第1旅客ターミナル地下1階交通センター​</li>
+                                        <li class="listItem">仁川空港2ターミナル駅 : 仁川空港第2旅客ターミナル地下1階交通センター​</li>
+                                    </ul>
+                                </div>
+                                <!-- //20260128 추가 -->
+
+                                <!-- 20260128 삭제
+                                <div class="comTitH2">
+                                    <h2>直通列車乗車券の現場予約</h2>
+                                </div>
+
+                                <div class="comImgWrap col3">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_003.png" alt="서울역 지하 2층 고객안내센터(Infomation cener) 사진">
+                                            <p class="imgTxt">ソウル駅地下2階</p>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_004.png" alt="인천공항 1터미널 교통센터 지하 1층 예매하는 곳에서 담당자와 이야기 나누고 있는 고객들">
+                                            <p class="imgTxt">仁川空港第1ターミナル交通センター地下1階</p>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_005.png" alt="인천공항 2터미널 교통센터 지하 1층 예매하는 곳에서 담당자와 이야기를 나누고 있는 고객들">
+                                            <p class="imgTxt">仁川空港第2ターミナル交通センター地下1階</p>
+                                        </div>                                       
+                                    </div>
+                                </div> -->
+
+                                <div class="comTitH2">
+                                    <h2>クレジットカードご利用案内</h2>
+                                </div>
+                                <div class="comBasicText">
+                                    <p class="bText">韓国・海外発行の様々なクレジットカード決済で直通列車の乗車券が便利に購入できます。</p>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>韓国発行のクレジットカード</h4>
+                                </div>
+                                <div class="comImgWrap col4">
+                                    <div class="imgGroup card">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_006.png" alt="KB국민카드 로고">
+                                            <p class="imgTxt">KB Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_007.png" alt="롯데카드 로고">
+                                            <p class="imgTxt">LOTTE CARD</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_008.png" alt="삼성카드 로고">
+                                            <p class="imgTxt">SAMSUNG CARD</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_009.png" alt="하나카드 로고">
+                                            <p class="imgTxt">Hana Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_010.png" alt="현대카드 로고">
+                                            <p class="imgTxt">Hyundai Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_011.png" alt="비씨카드 로고">
+                                            <p class="imgTxt">BC Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_012.png" alt="신한카드 로고">
+                                            <p class="imgTxt">Shinhan Card</p>
+                                        </div>                                     
+                                    </div>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>海外発行のクレジットカード</h4>
+                                </div>
+                                <div class="comImgWrap col4">
+                                    <div class="imgGroup card">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_013.png" alt="비자카드 로고">
+                                            <p class="imgTxt">VISA</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_014.png" alt="마스터카드 로고">
+                                            <p class="imgTxt">Mastercard</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_015.png" alt="JCB카드 로고">
+                                            <p class="imgTxt">JCB</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_016.png" alt="다이너스클럽카드 로고">
+                                            <p class="imgTxt">Diners Club International</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_017.png" alt="아메리칸익스프레스카드 로고">
+                                            <p class="imgTxt">American Express</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_018.png" alt="유니온페이카드(은련카드) 로고">
+                                            <p class="imgTxt">UnionPay</p>
+                                        </div>                                    
+                                    </div>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>クイック決済(オンライン環境)</h4>
+                                </div>
+                                <div class="comImgWrap col4">
+                                    <div class="imgGroup card">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_019.png" alt="KAKAO PAY 로고">
+                                            <p class="imgTxt">KAKAO PAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_020.png" alt="PAYCO 로고">
+                                            <p class="imgTxt">PAYCO</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_021.png" alt="ALIPAY 로고">
+                                            <p class="imgTxt">ALIPAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_022.png" alt="WECHAT PAY 로고">
+                                            <p class="imgTxt">WECHAT PAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_023.png" alt="KB PAY 로고">
+                                            <p class="imgTxt">KB PAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_024.png" alt="SAMSUNG PAY 로고">
+                                            <p class="imgTxt">SAMSUNG PAY</p>
+                                        </div>                                    
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="tabCont">
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_025.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_025_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. 出発駅選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>列車はメイン画面または乗車券予約メニューから照会できます。</li>
+                                                <li>出発駅はソウル駅、仁川空港第1ターミナル、仁川空港第2ターミナルの中から選択できます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_026.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_026_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 到着駅選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>出発駅がソウル駅の場合、仁川空港第1ターミナルまたは仁川空港第2ターミナルを選択できます。</li>
+                                                <li>出発駅が仁川空港第1ターミナルまたは第2ターミナルの場合、到着駅は自動的にソウル駅に選択されます。</li>
+                                                <li>到着駅が仁川空港ターミナルの場合、航空券に表示された航空会社を確認して到着駅を選択してください。</li>
+                                            </ul>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_027.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_027_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">03. 出発日時選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>出発日選択は今日(現在の日付)以降、最大2ヵ月まで照会できます。</li>
+                                                <li>列車の出発時刻は現在の日付および時刻以降の時間で照会できます。</li>
+                                                <li>該当日の列車が照会されます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_028.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_028_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">04. 予約人数選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>予約人数は大人と子供を含め合計12名まで選択できます。 </li>
+                                                <li>子供は乗車日現在、満6歳から満12歳までです。 .</li>
+                                                <li>保護者1名に同伴する乳幼児が1名を超える場合、または座席が必要な場合は、子供として乗車券を購入してください。</li>
+                                            </ul>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_029.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_029_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">05. 列車照会・選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>選択した条件で列車を照会します。</li>
+                                                <li>該当日の列車のみ照会されます。 </li>
+                                                <li>残り座席数が30席未満の場合、「残席わずか」バッジが表示されます。 </li>
+                                                <li>空席がない場合、「満席」バッジが表示されます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_030.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_030_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">06. 座席変更</div>
+                                            <ul class="imgTxtList">
+                                                <li>ご希望の座席を選択して座席を変更できます。 </li>
+                                                <li>号車を移動するには、座席すべてを解除する必要があります。</li>
+                                            </ul>
+                                        </div>    
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_031.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_031_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">07. 割引選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>クーポンまたはバウチャー番号があるか提携割引カードがある場合、割引を選択できます。</li>
+                                                <li>公共割引(子供、シニア、障がい者、国家有功者)を選択できます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_032.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_032_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">08. A‘REXのおすすめ商品</div>
+                                            <ul class="imgTxtList">
+                                                <li>おすすめ商品に商品リストが表示されます。</li>
+                                                <li>購入したい商品をクリックして商品の詳細を確認します。</li>
+                                                <li>商品のオプションまたは枚数を選択します。</li>
+                                                <li>「カートに入れる」ボタンをクリックして商品を入れます。</li>
+                                            </ul>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_033.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_033_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">09. カートに入れる</div>
+                                            <ul class="imgTxtList">
+                                                <li>カートに入れた商品は乗車券リストの下段に表示されます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_034.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_034_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">10. カート</div>
+                                            <ul class="imgTxtList">
+                                                <li>選択した列車をカートに入れて複数の日程を一度に決済できます。 </li>
+                                                <li>20分以内に決済を完了してください。</li>
+                                            </ul>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_035.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_035_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">11. 決済</div>
+                                            <ul class="imgTxtList">
+                                                <li>クレジットカードまたはクイック決済で支払えます。 </li>
+                                                <li>お気に入りのカードを登録してご利用いただくと、手軽にすぐ入力できます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_036.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_036_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">12. 乗車券確認</div>
+                                            <ul class="imgTxtList">
+                                                <li>決済した乗車券にはQRコードが生成されます。</li>
+                                                <li>QRコードが表示された乗車券を確認し、改札でQRコードをスキャンして通ると列車に乗車できます。</li>
+                                            </ul>
+                                        </div>                                    
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="tabCont">
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup g60">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_037.png" aria-describedby="cont_jpn_02_04_037" alt="">
+                                            <p id="cont_jpn_02_04_037" class="blind">
+                                                발매기 내 승차권 구매화면 중 언어 선택화면으로 한글,영어,중문,일본어로 되어있다. 
+                                                화면 내 타이틀은 직통열차이며 서울역에서 인천공항1터미널역까지는 43분 소요되고 인천공항2터미널역까지는 51분 소요되며 
+                                                인천공항1터미널역에서 인천공항2터미널역까지는 8분 소요됨을 나타내고 있다.
+                                            </p>
+                                            <!-- <img src="/common/images/contents/cont_jpn_02_04_037_m.png" class="imgMO" aria-describedby="cont_jpn_02_04_037_m" alt="">
+                                            <p id="cont_jpn_02_04_037_m" class="blind">
+                                                발매기 내 승차권 구매화면 중 언어 선택화면으로 한글,영어,중문,일본어로 되어있다. 
+                                                화면 내 타이틀은 직통열차이며 서울역에서 인천공항1터미널역까지는 43분 소요되고 인천공항2터미널역까지는 51분 소요되며 
+                                                인천공항1터미널역에서 인천공항2터미널역까지는 8분 소요됨을 나타내고 있다.
+                                            </p> -->
+                                            <div class="imgTit">01. 言語選択</div>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_038.png" aria-describedby="cont_jpn_02_04_038" alt="">
+                                            <p id="cont_jpn_02_04_038" class="blind">
+                                                도착역을 선택하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 도착역이 선택되어 있다. 
+                                                상단 타이틀(도착역 선택)옆에는 남은 시간(15:48)이 표시되어 있다. 
+                                                도착역은 인천공항1터미널(항공사 : 아시아나, 제주에어, 티웨이, 에어서울, EASTAR'JET, 더보기)과 인천공항2터미널(코리안에어, 에어프랑스, 진에어, KLM, DELTA, 더보기)중 고를 수 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "도착역을 선택하여 주십시오."라는 문구가 있다.
+                                            </p>
+                                            <!-- <img src="/common/images/contents/cont_jpn_02_04_038_m.png" class="imgMO" aria-describedby="cont_jpn_02_04_038_m" alt="">
+                                            <p id="cont_jpn_02_04_038_m" class="blind">
+                                                도착역을 선택하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 도착역이 선택되어 있다. 
+                                                상단 타이틀(도착역 선택)옆에는 남은 시간(15:48)이 표시되어 있다. 
+                                                도착역은 인천공항1터미널(항공사 : 아시아나, 제주에어, 티웨이, 에어서울, EASTAR'JET, 더보기)과 인천공항2터미널(코리안에어, 에어프랑스, 진에어, KLM, DELTA, 더보기)중 고를 수 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "도착역을 선택하여 주십시오."라는 문구가 있다.
+                                            </p> -->
+                                            <div class="imgTit">02. 到着駅選択</div>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_039.png" aria-describedby="cont_jpn_02_04_039" alt="">
+                                            <div id="cont_jpn_02_04_039" class="blind">
+                                                <p>열차선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 열차선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다.
+                                                상단 타이틀(열차선택)옆에는 남은 시간(15:48)이 표시되어 있다.
+                                                메인에는 열차선택하는 테이블 화면이 있다. 버튼이 있으나 이미지이므로 조작되지 않는다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "출발열차를 선택하여 주십시오."라는 문구가 있다.
+                                                </p>
+                                                <table>
+                                                    <caption>출발시각, 도착시각, 잔여좌석, 열차번호, 지연 및 선택이 포함된 표</caption>
+                                                    <thead>
+                                                        <tr><td>출발시각</td><td>도착시각</td><td>잔여좌석</td><td>열차번호</td><td>지연</td><td>선택</td></tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr><td>16:10</td><td>16:53</td><td>247</td><td>A1031</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>16:50</td><td>17:34</td><td>247</td><td>A1033</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>17:30</td><td>18:13</td><td>247</td><td>A1035</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:10</td><td>18:53</td><td>247</td><td>A1037</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:50</td><td>19:33</td><td>247</td><td>A1039</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>19:30</td><td>20:13</td><td>247</td><td>A1041</td><td>-</td><td>선택</td></tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_jpn_02_04_039_m.png" class="imgMO" aria-describedby="cont_jpn_02_04_039_m" alt="">
+                                            <div id="cont_jpn_02_04_039_m" class="blind">
+                                                <p>열차선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 열차선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다.
+                                                상단 타이틀(열차선택)옆에는 남은 시간(15:48)이 표시되어 있다.
+                                                메인에는 열차선택하는 테이블 화면이 있다. 버튼이 있으나 이미지이므로 조작되지 않는다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "출발열차를 선택하여 주십시오."라는 문구가 있다.
+                                                </p>
+                                                <table>
+                                                    <caption>출발시각, 도착시각, 잔여좌석, 열차번호, 지연 및 선택이 포함된 표</caption>
+                                                    <thead>
+                                                        <tr><td>출발시각</td><td>도착시각</td><td>잔여좌석</td><td>열차번호</td><td>지연</td><td>선택</td></tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr><td>16:10</td><td>16:53</td><td>247</td><td>A1031</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>16:50</td><td>17:34</td><td>247</td><td>A1033</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>17:30</td><td>18:13</td><td>247</td><td>A1035</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:10</td><td>18:53</td><td>247</td><td>A1037</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:50</td><td>19:33</td><td>247</td><td>A1039</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>19:30</td><td>20:13</td><td>247</td><td>A1041</td><td>-</td><td>선택</td></tr>
+                                                    </tbody>
+                                                </table>
+                                            </div> -->
+                                            <div class="imgTit">03. 列車選択</div>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_040.png" aria-describedby="cont_jpn_02_04_040" alt="">
+                                            <div id="cont_jpn_02_04_040" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 인원선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 선택되어있다.
+                                                상단 타이틀(인원선택)옆에는 남은 시간(15:49)이 표시되어 있다.
+                                                어른(만 13세 이상)은 최대 8매, 어린이(만6세~12세)는 최대 4매까지 구매가능하다.
+                                                아래 문구에는 "어린이는 2010-10-05 이후부터 2017-10-04 이전 출생자입니다. 유아에게 좌석이 필요한 경우에는 어린이 표를 구매하십시오"라고 되어있다. 그아래 확인버튼이 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차인원을 선택한 후 확인버튼을 눌러주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_jpn_02_04_040_m.png" class="imgMO" aria-describedby="cont_jpn_02_04_040_m" alt="">
+                                            <div id="cont_jpn_02_04_040_m" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 인원선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 선택되어있다.
+                                                상단 타이틀(인원선택)옆에는 남은 시간(15:49)이 표시되어 있다.
+                                                어른(만 13세 이상)은 최대 8매, 어린이(만6세~12세)는 최대 4매까지 구매가능하다.
+                                                아래 문구에는 "어린이는 2010-10-05 이후부터 2017-10-04 이전 출생자입니다. 유아에게 좌석이 필요한 경우에는 어린이 표를 구매하십시오"라고 되어있다. 그아래 확인버튼이 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차인원을 선택한 후 확인버튼을 눌러주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div> -->
+                                            <div class="imgTit">04. 人数(大人、子供)選択</div>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_041.png" aria-describedby="cont_jpn_02_04_041" alt="">
+                                            <div id="cont_jpn_02_04_041" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:52)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "현금이나 신용카드를 넣어주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_jpn_02_04_041_m.png" class="imgMO" aria-describedby="cont_jpn_02_04_041_m" alt="">
+                                            <div id="cont_jpn_02_04_041_m" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:52)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "현금이나 신용카드를 넣어주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div> -->
+                                            <div class="imgTit">05. 決済(現金、カード)</div>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_042.png" aria-describedby="cont_jpn_02_04_042" alt="">
+                                            <div id="cont_jpn_02_04_042" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:53)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                영수증발행 버튼이 나타나있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차권을 반드시 가져가십시오."라는 문구가 있다.
+                                                </p>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_jpn_02_04_042_m.png" class="imgMO" aria-describedby="cont_jpn_02_04_042_m" alt="">
+                                            <div id="cont_jpn_02_04_042_m" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:53)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                영수증발행 버튼이 나타나있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차권을 반드시 가져가십시오."라는 문구가 있다.
+                                                </p>
+                                            </div> -->
+                                            <div class="imgTit">06. 乗車券および領収書受取り</div>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 역 이동 동선안내 -->
+                            <div class="tabCont">
+
+                                <!-- 20260128 추가 -->
+                                <div class="comImgWrap">
+                                    <div class="imgGroup">
+                                        <div class="imgArea noBdr">
+                                            <img src="/common/images/contents/cont_02_04_043.png" alt="인천공항 도착층에서 공항철도 찾아오시는 길">
+                                        </div>
+                                        <div class="imgArea noBdr">
+                                            <img src="/common/images/contents/cont_02_04_044.png" alt="서울역 KTX, 외부 출구에서 공항철도 직통열차 찾아오시는 길">
+                                        </div>
+                                        <div class="imgArea noBdr">
+                                            <img src="/common/images/contents/cont_02_04_045.png" alt="서울역 1,4호선, GTX에서 공항철도 직통열차 찾아오시는 길">
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- //20260128 추가 -->
+                                
+                                <!-- 20260128 위 내용으로 교체
+                                <div class="tabInTab freeW">
+                                    <div class="inTabSwiper swiper-container">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName on" title="선택 된 탭 내 탭메뉴">ソウル駅</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">仁川空港第1ターミナル駅</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">仁川空港第2ターミナル駅</button></li>
+                                        </ul>
+                                    </div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on">
+                                            
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_043.png" aria-describedby="cont_jpn_02_04_043" alt="">
+                                                        <div id="cont_jpn_02_04_043" class="blind">
+                                                            <p>서울역 승차객-B2<br>
+                                                                A.직통열차 승카게이트 진입 후 엘리베이터나 에스컬레이터를 이용하면 직통열차 승강장(지하7층, B7)으로 이동할 수 있습니다.<br>
+
+                                                                이미지 설명 : 상단좌측엔 직통열차 승차게이트를 지나면 좌측에 엘리베이터, 우측에 에스컬레이터가 있다. 상단 중앙엔 AREX인포메이션이 있으며 우측엔 출국심사장과 도심공항터미널 전용게이트(입구/출구)가 있다. 
+                                                                직통열차 승차게이트 옆과 도심공항터미널 전용게이트 열에는 직통열차 자동발매기가 있다. 좌측에 엘리베이터와 1층에서 지하2층으로 내려오는 에스컬레이터가 있으며 우측에는 지하 3층으로 내려가는 에스컬레이터가 있다.<br>
+
+                                                                설명 : 도심공항터미널(코리안에어, 아시아나 항공, 제주에어, 티웨이, EASTAR'JET, 진에어) 출구로 나와 직진하여 직통열차 자동발매기를 지나면 우측에 진통열차 승차게이트가 있으며, 
+                                                                게이트를 지나 좌측에 엘리베이터나 우측에 에스컬레이터를 타고 지하 7층까지 갈 수 있습니다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_044.png" aria-describedby="cont_jpn_02_04_044" alt="">
+                                                        <div id="cont_jpn_02_04_044" class="blind">
+                                                            <p>서울역 하차객-B3<br>
+                                                                이미지 설명 : 중앙 좌에서 우측으로 선이 그어져 있고(지나갈 수 없음) 선의 중좌와 중우에 하차게이트가 있다. 선위를 기준으로 좌측에 엘리베이터(A)가 있고 위쪽에 에스컬레이터(A)가 있어 지하7층에서 지하3층으로 올라올 수 있다.
+                                                                선의 아래쪽으로 좌하에는 일반열차 자동발매기(B)가 있고 게이트 좌/우 두개 사이에도 자동발매기가 있다. 좌측 게이트아래, 좌하 자동발매기 우하쪽에 AREX인포메이션이 있다. 
+                                                                노란색 선으로 엘리베이터 및 에스컬레이터를 타고 직통열차 도착여객이 하차게이트를 통해 나가는 방향을 그리고 있다.<br>
+
+                                                                A. 지하 3층(B3) 도착 후 게이트로 나가서 지상2층으로 이동하시면 KTX를 이용할 수 있습니다.<br>
+                                                                B. 지하철 이용고객은 자동발매기에서 1회용 교통카드를 구매후 이용할 수 있습니다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_045.png" aria-describedby="cont_jpn_02_04_045" alt="">
+                                                        <div id="cont_jpn_02_04_045" class="blind">
+                                                            <p>서울역 B7 승강장-B7<br>
+                                                                이미지 설명 : 직통열차 승강장이 좌우에 펼쳐저 있으며 우측상단에 우측이 인천공항1터미널 방향임을 나타내고 있다.
+                                                                승강장 중앙에는 엘리베이터가 2기가 있고 엘리베이터 좌우에 에스컬레이터가 있다. 승강장 하단에는 열차가 대기해 있으며 1호차(좌)~6(우)호차까지 있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_046.png" aria-describedby="cont_jpn_02_04_046" alt="">
+                                                        <div id="cont_jpn_02_04_046" class="blind">
+                                                            <p>인천공항1터미널역 승차객-B1<br>
+                                                                이미지 설명 : 교통센터를 표현하고 있다.
+                                                                교통센터의 좌상에는 일반열차(동편) 승차게이트와 인포메이션이 있고, 우상에는 직통열차(서편) 승차가이트가 있다. 직통열차 승차게이트 내부에 엘리베이터와 지하4층으로 가는 에스컬레이터가 있다. 
+                                                                직통열차 승차게이트 옆에는 직통열차 자동발매기가 있다.
+                                                                중앙에는 CGV가 있고 중앙 하단에는 입구가 있는데 공항터미널로 출국장3F, 입국장1F표시가 되어있다. 노란색 화살표 선으로 중앙 하단에 입구에서부터 우측 상단 직통열차 승차게이트까지 가는 길을 표시하고 있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_047.png" aria-describedby="cont_jpn_02_04_047" alt="">
+                                                        <div id="cont_jpn_02_04_047" class="blind">
+                                                            <p>인천공항 1터미널역 B4승강장-B4<br>
+                                                                이미지 설명 : 열차승강장을 나타내는 이미지. 중앙에 좌에서 우로 열차 승강장이 있다. 승강장 좌측으로는 서울역방향이며 우측으로는 인천공항2터미널 방향이다.
+                                                                승강장의 좌측은 일반열차 승강장이며 중앙(A)에는 엘리베이터와 에스컬레이터가 있으며 우측에는 직통열차 승강장이 있다.
+                                                                승강장 아래 중앙에는 좌측부터 우측까지 1~6호차가 그려져 있다. 중앙(A)부분 바로 아래는 3호차가 있고 1~2호차는 일반열차 승강장쪽으로 넘어가 있다.<br>
+                                                                A. 1,2호차 타승객은 3호차를 통해 승차하신 후 이동할 수 있습니다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_048.png" aria-describedby="cont_jpn_02_04_048" alt="">
+                                                        <div id="cont_jpn_02_04_048" class="blind">
+                                                            <p>인천공항2터미널역 승차객-B1<br>
+                                                                교통센터를 나타낸 이미지
+                                                                이미지설명 : 이미지 상단에는 서울버스, 우측끝에는 경기버스, 좌측끝에는 지방버스를 나타내고 있다.
+                                                                교통센터 좌상단은 일반열차영역으로 승차게이트가 2개 잇고 우상단도 일반열차영역으로 승차게이트가 2개 있다. 
+                                                                중앙에는 AREA인포메이션이 존재한다.
+                                                                좌하단에는 직통열차영역이며 영역 상단에 승차게이트가 있다. 영역 우상단에 엘리베이터가 하단에 에스컬레이터가 있고 영역 밖 우측에 직통열차 자동발매기가 있다.
+                                                                우하단에도 직통열차영역이며 영역 상단에 승차게이트가 있다. 영역 좌상단에 엘리베이터가 하단에 에스컬레이터가 있고 영역 밖 좌측에 직통열차 자동발매기가 있다.
+                                                                중앙 하단에는 공항터미널과 출국장(3F) 및 입국장(1F)표시가 있다. 노란색 화살표로 중앙하단에서 좌우하단 직통열차의 승차게이트까지 그려져 있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_049.png" aria-describedby="cont_jpn_02_04_049" alt="">
+                                                        <div id="cont_jpn_02_04_049" class="blind">
+                                                            <p>인천공항2터미널역 B3 승강장-B3<br>
+                                                                이미지 설명 : 열차승강장을 나타내는 이미지. 하단에서 좌에서 우로 열차 승강장이 있다. 승강장 좌측으로는 서울역 방향으로 표시되어있다. 
+                                                                승강장 좌우측에 에스컬레이터가 있으며 그것보다 조금 중앙쪽 좌우로 엘리베이터가 있다.
+                                                                승강장 위쪽 중앙에 직통열차가 좌측1호차부터 우측 6호차까지 배치되어있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div> -->
+                            </div>
+                            
+                            <!-- 승차권확인/열차탑승 -->
+                            <div class="tabCont">
+
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_050.png" alt="">
+                                            <!-- <img src="/common/images/contents/cont_02_04_050_m.png" class="imgMO" alt=""> -->
+                                            <div class="imgTit">01. 乗車券発売</div>
+                                            <ul class="imgTxtList">
+                                                <li>PCホームページからホームチケット印刷</li>
+                                                <li>モバイルホームページからQRモバイル乗車券確認</li>
+                                                <li>iOS/Androidアプリの「乗車券確認」からQRモバイル乗車券確認</li>
+                                                <li>駅での乗車券発売(自動発券機)</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_051.png" alt="">
+                                            <!-- <img src="/common/images/contents/cont_02_04_051_m.png" class="imgMO" alt=""> -->
+                                            <div class="imgTit">02. 到着駅選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>該当駅の改札にあるQRスキャナーでQRコードをスキャンします。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_052.png" alt="">
+                                            <!-- <img src="/common/images/contents/cont_02_04_052_m.png" class="imgMO" alt=""> -->
+                                            <div class="imgTit">03. 改札通過</div>
+                                            <ul class="imgTxtList">
+                                                <li>改札のドアが開いたら通過できます。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+                            <!-- 승차권 재발행 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_053.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_053_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. 日程選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>再発行したい日程を選択します。</li>
+                                                <li>一つの日程のみ選択できます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_054.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_054_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 「再発行」ボタン</div>
+                                            <ul class="imgTxtList">
+                                                <li>日程リストの下部にある「再発行」ボタンをクリックします。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_055.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_055_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">03. ホームチケット印刷</div>
+                                            <ul class="imgTxtList">
+                                                <li>「再発行」時にQRコードが新しくなります。</li>
+                                                <li>新しくなったQRコードが表示されたホームチケットを印刷してから改札を通過してください。</li>
+                                            </ul>
+                                            <p class="imgTxtB"><span class="colorRed">*「再発行」後、以前のホームチケットは使用できません。</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+                            <!-- 승차권-상품 변경 -->
+                            <div class="tabCont">
+                                
+                                <div class="tabInTab freeW">
+                                    <div class="inTabSwiper swiper-container">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName on" title="선택 된 탭 내 탭메뉴">割引変更</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">列車変更</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">座席変更</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">商品変更</button></li>
+                                        </ul>
+                                    </div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on">
+
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_056.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_056_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">01. 「割引変更」選択</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>ご希望の乗車券の日程の「割引変更」を選択します。</li>
+                                                            <li>日程単位で選択できます。</li>
+                                                            <li>「割引変更」ボタンをクリックすると、「割引選択」ポップアップが表示されます。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_057.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_057_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">02. 座席別の割引適用</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>変更したい座席を選択して割引を適用します。</li>
+                                                            <li>入力済みの割引を他の種類の割引に変更することはできません。</li>
+                                                            <li>変更する割引の種類によって、払戻しや追加決済が必要になる場合があります。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_058.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_058_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">03. 払戻し&変更手数料決済</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>割引が適用されて運賃が割引された場合、差額が払戻し処理されます。</li>
+                                                            <li>乗車券変更は3回まで可能で、2回以上変更する場合は手数料が発生します。</li>
+                                                            <li>(変更手数料は列車出発当日に2回以上変更した場合に限り発生)</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_059.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_059_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">01. 「列車変更」選択</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>ご希望の乗車券の日程の「列車変更」を選択します。</li>
+                                                            <li>日程単位で選択できます。</li>
+                                                            <li>「列車変更」ボタンをクリックすると、「列車照会」ページに移動します。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_060.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_060_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">02. 「割引選択」ボタン</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>ご希望の条件を入力後、照会された列車を選択します。</li>
+                                                            <li>「乗車人数」は変更できません。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_061.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_061_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">03. 「列車変更」内容確認</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>変更前後の詳細内容を確認します。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_062.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_062_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">04. 「変更手数料」決済</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>列車変更時に手数料が発生する場合、手数料の決済画面に移動して手数料を決済すると列車が変更されます。</li>
+                                                            <li>乗車券変更は3回まで可能で、2回以上変更する場合は手数料が発生します。</li>
+                                                            <li>(変更手数料は列車出発当日に2回以上変更した場合に限り発生)</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_063.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_063_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">01. 「列車変更」選択</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>ご希望の乗車券の日程の「座席変更」を選択します。</li>
+                                                            <li>日程単位で選択できます。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_064.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_064_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">02. 「割引選択」ボタン</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>座席を選択できるシートマップが表示されます。</li>
+                                                            <li>変更する座席を解除してから、ご希望の座席を選択して完了します。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_065.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_065_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">03. 「列車変更」内容確認</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>変更前後の詳細内容を確認します。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_066.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_066_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">04. 「変更手数料」決済</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>座席変更時に手数料が発生する場合、手数料の決済画面に移動して手数料を決済すると座席が変更されます。</li>
+                                                            <li>乗車券の変更は3回まで可能で、2回以上変更する場合は手数料が発生します。</li>
+                                                            <li>(変更手数料は列車出発当日に2回以上変更した場合に限り発生)</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_067.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_067_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">01. 「列車変更」選択</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>ご希望の乗車券の日程の「商品変更」を選択します。</li>
+                                                            <li>日程単位で選択できます。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_068.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_068_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">02. 商品数量変更</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>商品キャンセルは全体キャンセルまたは個数の変更が可能です。</li>
+                                                            <li>決済キャンセルが完了すると、カード決済キャンセルは即取り消され、カード会社によっては2~3日かかる場合があります。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_069.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_069_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">03. 追加商品の購入</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>追加購入したい商品をクリックして商品の詳細内容を確認します。</li>
+                                                            <li>商品詳細画面で商品のオプションまたは個数を選択後、「カートに入れる」ボタンをクリックして商品を入れます。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_070.png" class="imgPC" alt="">
+                                                        <img src="/common/images/contents/cont_jpn_02_04_070_m.png" class="imgMO" alt="">
+                                                        <div class="imgTit">04. 払い戻し&決済</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>変更前後の詳細内容を確認します。</li>
+                                                            <li>商品の数量変更による差額の払戻し処理や追加決済ができます。</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+                            <!-- 승차권 반환 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_071.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_071_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. 乗車券を選択して「払戻し」をクリック</div>
+                                            <ul class="imgTxtList">
+                                                <li>払戻しを希望する乗車券を選択します。</li>
+                                                <li>1つの日程内で複数の乗車券を選択できます。</li>
+                                                <li>日程リストの下部にある「払戻し」ボタンをクリックします。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_072.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_072_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 払い戻し内容確認</div>
+                                            <ul class="imgTxtList">
+                                                <li>ポップアップに表示された払い戻す乗車券の内容を確認します。</li>
+                                                <li>手数料がある場合は手数料を確認します。</li>
+                                                <li>乗車券購入時の決済金額より手数料が高い場合は、手数料を決済する画面に移動して手数料を決済します。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                            <!-- 상품 결제취소 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_073.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_073_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. ご利用履歴/領収書照会 – 商品へ移動</div>
+                                            <ul class="imgTxtList">
+                                                <li>乗車券 > ご利用履歴/領収書照会 > 商品へ移動します。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_074.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_074_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 商品決済キャンセル</div>
+                                            <ul class="imgTxtList">
+                                                <li>商品の「決済キャンセル」ボタンをクリックします。</li>
+                                                <li>列車出発の15分前まで決済キャンセルできます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_075.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_075_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">03. ご利用履歴/領収書照会 – 商品へ移動</div>
+                                            <ul class="imgTxtList">
+                                                <li>商品キャンセルは全体キャンセルまたは個数変更が可能です。</li>
+                                                <li>決済キャンセルが完了すると、カード決済キャンセルは即取り消され、カード会社によっては2~3日かかる場合があります。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                            <!-- 상품 반환 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_076.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_076_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. ご利用履歴/領収書照会 – 商品へ移動</div>
+                                            <ul class="imgTxtList">
+                                                <li>乗車券 > ご利用履歴/領収書照会 > 商品へ移動します。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_077.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_077_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 商品決済キャンセル</div>
+                                            <ul class="imgTxtList">
+                                                <li>受け取った商品は「返品申込み」をクリックして返品できます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_078.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_078_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">03. 返品理由</div>
+                                            <ul class="imgTxtList">
+                                                <li>返品理由を記入し、最寄りの返品先を選択して返品を申し込みます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_079.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_079_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">04. 返品申込み完了</div>
+                                            <ul class="imgTxtList">
+                                                <li>返品申込み完了後、返品先に商品を直接お持ちいただくと、商品状態を確認してから返品処理いたします。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                            <!-- 영수증 발행 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_080.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_080_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. ご利用履歴/領収書照会へ移動</div>
+                                            <ul class="imgTxtList">
+                                                <li>領収書が必要な購入日を照会します。</li>
+                                                <li>照会開始日から最大3ヵ月間の予約履歴を照会できます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_081.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_081_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 乗車券選択</div>
+                                            <ul class="imgTxtList">
+                                                <li>領収書の発行を希望する乗車券を選択します。</li>
+                                                <li>乗車券を選択すると、選択した乗車券の領収書が発行されます。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_082.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_082_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">03. 個別領収書、統合領収書ボタン</div>
+                                            <ul class="imgTxtList">
+                                                <li>日程リストの下部にある「個別領収書」または「一括領収書」ボタンをクリックします。</li>
+                                                <li>個別領収書：選択した乗車券を個別の領収書として発行</li>
+                                                <li>一括領収書：選択した乗車券を1つの領収書として発行</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_jpn_02_04_083.png" class="imgPC" alt="">
+                                            <img src="/common/images/contents/cont_jpn_02_04_083_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">04. 領収書照会および印刷</div>
+                                            <ul class="imgTxtList">
+                                                <li>選択した日程または乗車券の内容を確認します。</li>
+                                                <li>「印刷」ボタンをクリックして領収書を発行します。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 직통열차 이용안내 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

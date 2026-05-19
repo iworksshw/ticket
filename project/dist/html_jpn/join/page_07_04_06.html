@@ -1,0 +1,185 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>空港鉄道(A’REX)</title>
+
+	<link rel="preload" as="style" href="/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/common/css/style.css" />
+
+	<link rel="stylesheet" href="/common/css/font_jp.css" />
+	<link rel="stylesheet" href="/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/common/css/swiper.css" />
+	<link rel="stylesheet" href="/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/common/js/swiper.js"></script>
+	<script src="/common/js/common.js"></script>
+	<script src="/common/js/tui-date-picker.js"></script>
+	<script src="/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+<div class="wrap jpn"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="#">영어</a></li>
+                                <li><a href="#">중국어</a></li>
+                                <li><a href="#">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">close</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <strong class="eyebrow">A’REX会員登録</strong>
+                            <h1 class="loginHeadline">非会員データ移行案内</h1>
+                            <p class="loginHeadText">ご登録されたメールアドレスに<非会員乗車券利用実績>があります。<br>
+お客様の会員アカウントに移行され、管理されます。</p>
+                        </div>
+                        <div class="loginCont">
+                            <div class="comDataTable">
+                                <table class="basic">
+                                    <caption>구분, 비회원 및 회원을 나타낸 표</caption>
+                                    <colgroup>
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>日付</th>
+                                            <th>列車</th>
+                                            <th>出発</th>
+                                            <th>到着</th>
+                                            <th>乗車人員</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>YYYY-<br>MM-DD</td> <!-- 20251222 태그 추가 -->
+                                            <td>A1023</td>
+                                            <td>ソウル駅 (tt:mm)</td>
+                                            <td>仁川国際空港 1ターミナル(tt:mm)</td>
+                                            <td>大人0名、子供0名</td>
+                                        </tr>
+                                        <tr>
+                                            <td>YYYY-<br>MM-DD</td> <!-- 20251222 태그 추가 -->
+                                            <td>A1023</td>
+                                            <td>仁川国際空港 1ターミナル(tt:mm)</td>
+                                            <td>ソウル駅 (tt:mm)</td>
+                                            <td>大人0名、子供0名</td>
+                                        </tr>                                              
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <div class="pubRefer sm">이전 대상은 <em class="colorBlue">최근 48시간 전 및 이후 계획된 승차권 예약 정보</em>입니다.</div>
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg">確認</button>
+                            </div>
+
+                            <!-- 비회원데이터이전안내 영역 -->
+                            <!-- <div class="loginBox">
+                                <ul class="boxList">
+                                    <li class="boxItem">
+                                        <dl class="boxDl">
+                                            <dt class="boxDt">이메일 : </dt>
+                                            <box class="boxDd">id@domain.com</box>
+                                        </dl>
+                                    </li>
+                                    <li class="boxItem">
+                                        <dl class="boxDl">
+                                            <dt class="boxDt">데이터 : </dt>
+                                            <box class="boxDd">직통열차 승차권 비회원 예약내역</box>
+                                        </dl>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pubRefer sm">전환하지 않은 데이터는 기존과 동일한 <비회원 승차권조회> 방식으로 확인하실 수 있습니다.</div>
+                            
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">이관 안함</button> //텍스트 수정 20251014
+                                <button type="button" class="btn dkBlue lg">데이터 이전</button>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 20250922 삭제-->
+        <!-- <div class="memberFooter">
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="javascript:void(0)" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div> -->
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+
+</div>
+</body>
+</html>

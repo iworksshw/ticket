@@ -1,0 +1,298 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "도심공항터미널 이용안내",
+                    menu01: "직통열차",
+                    menu02: "도심공항터미널",
+                    menu03: "도심공항터미널 이용안내",
+                    url: "../../",
+                }) %>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <!-- 도심공항터미널 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    서울역 도심공항터미널에서는 <em>​공항이용에 필요한 탑승수속과 출국심사를 마치고 편안하게 인천공항까지</em> 가실 수 있도록 서비스를 제공합니다.
+                                </div>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>서울역 도심공항터미널 이용 시 장점</h3>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon005">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit">서울역 도심공항터미널</dt>
+                                            <dd class="desc">
+                                                <ul class="descList">
+                                                    <li class="descItem">얼리 체크인 가능 출국 당일 원하는 시간에 방문하여 사전 탑승수속 가능​
+                                                        <span class="pubCaption">단, 항공사 별로 탑승수속 가능 노선이 상이할 수 있습니다.</span> <!-- 20251208 텍스트 수정 -->
+                                                    </li>
+                                                    <li class="descItem">도심공항터미널에서 출국심사 완료 시 인천공항 전용 출국통로를 이용하여 빠르고 편리하게 출국장으로 이동​​</li>
+                                                </ul>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>서비스 이용안내</h2>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>위치</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    공항철도 서울역 지하 2층
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>제공서비스</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    탑승수속, 수하물 위탁, 출국심사​ (이용범위 : 당일 인천공항 출발 국제선 항공편)
+                                </p>
+                            </div>
+                            <span class="pubCaption">인천공항 항공기 T1 출발 기준 3시간 전, T2 출발 기준 3시간 20분전 마감</span>
+
+                            <div class="comTitH4">
+                                <h4>이용대상</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    직통열차 승차권 구매 고객
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>이용방법</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    직통열차 승차권의 QR코드를 도심공항터미널 게이트에 스캔하여 입장 및 이용
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>이용시간</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">탑승수속 : 05:20 ~ 19:00 <em class="colorRed">(접수마감 18:50)</em>
+                                                        <br>* 인천공항1터미널 : 항공기 출발 3시간 전 수속완료​
+                                                        <br>* 인천공항2터미널 : 항공기 출발 3시간 20분 전 수속완료​</li>
+                                    <li class="listItem">출국심사 : 05:30 ~ 19:00</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>이용예시</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    인천공항 17:00 출발 항공기의 경우, T1 출발 시 05:20 ~ 14:00, T2 출발 시 05:20 ~ 13:40 전까지 탑승수속 가능​
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>제외대상</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">항공권 구매, 취급주의가 필요한 스포츠 장비, 악기류, 길이 150cm 초과 대형수하물 위탁서비스​</li>
+                                    <li class="listItem">대형수하물 기준 : 45cm(가로) x 90cm(세로) x 60cm(높이) 이상 / 50kg 이상</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>탑승수속 가능 항공사</h2>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">당일 인천공항 출발 국제선에 한함​​</li>
+                                    <li class="listItem">이용예정인 항공기(정기/부정기, 전세기 등)의 서울역 도심공항터미널 탑승수속 가능 여부를 사전에 반드시 해당 항공사에 확인하시기 바랍니다.​</li>
+                                </ul>
+                            </div>
+                            <span class="pubCaption">단, 전세기의 경우 공항철도와 협의 완료된 건에 대하여 수속 가능합니다.</span>
+
+                            <div class="comTitH3">
+                                <h3>인천공항1터미널</h3>
+                            </div>
+                            <div class="comDataTable">
+                                <table class="basic">
+                                    <caption>인천공항1터미널_구분 및 내용을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:40%;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>구분</th>
+                                            <th>내용</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 --> 
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_004.png" alt="항공사 로고 : JEJUair"></td>
+                                            <td class="left"><em class="colorRed">미주노선(괌/사이판 등)을 제외한 모든 노선</em> 탑승수속 가능​</td>
+                                        </tr>   
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_005.png" alt="항공사 로고 : t'way"></td>
+                                            <td class="left"><em class="colorRed">미주노선(괌/사이판 등), 캐나다를 제외한 모든 노선</em> 탑승수속 가능​<br>티웨이 항공기로 운항하는 공동운항편 탑승수속 가능(operated by TW)</td>
+                                        </tr>   
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_007.png" alt="항공사 로고 : EASTAR JET"></td>
+                                            <td class="left">이스타 항공기로 운항하는 모든 노선 탑승수속 가능​</td>
+                                        </tr>                                                     
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>인천공항2터미널</h3>
+                            </div>
+                            <div class="comDataTable">
+                                <table class="basic">
+                                    <caption>인천공항2터미널_구분 및 내용을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:40%;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>구분</th>
+                                            <th>내용</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_008.png" alt="항공사 로고 : KOREAN AIR"></td>
+                                            <td class="left">대한항공 항공기로 운항하는 공동운항편 탑승수속 가능(operated by KE)</td>
+                                        </tr>   
+
+                                        <!-- 20260116 영역이동 (다국어도 동일위치) -->
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_003.png" alt="항공사 로고 : ASIANA AIRLINES"></td>
+                                            <td class="left">아시아나 항공기로 운항하는 공동운항편 탑승수속 가능(operated by OZ)</td>
+                                        </tr>  
+                                        <!-- //20260116 영역이동 -->
+
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_009.png" alt="항공사 로고 : JINAIR"></td>
+                                            <td class="left"><em class="colorRed">미주노선(괌/사이판 등)을 제외한 모든 노선</em> 탑승수속 가능<br>진에어 항공기로 운항하는 공동운항편 탑승수속 가능(operated by LJ)</td>
+                                        </tr>   
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_010.png" alt="항공사 로고 : AIR BUSAN"></td>
+                                            <td class="left">에어부산 항공기로 운항하는 공동운항편 탑승수속 가능(operated by BX)</td>
+                                        </tr>     
+                                        <tr>
+                                            <td><img src="/common/images/contents/cont_02_05_01_006.png" alt="항공사 로고 : AIR SEOUL"></td>
+                                            <td class="left">에어서울 항공기로 운항하는 공동운항편 탑승수속 가능(operated by RS)</td>
+                                        </tr>                                                     
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>전용 출국통로 이용</h2>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    서울역 도심공항터미널에서 탑승수속과 출국심사까지 완료한 고객은 인천국제공항 3층 출국장의 전용 출국통로 이용
+                                </p>
+                            </div>
+
+                            <div class="comImgWrap col2">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_01_001.jpg" alt="인천공항1터미널 전용 출국통로 입구로 들어가는 4인가족(엄마,아빠,아들,딸)의 모습"> <!-- 20260225 수정 -->
+                                        <p class="imgTxt">인천공항1터미널 전용 출국통로</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_01_002.jpg" alt="인천공항2터미널 전용 출국통로 사진 - 문 상단 표시 : 승무원,도심공항 1B">
+                                        <p class="imgTxt">인천공항2터미널 전용 출국통로</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 도심공항터미널 이용안내-->
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!--// 서브 컨텐츠 내용이 들어오는 영역-->
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

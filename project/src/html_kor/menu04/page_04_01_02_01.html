@@ -1,0 +1,351 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "체험학습 이용안내",
+                    menu01: "고객서비스",
+                    menu02: "체험학습",
+                    menu03: "체험학습 이용안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2 tableType">
+                                <h2>체험학습 예약 신청서 작성(단체)</h2>
+                                <p>
+                                    <span class="required">*</span>필수입력
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <caption>체험학습 예약 신청서 작성(단체)_체험학습 희망일자, 코스(단체), 시간, 단체명, 신청인원, 신청자명, 휴대폰번호, 추가 전화번호, 이메일, 내용, 제출서류를 포함한 표</caption><!-- 20251222 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>체험학습 희망일자</th>
+                                            <td>
+                                                <div class="text"><!-- 20251217 수정 -->
+                                                    <p class="moLabel">
+                                                        체험학습 희망일자
+                                                    </p>
+                                                    <span>2025-08-27 (수)</span>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>코스(단체)
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>코스(단체)
+                                                </div>
+                                                <select class="iptSlt frmMd" title="단체 코스 선택"><!-- 20251211 수정 -->
+                                                    <option value="">단체 코스를 선택하세요.</option>
+                                                    <option value="">코스</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>시간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>시간
+                                                </div>
+                                                <select class="iptSlt frmMd" title="시간 선택"><!-- 20251211 수정 -->
+                                                    <option value="">시간을 선택하세요.</option>
+                                                    <option value="">시간</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>단체명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>단체명
+                                                </div>
+                                                <!-- 20251222 수정 -->
+                                                <div class="frmGroup gap08 frmMo">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="단체명 입력">
+                                                    </div>
+                                                    <div class="frmChoBox frmChoMo">
+                                                        <input id="chk401" type="checkbox" class="iptChk sm">
+                                                        <label for="chk401" class="iptLbl">특수학급</label>
+                                                    </div>
+                                                </div> 
+                                                <!--// 20251222 수정 -->                                               
+                                                <div class="infoText">
+                                                    ※ 예시 : 인천광역시 서구 검암동 검암초등학교 1학년
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <!-- 20251222 수정 -->
+                                            <th>
+                                                <span class="required">*</span>신청인원
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>신청인원
+                                                </div>
+                                                <div class="frmGroup gap08 frmGrid">
+                                                    <span>학생:</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="학생 인원수 입력">
+                                                    </div>
+                                                    <span class="mR32">명</span>
+
+                                                    <span>인솔자:</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="인솔자 인원수 입력">
+                                                    </div>
+                                                    <span class="mR32">명</span>
+
+                                                    <span>신청자수:</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="신청자 인원수 입력">
+                                                    </div>
+                                                    <span class="mR32">명</span>                                                    
+                                                </div>
+                                                <div class="infoText">
+                                                    ※ 신청인원: 15 ~ 40명, 특수학급: 15명 이하 가능
+                                                </div>
+                                            </td>
+                                            <!--// 20251222 수정 -->
+                                        </tr>
+                                        <!-- 20251222 삭제 -->
+                                        <!-- <tr>
+                                            <th>
+                                                <span class="required">*</span>인솔자 인원수
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>인솔자 인원수
+                                                </div>
+                                                <div class="frmGroup gap08 moFull">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="인솔자 인원수 입력">
+                                                    </div>
+                                                    <span>명</span>
+                                                </div>
+                                            </td>
+                                        </tr> -->
+                                        <!--// 20251222 삭제 -->
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>신청자명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>신청자명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="신청자명 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>휴대폰 번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>휴대폰 번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>추가 전화번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>추가 전화번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="추가전화번호 첫번째 두자리 또는 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="추가전화번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="추가전화번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이메일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이메일
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>내용
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>내용
+                                                </div>
+                                                <textarea class="iptTextArea" placeholder="요청 사항을 입력해 주세요." title="내용입력"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제출서류
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제출서류
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">파일선택</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                        </div>
+                                                    </div>
+                                                    <a href="javascript:void(0)" class="docDownload">참가자 양식 다운로드</a>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div class="comAgreement">
+                                <div class="checkArea">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">개인정보 수집 및 이용 동의</label></div>
+                                    </div>
+                                </div>
+                                <div class="descArea">
+                                    <div class="descBox">
+                                        공항철도는 체험학습 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.​<br>
+                                        개인정보의 수집 및 이용 목적​<br>
+                                        공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하지 않습니다.​<br>
+                                        - 체험학습 진행​<br>
+                                        수집하는 개인 정보의 항목​<br>
+                                        - 필수: 인솔자 정보(성명, 전화번호, 이메일 주소), 참석자 정보(성명, 성별)​<br>
+                                        개인정보 보유 기간​<br>
+                                        - 체험학습 종료 시까지​<br>
+                                        귀하는 위와 같은 개인정보 수집·이용에 동의하지 않으실 수 있습니다. 단, 수집되는 개인정보는 체험학습 진행을 위한 필수정보로 미동의 시 체험학습을 신청하실 수 없습니다.​
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+
+                    <!-- 20251128 수정 -->
+                    <div class="comBtnGroup">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine lg">취소​</button>
+                                <button type="button" class="btn blue lg">등록</button>
+                            </div>
+                        </div>
+                    </div>  
+                    <!--// 20251128 수정 -->                  
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <!-- 20251128 수정 -->
+                        <div class="subBtmArea subCenterArea">
+                            <ul class="btmList">
+                                <li class="phone">032)745-7341 <span class="line">(평일 10:00~17:00 / 점심시간 제외)</span></li>
+                            </ul>
+                        </div>
+                        <!--// 20251128 수정 -->
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

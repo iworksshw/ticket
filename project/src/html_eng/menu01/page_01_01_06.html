@@ -1,0 +1,97 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>Please select a reservation method for AREX tickets.</h3>
+                            </div>
+
+                            <!-- 예약방식 회원/비회원 -->
+                            <div class="comMemberSelect">
+                                <ul class="memberList">
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox member icon001">
+                                            <span class="memberTxt">Member Reservation</span>
+                                        </button>                                        
+                                    </li>
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox noMember icon002">
+                                            <span class="memberTxt">Non-member Reservation</span>
+                                        </button>                                        
+                                    </li>
+                                </ul>
+                                <div class="mbMsg">
+                                    <p>Haven't joined Airport Railroad yet?<br>Get an extra KRW 500 discount with a simple membership sign-up.</p>
+                                </div>
+                                <ul class="mbMenu">
+                                    <!--2025.10.28 갯수 및 문구 변경 -->
+                                    <li class="mbLink"><a href="#">Sign Up</a></li>
+                                    <!-- <li class="mbLink"><a href="#">회원가입여부 확인</a></li>
+                                    <li class="mbLink"><a href="#">비밀번호 재설정</a></li> -->
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

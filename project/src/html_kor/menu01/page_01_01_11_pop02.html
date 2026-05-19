@@ -1,0 +1,169 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">승차권 반환(환불) 수수료 정책</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+
+                        <div class="comResvPolicy">
+                            <div class="infoBox">
+                                <p>
+                                    수수료 정책을 꼭 확인해 주세요.
+                                </p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>출발 전</h4>
+                            </div>
+
+                            <div class="comDataTable ">
+                                <table class="basic">
+                                    <caption>승차권 반환(환불) 수수료 정책 출발 전_구분, 출발 전일, 출발 당일로 구성 된 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>구분</th>
+                                            <th>출발 전일</th>
+                                            <th>출발 당일</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>현장</td>
+                                            <td>무료</td>
+                                            <td>1,000원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>온라인</td>
+                                            <td>무료</td>
+                                            <td>1,000원</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <!-- <span class="pubCaption">항공사 전화번호는 변경될 수 있으니 자세한 사항은 항공사 홈페이지를 통해 확인하세요.</span> -->
+
+                            <div class="comTitH4">
+                                <h4>출발 후</h4>
+                            </div>
+
+                            <div class="comDataTable ">
+                                <table class="basic">
+                                    <caption>승차권 반환(환불) 수수료 정책 출발 후_구분, 출발 전일, 출발 당일으로 구성 된 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>구분</th>
+                                            <th>출발 후</th>
+                                            <th>도착 후</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>현장</td>
+                                            <td>3,400원</td>
+                                            <td>불가</td>
+                                        </tr>
+                                        <tr>
+                                            <td>온라인</td>
+                                            <td>불가</td>
+                                            <td>불가</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,288 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "VOC",
+                    menu01: "Customer Center",
+                    menu02: "VOC",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem"><span class="required">*</span>required input</li>
+                                    <li class="descItem"><em class="blue">Please enter accurate personal information, including your real name and contact information, to ensure an accurate response.</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>VOC</h2>
+                                <p>
+                                    <span class="required">*</span>required input
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>registrant
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>registrant
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="작성자 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                Passport name
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Passport name
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="Please enter the English name of your passport." placeholder="Please enter the English name of your passport.">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Contacts
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Contacts
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Title
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Title
+                                                </div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="제목 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Category
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Category
+                                                </div>
+                                                <select class="iptSlt frmMd" title="카테고리 선택"><!-- 20251211 수정 -->
+                                                    <option value="">select category</option>
+                                                    <option value="">aaa</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Boarding Section
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Boarding Section
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select class="iptSlt tiny" title="departure station"><!-- 20251211 수정 -->
+                                                        <option value="">departure station</option>
+                                                        <option value="">aaa</option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select class="iptSlt tiny" title="arrival station"><!-- 20251211 수정 -->
+                                                        <option value="">arrival station</option>
+                                                        <option value="">aaa</option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Ride Time
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Ride Time
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select class="iptSlt tiny" title="select time"><!-- 20251211 수정 -->
+                                                        <option value="">select time</option>
+                                                        <option value="">aaa</option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select class="iptSlt tiny" title="select minutes"><!-- 20251211 수정 -->
+                                                        <option value="">select minutes</option>
+                                                        <option value="">aaa</option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>email
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>email
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Contents
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Contents
+                                                </div>
+                                                <textarea class="iptTextArea" placeholder="Please enter your request." title="내용입력"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>password
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>password
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="password" class="iptText" placeholder="4 digit number" title="4 digit number">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>attachments
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>attachments
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">Select file</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">Add</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">
+                                                        * capacity constraints 5MB
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">Cancel</button>
+                                        <button type="button" class="btn blue lg">Register</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

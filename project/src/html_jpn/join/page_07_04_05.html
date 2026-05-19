@@ -1,0 +1,154 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "空港鉄道(A’REX)",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="#">영어</a></li>
+                                <li><a href="#">중국어</a></li>
+                                <li><a href="#">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">close</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <strong class="eyebrow">A’REX会員登録</strong>
+                            <h1 class="loginHeadline">任意情報入力</h1>
+                            <p class="loginHeadText">サービスを便利にご利用いただくために<em>「会員情報」</em>をご登録ください。</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            <!-- 필수정보입력 영역 -->
+                            <div class="comLog">
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="nation1">国籍</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="nation1" id="nation1" class="iptSlt lg" aria-label="첫 번째 대륙 정보">
+                                                <option value="" disabled="" selected="">大陸情報を選択してください。</option> <!-- 텍스트 수정 200251014 -->
+                                                <option value="">동북아시아</option>
+                                                <option value="">동남아시아</option>
+                                            </select>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="nation2" id="nation2" class="iptSlt lg" aria-label="두 번째 국적">
+                                                <option value="" disabled="" selected="">国籍情報を選択してください。</option>
+                                                <option value="">대한민국</option>
+                                                <option value="">태국</option>
+                                            </select>                                    
+                                        </div>
+                                    </div>   
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="birth">出生年</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="birth" id="birth" class="iptSlt lg">
+                                                <option value="">出生年を選択してください。</option>
+                                                <option value="">1999</option>
+                                            </select>
+                                        </div>
+                                    </div>      
+                                    <div class="fnGroup">
+                                        <div class="labelBox" id="genderLabel">性別</div>
+                                        <div class="fnChoGroup" aria-labelledby="genderLabel">
+                                            <div class="frmChoBox">
+                                                <input id="rdo301" type="radio" class="iptRdo" name="rdo301">
+                                                <label for="rdo301" class="iptLbl">男性</label>
+                                            </div>
+                                            <div class="frmChoBox">
+                                                <input id="rdo302" type="radio" class="iptRdo" name="rdo301">
+                                                <label for="rdo302" class="iptLbl">女性</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="nationCode">電話番号</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="nationCode" id="nationCode" class="iptSlt lg">
+                                                <option value="" disabled="" selected="">国コードを選択してください。</option>
+                                                <option value="">+82 대한민국</option>
+                                                <option value="">+82 대한민국</option>
+                                            </select>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmBox">
+                                                <input type="tel" class="iptText lg" id="phoneNum" placeholder="数字のみ入力可能です。" name="phoneNum" aria-label="전화번호 입력">
+                                                <button class="btnReset">delete</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">後で登録</button>
+                                <button type="button" class="btn dkBlue lg">登録完了</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 20250922 삭제-->
+        <!-- <div class="memberFooter">
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="javascript:void(0)" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div> -->
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

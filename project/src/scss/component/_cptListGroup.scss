@@ -1,0 +1,8 @@
+/* 리스트형 그룹 */
+.cptListGroup {
+    & + .cptListGroup {
+        margin-top: 60px;
+        padding-top: 60px;
+        border-top: 1px solid var(--border-color-G300);
+    }
+}

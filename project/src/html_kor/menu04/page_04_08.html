@@ -1,0 +1,258 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용안내",
+                    menu01: "고객서비스",
+                    menu02: "자전거 휴대승차",
+                    menu03: "이용안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용안내 -->
+                    <div class="cptApplication">
+                        <div class="comSubInfo">
+                            <div class="infoText">
+                                연합뉴스는 <em>공항철도 열차 및 역사 내 광고매체 운영을 대행</em>하고 있습니다.
+                            </div>
+                        </div>
+                        <div class="comTitH2">
+                            <h2>열차광고</h2>
+                        </div>   
+                        <div class="titBox">
+                            <h4>모니터 영상광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">22인치 모니터를 통해 광고주 영상홍보물 방영​</li>
+                                <li class="listItem">일반열차 1편성(6량) 36대, 직통열차 1편성(6량) 30대 설치</li>
+                            </ul>
+                        </div> 
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_001.jpg" alt="열차내에 모니터에서 영상 광고가 나오고 있는 이미지">
+                                    <p class="imgTxt">모니터 영상광고(직통열차)</p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_002.jpg" alt="열차내에 모니터에 영상 광고가 나오고 있는 이미지">
+                                    <p class="imgTxt">모니터 영상광고(일반열차)</p>
+                                </div>  
+                            </div>
+                        </div>                                
+                        <div class="titBox">
+                            <h4>액자광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">A형(45*35cm), B형(40*50cm) 액자매체에<br>광고주 홍보물 인쇄 게시</li>
+                                <li class="listItem">일반열차 1편성(6량)에 94면 부착(직통열차에는 없음)</li>
+                                <li class="listItem">승객 눈높이에 위치</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_003.jpg" alt="열차내에 장애인석쪽에 액자 광고가 걸려있는 이미지">
+                                    <p class="imgTxt">액자광고(A형)</p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_004.jpg" alt="열차내에 문쪽에 액자 광고가 걸려있는 이미지">
+                                    <p class="imgTxt">액자광고(B형)</p>
+                                </div>  
+                            </div>
+                        </div>                             
+                        <div class="titBox">
+                            <h4>유리칸막이 광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">52*60 액자매체(2매/set)에 광고주 홍보물 인쇄 게시</li>
+                            </ul>
+                        </div>  
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_005.jpg" alt="열차내에 의자 유리칸막이에 사진 광고가 걸려있는 이미지">
+                                    <p class="imgTxt">유리칸막이 광고</p>
+                                </div>
+                            </div>
+                        </div>                             
+                        <div class="titBox">
+                            <h4>모서리 광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">92*26 규격(44매/편성)에 광고주 홍보물 인쇄 게시</li>
+                                <li class="listItem">좌석 위쪽에 위치​</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_006.jpg" alt="열차내에 선반쪽 모서리에 사진 광고가 걸려있는 이미지">
+                                    <p class="imgTxt">모서리 광고</p>
+                                </div>
+                            </div>
+                        </div>  
+                        <div class="comTitH2">
+                            <h2>역사광고</h2>
+                        </div>                                                         
+                        <div class="titBox">
+                            <h4>디지털사이니지 영상광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">전 노선 중 환승 이용객이 많은 6개 주요 역에 설치된 대형 디지털사이니지 통해 광고(홍보영상) 방영
+                                    <span class="pubCaption">총 12대 : 서울역 2대, 홍대입구역 4대, 공덕역 2대, 디지털미디어시티역 2대, 검암역 1대, 인천공항1터미널역 1대</span>
+                                </li>
+                                <li class="listItem">승객 동선 및 환승통로에 설치되어 홍보물 시청시간 충분히 확보</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_007.jpg" alt="홍대입구역 환승통로에 영상 광고가 나오고 있고 사람들이 지나다니고 있는 이미지">
+                                    <p class="imgTxt">디지털사이니지 (홍대입구역)</p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_008.jpg" alt="인천공항1터미널역의 에스컬레이터 옆에 대형 모니터에 영상 광고가 나오고 있는 이미지">
+                                    <p class="imgTxt">디지털사이니지 (인천공항1터미널역)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="titBox">
+                            <h4>기둥 조명광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">사각형, 원형, 타원형 등 다양한 종류의 대형 조명 광고 매체(최대 4면)에 광고주 홍보물 인쇄 게시</li>
+                                <li class="listItem">역사 승객 동선에 위치</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_009.jpg" alt="지하철역 내부의 기둥에 대형 조명 광고가 나오고 있는 이미지">
+                                    <p class="imgTxt">기둥 조명광고(원형)</p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_010.jpg" alt="지하철역 내부의 기둥에 대형 조명 광고가 나오고 있는 이미지">
+                                    <p class="imgTxt">기둥 조명광고(사각형)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="titBox">
+                            <h4>벽면부착 조명광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">최대 8*6m까지의 다양한 대형 조명광고 매체에 광고주 홍보물 인쇄 게시</li>
+                                <li class="listItem">역사 승객 동선에 위치</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_011.jpg" alt="지하철 환승통로의 무빙워크 옆에 대형 조명 광고가 여러개 있는 이미지">
+                                    <p class="imgTxt">벽면부착 조명광고</p>
+                                </div>
+                            </div>
+                        </div> 
+                        <div class="titBox">
+                            <h4>스크린도어 부착 조명광고</h4>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">승강장 스크린도어에 부착한 대형 조명광고 매체에 광고주 홍보물 인쇄 게시</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col3">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_08_012.jpg" alt="김포공항역 승강장 스크린도어쪽에 대형 조명 광고가 나오고 있고 사람들이 그 앞에 서있는 이미지">
+                                    <p class="imgTxt">스크린도어 부착 조명광고</p>
+                                </div>
+                            </div>
+                        </div>     
+
+                        <!-- 20260212 추가 -->
+                        <div class="comBtnGroup">
+                            <div class="alignC">
+                                <div class="btnBox cta">
+                                    <button type="button" class="btn blue lg">광고문의</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 20260212 추가 -->
+
+                    </div>
+                    <!--//이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <!-- 20260212 삭제
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>광고문의</dt>
+                                <dd>
+                                    <ul>
+                                        <li>(주)연합뉴스</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">02-398-3824, 3820​</li>
+                            </ul>
+                        </div>
+                    </div>  -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

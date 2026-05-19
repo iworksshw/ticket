@@ -1,0 +1,429 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "使用紀錄/收據查詢",
+                    menu01: "車票",
+                    menu02: "使用紀錄/收據查詢",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="分頁選單">車票</button></li>
+                                <li class="tabItem"><button type="button" class="tabName on" title="已選的分頁選單">商品</button></li> 
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                            
+                                        <div class="comTicketH3">
+                                            <h3>可查詢自查詢起始日算起3個月內的購買紀錄。</h3>
+                                        </div>
+
+                                        <div class="cptMeeting">
+                                            <div class="meetingWrap">
+                                                <div class="meetingDate">
+                                                    <div class="tit">查詢日</div>
+                                                    <div class="fnGroupWrap">
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="startpicker-input" type="text" aria-label="Date">
+                                                                <div id="startpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                        <div aria-hidden="true" class="deco">~</div>
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="endpicker-input" type="text" aria-label="Date">
+                                                                <div id="endpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                    </div>
+                                                    <button type="button" class="btn dkBlue">查詢</button>
+                                                    <script>
+                                                        datePickerTo("startpicker-input", "startpicker-container", "endpicker-input", "endpicker-container");
+                                                        datePickerTo("startpicker-input02", "startpicker-container02", "endpicker-input02", "endpicker-container02");
+                                                    </script>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">搭乘日期 2025-10-06</label><span class="date">(購買日：2025-10-01)</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">06:07</span></div>
+                                                            <div class="statusGroup"><span class="status goods">商品</span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info nextLine">
+                                                                <dt class="tit">訂單編號</dt>
+                                                                <dd class="desc">AREX_S_20251016145743_2500102646</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+                                                    
+                                                    
+                                                    
+                                                    <div class="ticketGoodsList">
+                                                        <ul class="goodsList">
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">付款成功</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">取消付款</button>
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">領取完畢</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">申請退貨</button>
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">退貨完畢</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">無法退貨</div> 
+                                                                        <div class="tit">5,000韓元加值交通卡/<span class="colorBlue">選項1、選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow cancel">申請退貨</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">退貨申請紀錄</button>
+                                                                </div>
+                                                            </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">搭乘日期 2025-10-06</label><span class="date">(購買日：2025-10-01)</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">06:07</span></div>
+                                                            <div class="statusGroup"><span class="status goods">商品</span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info nextLine">
+                                                                <dt class="tit">訂單編號</dt>
+                                                                <dd class="desc">AREX_S_20251016145743_2500102646</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+                                                    
+                                                    
+                                                    
+                                                    <div class="ticketGoodsList">
+                                                        <ul class="goodsList">
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">付款成功</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">取消付款</button>
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">領取完畢</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">申請退貨</button>
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">退貨完畢</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">無法退貨</div> 
+                                                                        <div class="tit">5,000韓元加值交通卡/<span class="colorBlue">選項1、選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">收據</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow cancel">申請退貨</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">退貨申請紀錄</button>
+                                                                </div>
+                                                            </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+
+                                        
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>使用指南</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">可查詢自查詢起始日算起3個月內的購買紀錄。</li>
+                                                    <li class="item"><span class="colorRed">列車出發後，無法取消商品。</span></li>
+                                                    <li class="item">若未能搭乘列車或因其他原因無法領取商品，該商品將於2～5個營業日內自動取消。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

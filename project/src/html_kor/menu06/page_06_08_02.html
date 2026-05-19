@@ -1,0 +1,198 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원정보",
+                    menu01: "마이페이지",
+                    menu02: "회원정보",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">즐겨쓰는 카드 등록</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comTicketBox type03">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">카드정보는 암호화를 통해 안전하게 관리되며, 즐겨쓰는 카드 관리 외 목적으로 사용되지 않습니다.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="comApplicant type02">
+                            <table class="basic">
+                                <caption>
+                                    즐겨쓰는 카드 등록_카드별명, 카드구분, 카드번호, 유효기간에 관한 표
+                                </caption><!-- 20251217 수정 -->
+                                <!-- 20251217 수정 -->
+                                <colgroup>
+                                    <col style="width:200px;">
+                                    <col>
+                                </colgroup>
+                                <!--// 20251217 수정 -->
+                                <tbody>
+                                    <!-- thead 있을때 -->
+                                    <tr>
+                                        <th class="left">카드별명</th>
+                                        <td class="left">
+                                            <div class="frmGroup">
+                                                <input type="text" class="iptText" title="카드별명 입력"><!-- 20251128 수정 -->
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">카드구분</th>
+                                        <td class="left">
+                                            <div class="frmGroup gap32">
+                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo001" class="iptLbl">국내 발급카드</label></div>
+                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">해외 발급카드</label></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">카드번호</th>
+                                        <td class="left">
+                                            <div class="frmGroup gap04">
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 첫번째" disabled="" value="1234">
+                                                </div>
+                                                <span>-</span>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 두번째">
+                                                </div>
+                                                <span>-</span>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 세번째">
+                                                </div>
+                                                <span>-</span>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 네번째">
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">유효기간</th>
+                                        <td class="left">
+                                            <div class="frmGroup">
+                                                <div class="frmBox frmTini">
+                                                    <input type="text" class="iptText" title="유효기간 월"><!-- 20251128 수정 --> 
+                                                </div>
+                                                <span class="mR32">월</span>
+                                                <div class="frmBox frmTini">
+                                                    <input type="text" class="iptText" title="유효기간 년"><!-- 20251128 수정 --> 
+                                                </div>
+                                                <span>년</span>
+                                            </div>
+                                        </td>
+                                    </tr>                           
+                                </tbody>
+                            </table>                                                
+                        </div>
+
+                        <div class="comAgreement">
+                            <div class="agreeInner">
+                                <div class="checkArea">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[필수]</em> 개인정보 수집 및 이용 동의</label></div>
+                                    </div>
+                                </div>
+                                <!-- 20251119 수정 -->
+                                <div class="descArea">
+                                    <div class="descBox">
+                                        <!-- 20251215 수정 -->
+                                        [개인정보의 수집 및 이용 목적]<br>
+                                        승차권 예약발매서비스 이용<br><br>
+
+                                        [개인정보 수집 항목]<br>
+                                        카드번호, 유효기간, 카드종류<br><br>
+
+                                        [개인정보의 보유 및 이용기간]<br>
+                                        <b>즐겨쓰는 카드 삭제 시까지<br>
+                                        회원탈퇴 후 15일까지</b><br><br>
+
+                                        [개인정보 수집 및 이용 동의 거부]<br>
+                                        개인정보 수집 및 이용 동의를 거부하실 수 있습니다. 다만, 이 경우 서비스 이용이 제한될 수 있습니다.
+                                        <!-- //20251215 수정 -->
+                                    </div>
+                                </div>
+                                <!--// 20251119 수정 -->
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">닫기</button>
+                                <button type="button" class="btn blue">확인</button> <!-- 20251119 수정 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

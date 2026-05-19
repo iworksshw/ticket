@@ -1,0 +1,36 @@
+/* --------------------------- 일반 텍스트 --------------------------- */
+.comBasicText {
+    .bText {
+        @extend .varBText; margin-top: 12px;
+    }
+
+    & + .comApplicant {
+        margin-top:12px !important;
+    }
+
+    .bList {
+        margin-top: 12px;
+        .listItem {
+            @extend .varBTextList;
+
+            a {
+                &[target=_blank] {
+                    border-bottom: 1px solid var(--border-color-G400); color: var(--text-color-G700); font-size: rem(18px); font-weight: 400; line-height: 160%;
+                }
+            }
+
+            span {
+                &.db {
+                    color:var(--color-primary-blue-900); font-weight:600;
+                }
+                &.linkTxt {
+                    display: inline-block; width: 100%; word-break: break-all;
+                }
+            }
+        }
+    }
+    em {font-weight: 600;}
+    .colorBlue {color: var(--color-primary-blue-500,#107AF2); font-weight: 600;}
+
+    & + .comTicket {margin-top: 16px;}
+}

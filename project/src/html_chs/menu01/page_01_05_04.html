@@ -1,0 +1,140 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "非会员服务",
+                    menu01: "车票",
+                    menu02: "非会员服务",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>请输入您在邮件中收到的<em>&ldquo;验证码&rdquo;</em>，并重新设置<em>&ldquo;车票确认码&rdquo;</em>。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>电子邮箱</th>
+                                            <td>
+                                                <div class="moLabel">电子邮箱地址</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="输入电子邮箱地址" placeholder="이메일을 입력해주세요." value="id@domain">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>验证码</th>
+                                            <td>
+                                                <div class="moLabel">验证码</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="输入验证码" placeholder="숫자 6자리, 30분 이내 입력해주세요.">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>车票确认码</th>
+                                            <td>
+                                                <div class="moLabel">车票确认码</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="输入车票确认码" placeholder="숫자 6자리">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>重新输入</th>
+                                            <td>
+                                                <div class="moLabel">重新输入</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="重新输入车票确认码" placeholder="다시 한 번 입력해주세요."><span class="errMsg line">您输入的确认码不一致。</span></div>
+                                                </div>
+                                            </td>                                         
+                                        </tr>                                                                                                                        
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">确定</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>使用指南</h4></div>
+                                    <div class="boxTitle">[车票确认码] 什么时候需要使用&ldquo;车票确认码&rdquo;？</div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>（手机App专用）</em> 当您将已预订的车票转发给他人时，请连同车票链接（URL地址）一并告知车票确认码。</li>
+                                        <li class="item"><em>（车站）</em> 如遗失打印的Home Ticket，可凭本人预订号与车票确认码重新打印车票。（咨询站务员，预订号将通过电子邮件发送）</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

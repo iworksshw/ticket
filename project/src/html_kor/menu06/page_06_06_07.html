@@ -1,0 +1,95 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "나의 쿠폰함",
+                    menu01: "마이페이지",
+                    menu02: "나의 쿠폰함",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 자전거 휴대승차 예약내역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="modTab">
+                                <div class="tabSwiper">
+                                    <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                        <li class="tabItem"><button type="button" class="tabName" title="탭메뉴">보유쿠폰</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                        <li class="tabItem"><button type="button" class="tabName on" title="선택 된 탭메뉴">사용/만료내역</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <div class="tabCont"> <!-- addClass - on : 컨텐츠 노출 -->                                 
+                                    </div>
+                                    <div class="tabCont on">
+                                        <div class="comNoList history">
+                                            <p class="listText">최근 1년 이내의 쿠폰 사용 및 만료된 내역이 없습니다.</p>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>   
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>이용안내</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item">보유한 쿠폰은 공항철도 직통열차 승차권을 예약 할 때 사용할 수 있습니다.</li>
+                                        <li class="item">쿠폰을 사용한 주문을 취소/반환하여 쿠폰 사용이 취소된 경우, 쿠폰은 반환되며 유효기간 내에서 재사용 할 수 있습니다. </li>
+                                        <li class="item">쿠폰의 유효기간은 승차권의 ‘탑승일자’를 기준으로 적용됩니다.</li>
+                                        <li class="item">보유하신 쿠폰번호는 &lt;보유쿠폰 등록&gt;에서 등록하고 사용하실 수 있습니다.</li>
+                                        <li class="item">선물로 받은 쿠폰은 ‘쿠폰선물’을 할 수 없습니다.</li> <!-- 20251117 추가 -->
+                                    </ul>
+                                </div>
+                            </div>                                                            
+                        </div>
+                    </div>
+                    <!--// 자전거 휴대승차 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

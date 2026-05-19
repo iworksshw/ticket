@@ -1,0 +1,908 @@
+
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>機場鐵路</title>
+
+	<link rel="preload" as="style" href="/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/common/css/style.css" />
+
+	<link rel="stylesheet" href="/common/css/font_tc.css" />
+	<link rel="stylesheet" href="/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/common/css/swiper.css" />
+	<link rel="stylesheet" href="/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/common/js/swiper.js"></script>
+	<script src="/common/js/common.js"></script>
+	<script src="/common/js/tui-date-picker.js"></script>
+	<script src="/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">跳至主內容</a></div>
+<div class="wrap cht"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            
+
+
+            <div class="cptGnb">
+                <div class="gnbArea">
+                    <div class="gnbGroup">
+                        <div class="logoBox">
+                            <div class="logo"><a href="./#"></a></div>
+                            <div class="logoSide"><a href="./#"></a></div>
+                        </div>   
+                        <div class="gnbBox">
+                            <div class="gnbTop">
+                                <div class="gnbTopArea">
+                                    <ul class="depth1Group">
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">登入</a></li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">註冊會員</a></li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name" target="_blank" title="在新視窗開啟">機場鐵路官方網站</a></li>
+                                        <li class="depth1List depth1Btn">
+                                            <button type="button" class="depth1Name" onclick="openPopup2('pop01', event)"><span class="global"></span> <span class="blind">語言與幣別切換</span> <span class="txt">KOR - KRW</span></button>
+                                        </li>     
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="gnbCont">                          
+                                <div class="menuArea">
+                                    <ul class="depth1Group">
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車票</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">車票</p>
+                                                        <p class="subTit">預訂車票，輕鬆又方便。</p>
+                                                    </div>
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預訂車票</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢車票</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票/換票</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用紀錄/查詢收據</a></li>
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                      
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">直達列車</p>
+                                                        <p class="subTit">往返市區與機場的最快速舒適方式。</p>
+                                                    </div>                                                    
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車介紹</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車票價資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車使用指南</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作飯店</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作信用卡</a></li>
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                                                 
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">普通列車</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">普通列車</p>
+                                                        <p class="subTit">從首都圈任何地方都能輕鬆抵達仁川國際機場。</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車介紹</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車票價資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車購票指南</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站服務設施</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站商店</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">即時列車資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">Google街景</a></li>                                                        
+                                                    </ul>  
+                                                </div>  
+                                            </div>                               
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">顧客服務</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">顧客服務</p>
+                                                        <p class="subTit">為您準備的一切服務，立即開始使用。</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">體驗學習</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會議室</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">自行車攜帶指南</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">失物中心</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">簡易誤點證明</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">活動申請</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">廣告洽詢</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">SCAT Reward計畫</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">行銷合作申請</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">消費者導向經營</a></li>                                            
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                                                       
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">客服中心</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">客服中心</p>
+                                                        <p class="subTit">為提供更佳的服務，我們傾聽您的每一個意見。</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">公告</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">冷暖氣簡易申請</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">顧客意見</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">VOC</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">常見問題</a></li>                                          
+                                                    </ul>  
+                                                </div>  
+                                            </div>                     
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="quickArea">
+                                    <button class="srchBtn" type="button"><img src="/common/images/common/ic_26_srch.svg" alt=""> <span class="blind">選單搜尋 開啟</span></button>
+                                    <button class="cartBtn" type="button"><img src="/common/images/common/ic_26_cart.svg" alt=""> <span class="blind">購物車</span></button>
+                                    <button class="infoBtn" type="button"><img src="/common/images/common/ic_26_info.svg" alt=""> <span class="blind">個人資料</span></button>
+                                </div>
+                                <div class="srchArea">
+                                    <div class="srchBox">
+                                        <div class="srchCont" role="search">
+                                            <label for="srchBox" class="blind">選單搜尋</label>
+                                            <input id="srchBox" class="srchInput" placeholder="메뉴 검색">
+                                            <button class="srchBtn" type="button" aria-label="검색 실행"><img src="/common/images/common/ic_26_srchBtn_b.svg" alt=""></button>
+                                        </div>
+                                        <ul class="srchList">
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車介紹</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車票價資訊</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車購票指南</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車車站資訊</a></li>             
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車服務設施</a></li>     
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車即時資訊</a></li>                           
+                                        </ul>
+                                        <div class="srchClose">
+                                            <button type="button" class="srchCloseBtn"><img src="/common/images/common/ic_44_close_b.svg" alt=""> <span class="blind">選單搜尋 關閉</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sitemapArea">
+                                    <button class="openBtn" aria-expanded="false" type="button"><img src="/common/images/common/ic_26_hamburger.svg" alt="PC完整選單 開啟"></button>
+                                    <button class="moOpenBtn" aria-expanded="false" type="button"><img src="/common/images/common/ic_26_hamburger.svg" alt="手機完整選單 開啟"></button>
+                                    <div class="sitemap">
+                                        <div class="sitemapInner">
+                                            <div class="sitemapCont">
+                                                <div class="sitemapHead">
+                                                    <p class="tit">完整選單</p>
+                                                </div>
+                                                <nav aria-label="사이트맵 전체 메뉴">
+                                                    <div class="depth1Wrap">
+                                                        <ul class="depth1Group">
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">車票</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預訂車票</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢車票</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">有效車票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">合作服務</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票/換票</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">退票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">換票</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用紀錄/查詢收據</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">購買紀錄</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">商品購買紀錄</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                </ul> 
+                                                            </li>
+
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">直達列車</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車介紹</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">直達列車時刻表（平日）</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">直達列車時刻表（假日）</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車票價資訊</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車使用指南</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">購票指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">線上購票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">自動售票機購票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">車站動線指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">查詢車票/搭乘</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">補發車票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">更改車票・商品</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">退票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">取消商品</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">商品退貨</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">開立收據</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">都心機場航廈使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">都心機場航廈使用流程</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">航空保安自主申報制度</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作飯店</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作信用卡</a></li>
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">普通列車</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車介紹</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車票價資訊</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車購票指南</a></li>
+                                                                    <li class="depth2List depth2ListInfo"><a href="javascript:void(0)" class="depth2Name">車站資訊</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">首爾站</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">孔德</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">弘益大學</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">數位媒體城</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">麻谷渡口</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">金浦機場</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">桂陽</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">黔岩</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">青羅國際城</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">永宗</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">雲西</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">機場貨物辦公樓</a></li>  
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">仁川機場第一航廈</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">仁川機場第二航廈</a></li>                                                         
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站服務設施</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">服務設施配置</a></li>  
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">無障礙設施現況</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">電動輪椅上車位置</a></li>                                                         
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站商店</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">即時列車資訊</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">Google街景</a></li>                                                        
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">顧客服務</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">體驗學習</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">課程</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">預約</a></li>
+                                                                        </ul>                                                                    
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會議室</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">查詢位置</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">預約</a></li>
+                                                                        </ul>                                                                         
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">自行車攜帶指南</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">預約</a></li>
+                                                                        </ul>   
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">失物中心</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">簡易誤點證明</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">活動申請</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">廣告洽詢</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">SCAT Reward計畫</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">行銷合作申請</a></li>               
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">消費者導向經營</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">顧客服務憲章</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">CCM概要</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">CCM認證現況</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">CCM主要活動</a></li>
+                                                                        </ul>   
+                                                                    </li>                                                         
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">客服中心</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">公告</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">冷暖氣簡易申請</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">顧客意見</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">VOC</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">常見問題（FAQ）</a></li>                                          
+                                                                </ul>                                                              
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">我的頁面</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">我的AREX</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">體驗學習預約紀錄</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會議室預約紀錄</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">攜帶自行車預約紀錄</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">我的優惠券</a></li>      
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">購物車</a></li>             
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會員資訊</a></li>                                                               
+                                                                </ul>  
+                                                            </li>                                                        
+                                                        </ul>
+                                                    </div>
+                                                </nav>
+                                                <div class="sitemapFoot">
+                                                    <button class="closeBtn" type="button"><span class="blind">完整選單 關閉</span></button>
+                                                </div>
+                                            </div>                                       
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="moMenuArea">
+                                    <div class="moMenuBox">
+                                        <div class="topBox">
+                                            <button type="button" class="logOutBtn">登出</button>
+                                            <div class="topArea">
+                                                <button class="infoBtn" type="button"><img src="/common/images/common/ic_32_info_w.svg" alt=""> <span class="blind">個人資料</span></button>
+                                                <button class="globalBtn" type="button"><img src="/common/images/common/ic_32_global.svg" alt=""> <span class="blind">語言設定</span></button>
+                                                <button class="MoCloseBtn" type="button"><img src="/common/images/common/ic_32_moClose.svg" alt=""> <span class="blind">手機選單 關閉</span></button>
+                                            </div>
+                                        </div>
+                                        <div class="topMenu" role="menu">
+                                            <div class="topMenuArea">
+                                                <p class="list"><a href="javascript:void(0)"><img src="/common/images/common/ic_24_ticket_cir.svg" alt="">預訂車票</a></p>
+                                                <p class="list"><a href="javascript:void(0)"><img src="/common/images/common/ic_24_myticket_cir.svg" alt="">我的車票</a></p>
+                                            </div>
+                                        </div>
+                                        <div class="midBox">
+
+                                            <div class="srchBox">
+                                                <div class="srchCont" role="search">
+                                                    <label for="srchBox" class="blind">請搜尋選單。</label>
+                                                    <input id="srchBox" class="srchInput" placeholder="메뉴를 검색해보세요.">
+                                                    <button class="srchBtn" type="button" aria-label="검색 실행"><img src="/common/images/common/ic_26_srchBtn_b.svg" alt=""></button>
+                                                </div>
+                                                <ul class="srchList" style="display: none;">
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車介紹</a></li>
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車票價資訊</a></li>
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車購票指南</a></li>
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車車站資訊</a></li>             
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車服務設施</a></li>     
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車即時資訊</a></li>                           
+                                                </ul>
+                                            </div><!-- <div class="srchBox" role="search">
+                                                <label for="srch" class="blind">메뉴 검색</label>
+                                                <input id="srch" class="srchInput" placeholder="메뉴를 검색해보세요.">
+                                                <button class="srchBtn" type="button" aria-label="검색 실행">
+                                                    <img src="/common/images/common/ic_26_srchBtn_b.svg" alt="">
+                                                </button>
+                                            </div> --><div class="naviBox" role="navigation">
+                                                <div class="naviArea">
+                                                    <button class="naviItem active" data-target="tickets" aria-pressed="true">車票</button>
+                                                    <button class="naviItem" data-target="express" aria-pressed="false">直達列車</button>
+                                                    <button class="naviItem" data-target="regular" aria-pressed="false">普通列車</button>
+                                                    <button class="naviItem" data-target="service" aria-pressed="false">顧客服務</button>
+                                                    <button class="naviItem" data-target="center" aria-pressed="false">客服中心</button>
+                                                    <button class="naviItem" data-target="mypage" aria-pressed="false">我的頁面</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="moMenuBody" role="menu">
+                                            <section id="tickets" class="section">
+                                                <p class="title">車票</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">預訂車票</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">查詢車票</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">有效車票</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作服務</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">退票/換票</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">換票</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">使用紀錄/查詢收據</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">購買紀錄</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">商品購買紀錄</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                </ul>
+                                            </section>
+                                            <section id="express" class="section">
+                                                <p class="title">直達列車</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車介紹</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車時刻表</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表（平日）</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表（假日）</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車票價資訊</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車使用指南</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">購票指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">線上購票</a></li>   
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">自動售票機購票</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站動線指南</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢車票/搭乘</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">補發車票</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">更改車票・商品</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">取消商品</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">商品退貨</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">開立收據</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">都心機場航廈</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈使用流程</a></li>  
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">航空保安自主申報制度</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">合作飯店</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">合作信用卡</a></li>
+                                                </ul>
+                                            </section>
+                                            <section id="regular" class="section">
+                                                <p class="title">普通列車</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">普通列車介紹</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">普通列車票價資訊</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">列車購票指南</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車站資訊</a><ul class="depth2Group depth2GroupInfo" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">首爾站</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">孔德</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">弘益大學</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">數位媒體城</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">麻谷渡口</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">金浦機場</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">桂陽</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">黔岩</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">青羅國際城</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">永宗</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">雲西</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">機場貨物辦公樓</a></li>  
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">仁川機場第一航廈</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">仁川機場第二航廈</a></li>                                         
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車站服務設施</a><ul class="depth2Group depth2GroupInfo" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">服務設施配置</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">無障礙設施現況</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">電動輪椅上車位置</a></li>                                    
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車站商店</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">即時列車資訊</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">Google街景</a></li>
+                                                </ul>
+                                            </section>
+                                            <section id="service" class="section">
+                                                <p class="title">顧客服務</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">體驗學習</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">課程</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預約</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">會議室</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢位置</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預約</a></li>                                          
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">自行車攜帶指南</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預約</a></li>                     
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">失物中心</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">簡易誤點證明</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">活動申請</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">廣告洽詢</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">SCAT Reward計畫</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">行銷合作申請</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">消費者導向經營</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">顧客服務憲章</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">CCM概要</a></li>     
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">CCM認證現況</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">CCM主要活動</a></li>                     
+                                                        </ul>  
+                                                    </li>
+                                                </ul>
+                                            </section>
+                                            <section id="center" class="section">
+                                                <p class="title">客服中心</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">公告</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">冷暖氣簡易申請</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">顧客意見</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">VOC</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">常見問題（FAQ）</a></li>
+                                                </ul>
+                                            </section>
+                                            <section id="mypage" class="section">
+                                                <p class="title">我的頁面</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">我的AREX</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">體驗學習預約紀錄</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">會議室預約紀錄</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">攜帶自行車預約紀錄</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">我的優惠券</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">購物車</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">會員資訊</a></li>
+                                                </ul>
+                                            </section>
+                                        </div>                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                       
+                    </div>
+                </div>
+            </div>
+
+
+
+<!-- 팝업 열기 버튼 예시 -->
+<!-- <button onclick="openPopup2('sample01', event)">팝업 열기</button> -->
+<div id="pop01" class="modPopupS s">
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea">
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopCloseS" onclick="closePopup2('pop01');">關閉</button>
+                    <div class="popTitle">選擇語言與幣別</div>
+                    <div class="popCont">
+                        <div class="comLog">
+                            <div class="fnCont">
+                                <div class="fnGroup">
+                                    <div class="labelBox">
+                                        <label for="lang">語言</label>
+                                    </div>
+                                    <div class="frmGroup">
+                                        <select name="lang" id="lang" class="iptSlt lg">
+                                            <option value="" disabled selected>語言</option> 
+                                            <option value="">韓文</option>
+                                            <option value=""></option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="fnGroup">
+                                    <div class="labelBox">
+                                        <label for="money">幣別</label>
+                                    </div>                            
+                                    <div class="frmGroup">
+                                        <select name="money" id="money" class="iptSlt lg">
+                                            <option value="" disabled selected>KRW</option>
+                                            <option value="">KRW</option>
+                                            <option value=""></option>
+                                        </select>                                    
+                                    </div>
+                                </div>
+                            </div>                        
+                        </div>
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">取消</button>
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>              
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                
+
+<div class="cptSubTop">
+    <div class="subTopArea">
+        <div class="comBreadCrumb">
+            <div class="bcArea">
+                <ul class="bcList">
+                    <li class="bcItem"><a href="/main">首頁</a></li>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">普通列車</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">車票</a></li>
+                                    <li><a href="javascript:void(0)">直達列車</a></li>
+                                    <li><a href="javascript:void(0)">普通列車</a></li>
+                                    <li><a href="javascript:void(0)">顧客服務</a></li>
+                                    <li><a href="javascript:void(0)">客服中心</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li><li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">車站資訊</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">直達列車介紹</a></li>
+                                    <li><a href="javascript:void(0)">直達列車時刻表</a></li>
+                                    <li><a href="javascript:void(0)">直達列車票價資訊</a></li>
+                                    <li><a href="javascript:void(0)">直達列車購票指南</a></li>
+                                    <li><a href="javascript:void(0)">都心機場航廈</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li> <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">麻浦渡口站</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">直達列車介紹</a></li>
+                                    <li><a href="javascript:void(0)">直達列車時刻表</a></li>
+                                    <li><a href="javascript:void(0)">直達列車票價資訊</a></li>
+                                    <li><a href="javascript:void(0)">直達列車購票指南</a></li>
+                                    <li><a href="javascript:void(0)">都心機場航廈</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li></ul>
+            </div>
+        </div>
+
+        <div class="comSubTitle">
+            <div class="subTitleArea">
+                <h1>麻浦渡口站</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+                <div class="layoutContArea">     
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comLocaTab">
+                                <div class="present"><a href="javascript:void(0)"><span class="stnNum">A042</span> <span class="stnNm">麻浦渡口站</span></a></div>
+
+                                
+                                <div class="stnLink"><a href="javascript:void(0)" class="prev">金浦機場</a> <a href="javascript:void(0)" class="next">數位媒體城</a></div>
+
+                                
+                                
+                            </div>
+
+                            <div class="modTab">
+                                <div class="tabSwiper swiper-container toMob">
+                                    <ul class="swiper-wrapper tabMenu tab3">
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="已選的分頁選單">直達列車時刻表(平日)</button></li> 
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">直達列車時刻表(假日)</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="分頁選單">基本資訊</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    
+                                    <div class="tabCont">直達列車時刻表(平日)</div>
+                                    
+                                    <div class="tabCont">直達列車時刻表(假日)</div>
+                                    
+                                    <div class="tabCont on">
+                                        <div class="comInfoBox comInfoBoxImg">
+                                            <div class="boxArea">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea"><img src="/common/images/contents/cont_03_04_05_01.jpg" alt=""></div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <dl class="infoBox">
+                                                        <dt class="tit"><em>麻浦渡口站</em></dt>
+                                                        <dd class="desc">
+                                                            <div class="comBasicText">
+                                                                <ul class="bList">
+                                                                    <!-- <li class="listItem"><em>電話</em>：1599-7788</li> -->
+                                                                    <li class="listItem"><em>地址</em>：首爾特別市江西區麻谷中央路地下135(麻谷洞)</li>
+                                                                    <li class="listItem"><em>停車位</em>：無停車場</li>
+                                                                    <li class="listItem"><em>轉乘路線</em>：首爾地鐵9號線</li>
+                                                                    <li class="listItem"><em>簡介</em>：位於麻谷地區中心，周邊匯集各種商辦設施、飯店與會展等複合式建築。</li>
+                                                                </ul>
+                                                            </div>
+                                                        </dd>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>Google街景</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>麻浦渡口站</h4>
+                                        </div>                                                                                                     
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_05_02.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地下1樓</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_05_03.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地下3樓</a></p>
+                                                </div>                                        
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>主要設施</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>主要設施指南</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>主要設施指南表(由車站結構、月台及月台安全門設施、自行車停放架、車站自動化設備、其他組成)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>車站結構</th>
+                                                        <td class="left">相對式月台，地下1樓至地下3樓</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>月台及月台安全門設施</th>
+                                                        <td class="left">電梯7台、手扶梯16台(含2台電動步道)、月台安全門64扇(電梯位置：往首爾站方向1-4、5-4、往黔岩/仁川機場第二航廈方向3-1、6-4)</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>自行車停放架</th>
+                                                        <td class="left">80格</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>車站自動化設備</th>
+                                                        <td class="left">自動售票機3台、自動繳費機2台、保證金退費機2台、自動驗票閘門23台</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>其他</th>
+                                                        <td class="left">便利商店、哺乳室、麵包店</td>
+                                                    </tr>                                                            
+                                                </tbody>
+                                            </table>                                                
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>身障者服務設施指南</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>身障者服務設施指南表(由行動不便者、視障者組成)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>行動不便者</th>
+                                                        <td class="left">設有輪椅專用自動驗票閘門、樓梯扶手、身障專用電梯</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>視障者</th>
+                                                        <td class="left">設有月台警示觸感磚、導盲磚、樓梯扶手點字標示、語音導引器與觸覺地圖</td>
+                                                    </tr>                                                             
+                                                </tbody>
+                                            </table>                                                
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>麻浦渡口緊急避難路線</h2>
+                                        </div>
+                                        <div class="comImgWrap">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_05_04.jpg" alt="" aria-describedby="cont_03_04_05_04"></div>
+                                            </div>
+                                        </div>
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="infoBtn"><a href="#" target="_blank" class="btn dkLine downIcon  lg">緊急避難路線PDF</a></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>負責單位</dt>
+                                <dd>
+                                    <ul>
+                                        <li>營運企劃處</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                
+            </div>
+            
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            
+
+<div class="cptFooter">
+    <div class="footArea">
+        <div class="copyArea">
+            <div class="quickGroup">
+                <ul>
+                    <li class="hglt"><a href="javascript:void(0)">機場地鐵</a></li>
+                    <li><a href="javascript:void(0)">旅客運送條款</a></li>
+                    <li><a href="javascript:void(0)">網站使用條款</a></li>
+                    <li><a href="javascript:void(0)">隱私權保護政策</a></li>
+                </ul>
+            </div>
+            <div class="copyGroup">
+                <div class="infoArea">
+                    <ul>
+                        <li class="add">（22694）仁川廣域市西區黔岩路46（黔岩洞）機場鐵路股份有限公司</li>
+                        <li class="tel">電話 <span>1599-7788</span></li>
+                        <li class="fax">傳真 <span>032-745-8899</span></li>
+                        <li class="name">代表人：朴大壽</li>
+                        <li class="lcn">事業者登錄號碼：101-81-68490</li>
+                    </ul>
+                </div>
+                <div class="copyBox">
+                    <p>Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+        <div class="markArea">
+            <ul>
+                <li>e-privacy</li>
+                <li>web acc</li>
+            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+</div>
+</body>
+</html>

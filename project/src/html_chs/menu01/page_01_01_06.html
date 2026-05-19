@@ -1,0 +1,96 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>请选择机场铁路车票预订方式。
+</h3>
+                            </div>
+
+                            
+                            <div class="comMemberSelect">
+                                <ul class="memberList">
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox member icon001">
+                                            <span class="memberTxt">会员预订</span>
+                                        </button>                                        
+                                    </li>
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox noMember icon002">
+                                            <span class="memberTxt">非会员预订</span>
+                                        </button>                                        
+                                    </li>
+                                </ul>
+                                <div class="mbMsg">
+                                    <p>您还未注册机场铁路会员吗？<br>通过简单的会员注册，即可享受500韩元车票折扣优惠。</p> 
+                                </div>
+                                <ul class="mbMenu">
+                                    
+                                    <li class="mbLink"><a href="#">新会员注册</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

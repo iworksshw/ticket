@@ -1,0 +1,338 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "도심공항터미널 이용절차​",
+                    menu01: "직통열차",
+                    menu02: "도심공항터미널",
+                    menu03: "도심공항터미널 이용절차",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 도심공항터미널 이용절차 -->
+                    <div class="cptProcess">
+                        <div class="processArea">
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_001_eng.jpg" alt="" aria-describedby="cont_02_05_001">
+                                    </div>
+                                </div>                              
+                            </div>
+                            <div class="comTitH2">
+                                <h2>User Guide​</h2>
+                            </div> 
+                            <div class="stepBox">
+                                <div class="stepBoxArea">
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_ticket.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 1.</em> Purchase Express Train Ticket</dt>
+                                                <dd class="desc">
+                                                    <ul class="descArea">
+                                                        <li class="item">Online advance booking via the “Ticket Reservation” menu at the top</li> <!-- 20260128 수정-->
+                                                        <li class="item">Purchase a ticket through an automatic ticket machine on the B2 floor of Seoul Station​</li>
+                                                        <li class="item">We recommend purchasing a ticket for an express train departing at least 30 minutes later.</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_002.jpg" alt="arex 홈페이지 예매페이지 이미지">
+                                                        <p class="imgTxt">Visit <a href="https://www.airportrailroad.com" target="_blank" title="새 창 열림">www.airportrailroad.com​</a></p>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_003.jpg" alt="arex 발매기 이미지">
+                                                        <p class="imgTxt">Automatic ticket machine on the B2 floor of Seoul Station</p>
+                                                    </div>                                                
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_baggage.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 2.</em> Flight Check-In</dt>
+                                                <dd class="desc">
+                                                    You can quickly and conveniently complete check-in services—such as seat assignment and baggage drop—at the airline counter.
+                                                    <ul class="descArea">
+                                                        <li class="item"><em>Operating Hour</em> : 05:20 ~ 19:00​ </li>
+                                                        <li class="item"><em>Flight Check-in</em> : Terminal 1: 3 hours before flight departure, Terminal 2: 3 hours and 20 minutes before flight departure
+                                                            <span>E.g.) If the departure time at Terminal 1 (Terminal 2) is 17:00, arrive at the Seoul Station City Airport Terminal between 05:20–14:00 (05:20–13:40) on the same day and check in.</span>
+                                                        </li>
+                                                        <li class="item"><em>Baggage Drop</em> : Reclaim your checked baggage at your final destination, not at Incheon Airport.</li>
+                                                        <li class="item"><em>Baggage Consignment Rules</em> : Golf Bag : Less than 150cm<br>
+                                                        Please wait until the security check and verification of your baggage are complete.
+                                                        </li>
+                                                        <li class="item"><em>Baggage standard and Notices</em> : <a href="https://www.airport.kr/ap_en/1433/subview.do" target="_blank" title="새 창 열림" class="underline">View Restricted Items in Baggage</a></li> <!-- 20260128 수정-->
+                                                    </ul>
+                                                </dd>
+                                            </dl>                                            
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_004.jpg" alt="아시아나 체크인 카운터 수속 진행 이미지">
+                                                        <p class="imgTxt"></p>
+                                                    </div>                                             
+                                                </div>
+                                            </div>
+                                            <div class="comDataTable md">
+                                                <table class="basic">
+                                                    <caption>항공사 전화번호 표(항공사명, 대표연락처, 인천공항 연락처, 웹사이트로 구성)</caption>
+                                                    <colgroup>
+                                                        <col style="width:auto;">
+                                                        <col style="width:auto;">
+                                                        <col style="width:auto;">
+                                                        <col style="width:auto;">
+                                                    </colgroup>
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Airline</th>
+                                                            <th>Contact No.</th>
+                                                            <th>Contact No.<br>at Incheon Int’l Airport</th>
+                                                            <th>Website</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <!-- thead 있을때 -->
+                                                        <tr>
+                                                            <td>Korean Air</td>
+                                                            <td>1588-2001</td>
+                                                            <td>1588-2001</td>
+                                                            <td><a href="http://kr.koreanair.com" target="_blank" title="새 창 열림">kr.koreanair.com</a></td>
+                                                        </tr>        
+                                                        <tr>
+                                                            <td>Asiana Airlines</td>
+                                                            <td>1588-8000</td>
+                                                            <td>032-744–2000</td>
+                                                            <td><a href="http://www.flyasiana.com" target="_blank" title="새 창 열림">www.flyasiana.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Jeju Air</td>
+                                                            <td>1599-1500</td>
+                                                            <td>070-7420–1701</td>
+                                                            <td><a href="http://www.jejuair.net" target="_blank" title="새 창 열림">www.jejuair.net</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>T’way Air</td>
+                                                            <td>1688-8686</td>
+                                                            <td>1688–8686</td>
+                                                            <td><a href="http://www.twayair.com" target="_blank" title="새 창 열림">www.twayair.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>AIRSEOUL</td>
+                                                            <td>1800-8100</td>
+                                                            <td>032-744-6532</td>
+                                                            <td><a href="https://flyairseoul.com" target="_blank" title="새 창 열림">flyairseoul.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>AIRBUSAN</td>
+                                                            <td>1566-3060</td>
+                                                            <td>032-743-3385</td>
+                                                            <td><a href="https://www.airbusan.com/" target="_blank" title="새 창 열림">www.airbusan.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Jin Air</td>
+                                                            <td>1600-6200</td>
+                                                            <td>032-743-1504</td>
+                                                            <td><a href="http://www.jinair.com" target="_blank" title="새 창 열림">kr.www.jinair.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Eastar Jet</td>
+                                                            <td>1544-0080</td>
+                                                            <td>070-8660-8174</td>
+                                                            <td><a href="https://www.eastarjet.com" target="_blank" title="새 창 열림">www.eastarjet.com</a></td>
+                                                        </tr>                                                        
+                                                    </tbody>
+                                                </table>                                                
+                                            </div>         
+                                            <span class="pubCaption">Airline phone numbers may change, so check the airline's website for more information.</span>                                                                      
+                                        </div>
+                                    </div>     
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_ticket02.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 3.</em> Immigration Screening</dt>
+                                                <dd class="desc">
+                                                    You can complete departure immigration quickly and conveniently at the Immigration Office after finishing check-in.
+                                                    <ul class="descArea">
+                                                        <li class="item"><em>Operating Hours</em> : 05:30 - 19:00</li>
+                                                        <li class="item"><em>Required Documents</em> : Airline ticket, passport​</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_005.jpg" alt="출입국관리사무소 입구 이미지">
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_006.jpg" alt="직원과 상담하는 남녀 이미지">
+                                                    </div>                                                
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>       
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_subway.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 4.</em> Board the Express Train</dt>
+                                                <dd class="desc">
+                                                    <ul class="descArea">
+                                                        <li class="item">STEP 4. Board the Express Train Travel to Incheon Int’l Airport quickly and conveniently. </li>
+                                                        <li class="item">You do not need to check in at the City Airport Terminal to take an express train.</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comTitH4">
+                                                <h4>Express Train</h4>
+                                            </div>
+                                            <div class="comBasicText">
+                                                <ul class="bList">
+                                                    <li class="listItem"><em>Express Train Journey Time</em> : 43 Minutes (Seoul Station - Incheon Int’l Airport Terminal 2), 51 Minutes (Seoul Station - Incheon Int’l Airport Terminal 2)</li>
+                                                    <li class="listItem"><em>Express Train Interval</em> : About 40 minutes</li>
+                                                </ul>
+                                            </div>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_007.jpg" alt="arex 열차 이미지">
+                                                    </div>                                          
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>    
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_escalator.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 5.</em> Arrival at Incheon Int’l Airport and Transfer to the Departure Hall</dt>
+                                                <dd class="desc">
+                                                    At Terminal 1, you can use a complimentary electric cart to quickly and conveniently reach the elevator that connects directly to the departure hall.
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_008_eng.jpg" alt="" aria-describedby="cont_02_05_009">
+                                                    </div>                                             
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>                
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_carrier.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 6.</em> Use the Dedicated Departure Lane</dt>
+                                                <dd class="desc">
+                                                    STEP 6. Use the Dedicated Departure Lane Customers who have completed check-in and immigration screening at the Seoul Station City 
+                                                    Airport Terminal can use the dedicated departure lane on the 3rd floor.
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_01_001.jpg" alt="인천공항 전용출국통로와 일반출국통로 이미지">
+                                                        <p class="imgTxt">Dedicated departure lane at Incheon Airport Terminal 1</p>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_010.jpg" alt="인천공항 승무원,도심공항 1B 입구 이미지">
+                                                        <p class="imgTxt">Dedicated departure lane at Incheon Airport Terminal 2</p>
+                                                    </div>                                                                                                                                                 
+                                                </div>
+                                            </div>    
+                                            <!-- 20260119 삭제 <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_011_eng.jpg" alt="" aria-describedby="cont_02_05_011">
+                                                        <p class="imgTxt">Incheon Airport Terminal 1 Departure Hall</p>
+                                                    </div>        
+                                                </div>
+                                            </div>
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">     
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_012_eng.jpg" alt="" aria-describedby="cont_02_05_012">
+                                                        <p class="imgTxt">Incheon Airport Terminal 2 Departure Hall</p>
+                                                    </div>      
+                                                </div>
+                                            </div>  -->
+                                        </div>
+                                    </div>                                                                                                                                                            
+                                </div>
+                            </div>
+
+                        </div>      
+                    </div>
+                    <!--// 도심공항터미널 이용절차 -->
+                            
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->              
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

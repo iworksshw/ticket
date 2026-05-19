@@ -1,0 +1,136 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "비회원 승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>비회원 승차권 예약을 위해 아래 정보를 등록하세요.<br>
+                                    고객님이 예매한 승차권을 다시 조회하기 위한 <em>‘확인번호’</em>를 입력해주세요.</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <caption>비회원 승차권 예약_승차권 확인번호, 재입력을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                승차권 확인번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    승차권 확인번호
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" placeholder="숫자 6자리를 입력 해주세요." title="인증번호 입력">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>                                        
+                                        <tr>
+                                            <th>
+                                                재입력
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    재입력
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd error">
+                                                        <input type="text" class="iptText" placeholder="다시 한 번 입력해주세요." title="재입력">
+                                                        <span class="errMsg line">입력하신 확인번호가 일치하지 않습니다.</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">확인</button>
+                                    </div>
+                                </div>
+                            </div>                            
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>이용안내</h4></div>
+                                    <div class="boxTitle">[승차권 확인번호] 언제 필요한가요?</div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>(모바일 앱 전용)</em> 내가 예약한 승차권을 다른 사람에게 전달할 때 전달 승차권(URL주소)과 함께, 승차권 확인번호를 알려주세요.</li>
+                                        <li class="item"><em>(역)</em> 인쇄한 홈티켓을 분실했을 때 본인의 예약번호와 승차권 확인번호로 승차권을 재발권하세요. (역무원 문의, 예약번호는 e-mail로 전송)</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- 승차권 예약 -->
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

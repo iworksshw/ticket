@@ -1,0 +1,144 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "마이페이지",
+                    menu01: "마이페이지",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptMypage">
+                        <div class="boardingBox">
+                            <!-- 승차권 없을때 이 부분 삭제 처리 -->
+                            <div class="boardingArea">
+                                <p class="tit ticketTit">My Ticket Information</p><!-- 20260102 수정 -->
+                                <div class="comTicket">
+                                    <div class="ticketInfo view noBooking">
+                                        <div class="noTxt">
+                                            There are no reservations.
+                                        </div> 
+                                    </div>
+                                </div>
+                                <div class="ticketList twoTicket">
+                                    <p class="change"><a href="#">Ticket Reservation</a></p>
+                                    <p class="check"><a href="#">Usage History/Receipt Inquiry</a></p>
+                                </div>
+                            </div>
+                            <!--// 승차권 없을때 이 부분 삭제 처리 -->
+                            <div class="boardingArea">
+                                <p class="tit">
+                                    <span>My AREX Usage <em>(Last 12 Months)</em></span>
+                                </p>
+                                <div class="infoCont">
+                                    <div class="box">
+                                        <p class="txt">AREX Express Train Usage</p>
+                                        <p class="count"><span class="num">59</span>case(s)</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">City Airport Terminal Usage</p>
+                                        <p class="count"><span class="num">2</span>case(s)</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">Available Membership Coupons</p>
+                                        <p class="count"><span class="num">+999</span>case(s)</p>
+                                    </div>        
+                                </div>
+                                <button type="button" class="coupon">Get Coupons</button>                                  
+                            </div>
+                            <div class="boardingArea">
+                                <p class="tit">My Application Information</p>
+                                <div class="myCont">
+                                    <div class="box">
+                                        <p class="txt">VOC</p>
+                                        <p class="count"><span class="blueTxt">5</span>case(s) / <span>10</span>case(s)</p>
+                                    </div>                              
+                                </div>
+                            </div>
+                        </div>
+                        <div class="infoBox">
+                            <div class="infoArea">
+                                <p class="topTit"><span class="infoTxt">My Basic Information</span><button type="button" class="memberTxt">Account Information</button></p>
+                                <div class="box">
+                                    <p class="subTit">Email Address (ID)</p>
+                                    <p class="desc">idid1234@naver.com</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">Linked SNS Accounts</p>
+                                    <p class="desc">
+                                        <span class="naver">Naver</span>
+                                        <span class="google">Google</span>
+                                        <span class="kakao">Kakao</span>
+                                        <span class="apple">Apple</span>
+                                    </p>  
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">Nationality</p>
+                                    <p class="desc">Republic of Korea</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">Default Language/Currency</p>
+                                    <p class="desc">Korean / KRW</p>
+                                </div>                                                    
+                            </div>
+                            <!-- 25.11.19 수정 -->
+                            <div class="boxArea">
+                                <a href="#">
+                                    <p class="topTit">Seoul Station City Airport Terminal Reward Program</p>
+                                    <p class="baseTit">Reward discount coupons are issued at the beginning of each month based on your City Airport Terminal usage over the past year.</p>                                    
+                                </a>
+                            </div>
+                            <!--// 25.11.19 수정 -->
+                        </div>                        
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

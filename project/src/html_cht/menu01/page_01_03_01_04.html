@@ -1,0 +1,335 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "車票變更預約/退票",
+                    menu01: "車票",
+                    menu02: "車票變更預約/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName on" title="已選的分頁選單">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName" title="分頁選單">換票</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptDivide">
+                                    <div class="divideArea">
+                                        
+                                        <div class="divideL">
+                                            
+                                            
+                                            <div class="divideGroup">
+                                                
+                                                <div class="comTicketH3">
+                                                    <h3>預約資訊</h3>
+                                                </div>
+
+                                                <div class="comTicket">
+                                                    <div class="ticketInfo"> 
+                                                        <div class="infoTop">
+                                                            <div class="infoL">
+                                                                <ul class="infoName">
+                                                                    <li class="item"><span>搭乘日期</span><span class="em">2025-10-05</span></li>
+                                                                    <li class="item"><span>列車編號</span><span class="em">A1026</span></li>
+                                                                </ul>
+                                                                <div class="stationBox">
+                                                                    <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">(05:23)</span></div>
+                                                                    <div class="station"><span class="name">首爾站</span> <span class="time">(06:07)</span></div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="infoCont on">
+                                                            <ul class="infoList">
+                                                                <li class="item">
+                                                                    <dl class="info">
+                                                                        <dt class="tit">搭乘人數</dt>
+                                                                        <dd class="desc">成人3名、兒童2名</dd>
+                                                                    </dl>
+                                                                    <dl class="info">
+                                                                        <dt class="tit">列車座位</dt>
+                                                                        <dd class="desc">5號車廂（5D、6A、6B、6C、6D）</dd>
+                                                                    </dl>
+                                                                </li>
+                                                                <li class="item">
+                                                                    <dl class="info">
+                                                                        <dt class="tit">商品</dt>
+                                                                        <dd class="desc">5,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span>（1個）<br>10,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span> （1個）</dd>
+                                                                    </dl>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                
+
+                                                <div class="comTicketH3">
+                                                    <h3>付款方式</h3>
+                                                </div>
+                                                <div class="comTicket">
+                                                    <div class="payOption">
+                                                        <ul>
+                                                            <li>
+                                                                <div class="radCov">
+                                                                    <div class="inner">
+                                                                        <input type="radio" name="pay" id="pay01" checked>
+                                                                        <label for="pay01">信用卡</label>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li>
+                                                                <div class="radCov">
+                                                                    <div class="inner">
+                                                                        <input type="radio" name="pay" id="pay02">
+                                                                        <label for="pay02">快速付款</label>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <div class="payInfoBox">
+                                                        <div class="cont01 payCont on">
+                                                            <div class="cardList">
+                                                                <div class="slideOption">
+                                                                    <button type="button" class="prev">查看上一個</button>
+                                                                    <button type="button" class="next">查看下一個</button>
+                                                                </div>
+                                                                <div class="swiper-container cardSlide">
+                                                                    <ul class="swiper-wrapper">
+                                                                        <li class="swiper-slide">
+                                                                            <input type="radio" name="card" id="card01">
+                                                                            <label for="card01">
+                                                                                <div class="cardInfo">
+                                                                                    <p>卡片名稱</p>
+                                                                                    <p>1234-****-****-5678</p>
+                                                                                </div>
+                                                                            </label>
+                                                                        </li>
+                                                                        <li class="swiper-slide">
+                                                                            <input type="radio" name="card" id="card02">
+                                                                            <label for="card02">
+                                                                                <div class="cardInfo">
+                                                                                    <p>卡片名稱</p>
+                                                                                    <p>1234-****-****-5678</p>
+                                                                                </div>
+                                                                            </label>
+                                                                        </li>
+                                                                        <li class="swiper-slide">
+                                                                            <input type="radio" name="card" id="card03">
+                                                                            <label for="card03">
+                                                                                <div class="cardInfo">
+                                                                                    <p>卡片名稱</p>
+                                                                                    <p>1234-****-****-5678</p>
+                                                                                </div>
+                                                                            </label>
+                                                                        </li>
+                                                                        <li class="swiper-slide directType">
+                                                                            <input type="radio" name="card" id="direct">
+                                                                            <label for="direct">
+                                                                                <div class="direct"><span>自行輸入</span></div>
+                                                                            </label>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>  
+                                                            </div>
+
+                                                            <div class="comApplicant type02">
+                                                                <table class="basic">
+                                                                    <caption>卡別、卡號、有效期限、卡片密碼、卡片種類、驗證碼相關表格</caption>
+                                                                    <colgroup>
+                                                                        <col style="width:200px;">
+                                                                        <col style="width:auto;">
+                                                                    </colgroup>
+                                                                    <tbody>
+                                                                        <tr>
+                                                                            <th class="left">卡別</th>
+                                                                            <td class="left">
+                                                                                <div class="frmGroup">
+                                                                                    <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo001" class="iptLbl">國內發行卡</label></div>
+                                                                                    <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">海外發行卡</label></div>
+                                                                                </div>
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <th class="left">卡號</th>
+                                                                            <td class="left">
+                                                                                <div class="frmGroup gap04">
+                                                                                    <div class="frmBox">
+                                                                                        <input type="text" class="iptText" title="第一組4位數" disabled value="1234">
+                                                                                    </div><span>-</span><div class="frmBox">
+                                                                                        <input type="text" class="iptText" title="第二組4位數">
+                                                                                    </div><span>-</span><div class="frmBox">
+                                                                                        <input type="text" class="iptText" title="第三組4位數">
+                                                                                    </div><span>-</span><div class="frmBox">
+                                                                                        <input type="text" class="iptText" title="第四組4位數">
+                                                                                    </div>
+                                                                                </div>
+                                                                            </td>
+                                                                        </tr>
+
+                                                                        <tr>
+                                                                            <th class="left">有效期限</th>
+                                                                            <td class="left">
+                                                                                <div class="frmGroup">
+                                                                                    <div class="frmBox frmTini">
+                                                                                        <input type="text" class="iptText" title="手機號碼後4位數"><span>月</span></div>
+                                                                                    <div class="frmBox frmTini">
+                                                                                        <input type="text" class="iptText" title="手機號碼後4位數"><span>年</span></div>
+                                                                                </div>
+                                                                            </td>
+                                                                        </tr>
+                                                                        
+                                                                        <tr>
+                                                                            <th class="left">卡片密碼</th>
+                                                                            <td class="left">
+                                                                                <div class="frmGroup gap08 moFull">
+                                                                                    <div class="frmBox frmTini">
+                                                                                        <input type="text" class="iptText" title="輸入參加學生人數">
+                                                                                    </div>
+                                                                                </div>
+                                                                                <div class="infoText">※ 請輸入密碼前2位數字</div>
+                                                                            </td>
+                                                                        </tr>
+                                                                        
+                                                                        <tr>
+                                                                            <th class="left">卡片種類</th>
+                                                                            <td class="left">
+                                                                                <div class="frmGroup">
+                                                                                    <div class="frmChoBox"><input id="rdo003" type="radio" class="iptRdo" name="rdo002" checked=""><label for="rdo003" class="iptLbl">個人</label></div>
+                                                                                    <div class="frmChoBox"><input id="rdo004" type="radio" class="iptRdo" name="rdo002"><label for="rdo004" class="iptLbl">法人</label></div>
+                                                                                </div>
+                                                                            </td>
+                                                                        </tr>
+
+                                                                        <tr>
+                                                                            <th class="left">驗證碼</th>
+                                                                            <td class="left">
+                                                                                <div class="frmGroup gap08 moFull">
+                                                                                    <div class="frmBox frmTini">
+                                                                                        <input type="text" class="iptText" title="輸入參加學生人數">
+                                                                                    </div>
+                                                                                </div>
+                                                                                <div class="infoText">※ 請輸入6位數的出生年月日</div>
+                                                                            </td>
+                                                                        </tr>
+                                                                    </tbody>
+                                                                </table>                                                
+                                                            </div>
+
+                                                            <div class="comAgreement">
+                                                                <div class="agreeInner">
+                                                                    <div class="checkArea">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[必須]</em>同意個人資料蒐集/使用</label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    
+                                                                    <div class="descArea">
+                                                                        <div class="descBox">【個人資料蒐集與使用目的】<br>使用車票預訂與發售服務<br><br>【個人資料蒐集項目】<br>卡號、有效期限、卡片密碼、卡片種類、驗證碼</div>
+                                                                    </div>
+                                                                    
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="cont02 payCont">
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                        
+                                        <div class="divideR">
+                                            <div class="divideGroup">
+                                                <div class="comTicketH3">
+                                                    <h3>付款資訊</h3>
+                                                </div>
+                                                
+                                                <div class="comTicket sticky">
+                                                    <div class="ticketPriceInfo">
+                                                        <dl class="info">
+                                                            <dt class="tit">付款項目</dt>
+                                                            <dd class="desc">退票手續費</dd>
+                                                        </dl>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">付款金額</dt>
+                                                            <dd class="desc">500韓元</dd>
+                                                        </dl>
+                                                        <div class="comBtnGroup">
+                                                            <div class="alignC">
+                                                                <div class="btnBox cta">
+                                                                    <button type="button" class="btn dkLine lg">取消</button>
+                                                                    <button type="button" class="btn blue lg">結帳</button>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+<script>cardList();</script>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

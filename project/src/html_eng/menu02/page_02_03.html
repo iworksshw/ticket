@@ -1,0 +1,187 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "직통열차 운임안내",
+                    menu01: "직통열차",
+                    menu02: "직통열차 운임안내",
+                    url: "../../",
+                }) %>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 직통열차 운임안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>Ticket Fare</h2>
+                            </div>
+
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        Adult:KRW 13,000
+                                        <span class="pubRefer">※ Standard fare : KRW 18,100 (Seoul St.~T1 St.), KRW 18,700 (Seoul St.~T2 St.)</span>
+                                    </li>
+                                    <li class="listItem">Child/Senior/Disabled Person/Person of National Merit: KRW 9,500</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>Express Train Discount Information</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>할인종류, 할인요금, 적용대상, 비고에 관한 표</caption>
+                                    <colgroup>
+                                        <col style="width:25;">
+                                        <col style="width:25;">
+                                        <col style="width:25;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Category</th>
+                                            <th>Discount Fare</th>
+                                            <th>Coverage</th>
+                                            <th>Remark</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <!-- 20260212 수정 -->
+                                        <tr>
+                                            <td>Child</td>
+                                            <td>KRW 9,500</td>
+                                            <td>Age 6-12</td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Alliance Discount</td>
+                                            <td>Fares vary by affiliate</td>
+                                            <td>Users accessing through alliance platforms (website, QR code, etc.)</td>
+                                            <td>Online only</td>
+                                        </tr>
+                                        <!-- //20260212 수정 -->
+                                    </tbody>
+                                </table>
+                            </div>
+                            <span class="pubCaption">Duplicate discounts are not allowed.</span>
+
+                            <div class="comTitH2">
+                                <h2>How to Purchase and Use a Discount Ticket</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>Alliance Discount</h3>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon002">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 1</em> Go to the Express Train Reservation Website</dt>
+                                            <dd class="desc">Or, access the express train reservation website through an affiliate platform (website banner, QR code, etc.).</dd>
+                                        </dl>
+                                    </div>
+                                    <div class="infoBtn">
+                                        <a href="www.airportrailroad.com" target="_blank" class="btn gLine">www.airportrailroad.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon003">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 2</em> Reserve an Express Train Ticket</dt>
+                                            <dd class="desc">
+                                                Sign up for the reservation website and book a ticket. (Discounts are applied automatically.)
+                                                <span class="pubCaption">The discount will not be applied if you leave the website before completing the reservation.</span>
+                                                <span class="pubCaption">If the discount is not applied, try accessing the site again through the affiliate platform.</span>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon004">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 3</em> Board the Express Train</dt>
+                                            <dd class="desc">Scan the QR code on ticket at the gate machine, then proceed to the Express Train platform.</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <!--// 직통열차 운임안내 -->
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,153 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "비회원 승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>For non-member ticket reservations, please register the following information.<br>
+                                    Email verification is required to send ticket purchase details.</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                Email Address
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Email
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comAgreement">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[Required]</em> I agree to the collection and use of personal information</label></div>
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            [Purpose of Collection and Use of Personal Information]<br>
+
+                                            A. Provision of services under the contract<br>
+                                            Ticket reservation and issuance, member management, notification delivery, content provision, identity verification for financial transactions, and financial services<br><br>
+
+                                            [Personal Information Collected]<br>
+
+                                            A. For ticket reservation – Email address (ID), ticket confirmation number<br>
+
+                                            B. Automatically generated personal information - Service usage records, access logs, cookies, access IP address, payment records<br><br>
+
+                                            [Personal Information Retention and Use Period]<br>
+
+                                            A. Personal information provided by users will be retained and used by Airport Railroad for 5 years.<br>
+
+                                            B. The retention period and destruction procedures for the personal information held by Airport Railroad follow the Airport Railroad Privacy Policy.<br>
+
+                                            C. Records that must be preserved under related laws such as the Act on the Consumer Protection in Electronic Commerce will be kept for a certain period and then destroyed.<br>
+
+                                            - Records of contracts or withdrawal (Retention period: 5 years): Act on the Consumer Protection in Electronic Commerce<br>
+
+                                            - Records of payment and supply of goods (Retention period: 5 years): Act on the Consumer Protection in Electronic Commerce<br>
+
+                                            - Records of consumer complaints or dispute resolution (Retention period: 3 years): Act on the Consumer Protection in Electronic Commerce<br>
+
+                                            - Records of website visits (Retention period: 3 months): Protection of Communications Secrets Act<br>
+
+                                            D. Notwithstanding the provisions of the preceding paragraph, if there is a need for preservation under related laws such as the Commercial Act or the Act on the Consumer Protection in Electronic Commerce, or if there is a continuing need to retain personal information to prepare for legal disputes such as fee settlements or or litigation, and users are notified of the the retention purpose, period, and specific items of personal information to be retained, the personal information of users may be retained.<br><br>
+
+                                            ▶Refusal to Consent to the Collection and Use of Personal Information<br>
+
+                                            You may refuse to consent to the collection and use of personal information. However, this may limit your use of the ticket reservation service.
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">Confirm Email</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- 승차권 예약 -->
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

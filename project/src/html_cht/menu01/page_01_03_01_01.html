@@ -1,0 +1,595 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "車票變更預約/退票",
+                    menu01: "車票",
+                    menu02: "車票變更預約/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName on" title="已選的分頁選單">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName" title="分頁選單">換票</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>請選擇車票後，點選「退票」鍵。<span class="pubCaption">航空公司電話可能有所變動，詳情請參閱各航空公司官方網站。</span></h3>
+                                        </div>
+                                        
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">搭乘日期 2025-10-06</label></div> 
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">06:07</span></div>
+
+                                                            
+                                                            <div class="statusGroup"><span class="status goods">商品</span></div>
+                                                            
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    
+
+                                                    
+                                                    <div class="ticketDiscount">
+                                                        <ul class="discountList">
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk101" type="checkbox" class="iptChk"><label for="chk101" class="iptLbl"><span>5號車廂</span> <span>5D</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span> <span class="won">(₩13,000)</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span> <span class="won">(₩500)</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12,500韓元</span> <span class="won">(₩12,500)</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk102" type="checkbox" class="iptChk"><label for="chk102" class="iptLbl"><span>5號車廂</span> <span>6A</span> <span class="colorBlue">兒童優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12,500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk103" type="checkbox" class="iptChk"><label for="chk103" class="iptLbl"><span>5號車廂</span> <span>6B</span> <span class="colorBlue">兒童優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12,500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk104" type="checkbox" class="iptChk"><label for="chk104" class="iptLbl"><span>5號車廂</span> <span>6C</span> <span class="colorBlue">敬老優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12,500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk105" type="checkbox" class="iptChk"><label for="chk105" class="iptLbl"><span>5號車廂</span> <span>6D</span> <span class="colorBlue">國家有功者優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12.500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+
+                                                    
+                                                    <div class="ticketGoodsList">
+                                                        <ul class="goodsList half">
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">付款成功</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow cancel">取消付款</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">付款成功</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">付款成功</div> 
+                                                                        <div class="tit">5,000韓元加值交通卡/<span class="colorBlue">選項1、選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">付款成功</div> 
+                                                                        <div class="tit">5,000元加值交通卡 / <span class="colorBlue">長文字的選項1、長文字的選項2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">價格</dt>
+                                                                            <dd class="desc">25,000韓元</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">數量</dt>
+                                                                            <dd class="desc">1個</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                    
+                                                    
+                                                </div>
+                                            </div>
+
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptChk" name="rdo001"><label for="rdo002" class="iptLbl">搭乘日期 2025-10-06</label></div> 
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">06:07</span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">預訂編號</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車號碼</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">搭乘人數</dt>
+                                                                <dd class="desc">成人3名、兒童2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車座位</dt>
+                                                                <dd class="desc">5號車廂（5D、6A、6B、6C、6D）<br>4號車廂（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">5,000韓元加值交通卡/1個<br>10,000韓元加值交通卡/1個</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="ticketDiscount">
+                                                        <ul class="discountList">
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk201" type="checkbox" class="iptChk"><label for="chk201" class="iptLbl"><span>5號車廂</span> <span>5D</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12,500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk202" type="checkbox" class="iptChk"><label for="chk202" class="iptLbl"><span>5號車廂</span> <span>6A</span> <span class="colorBlue">兒童優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12.500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk203" type="checkbox" class="iptChk"><label for="chk203" class="iptLbl"><span>5號車廂</span> <span>6B</span> <span class="colorBlue">兒童優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12.500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk204" type="checkbox" class="iptChk"><label for="chk204" class="iptLbl"><span>5號車廂</span> <span>6C</span> <span class="colorBlue">敬老優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12.500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="discItem">
+                                                                <div class="infoBox">
+                                                                    <div class="alignL">
+                                                                        <div class="frmGroup">
+                                                                            <div class="frmChoBox"><input id="chk205" type="checkbox" class="iptChk"><label for="chk205" class="iptLbl"><span>5號車廂</span> <span>6D</span> <span class="colorBlue">國家有功者優惠</span></label></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="alignR">
+
+                                                                        
+                                                                        <div class="cancelPrice">
+                                                                            <dl class="info">
+                                                                                <dt class="tit">票價</dt>
+                                                                                <dd class="desc"><span class="bold">13,000韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info">
+                                                                                <dt class="tit">優惠</dt>
+                                                                                <dd class="desc"><span class="bold">500韓元</span></dd>
+                                                                            </dl>
+                                                                            <dl class="info allPrice">
+                                                                                <dt class="tit">付款</dt>
+                                                                                <dd class="desc"><span class="bold">12,500韓元</span></dd>
+                                                                            </dl>
+                                                                        </div>
+                                                                        
+
+                                                                        
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn blue lg">退票</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>使用指南</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">退票時請務必確認手續費相關規定。<a href="#" class="line">換票手續費政策</a></li>
+                                                    <li class="item">車票全部退票時，將一併自動取消購買的商品。</li>
+                                                    <li class="item">若退票手續費金額大於購買車票時所支付的金額，系統會跳轉至手續費付款頁面，需完成手續費支付。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

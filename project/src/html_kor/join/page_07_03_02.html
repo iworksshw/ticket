@@ -1,0 +1,100 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="javascript:void(0)">영어</a></li>
+                                <li><a href="javascript:void(0)">중국어</a></li>
+                                <li><a href="javascript:void(0)">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">전체메뉴 닫기</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <h1 class="loginHeadline">비밀번호 재설정</h1>
+                        </div>
+                        <div class="loginCont">
+                            
+                            <!-- 전송결과 안내 영역-->
+                            <div class="loginBox">
+                                <p class="boxTxt">
+                                    고객님 이메일(<em>id@domain.com</em>)로 ‘인증번호’를 발송했습니다. <br>
+                                    비밀번호를 재설정하려면 이메일에 있는 <em>[비밀번호 재설정]</em> 버튼을 
+                                    클릭해 주세요.
+                                </p>
+                            </div>
+
+                            <div class="loginOther">
+                                <div class="helpMsg">수신된 이메일이 없나요? <button type="button" class="btnText">이메일 재전송</button></div>
+                                <p class="text">이메일 주소를 잘못 입력하지 않았는지 확인해 주시고, 스팸 폴더도 점검해주세요.</p>
+                            </div>
+
+
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg">확인</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 20250922 삭제-->
+        <!-- <div class="memberFooter">
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="javascript:void(0)" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div> -->
+        <!-- //하단영역 -->
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

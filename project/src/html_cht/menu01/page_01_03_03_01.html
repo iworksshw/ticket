@@ -1,0 +1,309 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "車票變更預約/退票",
+                    menu01: "車票",
+                    menu02: "車票變更預約/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="已選的分頁選單">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName on" title="分頁選單">換票</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>請選擇欲變更的行程後，點選所需的變更鍵。</h3> 
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">搭乘日期 2025-10-06</label></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">(05:23)</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">(06:07)</span></div>
+
+                                                            <div class="statusGroup"><span class="status goods">商品</span></div>
+
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                        
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">預訂編號</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車號碼</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">搭乘人數</dt>
+                                                                <dd class="desc">成人3名、兒童2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車座位</dt>
+                                                                <dd class="desc">5號車廂（5D、6A、6B、6C、6D）<br>4號車廂（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">5,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span>（1個）<br>10,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span> （1個）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">車票</dt>
+                                                            <dd class="desc"><span class="bold">50,500韓元</span></dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc"><span class="bold">20,000韓元</span></dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">總付款金額</dt>
+                                                            <dd class="desc"><span class="bold colorBlue">75,500韓元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptChk" name="rdo001"><label for="rdo002" class="iptLbl">搭乘日期 2025-10-06</label></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">(05:23)</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">(06:07)</span></div>
+
+                                                            <div class="statusGroup"><span class="status goods">商品</span></div>
+
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                        
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">預訂編號</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車號碼</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">搭乘人數</dt>
+                                                                <dd class="desc">成人3名、兒童2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車座位</dt>
+                                                                <dd class="desc">5號車廂（5D、6A、6B、6C、6D）<br>4號車廂（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">5,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span>（1個）<br>10,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span> （1個）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">車票</dt>
+                                                            <dd class="desc"><span class="bold">50,500韓元</span></dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc"><span class="bold">20,000韓元</span></dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">總付款金額</dt>
+                                                            <dd class="desc"><span class="bold colorBlue">75,500韓元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo003" type="radio" class="iptChk" name="rdo001"><label for="rdo003" class="iptLbl">搭乘日期 2025-10-06</label></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">(05:23)</span></div>
+                                                            <div class="station"><span class="name">首爾站</span> <span class="time">(06:07)</span></div>
+
+                                                            <div class="statusGroup"><span class="status goods">商品</span></div>
+
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看詳情</span><span class="simple">查看概要</span></button>
+                                                        
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">預訂編號</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車號碼</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">搭乘人數</dt>
+                                                                <dd class="desc">成人3名、兒童2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車座位</dt>
+                                                                <dd class="desc">5號車廂（5D、6A、6B、6C、6D）<br>4號車廂（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">5,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span>（1個）<br>10,000韓元加值交通卡 <br class="onlyM">/ <span class="colorBlue">選項1、選項2</span> （1個）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">車票</dt>
+                                                            <dd class="desc"><span class="bold">50,500韓元</span></dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc"><span class="bold">20,000韓元</span></dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">總付款金額</dt>
+                                                            <dd class="desc"><span class="bold colorBlue">75,500韓元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            
+                                        </div>
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn blue lg">變更列車</button>
+                                                    <button type="button" class="btn blue lg" disabled>變更座位</button>
+                                                    <button type="button" class="btn blue lg">變更折扣</button>
+                                                    <button type="button" class="btn blue lg">變更商品</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>使用指南</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">換票時請務必確認手續費相關規定。<a href="#" class="line">換票手續費政策</a></li>
+                                                    <li class="item"><em>車票最多變更3次</em>，<em>變更2次以上時將產生手續費</em>。(<em>變更手續費僅於列車出發當日進行2次以上變更</em>時才會產生)</li>
+                                                    <li class="item">若退票手續費金額大於購買車票時所支付的金額，系統會跳轉至手續費付款頁面，需完成手續費支付。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,284 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "공항화물청사",
+                    menu01: "일반열차",
+                    menu02: "역정보",
+                    menu03: "공항화물청사",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 서울역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comLocaTab">
+                                <div class="present">
+                                    <a href="javascript:void(0)">
+                                        <span class="stnNum">A09</span>
+                                        <span class="stnNm">공항화물청사</span>
+                                    </a>
+                                </div>
+
+                                <!--좌우 정차역 있을 경우-->
+                                <div class="stnLink">
+                                    <a href="javascript:void(0)" class="prev">인천공항1터미널</a>
+                                    <a href="javascript:void(0)" class="next">운서</a>
+                                </div>
+
+                                <!--좌측 정차역 만 있을 경우-->
+                                <!-- <div class="stnLink jsStart">
+                                    <a href="javascript:void(0)" class="prev">공덕</a>
+                                </div> -->
+
+                                <!--우측 정차역 만 있을 경우-->
+                                <!-- <div class="stnLink jsEnd">
+                                    <a href="javascript:void(0)" class="next">공항화물청사</a>
+                                </div> -->
+                            </div>
+
+                            <div class="modTab">
+                                <div class="tabSwiper swiper-container toMob">
+                                    <ul class="swiper-wrapper tabMenu tab3"><!--5개 탭의 경우 tab5 클래스 사용--><!--그 외 3~4개는 각각 tab3, tab4를 사용한다-->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="선택 된 탭메뉴">열차시각표(평일)</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">열차시각표(휴일)</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="탭메뉴">기본정보</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <!-- 열차시각표(평일) -->
+                                    <div class="tabCont"> <!-- addClass - on : 컨텐츠 노출 -->
+                                        열차시각표(평일)
+                                    </div>
+                                    <!-- 열차시각표(휴일) -->
+                                    <div class="tabCont">
+                                        열차시각표(휴일)
+                                    </div>
+                                    <!-- 기본정보 -->
+                                    <div class="tabCont on">
+                                        <div class="comInfoBox comInfoBoxImg">
+                                            <div class="boxArea">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_03_04_12_01.jpg" alt="공항화물청사역 지하철 외관 이미지">
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <dl class="infoBox">
+                                                        <dt class="tit"><em>공항화물청사역</em></dt>
+                                                        <dd class="desc">
+                                                            <div class="comBasicText">
+                                                                <ul class="bList">
+                                                                    <!-- 20260119 삭제 <li class="listItem"><em>전화번호</em> : 1599-7788</li> -->
+                                                                    <li class="listItem"><em>주소</em> : 인천광역시 중구 공항동로135번길 86 (운서동) 공항화물청사역</li>
+                                                                    <li class="listItem"><em>주차대수</em> : 115대 (장애인용 10대 포함, 인천국제공항공사 관리), 자전거보관대 46대</li>
+                                                                    <li class="listItem"><em>환승노선</em> : 없음</li>
+                                                                    <li class="listItem"><em>설명</em> : 공항화물터미널 등 공항관련 시설이 밀집해 있으며, 자유무역지역, 국제업무지역 연계 역할</li>
+                                                                </ul>
+                                                            </div>
+                                                        </dd>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>구글 스트리트 뷰</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>공항화물청사역</h4>
+                                        </div>                                                                                                     
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_02.jpg" alt="지하철 내부 시설물과 개찰구 이미지">
+                                                    <p class="imgTxt"><a href=https://www.google.co.kr/maps/@37.4589207,126.4776148,2a,75y,73.04h,89.86t/data=!3m6!1e1!3m4!1si-FRjB-JmbwAAARDoyHZRQ!2e0!7i13312!8i6656?hl=kojavascript:void(0)" target="_blank" title="새 창 열림">지하1층 바로가기​</a></p>
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_03.jpg" alt="지하철 스크린도어 이미지">
+                                                    <p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4589322,126.4776821,2a,75y,73.04h,89.86t/data=!3m6!1e1!3m4!1s5CPUhYFXMRQAAARDoyHZYA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="새 창 열림">지하2층 바로가기​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>주요시설</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>주요시설 안내</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>주요시설 안내 표(역사구조, 승강 및 승강장 안전문시설, 주차대수, 자전거보관대, 역무자동화 설비, 기타로 구성)</caption>
+                                                <!-- 20251217 수정 -->
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col>
+                                                </colgroup>
+                                                <!--// 20251217 수정 -->
+                                                <tbody>
+                                                    <tr>
+                                                        <th>역사구조​</th>
+                                                        <td class="left">상대식, 지하2층</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>승강 및 승강장 안전문시설​</th>
+                                                        <td class="left">엘리베이터 3대, 에스컬레이터 6대 , 승강장안전문 64문(엘리베이터 위치 : 서울역행 5-1, 인천공항2터미널행 4-4)</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>주차대수</th>
+                                                        <td class="left">115대</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <th>자전거보관대</th>
+                                                        <td class="left">46대(2번 출구)</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>역무자동화 설비​</th>
+                                                        <td class="left">자동발매기 2대, 정산기 1대, 환급기 1대, 개집표기 8대</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>기타​</th>
+                                                        <td class="left">편의점</td>
+                                                    </tr>                                                            
+                                                </tbody>
+                                            </table>                                                
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>장애인 편의시설 안내​</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>장애인 편의시설 안내 표(지체장애인, 시각장애인으로 구성)</caption>
+                                                <!-- 20251217 수정 -->
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col>
+                                                </colgroup>
+                                                <!--// 20251217 수정 -->
+                                                <tbody>
+                                                    <tr>
+                                                        <th>지체장애인​</th>
+                                                        <td class="left">휠체어용 개집표기 설치, 계단 핸드레일 설치, 장애인 전용 엘리베이터 설치</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>시각장애인​</th>
+                                                        <td class="left">승강장 안전타일 설치, 점자 유도타일 설치, 계단 난간 점자표시 설치, 시각장애인 음성유도기 및 촉지도</td>
+                                                    </tr>                                                             
+                                                </tbody>
+                                            </table>                                                
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>역사이미지</h2>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>공항화물청사역 역사이미지</h4>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_04.jpg" alt="공항화물청사역 지하철 외관 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_05.jpg" alt="공항화물청사역 앞에 버스 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_06.jpg" alt="지하철 입구를 지나다니는 자전거 타고 있는 사람들 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_07.jpg" alt="지하철을 나와 에스컬레이터를 타고 올라가고 있는 사람들 이미지">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>공항화물청사역 비상대피로</h2>
+                                        </div>
+                                        <div class="comImgWrap">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_12_08.jpg" alt="공항화물청사역 비상대피로 안내도" aria-describedby="cont_03_04_12_08"><!-- 20251217 수정 -->
+                                                    <p id="cont_03_04_12_08" class="blind">
+                                                        공항철도 공항화물청사역 안내도입니다. 모든 층은 에스컬레이터와 엘레베이터로 이동이 가능합니다.
+                                                        공항철도 대합실 지하1층에는 소화기가 4개, 남녀화장실 2개, 승차권자동발매기, 고객안내센터, 역무실이 중앙에 위치하고 있습니다.
+                                                        공항철도 승강장 지하2층에는 좌측 방향은 운서역, 우측 방향은 인천공항1터미널역 방면으로 현위치는 중앙에서 우측에 위치하고 있습니다. 소화기는 8개, 승객구호장비함 2개가 존재합니다.
+                                                        - 문의안내: 공항철도 이용안내 1599-7788, 유실물센터(공항철도 검암역) 032-745-7777, 주의사항: 화재 및 비상시 역직원의 안내에 따라 대피하여 주시기 바랍니다.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="infoBtn">
+                                                    <a href="#" target="_blank" class="btn dkLine downIcon lg">비상대피로 PDF​</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 서울역 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

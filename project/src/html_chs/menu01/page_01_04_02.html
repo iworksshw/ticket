@@ -1,0 +1,213 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "用记录/收据查询",
+                    menu01: "车票",
+                    menu02: "使用记录/收据查询",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">查询收据</div>
+                    <div class="popCont">
+                        
+
+                        <div class="cptListGroup">
+                            <div class="comReceipt">
+                                <div class="receiptBox">
+                                    <p class="logoImg"><img src="/common/images/common/logo_160_arex.svg" alt=""></p>
+                                    <p class="txt">收据<em>（退款）</em></p>
+                                </div>
+                                <div class="receiptBox">
+                                    <p class="num">A1035</p>
+                                    <p class="info">首尔站(10:30) → 仁川国际机场第二航站楼(11:10) <span class="seat">(3席)</span></p>
+                                </div>
+                            </div>
+                            <div class="comApplicant type03">
+                                <table class="basic">
+                                    <caption>收据查询表（由批准号、批准时间、发卡机构、卡号、分期付款期数、支付金额、手续费、退款金额、收据开具时间构成）</caption>
+                                    <colgroup>
+                                        <col style="width:31.45%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        
+                                        <tr>
+                                            <th class="left">批准号</th>
+                                            <td class="left">乘车日当天年满6周岁 - 未满13周岁</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">批准时间</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">发卡机构</th>
+                                            <td class="left"><span class="card">BC</span></td>
+                                        </tr>      
+                                        <tr>
+                                            <th class="left">卡号</th>
+                                            <td class="left">0000-****-****-0000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">分期付款期数</th>
+                                            <td class="left">一次性付款</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">支付金额</th>
+                                            <td class="left">10,000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">手续费</th>
+                                            <td class="left">0</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">退款金额</th>
+                                            <td class="left">12,500</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">收据开具时间</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>                                                                                 
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        <div class="cptListGroup">
+                            <div class="comReceipt">
+                                <div class="receiptBox">
+                                    <p class="logoImg"><img src="/common/images/common/logo_160_arex.svg" alt=""></p>
+                                    <p class="txt">收据<em>（退款）</em></p>
+                                </div>
+                                <div class="receiptBox">
+                                    <p class="num">A1035</p>
+                                    <p class="info">首尔站(10:30) → 仁川国际机场第二航站楼(11:10) <span class="seat">(3席)</span></p>
+                                </div>
+                            </div>
+                            <div class="comApplicant type03">
+                                <table class="basic">
+                                    <caption>收据查询表（由批准号、批准时间、发卡机构、卡号、分期付款期数、支付金额、手续费、退款金额、收据开具时间构成）</caption>
+                                    <colgroup>
+                                        <col style="width:31.45%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        
+                                        <tr>
+                                            <th class="left">批准号</th>
+                                            <td class="left">乘车日当天年满6周岁 - 未满13周岁</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">批准时间</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">发卡机构</th>
+                                            <td class="left"><span class="card">BC</span></td>
+                                        </tr>      
+                                        <tr>
+                                            <th class="left">卡号</th>
+                                            <td class="left">0000-****-****-0000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">分期付款期数</th>
+                                            <td class="left">一次性付款</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">支付金额</th>
+                                            <td class="left">10,000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">手续费</th>
+                                            <td class="left">0</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">退款金额</th>
+                                            <td class="left">12,500</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">收据开具时间</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>                                                                                 
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+
+                        
+                        
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta printBox">
+                                <button type="button" class="btn dkLine closeBtn">关闭</button>
+                                <button type="button" class="btn blue printBtn">打印</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

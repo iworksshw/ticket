@@ -1,0 +1,33 @@
+/* --------------------------- 게시판 상세 --------------------------- */
+.comBoardWrite{
+    width:100%; padding:0 20px;
+    .boardArea{
+        width: 100%; padding-bottom:20px; border-bottom:1px solid #eee;
+        .boardTop{
+            width: 100%; padding: 20px; border: 1px solid #999; border-radius: 5px; background: #eee;
+            
+        }
+        .boardLine {
+            width: 100%; padding: 10px; margin-top: 10px; display: flex; border: 1px solid #999; border-radius: 5px; background: #ddd;
+            &:first-child {margin-top: 0;}
+            .boardTitle {
+                width: 20%; align-content: center;
+            }
+            .boardDesc {
+                width: 80%; align-content: center;
+                .iptText {
+                    border: 1px solid #999;
+                }
+                .iptSlt {
+                    border: 1px solid #999;
+                }
+            }
+        }
+        .boardBody{
+            width:100%; padding: 20px; margin-top: 20px; border: 1px solid #999; border-radius: 5px; background: #eee;
+            .boardCont{
+                width:100%; padding:0; background: #ccc;
+            }
+        }
+    }
+}

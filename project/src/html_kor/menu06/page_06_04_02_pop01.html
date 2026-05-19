@@ -1,0 +1,333 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "회의실 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 예약내역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comMypage">
+                                <div class="mypageWrap">
+                                    <div class="mypageArea">
+                                        <div class="contBox">
+                                            <div class="top">
+                                                <div class="dateBox">
+                                                    <p class="dateTxt">체험일</p>
+                                                    <p class="date">2025-11-01(수)</p>
+                                                </div>
+                                            </div>
+                                            <div class="middle">
+                                                <div class="txt">회의실 AREX-B1-1 <span>16:00~18:00 (2시간)</span></div>
+                                            </div>
+                                            <div class="base">
+                                                <p class="formerTxt">위치 <span class="latterTxt">서울역 지하1층</span></p>
+                                                <p class="formerTxt">이용료 <span class="latterTxt">￦ 70,000 원</span></p>
+                                                <p class="formerTxt">신청일 <span class="latterTxt">2025-11-01</span></p>
+                                                <p class="formerTxt">예약번호 <span class="latterTxt">MB20250826009</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="stateBox">
+                                            <!-- class : cancel => 예약취소 / confirmWait => 승인대기 / payWait => 결제대기 / payComplete => 결제완료 -->
+                                            <p class="state payWait">결제대기</p>
+                                        </div>
+                                    </div>                             
+                                </div>
+                            </div>
+                            
+                            <div class="comTicketH3">
+                                <h3>회의실 예약 정보</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>
+                                        회의실 예약정보_신청자명, 사업자명, 전화번호, 이메일, 사용인원, 내용, 이용료에 관한 표
+                                    </caption><!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">신청자명</th>
+                                            <td class="left">홍길동</td>
+                                            <th class="left">사업자명</th>
+                                            <td class="left">무한상사</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">전화번호</th>
+                                            <td class="left">010-1234-1234</td>
+                                            <th class="left">이메일</th>
+                                            <td class="left">email@email.com</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">사용인원</th>
+                                            <td class="left" colspan="3">10명</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">내용</th>
+                                            <td class="left" colspan="3">무한상사 미팅</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">이용료</th>
+                                            <td class="left bold" colspan="3">￦ 80,000원</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTicketH3">
+                                <h3>회의실 예약 정보</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>
+                                        결제상태, 결제 거래번호, 결제방법, 결제완료금액에 관한 표
+                                    </caption>
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">결제상태</th>
+                                            <td class="left" colspan="3">결제완료</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">결제 거래번호</th>
+                                            <td class="left" colspan="3">
+                                                <span>StdpayCARDkorailar0120250828101555609408</span>
+                                                <button type="button" class="btn gLine detBtn">상세내역 자세히 보기</button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">결제방법</th>
+                                            <td class="left" colspan="3">카드결제</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">결제완료금액</th>
+                                            <td class="left bold" colspan="3">￦ 80,000 원</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine xl">견적서</button>
+                                        <button type="button" class="btn gLine xl">거래명세서</button>
+                                        <button type="button" class="btn gLine xl">취소 수수료</button>
+                                        <button type="button" class="btn gLine xl">결제취소</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <button type="button" class="btn dkLine list">목록</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comSubBtm">
+                                <div class="subBtmArea">
+                                    <dl class="manager">
+                                        <dt>담당부서</dt>
+                                        <dd>
+                                            <ul>
+                                                <li>서울역 회의실</li>
+                                            </ul>
+                                        </dd>
+                                    </dl>
+                                    <ul class="btmList">
+                                        <li class="phone">1599-7788</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 체험학습 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<div id="sample01" class="modPopup lg on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">거래명세서</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="popup_box">		
+                            <!-- start:popup_contents -->
+                            <div class="popup_contents">
+                                <div class="btn_center mt20" style="text-align:left">
+                                    <a href="#none" class="btn03 btn_estimate"><span>거래명세서 다운로드</span></a>
+                                    <a href="#none" class="btn03 btn_print"><span>인쇄하기</span></a>
+                                </div>
+                                <div id="printArea" class="popup_table_wrap mt50">
+                                    <h4>거래명세서</h4>
+                                    <div class="table02" style="margin-top:40px">
+                                        <table class="tableNone">
+                                            <caption>
+                                                공항철도 정보 : 수신자,상호명, 서울역장, 사업자 등록번호, 주소, 담당부서 연락처
+                                            </caption>
+                                            <tbody>
+                                            <tr>								
+                                                <td width="30%" style="text-decoration:underline;">ㅇㄹㅇㄹ</td>
+                                                <td width="7%"></td>
+                                                <td width="7%"></td>
+                                                <td width="7%"></td>								
+                                                <td width="39%">
+                                                    <div class="signature" style="margin-top:0px; font-size:20px;">
+                                                        공항철도㈜
+                                                        <img alt="공항철도 인장" src="../../../common/images/customer/stamp.png">
+                                                    </div>
+                                                </td>
+                                                <td width="10%"></td>
+                                            </tr>							
+                                            <tr>	
+                                                <td>일금 : 구만원정</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>						
+                                                <td>사업자등록번호 : 101-81-68490</td>								
+                                                <td></td>					
+                                            </tr>
+                                            <tr>	
+                                                <td>￦ 90,000 원(VAT 포함)</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>						
+                                                <td>주소 : 인천시 서구 검바위로 46(검암동)</td>								
+                                                <td></td>					
+                                            </tr>							
+                                            <tr>	
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>						
+                                                <td>담당부서 연락처 (TEL : 032-745-7404)</td>								
+                                                <td></td>					
+                                            </tr>							
+                                            <tr>
+                                                <td colspan="6" scope="row">이 용 일 : 2025년  11월  19일</td>													
+                                            </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="table02">
+                                        <table>
+                                            <caption>
+                                                거래명세서 : 회의실 예약 항목 상세, 품명, 수량, 이용시간, 기본임대료, 일수, 금액, 비고
+                                            </caption>
+                                            <tbody>
+                                            <tr>
+                                                <th class="e_th02" colspan="7" scope="col">회의실 예약 항목 상세</th>
+                                            </tr>
+                                            <tr>
+                                                <th class="e_th" scope="col">품명</th>
+                                                <th class="e_th" scope="col">수량</th>
+                                                <th class="e_th" scope="col">이용시간</th>
+                                                <th class="e_th" scope="col">기본임대료</th>
+                                                <th class="e_th" scope="col">일수</th>
+                                                <th class="e_th" scope="col">금액</th>
+                                                <th class="e_th" scope="col">비고</th>
+                                            </tr>
+                                            <tr>
+                                                <td rowspan="2">AREX 회의실 이용료</td>
+                                                <td rowspan="2">1</td>
+                                                <td> 18:00 ~ 20:00</td>
+                                                <td rowspan="2">90,000</td>								
+                                                <td rowspan="2">1</td>
+                                                <td rowspan="2">90,000 </td>
+                                                <td rowspan="2">AREX B2-6 회의실</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="border-right:1px solid #ced8dc">2시간</td>
+                                            </tr>
+                                            
+                                            <tr>
+                                                <th class="e_th" colspan="5">합 계 (VAT 포함)</th>
+                                                <th class="e_th">90,000</th>
+                                                <th class="e_th"></th>
+                                            </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <ul class="print_bottom">
+                                        <li style="text-align:center">위와 같이 영수 합니다.</li>
+                                    </ul>					
+                                </div>
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,382 @@
+/* ----------------------------------- 팝업 (S 버전) ----------------------------------- */
+.modPopupS {
+    width:100%; height:100%; display:none; justify-content:center; align-items:center; position:fixed; left: 0; top: 0; z-index: 9000;
+
+    &.on {
+        display:flex; 
+        .popupDim {opacity:0; animation: popOpenDimd 0.2s linear forwards;}
+        @keyframes popOpenDimd { 0% {opacity:0;} 100% {opacity:1;} }
+
+        //팝업 모션
+        .popupArea {
+            .popupInMotion {opacity:1; animation: popOpenScale 0.2s linear forwards;}
+        }
+        @keyframes popOpenScale { 0% {opacity:0; } 100% {opacity:1;} }
+    }
+    *::-webkit-scrollbar {width:6px; background:#fff;}
+    *::-webkit-scrollbar-thumb {background:rgba(87, 87, 87, 0.54); border-radius:8px; overflow:hidden;}
+    .popupDim {
+        width:100%; height:100%; font-size:0; background:rgba(0,0,0,0.8); position:fixed; left:0; top:0;
+    }
+
+    &.s .popupArea {max-width: 380px; margin: 0 20px;}
+
+    .popupArea {
+        width:100%; height:auto; 
+
+        .popupInMotion {
+            width:100%; height:100%; 
+        }
+        .popupContainer {
+            width:100%; height:100%; max-height: calc(100vh - 60px); overflow:hidden; border: 1px solid #999; border-radius: 20px;
+            .popupContArea {
+                width:100%; height:100%; position:relative; background:#fff;
+                .btnPopCloseS {
+                    width:40px; height:40px; font-size:0; border:0; background:url(/common/images/common/ic_24_close.svg) center no-repeat; position:absolute; right:10px; top:10px; z-index:10;
+                }
+                .popTitle {
+                    width:100%; min-height: 60px; padding:16px 80px 16px 24px; font-size:rem(24px); font-weight: 600; color:#000; line-height:150%; border-bottom:1px solid var(--border-color-G400); position:relative; word-break:keep-all;
+                    background: #fff;
+                    &.shadow {box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.1);}
+
+                    @include media ('mobile') {
+                        font-size:rem(22px); 
+                    }
+                }
+                .popCont {
+                    padding: 40px 24px 24px 24px;
+
+                    .txt {
+                        color: #000; text-align: center; font-size: rem(18px); font-weight: 400; line-height: 160%;
+
+                        @include media ('mobile') {
+                            font-size: rem(17px);
+                        }
+                    }
+
+                    @include media ('mobile') {
+                        padding: 40px 20px 20px 20px;
+                    }
+                }
+                .popBtm {
+                    width: 100%; padding: 24px; 
+
+                    .alignC {
+                        
+                        .btnBox{
+                            display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap:12px;
+
+                            button {
+                                width:160px; height:53px; line-height:53px;
+
+                                @include media ('mobile') {
+                                    width: 140px;
+                                }
+                            }
+                        }
+
+                        &.alignC {
+                            > div {
+                                justify-content: center;
+                            }
+                        }
+
+                    }
+
+                    @include media ('mobile') {
+                        padding: 20px;
+                    }
+                }
+            }
+        }
+    }
+
+    .popBtm {
+        width:100%; padding:24px 32px;
+
+        @include media ('mobile') {
+            padding:16px;
+        }
+
+        > div {
+            
+            > div {
+                display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap:12px;
+
+                button {
+                    width:160px; height:53px; line-height:53px;
+                }
+            }
+
+            &.alignC {
+                > div {
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}
+
+.modPopup {
+    width:100%; height:100%; display:none; justify-content:center; align-items:center; position:fixed; left: 0; top: 0; z-index: 9000;
+    &.on {
+        display:flex; 
+        .popupDim {opacity:0; animation: popOpenDimd 0.2s linear forwards;}
+        @keyframes popOpenDimd { 0% {opacity:0;} 100% {opacity:1;} }
+
+        //팝업 모션
+        .popupArea {
+            .popupInMotion {opacity:1; transform:scale(0.8); animation: popOpenScale 0.2s linear forwards;}
+        }
+        @keyframes popOpenScale { 0% {opacity:0; transform:scale(0.8);} 100% {opacity:1; transform:scale(1);} }
+    }
+    *::-webkit-scrollbar {width:6px; background:#fff;}
+    *::-webkit-scrollbar-thumb {background:rgba(87, 87, 87, 0.54); border-radius:8px; overflow:hidden;}
+    .popupDim {
+        width:100%; height:100%; font-size:0; background:rgba(0,0,0,0.8); position:fixed; left:0; top:0;
+    }
+    &.tini .popupArea {max-width:400px;}
+    &.sm .popupArea {max-width:580px;}
+    &.md .popupArea {max-width:700px;}
+    &.lg .popupArea {max-width:1000px;}
+    &.xl .popupArea {max-width:1200px;}
+    .popupArea {
+        width:100%; max-width:700px; height:auto; max-height: calc(100% - 60px);
+
+        @include media ('mobile') {
+            max-width:100% !important;
+        }
+
+        .popupInMotion {
+            width:100%; height:100%; 
+        }
+        .popupContainer {
+            width:100%; height:100%; max-height: calc(100vh - 60px); overflow:hidden; border: 1px solid #999; border-radius: 20px;
+            .popupContArea {
+                width:100%; height:100%; padding-bottom:20px; position:relative; background:#fff;
+                .btnPopClose {
+                    width:40px; height:40px; font-size:0; border:0; background:url(/common/images/common/ic_24_close.svg) center no-repeat; position:absolute; right:20px; top:10px; z-index:10;
+                }
+                .popTitle {
+                    width:100%; min-height:60px; padding:16px 80px 16px 32px; font-size:rem(24px); font-weight:600; color:#000; line-height:150%; border-bottom:1px solid var(--border-color-G400); position:relative; word-break:keep-all;
+                    background: #fff;
+                    &.shadow {box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.1);}
+                }
+                .popCont {
+                    width:calc(100% - 8px); max-height:calc(100vh - 200px); margin:24px 0 12px; padding:0 32px; overflow:auto; background: #fff;
+
+                    &.timeSelect { /*열차시간선택팝업에만 특별적용*/
+                        max-height:calc(100vh - 354px);
+                    }
+                }
+                &:has(.popBtm){
+                    .popCont {
+                        padding-bottom: 0px; margin:32px 0 0; max-height:calc(100vh - 301px);
+
+                        @include media ('mobile') {
+                            max-height: calc(100vh - 257px); margin:20px 0 0; padding-bottom: 100px;
+                        }
+                    }
+
+                    padding-bottom:0;
+                }
+                .popBtm {
+                    width:100%; padding:24px 32px;
+
+                    @include media ('mobile') {
+                        padding:16px; border-left: 1px solid #999; border-right: 1px solid #999; background: #fff; position: fixed; left: 0; bottom: 0;
+                    }
+
+                    > div {
+                        
+                        > div {
+                            display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap:12px;
+
+                            button {
+                                width:160px; height:53px; line-height:53px;
+                            }
+
+                            @include media ('mobile') {
+                                &.cta {
+                                    &:has(.btn:nth-child(2)) {
+                                        .btn, .btn.xl, .btn.lg, .btn.sm {width: 100%;}
+                                        &:has(.btn:nth-child(4)) {
+                                            flex-wrap: wrap;
+                                        }
+                                    }
+                                    .btn, .btn.xl, .btn.lg, .btn.sm {width: 100%; flex-shrink: 1; /*20251119 (버튼 두개/한개 자동 한줄에 꽉차게)*/} 
+                                    &.oneOne {
+                                        flex-wrap: wrap;
+                                        .btn {width: 100% !important;}
+                                    }
+                                    &.oneTwo {
+                                        flex-wrap: wrap; 
+                                        .btn:nth-child(1) {width: 100% !important;}
+                                        .btn:nth-child(2) {width: calc(50% - 4px) !important;}
+                                        .btn:nth-child(3) {width: calc(50% - 4px) !important;}
+                                    }
+                                    &.twoOne {
+                                        flex-wrap: wrap;
+                                        .btn:nth-child(1) {width: calc(50% - 4px) !important;}
+                                        .btn:nth-child(2) {width: calc(50% - 4px) !important;}
+                                        .btn:nth-child(3) {width: 100% !important;}
+                                    }
+                                    &.twoTwo {
+                                        flex-wrap: wrap;
+                                        .btn:nth-child(1) {width: calc(50% - 4px) !important;}
+                                        .btn:nth-child(2) {width: calc(50% - 4px) !important;}
+                                        .btn:nth-child(3) {width: calc(50% - 4px) !important;}
+                                        .btn:nth-child(4) {width: calc(50% - 4px) !important;}
+                                    }                
+                                }
+                            }
+                        }
+
+                        &.alignC {
+                            > div {
+                                justify-content: center;
+
+                                &.printBox {
+                                    .closeBtn {
+                                        @include media ('mobile') {
+                                            width: 100% !important;
+                                        }
+                                    }
+                                    .printBtn {
+                                        @include media ('mobile') {
+                                            display: none !important;
+                                        }
+                                    }
+                                }
+
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &.fullCase {
+        .popupArea {
+            @include media ('pcs') {
+                height:100dvh; max-height:100dvh;
+            }
+        }
+
+        .popupInMotion {
+            @include media ('pcs') {
+                height:100dvh; max-height:100dvh;
+            }
+        }
+
+        .popupContainer {
+            @include media ('pcs') {
+                height:100dvh; max-height:100dvh !important; border-radius:0 !important;
+            }
+        }
+        .popupContArea {
+            background:var(--bg-color-G100) !important;
+
+            @include media ('pcs') {
+                background:#fff !important; height:100dvh; max-height:100dvh !important;
+            }
+
+            .popTitle {
+                background:#fff !important;
+            }
+
+            .popCont {
+                background:var(--bg-color-G100) !important;
+                @include media ('pcs') {
+                    background:#fff !important; max-height:calc(100dvh - 106px) !important;
+                }
+            }
+            .popBtm {
+                background:#fff !important;
+
+                @include media ('pcs') {
+                    display:none;
+                }
+            }
+        }
+    }
+    &.gall {
+        .popupArea {
+            max-width: 800px;
+            .popupContainer {
+                .popupContArea {
+                    .popCont {
+                        width:100%; max-height: none; margin:0; padding:0;
+                    }
+                }
+            }
+        }
+    }
+    @media screen and (min-width:100px) and (max-width:1600px) {
+        .modPopup {width:1600px; overflow:auto;}
+    }
+
+
+    @include media ('mobile') {
+        &.on {
+            .popupArea {
+                animation: 0.5s upPop; animation-fill-mode: forwards;
+                @keyframes upPop { 
+                    0% { 
+                        bottom:-100%;
+                    } 
+                    100% {
+                        bottom: 0;
+                    }
+                }
+            }
+        }
+
+        .popupArea {
+            width: 100%; max-height: calc(100dvh - 100px); display: flex; justify-content: center; position: absolute; left: 0; bottom: -100%; z-index: 10;
+            animation: 0.5s downPop; animation-fill-mode: forwards;
+            @keyframes downPop {
+                0% {
+                    bottom:0;
+                }
+                100%{
+                    bottom:-100%; 
+                }
+            }
+
+            .popupContainer {
+                max-height: calc(100dvh - 100px); border-radius:20px 20px 0 0;
+                .popupContArea {
+                    max-height: calc(100dvh - 100px);
+                    .btnPopClose {
+                        width:40px; height:40px; font-size:0; border:0; background:url(/common/images/common/ic_24_close.svg) center no-repeat; position:absolute; right:20px; top:10px; z-index:10;
+                    }
+                    .popTitle {
+                        font-size:rem(22px);
+                    }
+                    .popCont {
+                        width:calc(100% - 8px); max-height:calc(100vh - 293px); margin:24px 0 12px; padding:0 6px 0 20px; overflow-y: scroll; background: #fff;
+                        /* iOS(사파리/웹킷) 환경에서만 실행 */
+                        @supports (-webkit-touch-callout: none) {
+                            padding:0 12px 0 20px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+}
+
+/* 예외 : 개발자 요청 
+   팝업위에 팝업이 뜰때 사용
+*/
+.popupGroup:has(.modPopup:nth-child(2)) {
+    .modPopup:first-child {
+        .popupDim {
+            background:rgba(0,0,0,0);
+        }
+    }
+}
+
+

@@ -1,0 +1,71 @@
+<%
+var url = locals.url ? locals.url : '../../';
+var subTitle = locals.subTitle ? locals.subTitle : '../../';
+var menu01 = locals.menu01 ? locals.menu01 : '';
+var menu02 = locals.menu02 ? locals.menu02 : '';
+var menu03 = locals.menu03 ? locals.menu03 : '';
+%>
+
+<div class="cptSubTop">
+    <div class="subTopArea">
+        <div class="comBreadCrumb">
+            <div class="bcArea">
+                <ul class="bcList">
+                    <li class="bcItem"><a href="/main">홈</a></li>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop"><%= menu01 %></button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">승차권</a></li>
+                                    <li><a href="javascript:void(0)">직통열차</a></li>
+                                    <li><a href="javascript:void(0)">일반열차</a></li>
+                                    <li><a href="javascript:void(0)">고객서비스</a></li>
+                                    <li><a href="javascript:void(0)">고객센터</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <% if(menu02 && menu02!=''){ %>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop"><%= menu02 %></button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">직통열차 소개</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 시간표</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 운임안내</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 승차권구입 안내</a></li>
+                                    <li><a href="javascript:void(0)">도심공항터미널</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <% } %>
+                    <% if(menu03 && menu03!=''){ %>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop"><%= menu03 %></button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">직통열차 소개</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 시간표</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 운임안내</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 승차권구입 안내</a></li>
+                                    <li><a href="javascript:void(0)">도심공항터미널</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <% } %>
+                </ul>
+            </div>
+        </div>
+
+        <div class="comSubTitle">
+            <div class="subTitleArea">
+                <h1><%= subTitle %></h1>
+            </div>
+        </div>
+    </div>
+</div>

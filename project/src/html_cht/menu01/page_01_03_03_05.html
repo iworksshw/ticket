@@ -1,0 +1,123 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "車票變更預約/退票",
+                    menu01: "車票",
+                    menu02: "車票變更預約/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">查詢換票</div>
+                    <div class="popCont">
+                        
+                        <div class="comTitH4">
+                            <h4>變更座位</h4>
+                        </div>
+                        <div class="comDataTable">
+                            <table class="basic">
+                                <caption>車票座位變更前與變更後相關表格</caption>
+                                <colgroup>
+                                    <col style="width:auto;">
+                                    <col style="width:auto;">
+                                </colgroup>
+                                <thead>
+                                    <tr>
+                                        <th>變更前</th>
+                                        <th>變更後</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>2號車廂8A</td>
+                                        <td>2號車廂8A</td>
+                                    </tr>       
+                                    <tr>
+                                        <td>2號車廂8B</td>
+                                        <td>2號車廂8B</td>
+                                    </tr>      
+                                    <tr>
+                                        <td>2號車廂8C</td>
+                                        <td>2號車廂9C</td>
+                                    </tr>  
+                                    <tr>
+                                        <td>2號車廂8D</td>
+                                        <td>2號車廂9C</td>
+                                    </tr>                                                                                                                                                               
+                                </tbody>
+                            </table>                                                
+                        </div>
+                        
+                    </div>
+
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

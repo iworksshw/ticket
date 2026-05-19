@@ -1,0 +1,229 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">Close</button>
+                    <div class="popTitle">領収書 照会</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+
+                        <div class="cptListGroup">
+                            <div class="comReceipt">
+                                <div class="receiptBox">
+                                    <p class="logoImg"><img src="/common/images/common/logo_160_arex.svg" alt="arex 로고"></p>
+                                    <p class="txt">領収書 <em>(払戻し)</em></p>
+                                </div>
+                                <div class="receiptBox">
+                                    <p class="num">A1035</p>
+                                    <p class="info">ソウル駅(10:30) → 仁川国際空港第2ターミナル(11:10) <span class="seat">(3席)</span></p>
+                                </div>
+                            </div>
+                            <div class="comApplicant type03">
+                                <table class="basic">
+                                    <caption>영수증 조회 표(승인번호, 승인일시, 카드사, 카드번호, 할부개월, 결제, 수수료, 반환금액, 영수증 발행으로 구성)</caption>
+                                    <colgroup>
+                                        <col style="width:31.45%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <th class="left">取引番号</th>
+                                            <td class="left">railroad4m01012509041807315690</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">承認番号</th>
+                                            <td class="left">0000000</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">承認日時</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">決済方法</th>
+                                            <td class="left">クレジットカード</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">カード会社</th>
+                                            <td class="left"><span class="card">BC</span></td>
+                                        </tr>      
+                                        <tr>
+                                            <th class="left">カード番号</th>
+                                            <td class="left">0000-****-****-0000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">分割回数</th>
+                                            <td class="left">一括払い</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">決済</th>
+                                            <td class="left">10,000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">手数料</th>
+                                            <td class="left">0</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">払戻し額</th>
+                                            <td class="left">12,500</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">領収書発行日</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>                                                                                 
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        <div class="cptListGroup">
+                            <div class="comReceipt">
+                                <div class="receiptBox">
+                                    <p class="logoImg"><img src="/common/images/common/logo_160_arex.svg" alt="arex 로고"></p>
+                                    <p class="txt">領収書 <em>(返還)</em></p>
+                                </div>
+                                <div class="receiptBox">
+                                    <p class="num">A1035</p>
+                                    <p class="info">ソウル駅(10:30) → 仁川国際空港第2ターミナル(11:10) <span class="seat">(3席)</span></p>
+                                </div>
+                            </div>
+                            <div class="comApplicant type03">
+                                <table class="basic">
+                                    <caption>영수증 조회 표(승인번호, 승인일시, 카드사, 카드번호, 할부개월, 결제, 수수료, 반환금액, 영수증 발행으로 구성)</caption>
+                                    <colgroup>
+                                        <col style="width:31.45%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <th class="left">取引番号</th>
+                                            <td class="left">railroad4m01012509041807315690</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">承認番号</th>
+                                            <td class="left">0000000</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">承認日時</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">決済種類</th>
+                                            <td class="left">クレジットカード</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">カード会社</th>
+                                            <td class="left"><span class="card">BC</span></td>
+                                        </tr>      
+                                        <tr>
+                                            <th class="left">カード番号</th>
+                                            <td class="left">0000-****-****-0000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">分割回数</th>
+                                            <td class="left">一括払い</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">決済</th>
+                                            <td class="left">10,000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">手数料</th>
+                                            <td class="left">0</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">返還金額</th>
+                                            <td class="left">12,500</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">領収書発行日</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>                                                                                 
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+
+                        
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta printBox">
+                                <button type="button" class="btn dkLine closeBtn">閉じる</button>
+                                <button type="button" class="btn blue printBtn">印刷</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

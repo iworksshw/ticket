@@ -1,0 +1,111 @@
+/* --------------------------- 로딩페이지 --------------------------- */
+.cptLoading {
+    position: relative;
+
+    // 로딩페이지 타입1 (회전형)
+    .loadingBox1 {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 11;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.4);
+
+        &::before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 13rem;
+            height: 13rem;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-image: url("/common/images/common/loading_spin.png");
+            transform-origin: center;
+            animation: loading1 1s linear infinite;
+            content: "";
+        }
+
+        .loadingImg {
+            max-width: 140px;
+            max-height: 140px;
+        }
+    }
+
+    .loadingBox4 {
+        position: fixed; top: 0; left: 0; z-index: 99; width: 100%; height: 100vh; background: rgba(0, 0, 0, 0.25); display: flex; align-items: center; justify-content: center; flex-direction: column; 
+
+        .boxArea {
+            width: 296px; height: 290px; background: #fff; border-radius: 20px; padding: 40px 24px; display: flex; align-items: center; justify-content: center; flex-direction: column; position: absolute; left: 50%; top: 50%; transform: translate3d(-50%, -50%, 0);
+
+            .tit {
+                color: #2C2C2C; text-align: center; font-size: rem(22px); font-weight: 600; line-height: 150%; margin: 16px 0 8px 0;
+
+                @include media ('mobile') {
+                    font-size: rem(20px);
+                }
+            }
+
+            .subTit {
+                color: #58595F; text-align: center; font-size: rem(16px); font-weight: 400; line-height: 160%; margin-bottom: 28px;
+
+                @include media ('mobile') {
+                    font-size: rem(15px);
+                }
+            }
+        }
+
+        .loader {
+            position: relative; width: 160px; height: 10px; margin: 100px auto; display: flex; justify-content: center; align-items: center; transform: translateY(100px);
+
+            span {
+                position: absolute; top: 0; width: 10px; height: 10px; border-radius: 50%; opacity: 0; animation: rolling 2s ease-in-out infinite; transform: translateX(-50%);
+
+                &:nth-child(1) {
+                    background: #4288FA; left: 50px; animation-delay: 0s;
+                }
+                &:nth-child(2) {
+                    background: #FF982F; left: 66px; animation-delay: 0.1s;
+                }
+                &:nth-child(3) {
+                    background: #3DC2FF; left: 82px; animation-delay: 0.2s;
+                }
+                &:nth-child(4) {
+                    background: #335F94; left: 98px; animation-delay: 0.3s;
+                }
+            }
+        }
+    }
+}
+
+/* --------------------------- 로딩페이지 애니메이션 정리 --------------------------- */
+// 로딩페이지 타입1 (회전형)
+@keyframes loading1 {
+    0% {
+        transform: translate(-50%, -50%) rotate(0);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+// 로딩페이지 타입4 
+@keyframes rolling {
+    0% {
+        opacity: 0; transform: translateX(-130px);
+    }
+    25% {
+        opacity: 1; transform: translateX(0);
+    }
+    60% {
+        opacity: 1; transform: translateX(0);
+    }
+    100% {
+        opacity: 0; transform: translateX(130px);
+    }
+}
+
+

@@ -1,0 +1,222 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약변경/반환",
+                    menu01: "승차권",
+                    menu02: "승차권 예약변경/반환",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약변경/반환 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName" title="선택 된 탭메뉴">乗車券の払戻し</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem"><button type="button" class="tabName on" title="탭메뉴">乗車券の変更</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>乗車券変更情報が正しいか確認し、下の「確認」ボタンを押してください。</h3> 
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <ul class="infoName">
+                                                            <li class="item"><span>乗車日</span><span class="em">2025-10-05</span></li>
+                                                        </ul>
+                                                        <div class="stationBox">
+                                                            <div class="station">
+                                                                <span class="name">仁川国際空港第1ターミナル</span>
+                                                                <span class="time">(05:23)</span>
+                                                            </div>
+                                                            <div class="station">
+                                                                <span class="name">ソウル駅</span>
+                                                                <span class="time">(06:07)</span>
+                                                            </div>
+                                                            <div class="statusGroup">
+                                                                <span class="status goods">商品</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">予約番号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <!-- <dl class="info">
+                                                                <dt class="tit">列車番号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl> -->
+                                                            <dl class="info">
+                                                                <dt class="tit">乗車人数</dt>
+                                                                <dd class="desc">大人 5名, 子供 1名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">座席</dt>
+                                                                <dd class="desc">3号車 8A, 8B, 8C, 8D, 9A</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">Tマネーカード (5,000₩チャージ済み)  <br class="onlyM">/ <span class="colorBlue">オプション1, オプション2</span> (1枚)
+                                                                    <br>Tマネーカード (10,000₩チャージ済み)  <br class="onlyM">/ <span class="colorBlue">オプション1, オプション2</span> (1枚)</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    <!-- 승차권+상품=총결제금액 -->
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">運賃</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">42,000₩</span> 
+                                                                <!-- <span class="won">(₩42,000)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">割引</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">3,500₩</span> 
+                                                                <!-- <span class="won">(₩3,500)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">20,000₩</span> 
+                                                                <!-- <span class="won">(20,000₩)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>                                       
+                                        </div>
+
+                                        <div class="comTicket">
+                                            <div class="totalPriceBtm">
+                                                <dl class="info">
+                                                    <dt class="tit">乗車券</dt>
+                                                    <dd class="desc">
+                                                        <span class="bold">0ウォン</span> 
+                                                        <!-- <span class="won">(₩0)</span> -->
+                                                    </dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">商品</dt>
+                                                    <dd class="desc">
+                                                        <span class="bold">-3,000₩</span> 
+                                                        <!-- <span class="won">(₩0)</span> -->
+                                                    </dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">変更手数料</dt>
+                                                    <dd class="desc">
+                                                        <span class="bold">US $1.81</span> 
+                                                        <span class="won">(₩2,000)</span>
+                                                    </dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">合計金額</dt>
+                                                    <dd class="desc">
+                                                        <span class="bold colorBlue">-1,000₩</span> 
+                                                        <!-- <span class="won">(-₩1,000)</span> -->
+                                                    </dd>
+                                                </dl>
+                                            </div>
+                                        </div>
+
+                                        <!-- 20251217 수정 -->
+                                        <div class="comTicket">
+                                            <div class="ticketChk">
+                                                <p class="ticketMsg">上記の予約情報で決済を進めますか？</p>
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox">
+                                                        <input id="rdo101" type="radio" class="iptRdo" name="rdo101"><label for="rdo101" class="iptLbl">外貨決済</label>
+                                                        <span class="text colorBlue">*マスターカードのみ使用</span> <!-- 20260115 추가 -->
+                                                    </div>
+                                                    <div class="frmChoBox">
+                                                        <input id="rdo102" type="radio" class="iptRdo" name="rdo101"><label for="rdo102" class="iptLbl">KRW(ウォン)決済</label>
+                                                    </div>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                        <!--// 20251217 수정 -->                                          
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn dkLine lg">キャンセル</button>
+                                                    <button type="button" class="btn blue lg">確認</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 승차권 예약변경/반환 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

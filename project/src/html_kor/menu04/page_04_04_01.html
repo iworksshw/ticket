@@ -1,0 +1,152 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용안내",
+                    menu01: "고객서비스",
+                    menu02: "자전거 휴대승차",
+                    menu03: "이용안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    공항철도는 <em>고객의 안전과 쾌적한 탑승</em>을 위해 자전거 휴대승차 예약을 운영하고 있습니다.
+                                </div>
+                            </div>
+                            <div class="comTitH2">
+                                <h2>이용수칙 및 주의사항</h2>
+                            </div>   
+                            <div class="comTitH4">
+                                <h4>이용가능 일자</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    주말 및 법정 공휴일
+                                </p>
+                            </div>   
+                            <div class="comTitH4">
+                                <h4>허용수량</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    지정호차(1호차, 6호차)별 4대 허용(열차 당 총 8대)
+                                </p>
+                            </div>      
+                            <span class="pubRefer">※ 열차의 맨 앞칸과 맨 뒤칸에만 자전거를 휴대승차하여야 합니다</span>
+                            <span class="pubRefer">※ 열차 당 휴대승차가 가능한 자전거 대수를 초과한 경우 다음열차를 이용해야 합니다.</span>                                                      
+                            <div class="comTitH4">
+                                <h4>승차위치</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    운전실 앞 / 이동통로 / 중앙 손잡이(봉)
+                                </p>
+                            </div> 
+                            <span class="pubRefer">※ 열차 내에서 자전거가 넘어지지 않도록 고정해야 합니다.</span>
+                            <div class="comTitH4">
+                                <h4>인원제한</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    5인 이상(단체) 자전거 휴대승차 제한​
+                                </p>
+                            </div>                              
+                            <div class="comTitH4">
+                                <h4>예약관련</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        자전거 휴대승차 예약은 선착순으로 예약 가능<br>
+                                        <span class="pubRefer">※ 예약 완료 시에는 취소 전까지 추가 신청이 불가</span>
+                                    </li>
+                                    <li class="listItem">예약 가능일은 신청일 기준 4주</li>
+                                    <li class="listItem">
+                                        역무원이 현장에서 자전거 휴대승차 예약증 확인 요구 가능
+                                        <span class="pubRefer">※ 예약증은 출력물, 캡처본, 촬영본 등 제시 가능</span>
+                                    </li>
+                                    <li class="listItem">휴대승차 예약은 제 3자에게 양도하거나 유상으로 판매 불가</li>
+                                    <li class="listItem">공항철도 운영상황에 따라 예약이 불가할 수 있음</li>
+                                </ul>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn blue lg">자전거 휴대승차 예약</button>
+                                    </div>
+                                </div>
+                            </div>                                                                                                                           
+                        </div>
+                    </div>
+                    <!--//이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

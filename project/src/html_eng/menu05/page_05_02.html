@@ -1,0 +1,134 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "Air Conditioning Quick Report",
+                    menu01: "Customer Center",
+                    menu02: "Air Conditioning Quick Request",
+                    <!-- menu03: "회원 예약조회", -->
+                    url: "../../",
+                }) %>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <div class="cptComplain">
+                        <p class="pgSubTit">
+                            You can report any <em>air conditioning or heating issues</em><br/>in real-time while using the Airport Railroad.
+                        </p>
+                        
+                        <div class="imgRadio">
+                            <ul>
+                                <li class="cold">
+                                    <input type="radio" id="cold" name="complain">
+                                    <label for="cold">
+                                        <span>It's cold</span>
+                                    </label>
+                                </li>
+                                <li class="hot">
+                                    <input type="radio" id="hot" name="complain">
+                                    <label for="hot">
+                                        <span>It's hot</span>
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <p class="pgDesc">
+                            <span>Hold on! Have you heard of the mild cooling car?</span>
+                            Car 4 heading toward Seoul Station and Car 3 heading toward Incheon Airport are currently maintained at a temperature 2°C higher than other cars!
+                        </p>
+
+                        <div class="comLog">
+                            <div class="fnCont">
+                                <div class="fnGroup">
+                                    <div class="labelBox">
+                                        <label for="trainNumber">Car Number</label>
+                                    </div>
+                                    <div class="frmGroup">
+                                        <div class="frmBox">
+                                            <input type="text" class="iptText lg" id="trainNumber" placeholder="E.g.) 2802" name="trainNumberBox">
+                                            <button class="btnReset">텍스트 지우기</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comBtnGroup">
+                            <div class="alignC">
+                                <div class="btnBox">
+                                    <button type="button" class="btn blue lg">Submit</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comGrayBox">
+                            <dl class="boxGroup">
+                                <!-- <dt class="boxTitle">
+                                    <em>칸번호는 어디에 있나요?</em>
+                                </dt> -->
+                                <dd class="boxCont">
+                                    For the door and car information, check the top right of the display screen or above the passageway between cars.
+                                    <div class="imgBox">
+                                        <ul>
+                                            <li>
+                                                <img src="../../common/images/contents/cont05_02_001.png" alt="객차번호 안내 이미지 01">
+                                            </li>
+                                            <li>
+                                                <img src="../../common/images/contents/cont05_02_002.png" alt="객차번호 안내 이미지 02">
+                                            </li>
+                                        </ul>
+                                    </div>                                    
+                                </dd>
+                            </dl>
+                        </div>
+                    </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

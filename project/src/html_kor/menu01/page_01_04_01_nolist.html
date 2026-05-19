@@ -1,0 +1,138 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName on" title="선택 된 탭메뉴">승차권</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem"><button type="button" class="tabName" title="탭메뉴">상품</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                            
+                                        <div class="comTicketH3">
+                                            <h3>
+                                                조회 시작일로부터 3개월 이내의 구매이력을 조회할 수 있습니다.
+                                            </h3>
+                                        </div>
+
+                                        <div class="cptMeeting">
+                                            <div class="meetingWrap">
+                                                <div class="meetingDate ticket">
+                                                    <div class="tit">조회일</div>
+                                                    <div class="fnGroupWrap">
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="startpicker-input" type="text" aria-label="Date">
+                                                                <div id="startpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                        <div aria-hidden="true" class="deco">~</div>
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="endpicker-input" type="text" aria-label="Date">
+                                                                <div id="endpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                        <div class="frmGroup">
+                                                            <div class="frmChoBox"><input id="chk501" type="checkbox" class="iptChk sm"><label for="chk501" class="iptLbl">전체(승차권+상품)</label></div>
+                                                            <div class="frmChoBox"><input id="chk502" type="checkbox" class="iptChk sm"><label for="chk502" class="iptLbl">승차권</label></div>
+                                                            <div class="frmChoBox"><input id="chk503" type="checkbox" class="iptChk sm"><label for="chk503" class="iptLbl">상품</label></div>
+                                                        </div>  
+                                                    </div>
+                                                    <button type="button" class="btn dkBlue">조회</button>
+                                                    <script>
+                                                        datePickerTo("startpicker-input", "startpicker-container", "endpicker-input", "endpicker-container");
+                                                        datePickerTo("startpicker-input02", "startpicker-container02", "endpicker-input02", "endpicker-container02");
+                                                    </script>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="comNoList ticket">
+                                            <p class="listText">구매하신 승차권이 없습니다.</p>
+                                        </div>
+
+                                        <!-- 열차 티켓 전용 정보박스 -->
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>이용안내</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">조회 시작일로부터 3개월 이내의 구매이력을 조회할 수 있습니다.</li>
+                                                    <li class="item"><span class="colorRed">열차가 출발하면 상품취소를 할 수 없습니다.</span></li>
+                                                    <li class="item">열차에 탑승하지 못하거나 기타 사유로 상품을 수령하지 못한 경우, 상품은 영업일 2~5일 안에 자동 취소됩니다.</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

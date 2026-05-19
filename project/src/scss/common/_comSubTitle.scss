@@ -1,0 +1,15 @@
+/* --------------------------- 브레드크럼 --------------------------- */
+.comSubTitle {
+    width: 100%; margin-top: 20px;
+    .subTitleArea {
+        h1 {
+            width: 100%; color: var(--text-color-G900, #111); text-align: center; font-size: rem(50px); font-style: normal; font-weight: 700; line-height: 65px; /* 65px */
+        }
+    }
+    @include media('mobile') {
+        .subTitleArea {
+            h1 {font-size: 30px; line-height: 39px;}
+        }
+    }
+}
+

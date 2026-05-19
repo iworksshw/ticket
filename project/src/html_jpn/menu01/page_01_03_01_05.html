@@ -1,0 +1,96 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약변경/취소",
+                    menu01: "승차권",
+                    menu02: "승차권 예약변경/취소",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 확인 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName on" title="선택 된 탭메뉴">乗車券の払戻し</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem"><button type="button" class="tabName" title="탭메뉴">乗車券の変更</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comComplete chkIco">
+                                            <div class="completeTxt">
+                                                <p class="title">
+                                                    乗車券の払戻しが正常に処理されました。
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta oneTwo">
+                                                    <button type="button" class="btn blue lg">確認</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 승차권 확인 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,427 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "일반열차 운임안내",
+                    menu01: "일반열차",
+                    menu02: "일반열차 운임안내",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 일반열차 소개 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>一般列車の運賃体系</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>적용대상 및 비고를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:30%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>区分</th>
+                                            <th>料金</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>大人</td>
+                                            <td class="left">
+                                                <em>	大人運賃（基準運賃） = 基本賃率 + 追加賃率</em><br>
+                                                ① 首都圏区間 (ソウル駅 〜 青羅国際都市駅)
+                                                <ul class="txtList">
+                                                    <li class="txtItem">基本賃率: 10km まで1,550 ウォン</li>
+                                                    <li class="txtItem">追加賃率：10km～50kmまでは5kmごとに100ウォン / 50kmを超えると8kmごとに100ウォン</li>
+                                                </ul>
+                                                ② 独立運賃区間（青羅国際都市駅 〜 仁川空港第1ターミナル駅）
+                                                <ul class="txtList">
+                                                    <li class="txtItem">基本賃率: 10km まで1,200ウォン</li>
+                                                    <li class="txtItem">追加賃率：10Kmを超えると1kmごとに130ウォン</li>
+                                                </ul>
+                                                ③  仁川空港第1ターミナル駅 〜 仁川空港第2ターミナル駅
+                                                <ul class="txtList">
+                                                    <li class="txtItem">基本賃率：10km まで1,200ウォン</li>
+                                                    <li class="txtItem">追加賃率：10Kmを超えると1kmごとに108.02ウォン</li>
+                                                </ul>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                子供 (満6歳以上、満13歳未満)
+                                            </td>
+                                            <td class="left">
+                                                <em>全区間（ソウル駅ー仁川空港第2ターミナル駅）</em>
+                                                <ul class="txtList">
+                                                    <li class="txtItem">基本運賃：550ウォン</li>
+                                                    <li class="txtItem">追加運賃：各区間別の大人の追加運賃 x 50%（50％オフ）</li>
+                                                </ul>
+                                            </td>
+                                        </tr> 
+                                        <!-- 20260128 삭제 <tr>
+                                            <td>
+                                                65歳以上の高齢者
+                                                <br>障がい者
+                                                <br>国家有功者
+                                                <br>独立有功者
+                                                <br>5.18民主化運動負傷者
+                                            </td>
+                                            <td class="left">
+                                                <em>無料（該当する身分証を提示した場合、または優待用交通カードを使用時）</em>
+                                            </td>
+                                        </tr>   -->
+                                        <tr>
+                                            <td>
+                                                幼児(満6歳未満)
+                                            </td>
+                                            <td class="left">
+                                                <em>無料（保護者1人につき幼児3人まで）</em>
+                                            </td>
+                                        </tr>  
+                                        <tr>
+                                            <td>
+                                                青少年<br>(満13歳以上、満18歳以下)
+                                            </td>
+                                            <td class="left">
+                                                <em>全区間（ソウル駅～仁川空港第2ターミナル駅）</em>
+                                                <ul class="txtList">
+                                                    <li class="txtItem">基本運賃：900ウォン</li>
+                                                    <li class="txtItem">追加運賃：各区間別の大人の追加運賃 x 80% （20%オフ）</li>
+                                                </ul>
+                                            </td>
+                                        </tr>                                                    
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>駅間の基準運賃（大人、IC系交通カードの場合)</h2>
+                            </div>
+
+                            <div class="comDataTable xl">
+                                <table class="basic">
+                                    <caption>역명, 서울, 공덕, 홍대입구, 디지털미디어시티, 마곡나루, 김포공항, 계양, 검암, 청라국제도시, 영종, 운서, 공항화물청사, 인천공항1터미널을 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:15%;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>駅名</th>
+                                            <th>ソウル</th>
+                                            <th>孔徳</th>
+                                            <th>弘大<br>入口</th>
+                                            <th>デジタルメデ<br>ィアシティ</th>
+                                            <th>麻谷<br>ナル</th>
+                                            <th>金浦<br>空港</th>
+                                            <th>桂陽</th>
+                                            <th>黔岩</th>
+                                            <th>青羅<br>国際都市</th>
+                                            <th>永宗</th>
+                                            <th>雲西</th>
+                                            <th>空港<br>貨物庁舎</th>
+                                            <th>仁川空港第1ターミナル</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>孔徳</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>弘大入口</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>デジタルメディアシティ</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>麻谷ナル</td>
+                                            <td>1,750</td>
+                                            <td>1,650</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>金浦空港</td>
+                                            <td>1,750</td>
+                                            <td>1,750</td>
+                                            <td>1,650</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>桂陽</td>
+                                            <td>1,950</td>
+                                            <td>1,850</td>
+                                            <td>1,850</td>
+                                            <td>1,750</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>   
+                                        <tr>
+                                            <td>黔岩</td>
+                                            <td>2,050</td>
+                                            <td>1,950</td>
+                                            <td>1,950</td>
+                                            <td>1,850</td>
+                                            <td>1,650</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>青羅国際都市</td>
+                                            <td>2,150</td>
+                                            <td>2,050</td>
+                                            <td>2,050</td>
+                                            <td>1,950</td>
+                                            <td>1,750</td>
+                                            <td>1,750</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>永宗</td>
+                                            <td>3,350</td>
+                                            <td>3,250</td>
+                                            <td>3,250</td>
+                                            <td>3,150</td>
+                                            <td>2,950</td>
+                                            <td>2,950</td>
+                                            <td>2,850</td>
+                                            <td>2,250</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>雲西</td>
+                                            <td>3,850</td>
+                                            <td>3,750</td>
+                                            <td>3,750</td>
+                                            <td>3,650</td>
+                                            <td>3,450</td>
+                                            <td>3,450</td>
+                                            <td>3,250</td>
+                                            <td>2,500</td>
+                                            <td>1,700</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>空港貨物庁舎</td>
+                                            <td>4,450</td>
+                                            <td>4,350</td>
+                                            <td>4,350</td>
+                                            <td>4,250</td>
+                                            <td>4,050</td>
+                                            <td>4,050</td>
+                                            <td>3,650</td>
+                                            <td>2,900</td>
+                                            <td>2,300</td>
+                                            <td>1,200</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>仁川空港 第1ターミナル</td>
+                                            <td>4,750</td>
+                                            <td>4,650</td>
+                                            <td>4,650</td>
+                                            <td>4,550</td>
+                                            <td>4,350</td>
+                                            <td>4,350</td>
+                                            <td>3,850</td>
+                                            <td>3,200</td>
+                                            <td>2,600</td>
+                                            <td>1,300</td>
+                                            <td>1,200</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                        </tr>   
+                                        <tr>
+                                            <td>仁川空港第2ターミナル</td>
+                                            <td>5,350</td>
+                                            <td>5,250</td>
+                                            <td>5,250</td>
+                                            <td>5,150</td>
+                                            <td>4,950</td>
+                                            <td>4,950</td>
+                                            <td>4,450</td>
+                                            <td>3,800</td>
+                                            <td>3,200</td>
+                                            <td>1,900</td>
+                                            <td>1,800</td>
+                                            <td>1,200</td>
+                                            <td>1,200</td>
+                                        </tr>                                               
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <span class="pubRefer">※ 単位：ウォン</span>
+                            <span class="pubRefer">※  IC系交通カードの料金です。1回用交通カードを利用する場合は100ウォンが追加されます.</span>
+                            <span class="pubRefer">※ 1回用交通カードのデポジット：500ウォン（到着駅で払い戻し）</span>
+                            
+                        </div>
+                    </div>
+                    <!--// 일반열차 소개 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul class="txtList">
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                        
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+         
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

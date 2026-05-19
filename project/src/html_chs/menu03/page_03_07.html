@@ -1,0 +1,266 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "Google街景",
+                    menu01: "普通列车",
+                    menu02: "Google街景",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <div class="infoText">提供<em>Google街景服务</em>，可详细查看机场铁路各车站的内部空间。</div>
+                            </div>
+
+                            <div class="modTabLine sticky">
+                                <div class="tabSwiper swiper-container">
+                                    <ul class="tabMenu swiper-wrapper">
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station1')" class="tabName on" title="选中的标签菜单">首尔站</button></li> 
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station2')" class="tabName" title="标签菜单">孔德站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station3')" class="tabName" title="标签菜单">弘益大学站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station4')" class="tabName" title="标签菜单">数码媒体城站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station5')" class="tabName" title="标签菜单">麻谷渡口站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station6')" class="tabName" title="标签菜单">金浦机场站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station7')" class="tabName" title="标签菜单">桂阳站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station8')" class="tabName" title="标签菜单">黔岩站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station9')" class="tabName" title="标签菜单">青罗国际城站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station10')" class="tabName" title="标签菜单">永宗站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station11')" class="tabName" title="标签菜单">云西站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station12')" class="tabName" title="标签菜单">机场货物办公楼站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station13')" class="tabName" title="标签菜单">仁川国际机场第一航站楼站</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" onclick="moveScroll('station14')" class="tabName" title="标签菜单">仁川国际机场第二航站楼站</button></li>
+                                    </ul>
+                                    <div class="swiperDirt">
+                                        <div class="dirtBox prev">
+                                            <button type="button" class="btnDirt">上一步</button>
+                                        </div>
+                                        <div class="dirtBox next">
+                                            <button type="button" class="btnDirt">下一步</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tabContianer">
+                                    <div class="tabCont on"> 
+                                        <div class="comTitH2" id="station1">
+                                            <h2>首尔站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5537674,126.9693684,2a,75y,100.59h,95.96t/data=!3m6!1e1!3m4!1svL14L_STx0y7INuJALEIJg!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地上1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.553662,126.9696305,2a,75y,100.59h,95.96t/data=!3m6!1e1!3m4!1szCeTYykK0VaaKWaqpO7TBg!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下2层​</a></p>
+                                                </div>   
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_04.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.553523,126.9697409,2a,75y,183.56h,85.61t,1.38r/data=!3m6!1e1!3m4!1sENkzlipfFENs5rWdekhhlQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下3层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_05.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5535315,126.9697404,2a,75y,183.56h,85.61t,1.38r/data=!3m6!1e1!3m4!1sTkm3ybep3E04cLyYilrlqA!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下6层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_06.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.55352,126.9697784,2a,75y,183.56h,85.61t,1.38r/data=!3m6!1e1!3m4!1sUJfQ8vyRm9yu2zefEFKJXg!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下7层​</a></p>
+                                                </div>                                               
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station2">
+                                            <h2>孔德站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_02_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.542376,126.9523305,2a,75y,301.12h,82.1t/data=!3m6!1e1!3m4!1sJy2UEeuh4okAAARDoyHctw!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_02_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.542458,126.9523009,2a,75y,301.12h,82.1t/data=!3m6!1e1!3m4!1sW1RY4VWgpzEAAARDoyHcwQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下2层​</a></p>
+                                                </div>   
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_02_04.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5423458,126.9523067,2a,75y,301.12h,82.1t/data=!3m6!1e1!3m4!1sZCXAMFOzGh8AAARDoyHc9w!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下5层​</a></p>
+                                                </div>                                          
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station3">
+                                            <h2>弘益大学站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_03_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5578359,126.9263977,2a,75y,356.89h,81.36t/data=!3m6!1e1!3m4!1sGS04rr6TgYnK8taN43vg7g!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下2层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_03_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5578229,126.9263534,2a,75y,356.89h,81.36t/data=!3m6!1e1!3m4!1sM8M_-zFf5z2nQQ_5qzWqeA!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下4层​</a></p>
+                                                </div>                                        
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station4">
+                                            <h2>数码媒体城站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_04_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5775018,126.8979104,2a,75y,131.59h,77.69t/data=!3m6!1e1!3m4!1sSQ4FH4CYWaXiRrqpympUUw!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_04_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.577493,126.8979153,2a,75y,131.59h,77.69t/data=!3m6!1e1!3m4!1snDDozEYQWB-i9M1R3TgfrQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下3层​</a></p>
+                                                </div>                                        
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station5">
+                                            <h2>麻谷渡口站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_05_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.565438,126.827436,2a,75y,73.53h,83.62t/data=!3m6!1e1!3m4!1sCGSpQ8gSjYWtpLOPRrkqHQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_05_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.565465,126.8274371,2a,75y,73.53h,83.62t/data=!3m6!1e1!3m4!1sgl131YyHKq5YqSmwGGmkNw!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下3层​</a></p>
+                                                </div>                                        
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station6">
+                                            <h2>金浦机场站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_06_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5617386,126.8022346,2a,75y,66.06h,88.7t/data=!3m6!1e1!3m4!1syrHfQw28aotxEoGV7Mg0JQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_06_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5617569,126.8024542,2a,75y,66.06h,88.7t/data=!3m6!1e1!3m4!1sRrFOPZZBDh8JgyN_BGpvcA!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下2层​</a></p>
+                                                </div>  
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_06_04.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5617558,126.8024602,2a,75y,66.06h,88.7t/data=!3m6!1e1!3m4!1sV171qM11EOxst8goLHTK6w!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下3层​</a></p>
+                                                </div>   
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_06_05.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5617634,126.8024519,2a,75y,66.06h,88.7t/data=!3m6!1e1!3m4!1seSeWHTzkmtKNQBy3bXJOFg!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地下4层​</a></p>
+                                                </div>                                         
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station7">
+                                            <h2>桂阳站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_07_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.571589,126.7363693,2a,75y,5.6h,87.89t/data=!3m6!1e1!3m4!1sgCEEZ-9AEQE3ffuL87tvhQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地上1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_07_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5716685,126.7363773,2a,75y,5.6h,87.89t/data=!3m6!1e1!3m4!1svJDjg4XFuOdKSQH91_EstQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地上2层​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station8">
+                                            <h2>黔岩站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_08_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5690249,126.6736126,2a,75y,359.56h,76.08t/data=!3m6!1e1!3m4!1sM3LXtm1Aln1Q1Ym9xBZ51A!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地上1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_08_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5691117,126.6736213,2a,75y,359.56h,76.08t/data=!3m6!1e1!3m4!1sM0qia3_NiLgfPZtxGFlQcQ!2e0!7i16384!8i8192?hl=ko" target="_blank" title="打开新窗口">前往地上2层​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station9">
+                                            <h2>青罗国际城站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_09_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5550891,126.6255962,2a,75y,279.72h,85.82t/data=!3m6!1e1!3m4!1so7_J9ORNro0AAARDoyHchg!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地上1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_09_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5551789,126.6253309,2a,75y,279.72h,85.82t/data=!3m6!1e1!3m4!1spVAgF_OcjdsAAARDoyHckA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地上2层​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station10">
+                                            <h2>永宗站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_10_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5120178,126.524606,2a,75y,127.09h,92.04t/data=!3m6!1e1!3m4!1sSNIUng45Vp4AAARE_vgQpQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地上1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_10_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5121843,126.5243534,2a,75y,127.09h,92.04t/data=!3m6!1e1!3m4!1sgdASZ2CczKUAAARE_vgQtw!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地上2层​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station11">
+                                            <h2>云西站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_11_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4929911,126.4934347,2a,75y,121.16h,79.21t/data=!3m6!1e1!3m4!1sSyETj06N3ccAAARErgIgrQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地上1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_11_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4929292,126.4936079,2a,75y,121.16h,79.21t/data=!3m6!1e1!3m4!1sK4P1uI8HEH0AAARErgIgzA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地上2层​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station12">
+                                            <h2>机场货物办公楼站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_12_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4589207,126.4776148,2a,75y,73.04h,89.86t/data=!3m6!1e1!3m4!1si-FRjB-JmbwAAARDoyHZRQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_12_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4589322,126.4776821,2a,75y,73.04h,89.86t/data=!3m6!1e1!3m4!1s5CPUhYFXMRQAAARDoyHZYA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下2层​</a></p>
+                                                </div>                                       
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station13">
+                                            <h2>仁川国际机场第一航站楼站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_13_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4473345,126.4529705,2a,75y,283.89h,88.35t/data=!3m6!1e1!3m4!1sBVh4VztHSGIAAARDoyHZfA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_13_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4474151,126.4529214,2a,75y,283.89h,88.35t/data=!3m6!1e1!3m4!1scx2v2ffYGmsAAARDoyHZjA!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下4层​</a></p>
+                                                </div>                                               
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2" id="station14">
+                                            <h2>仁川国际机场第二航站楼站</h2>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_14_02.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4691162,126.4334568,2a,75y,146.8h,90.81t/data=!3m6!1e1!3m4!1s5BveXCzPgCMAAARFcVzGjQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下1层​</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_14_03.jpg" alt=""><p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.4691043,126.4334328,2a,75y,146.8h,90.81t/data=!3m6!1e1!3m4!1sdTkklfE322oAAARFcVzGxQ!2e0!7i13312!8i6656?hl=ko" target="_blank" title="打开新窗口">前往地下3层​</a></p>
+                                                </div>                                               
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                                          
+                        </div>
+                    </div>
+                    
+
+                </div>
+                
+                        
+            </div>
+            
+        </div>
+        
+         
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

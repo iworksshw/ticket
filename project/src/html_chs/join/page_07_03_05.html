@@ -1,0 +1,106 @@
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+<div class="lytMember">
+    <div class="memberArea">
+
+        
+        <div class="memberTop">
+            
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="Arex LOGO"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">韩语</button>
+                            <ul class="dropMenu">
+                                <li><a href="#">英语</a></li>
+                                <li><a href="#">中国语</a></li>
+                                <li><a href="#">日语</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="closeBtn" type="button"><span class="blind">关闭全部菜单</span></button>
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="memberContainer" id="container">
+
+            
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <h1 class="loginHeadline">密码更改指南</h1>
+                            <p class="loginHeadText">为安全保护您的个人信息，并预防因个人信息被盗用而造成的损害，建议定期更改密码。</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            
+                            <div class="comLog">
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passNow">当前密码</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="text" class="iptText lg" id="passNow" placeholder="비밀번호를 입력해주세요." name="passNow">
+                                                <button class="btnReset">清除文本</button><span class="errMsg" id="passwordCfmError">请输入密码（英文字母、数字组合，10～20个字符）。</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passAfter">新密码</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passAfter" placeholder="신규 비밀번호를 입력해주세요." name="passAfter">
+                                                <button class="btnReset">清除文本</button>
+                                            </div>
+                                        </div>
+                                        <div class="chkGroup">
+                                            <div class="chkItem chkBlue">10～20个字符</div> 
+                                            <div class="chkItem chkGray">英文字母</div>
+                                            <div class="chkItem chkGray">数字</div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passwordCfm">确认密码</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passwordCfm" placeholder="비밀번호를 입력해주세요." name="passwordCfm" aria-describedby="passwordCfmError">
+                                                <button class="btnReset">清除文本</button><span class="errMsg" id="passwordCfmError">密码不一致。</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">30天后更改</button>
+                                <button type="button" class="btn dkBlue lg">更改密码</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

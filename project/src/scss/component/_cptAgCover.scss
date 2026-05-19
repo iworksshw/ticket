@@ -1,0 +1,275 @@
+.cptAgCover {
+    //titMain - 동그라미 없는 타이틀
+    > * {
+        display:block; width:100%;
+
+        @include media ('mobile') {
+            width:auto;
+        }
+    }
+
+    .titMain {
+        font-size:rem(22px); font-weight:600; line-height:150%; color:var(--text-color-G900);
+
+        @include media ('mobile') {
+            font-size:rem(20px);
+        }
+
+        &:not(:first-of-type) {
+            margin-top:60px;
+        }
+    } 
+    
+    //tit02 - 동그라미 있는 타이틀
+    .tit02 {
+        position:relative; padding-left:24px; font-size:rem(20px); font-weight:700; line-height:160%; color:var(--text-color-G900); margin:32px 0 12px;
+
+        @include media ('mobile') {
+            font-size:rem(18px);
+        }
+
+        &::before {
+            content:""; width: 16px; height: 16px; background: url(/common/images/common/ic_16_tit_h4.svg) center no-repeat; display: block; position: absolute; left: 0; top: 8px;
+        }
+    }
+
+    //desc - 일반 디스크립션
+    .desc {
+        font-size:rem(18px); font-weight:400; line-height:160%; color:var(--text-color-G800);
+
+        @include media ('mobile') {
+            font-size:rem(17px);
+        }
+
+        .desc02 {
+            margin:12px 0 12px 8px;
+
+            @include media ('mobile') {
+                margin:12px 0 12px 4px;
+            }
+        }
+    }
+
+    //desc02 - 8px 여백 디스크립션
+    .desc02 {
+        margin:12px 0 0 8px; font-size:rem(18px); font-weight:400; line-height:160%; color:var(--text-color-G800);
+
+        @include media ('mobile') {
+            font-size:rem(17px); margin:12px 0 0 4px;
+        }
+    }
+
+    //desc03 - 20px 여백 디스크립션
+    .desc03 {
+        margin:8px 0 0 20px; font-size:rem(18px); font-weight:400; line-height:160%; color:var(--text-color-G800);
+
+        @include media ('mobile') {
+            font-size:rem(17px); margin:8px 0 0 12px;
+        }
+    }
+    //desc04 - 28px 여백 디스크립션
+
+    //formerLink - 이전약관보기 링크
+    .formerLink {
+        position:relative; 
+        
+        ul {
+            display:flex; flex-flow: column; align-items: flex-start; justify-content: flex-start; gap:10px; margin-top:12px;
+
+            li {
+                width:max-content;
+
+                a {
+                    display:inline-block; width:max-content; font-size:rem(18px); font-weight:400; line-height:160%; color:var(--text-color-G700);
+
+                    @include media ('mobile') {
+                        font-size:rem(17px);
+                    }
+                }
+            }
+        }
+    }
+    
+    .colorBlue {color: var(--color-primary-blue-500);}
+    .bold {font-weight: 600; color: var(--text-color-G700, #3A3F49);}
+
+    //iconList - 개인정보처리방침 아이콘 목록
+
+    //accordion
+    .accordion {
+        width:100%; position:relative; margin-top:28px;
+
+        .accBtn {
+            width:100%; position:relative; padding:20px 28px; text-align:left; background:var(--bg-color-B100); border-radius:8px;
+
+            span {
+                font-size:rem(20px); font-weight:700; line-height:160%; color:var(--text-color-G800);
+            }
+
+            @include media('tablet') {
+                padding:12px 80px 12px 16px; 
+                span {
+                    font-size:rem(18px);
+                }
+            }
+        }
+        button {
+            width:100%; position:relative; padding:20px 28px; text-align:left; background:var(--bg-color-B100); border-radius:8px;
+
+            span {
+                font-size:rem(20px); font-weight:700; line-height:160%; color:var(--text-color-G800);
+            }
+
+            &::after {
+                content:''; position:absolute; top:50%; right:28px; width:24px; height:24px; background:url(/common/images/common/ic_24_accArr.svg)50% 50% no-repeat;
+                transform:translateY(-50%); 
+            }
+            @include media('tablet') {
+                padding:12px 80px 12px 16px; 
+                span {
+                    font-size:rem(18px);
+                }
+            }
+        }
+
+        .accCont {
+            padding: 28px 28px 32px; font-size:rem(18px); font-weight:400; line-height:160%; color:var(--text-color-G800);
+
+            //display:none;
+            @include media('tablet') {
+                padding:20px 16px 16px 16px; 
+                span {
+                    font-size:rem(17px);
+                }
+            }
+        }
+
+        &.on {
+            button {
+                &::after {
+                    transform: translateY(-50%) rotate(180deg);
+                }
+            }
+
+            .accCont {
+                display:block;
+            }
+        }
+    }
+
+    //table
+    .agTable {
+        width:100%; margin-bottom: 10px; position:relative; overflow: auto;
+
+        table {
+            width:100%; border-collapse:collapse; border-top:1px solid var(--text-color-G900);
+            caption {width: 1px; height: 1px; position: absolute; left: -9999px; top: 0; opacity: 0.01;}
+            thead {
+                tr {
+                    th {
+                        border-bottom:1px solid var(--border-color-G300); background:var(--bg-color-G100); border-right:1px solid var(--border-color-G300); border-left:1px solid var(--border-color-G300); padding:16px;
+                        font-size:rem(18px); font-weight:600; line-height:160%; color:var(--text-color-G900); line-height:160%;
+                        &:last-of-type {
+                            border-right:0;
+                        }
+                        &:first-of-type {
+                            border-left:0;
+                        }
+                    }
+                }
+            }
+
+            tbody {
+                tr {
+                    td {
+                        border-bottom:1px solid var(--border-color-G300); border-right:1px solid var(--border-color-G300); border-left:1px solid var(--border-color-G300);
+                        padding:16px; font-size:rem(18px); font-weight:400; line-height:160%; color:var(--text-color-G800); text-align:center;
+                        &:last-of-type {
+                            border-right:0;
+                        }
+                        &:first-of-type {
+                            border-left:0;
+                        }
+
+                        &.left {
+                            text-align:left;
+                        }
+
+                        &.right {
+                            text-align:right;
+                        }
+                    }
+                }
+            }
+            @include media('pcs') {
+                min-width: 760px;
+                thead {
+                    tr {
+                        th {
+                            padding:8px; font-size:rem(16px);
+                        }
+                    }
+                }
+                tbody {
+                    tr {
+                        td {
+                            padding:8px; font-size:rem(16px);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .textR {
+        width: 100%; margin-top: 12px; text-align: right; color: var(--text-color-G800, #24272D); font-size: rem(18px); line-height: 160%;
+        @include media('mobile') {font-size: rem(17px);}
+    }
+    .agImgList {
+        width: 100%; margin-bottom: 60px; display: flex; flex-wrap: wrap; row-gap: 24px;
+        .agItem {
+            width: 33.3333%; padding: 164px 20px 24px;
+            &:nth-child(1) {background: url(/common/images/common/ic_120_ag01.png) center 24px no-repeat;}
+            &:nth-child(2) {background: url(/common/images/common/ic_120_ag02.png) center 24px no-repeat;}
+            &:nth-child(3) {background: url(/common/images/common/ic_120_ag03.png) center 24px no-repeat;}
+            &:nth-child(4) {background: url(/common/images/common/ic_120_ag04.png) center 24px no-repeat;}
+            &:nth-child(5) {background: url(/common/images/common/ic_120_ag05.png) center 24px no-repeat;}
+            &:nth-child(6) {background: url(/common/images/common/ic_120_ag06.png) center 24px no-repeat;}
+            .agBox {
+                .tit {
+                    color: var(--text-color-G900, #111); text-align: center; font-size: rem(20px); font-style: normal; font-weight: 700; line-height: 160%;
+                }
+                .desc {
+                    margin-top: 12px; color: var(--text-color-G600, #565B64); text-align: center; font-size: rem(16px); font-style: normal; font-weight: 400; line-height: 160%;
+                }
+            }
+        }
+        @include media('pcs') {
+            margin-bottom: 40px; row-gap: 20px;
+            .agItem {
+                width: 100%; padding: 0 0 0 92px; //height: 80px;
+                &:nth-child(1) {background: url(/common/images/common/ic_120_ag01.png) left top / 80px no-repeat;}
+                &:nth-child(2) {background: url(/common/images/common/ic_120_ag02.png) left top / 80px no-repeat;}
+                &:nth-child(3) {background: url(/common/images/common/ic_120_ag03.png) left top / 80px no-repeat;}
+                &:nth-child(4) {background: url(/common/images/common/ic_120_ag04.png) left top / 80px no-repeat;}
+                &:nth-child(5) {background: url(/common/images/common/ic_120_ag05.png) left top / 80px no-repeat;}
+                &:nth-child(6) {background: url(/common/images/common/ic_120_ag06.png) left top / 80px no-repeat;}
+                .agBox {
+                    padding-top: 28px;
+                    .tit {
+                        text-align: left; font-size: rem(18px);
+                    }
+                    .desc {
+                        margin-top: 4px;  text-align: left; font-size: rem(15px);
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* 약관 예외 */
+.modTab:has(.cptAgCover) {
+    @include media('mobile') {
+        .tabMenu .tabItem .tabName {height: 100%;}
+    }
+}

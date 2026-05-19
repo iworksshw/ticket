@@ -1,0 +1,578 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "首爾站",
+                    menu01: "直達列車",
+                    menu02: "車站資訊",
+                    menu03: "首爾站",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">      
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comLocaTab">
+                                <div class="present"><a href="javascript:void(0)"><span class="stnNum">A01</span> <span class="stnNm">首爾站</span></a></div>
+
+                                
+                                <div class="stnLink jsStart"><a href="javascript:void(0)" class="prev">孔德</a></div>
+
+                            </div>
+
+                            <div class="modTab">
+                                <div class="tabSwiper swiper-container toMob">
+                                    <ul class="swiper-wrapper tabMenu tab3">
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="已選的分頁選單">直達列車時刻表(平日)</button></li> 
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">直達列車時刻表(假日)</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">基本資訊</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    
+                                    <div class="tabCont on"> 
+                                        <div class="comSchedule">
+                                            <div class="optButton">
+                                                <div class="buttons">
+                                                    <button type="button" class="sched">所有列車時刻表</button>
+                                                    <button type="button" class="print">列印</button>
+                                                </div>
+                                            </div>
+
+                                            <div class="schedTable">
+                                                <div class="comDataTable left">
+                                                    <table>
+                                                        <colgroup>
+                                                            <col width="100px" class="pcBlind">
+                                                            <col width="auto">
+                                                        </colgroup>
+                                                        <thead>
+                                                            <tr>
+                                                                <th class="pcBlind">時間</th>
+                                                                <th><span>首爾站</span>方向</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td class="pcBlind">終點站</td>
+                                                                <td>
+                                                                    <ul class="frmGroup">
+                                                                        <li class="frmChoBox"><input id="chk501" type="checkbox" class="iptChk sm blue" checked><label for="chk501" class="iptLbl"><span>首爾</span>(普通列車)</label></li>
+                                                                        <li class="frmChoBox"><input id="chk502" type="checkbox" class="iptChk sm green" checked><label for="chk502" class="iptLbl"><span>數位媒體城</span>(普通列車)</label></li>
+                                                                        <li class="frmChoBox"><input id="chk503" type="checkbox" class="iptChk sm red" checked><label for="chk503" class="iptLbl">直達列車</label></li>
+                                                                        <li class="frmChoBox"><input id="chk504" type="checkbox" class="iptChk sm black" checked><label for="chk504" class="iptLbl">全部</label></li>
+                                                                    </ul>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">5</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="blue on">23</span> <span class="green on">24</span> <span class="blue on">31</span> <span class="green on">37</span> <span class="blue on">44</span> <span class="green on">53</span> <span class="red on">58</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">6</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">7</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">8</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">9</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">10</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">11</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">12</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">13</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">14</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">15</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">16</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">17</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">18</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">19</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">20</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">21</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">22</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">23</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="pcBlind">24</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                                <div class="comDataTable right">
+                                                    <table>
+                                                        <colgroup>
+                                                            <col width="100px">
+                                                            <col width="auto">
+                                                        </colgroup>
+                                                        <thead>
+                                                            <tr>
+                                                                <th>時間</th>
+                                                                <th><span>仁川機場第二航廈</span>方向</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>終點站</td>
+                                                                <td>
+                                                                    <ul class="frmGroup">
+                                                                        <li class="frmChoBox"><input id="chk505" type="checkbox" class="iptChk sm blue" checked><label for="chk505" class="iptLbl"><span>首爾</span>(普通列車)</label></li>
+                                                                        <li class="frmChoBox"><input id="chk506" type="checkbox" class="iptChk sm green" checked><label for="chk506" class="iptLbl"><span>數位媒體城</span>(普通列車)</label></li>
+                                                                        <li class="frmChoBox"><input id="chk507" type="checkbox" class="iptChk sm red" checked><label for="chk507" class="iptLbl">直達列車</label></li>
+                                                                        <li class="frmChoBox"><input id="chk508" type="checkbox" class="iptChk sm black" checked><label for="chk508" class="iptLbl">全部</label></li>
+                                                                    </ul>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>5</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="blue on">23</span> <span class="green on">24</span> <span class="blue on">31</span> <span class="green on">37</span> <span class="blue on">44</span> <span class="green on">53</span> <span class="red on">58</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>6</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>7</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>8</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>9</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>10</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>11</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>12</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>13</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>14</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>15</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>16</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>17</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>18</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>19</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>20</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>21</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>22</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>23</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>24</td>
+                                                                <td class="arg01">
+                                                                    <div class="minCov"><span class="green on">01</span> <span class="blue on">07</span> <span class="green on">10</span> <span class="red on">12</span> <span class="blue on">16</span> <span class="green on">23</span> <span class="blue on">30</span> <span class="red on">38</span> <span class="blue on">40</span> <span class="green on">46</span> <span class="red on">54</span></div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="tabCont">直達列車時刻表(假日)</div>
+                                    
+                                    <div class="tabCont">
+                                        <div class="comInfoBox comInfoBoxImg">
+                                            <div class="boxArea">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_01.jpg" alt=""></div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <dl class="infoBox">
+                                                        <dt class="tit"><em>首爾站</em></dt>
+                                                        <dd class="desc">
+                                                            <div class="comBasicText">
+                                                                <ul class="bList">
+                                                                    <!-- <li class="listItem"><em>電話</em>：1599-7788</li> -->
+                                                                    <li class="listItem"><em>地址</em>：首爾特別市龍山區青坡路378(東子洞) 機場鐵路首爾站</li>
+                                                                    <li class="listItem"><em>停車位</em>：120格(含身障車位5格)、自行車停放架20個</li>
+                                                                    <li class="listItem"><em>轉乘路線</em>：首爾地鐵1、4號線、GTX-A及京釜線(KTX)</li>
+                                                                    <li class="listItem"><em>簡介</em>：作為機場鐵路直達列車與普通列車的起迄站，設有都心機場航廈。車站位於首爾市中心，扮演文化、經濟與交通樞紐的角色。可轉乘京釜線(KTX)、首爾地鐵1號線、4號線與GTX-A。</li>
+                                                                </ul>
+                                                            </div>
+                                                        </dd>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>Google街景</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>首爾站</h4>
+                                        </div>                                                                                                     
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_02.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地上1樓</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_03.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地下2樓</a></p>
+                                                </div>   
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_04.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地下3樓</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_05.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地下6樓</a></p>
+                                                </div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_06.jpg" alt=""><p class="imgTxt"><a href="javascript:void(0)" target="_blank" title="在新視窗開啟">前往地下7樓</a></p>
+                                                </div>                                               
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>主要設施</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>主要設施指南</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>主要設施指南表(由車站結構、月台及月台安全門設施、停車位、自行車停放架、車站自動化設備、其他組成)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>車站結構</th>
+                                                        <td class="left">地上2層、地下7層、1號線與4號線轉乘通道</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>月台及月台安全門設施</th>
+                                                        <td class="left">電梯10台、手扶梯28台(含4台電動步道)、月台安全門80扇(電梯位置：往黔岩/仁川機場第二航廈方向乘車位置4-1、4-3)</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>停車位</th>
+                                                        <td class="left">120格</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>自行車停放架</th>
+                                                        <td class="left">20個(位於15號出口)</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>車站自動化設備</th>
+                                                        <td class="left">自動售票機15台、自動繳費機2台、保證金退費機3台、自動驗票閘門38台</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>其他</th>
+                                                        <td class="left">都心機場航廈、會議室、餐廳、便利商店、麵包店</td>
+                                                    </tr>                                                            
+                                                </tbody>
+                                            </table>                                                
+                                        </div> 
+                                        <div class="comTitH4">
+                                            <h4>停車費指南</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>停車費表(由類別、前30分鐘、每追加10分鐘、1日、月票組成)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>類別</th>
+                                                        <td class="left">費用(韓元)</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>基本(30分鐘)</th>
+                                                        <td class="left">3,500</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>加收(每10分鐘)</th>
+                                                        <td class="left">1,000</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>1日(24小時)</th>
+                                                        <td class="left">40,000</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>月票</th>
+                                                        <td class="left">180,000</td>
+                                                    </tr>                                                             
+                                                </tbody>
+                                            </table>                                                
+                                        </div><span class="pubCaption">停車費5折優惠對象：身障車輛、輕型車、直達列車往返票據憑證持有者</span><div class="comTitH4">
+                                            <h4>身障者服務設施指南</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>身障者服務設施指南表(由行動不便者、視障者組成)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>行動不便者</th>
+                                                        <td class="left">設有輪椅專用自動驗票閘門、樓梯扶手、身障專用電梯</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>視障者</th>
+                                                        <td class="left">設有月台警示觸感磚、導盲磚、樓梯扶手點字標示、語音導引器與觸覺地圖</td>
+                                                    </tr>                                                             
+                                                </tbody>
+                                            </table>                                                
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>車站圖片</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>首爾站建築圖片</h4>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_07.jpg" alt=""></div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_08.jpg" alt=""></div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_09.jpg" alt=""></div>
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_10.jpg" alt=""></div>
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>首爾站緊急避難路線</h2>
+                                        </div>
+                                        <div class="comImgWrap">
+                                            <div class="imgGroup">
+                                                <div class="imgArea"><img src="/common/images/contents/cont_03_04_01_01_11.jpg" alt="" aria-describedby="cont_03_04_01_01_11"></div>
+                                            </div>
+                                        </div>
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="infoBtn"><a href="#" target="_blank" class="btn dkLine downIcon  lg">緊急避難路線PDF</a></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>負責單位</dt>
+                                <dd>
+                                    <ul>
+                                        <li>營運企劃處</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                
+            </div>
+            
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,93 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "회의실 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 예약내역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comGrayBox">
+                                <dl class="boxGroup">
+                                    <dt class="boxTitle">
+                                        <em>회의실 이용안내</em>
+                                    </dt>
+                                    <dd class="boxCont">
+                                        <div class="comBasicText">
+                                            <ul class="bList">
+                                                <li class="listItem">
+                                                    회의실 예약 신청 후 24시간 이내에 온라인 결제가 완료 되어야 정상적으로 예약이 완료됩니다.<br>
+                                                    <span class="db">만약, 24시간 이내에 온라인 결제가 완료되지 않으면 예약신청 건은 자동취소 됩니다.</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </dd>
+                                </dl>
+                            </div>
+                            <div class="comNoList history">
+                                <p class="listText">예약하신 정보가 없습니다.</p>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn blue lg">회의실 예약하기</button>
+                                    </div>
+                                </div>
+                            </div>                            
+                        </div>
+                    </div>
+                    <!--// 체험학습 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

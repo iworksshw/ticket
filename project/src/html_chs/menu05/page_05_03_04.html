@@ -1,0 +1,276 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "客户心声",
+                    menu01: "客服中心",
+                    menu02: "客户心声",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem">带<span class="required">&ldquo;*&rdquo;</span>号的为必填项，请务必填写。</li>
+                                    <li class="descItem"><em class="blue">为了能够向您提供准确的答复，请填写准确的个人信息，如真实姓名、联系方式等。</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>填写客户心声</h2>
+                                <p><span class="required">*</span>必填项目</p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px" />
+                                        <col width="*" />
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th><span class="required">*</span>填写人</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>填写人</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="请输入填写人"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>手机号码</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>手机号码</div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="手机号前三位" />
+                                                    </div><span>-</span><div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="手机号中间三位或四位" />
+                                                    </div><span>-</span><div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="手机号后四位" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>标题</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>标题</div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="请输入标题"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>类别</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>类别</div>
+                                                <select name="" id="" title="请选择类别" class="iptSlt frmMd" title="请选择类别">
+                                                    <option value="">选择</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>使用区间</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>使用区间</div>
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="使用区间 出发 选择" class="iptSlt tiny" title="使用区间 出发 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow"><span class="blind">从左向右2个箭头重叠的图示</span></div>
+                                                    <select name="" id="" title="使用区间 到达 选择" class="iptSlt tiny" title="使用区间 到达 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>乘车时间</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>乘车时间</div>
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="乘车时间 出发 选择" class="iptSlt tiny" title="乘车时间 出发 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow"><span class="blind">从左向右2个箭头重叠的图示</span></div>
+                                                    <select name="" id="" title="下车时间 到达 选择" class="iptSlt tiny" title="下车时间 到达 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>电子邮箱地址</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>电子邮箱地址</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="请输入电子邮箱地址"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>内容</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>内容</div>
+                                                <textarea name="" id="" class="iptTextArea" placeholder="내용을 입력해 주세요." title="请输入内容"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>附件</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>附件</div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">删除</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">选择文件</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">添加附件</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">* 容量限制：5MB</div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agAll">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                                            <label for="agreeAll" class="iptLbl">全部同意</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">同意个人信息收集及使用目的。</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">机场铁路为提供&ldquo;客户心声&rdquo;服务，收集以下内容的个人信息：<br><br>[个人信息收集及使用目的]​
+<br> 机场铁路将所收集的个人信息仅用于以下目的，除此以外不会用于其他用途。<br>- 处理投诉事项​<br><br> [收集的个人信息项目]​<br> - 必填：姓名、电话号码、电子邮箱地址（本人身份验证）<br><br> [个人信息的保存期限]​<br> - 1年<br><br> 公司原则上会在达成个人信息的收集及使用目的后，按内部规定销毁该信息。但若根据相关法律法规需要保存时，公司将在法律法规规定的期限内保存会员信息。<br>- 关于合同或撤销申购等的记录：5年<br> - 有关款项支付及商品等供应的记录：5年<br> - 有关消费者投诉或纠纷处理的记录：3年<br><br> 您可以不同意上述个人信息的收集及使用。但上述收集的个人信息是处理&ldquo;客户心声&rdquo;所必需的内容，如果您不同意，则无法提交&ldquo;客户心声&rdquo;。<br></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">同意将个人信息用于营销／宣传目的。</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">[收集目的]<br> 其他新服务、新产品或活动信息通知，服务使用统计等营销及广告用途<br> [收集项目]<br> 姓名、电子邮箱地址、电话号码​<br> [保存及使用期限]<br> 自收集之日起1年<br> * 您有权拒绝同意，并且无论是否同意营销，均可提交&ldquo;客户心声&rdquo;。但若不同意，将无法收到上述目的中注明的服务。</div>
+                                    </div>
+                                </div>
+
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk403" type="checkbox" class="iptChk sm"><label for="chk403" class="iptLbl">同意本人已满14周岁。</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">根据《网站使用条款》第8条（服务的使用），机场铁路限制未满14周岁用户注册会员及发帖。<br>此程序用于确认发布人本人其已满14周岁，如不同意，将无法提交&ldquo;客户心声&rdquo;留言。</div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">取消</button>
+                                        <button type="button" class="btn blue lg">提交</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>负责部门</dt>
+                                <dd>
+                                    <ul>
+                                        <li>营业开发处</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

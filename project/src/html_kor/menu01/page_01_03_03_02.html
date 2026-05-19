@@ -1,0 +1,223 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약변경/반환",
+                    menu01: "승차권",
+                    menu02: "승차권 예약변경/반환",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약변경/반환 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName" title="선택 된 탭메뉴">승차권 반환</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem"><button type="button" class="tabName on" title="탭메뉴">승차권 변경</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <ul class="infoName">
+                                                            <li class="item"><span>승차일</span><span class="em">2025-10-05</span></li>
+                                                        </ul>
+                                                        <div class="stationBox">
+                                                            <div class="station">
+                                                                <span class="name">서울역</span>
+                                                                <span class="time">(06:07)</span>
+                                                            </div>
+                                                            <div class="station">
+                                                                <span class="name">인천공항 1터미널</span>
+                                                                <span class="time">(05:23)</span>
+                                                            </div>
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">예약번호</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">열차번호</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">탑승인원</dt>
+                                                                <dd class="desc">어른 3명, 어린이 2명</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">열차좌석</dt>
+                                                                <dd class="desc">5호차 (5D, 6A, 6B, 6C, 6D)</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">상품</dt>
+                                                                <dd class="desc">5,000원 충전된 교통카드 <br class="onlyM">/ <span class="colorBlue">옵션1, 옵션2</span> (1개)
+                                                                    <br>5,000원 충전된 교통카드 <br class="onlyM">/ <span class="colorBlue">옵션1, 옵션2</span> (1개)</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    <!-- 승차권+상품=총결제금액 -->
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">승차권</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">42,000원</span> 
+                                                                <!-- <span class="won">(₩50,500)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">상품</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">20,000원</span> 
+                                                                <!-- <span class="won">(₩20,000)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">총 결제 금액</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold colorBlue">62,000원</span> 
+                                                                <!-- <span class="won">(₩75,500)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="comTicketH3">
+                                                <h3>열차를 조회하고 변경할 열차를 선택하세요.</h3>
+                                            </div>
+                                            
+                                            <div class="ticketSearch">
+                                                <ul class="srhList">
+                                                    <li class="srhItem">
+                                                        <dl class="srhBox">
+                                                            <dt class="tit"><label for="srh001">출발역</label></dt>
+                                                            <dd class="desc"><input type="text" placeholder="어디서 출발하세요?" id="srh001" value="인천공항 1터미널"></dd>
+                                                        </dl>
+                                                        <button class="btnChange">출발역/도착역 바꾸기</button>
+                                                        <dl class="srhBox">
+                                                            <dt class="tit"><label for="srh002">도착역</label></dt>
+                                                            <dd class="desc"><input type="text" placeholder="어디로 갈까요?" id="srh002" value="서울역"></dd>
+                                                        </dl>
+                                                    </li>
+                                                    <li class="srhItem">
+                                                        <dl class="srhBox">
+                                                            <dt class="tit"><label for="srh003">날짜</label></dt>
+                                                            <dd class="desc"><input type="text" placeholder="언제 떠나실 건가요?" id="srh003" value="2025-10-23 00:00"></dd>
+                                                        </dl>
+                                                    </li>
+                                                    <li class="srhItem">
+                                                        <dl class="srhBox">
+                                                            <dt class="tit"><label for="srh004">인원</label></dt>
+                                                            <dd class="desc"><input type="text" placeholder="몇명에서 가시나요?" id="srh004" value="성인 2명, 어린이 1명" disabled></dd>
+                                                        </dl>
+
+                                                        <button class="btnSearch" disabled>열차 조회</button>
+                                                    </li>
+                                                </ul>
+                                            </div>
+
+                                        </div>
+
+                                        
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox">
+                                                    <button type="button" class="btn dkLine list">더보기</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- 열차 티켓 전용 정보박스 -->
+                                        <!-- 20251118 텍스트 수정 -->
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>이용안내</h4></div>
+                                                <div class="boxTitle">승차권예약</div>
+                                                <ul class="boxList">
+                                                    <li class="item">승차권 예약은 <em>출발 20분 전까지 가능</em>하며, <em>예약 후 20분 이내 결제</em>가 필요합니다. (최대 60일 이내 예약가능)</li>
+                                                    <li class="item">어른, 어린이를 포함하여 총 12명까지 예약이 가능합니다.</li>
+                                                    <li class="item">유아가 1인을 초과하거나 좌석이 필요한 경우 어린이로 승차권 구매하셔야 합니다.</li>
+                                                    <li class="item"><em>휠체어 좌석은 현장구매</em>만 가능합니다.</li>
+                                                </ul>
+                                                <div class="boxTitle">열차 탑승</div> 
+                                                <ul class="boxList">
+                                                    <li class="item">직통열차 출발 30분 전부터 게이트 진입이 가능하며, <em>출발시각 3분전까지</em> 직통열차 승강장에 도착하셔야 합니다.</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <!-- //20251118 텍스트 수정 -->
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 승차권 예약변경/반환 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

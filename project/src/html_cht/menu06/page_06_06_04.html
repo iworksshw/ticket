@@ -1,0 +1,145 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "我的優惠券",
+                    menu01: "我的頁面",
+                    menu02: "我的優惠券",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                        
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">贈送現有優惠券</div> 
+                    <div class="popCont">
+                        
+                        <div class="comCoupon">
+                            
+                            <div class="couponBox couponTxt">
+                                <div class="imgWrap"><span class="img" aria-hidden="true"></span> <span class="blind">優惠券arex</span></div>
+                                <div class="txt">
+                                    <p class="tit">2025年都心機場航廈優秀使用旅客回饋</p>
+                                    <p class="discount">折價10,000韓元</p>
+                                    <div class="date">
+                                        <p class="dateTxt">有效期限 <span class="dateNum">至2025-11-01</span></p>                                            
+                                    </div>
+                                </div>
+                            </div>                                
+                            </div>
+                        <div class="comApplicant type02">
+                            <div class="basic">
+                                <table>
+                                    <colgroup>
+                                        <col width="160px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <caption>包含收件人與留言內容的表格</caption>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left border"><em>收件人</em></th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <div class="frmBox">
+                                                        <input type="text" class="iptText" placeholder="이메일 주소를 입력해주세요." title="電子郵件地址">
+                                                    </div>
+                                                    <button type="button" class="btn gLine">確認電子郵件</button>
+                                                </div>
+                                            </td>
+                                        <tr>
+                                            <th class="left border"><em>留言內容</em></th>
+                                            <td class="left">
+                                                <textarea name="" id="" class="iptTextArea" placeholder="공항철도 할인쿠폰을 선물로 보내드립니다." title="輸入要贈送的優惠券"></textarea>
+                                            </td>
+                                        </tr>                                            
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>               
+                        <div class="comTicketBox">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">您可將現有優惠券贈送給機場鐵路會員。</li>
+                                    <li class="item">以禮物形式收到的優惠券將自動登錄至收件人的<em>[我的優惠券]</em>中。</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn blue">贈送禮物</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

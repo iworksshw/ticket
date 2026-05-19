@@ -1,0 +1,267 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">5,000韓元加值交通卡</div> 
+                    <div class="popCont">
+                        
+                        <div class="cptProduct">
+                            <div class="productArea">
+                                <div class="productBox">
+                                    
+                                    <div class="swiper-container productSlide">
+                                        <div class="arrowBox">
+                                            <button class="btnArrow prev"></button>
+                                            <button class="btnArrow next"></button>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                        <ul class="swiper-wrapper">
+                                            <li class="swiper-slide"><img src="/common/images/contents/cont_01_01_16_001.jpg" alt="" /></li>
+                                            <li class="swiper-slide"><img src="/common/images/contents/cont_01_01_16_001.jpg" alt="" /></li>
+                                            <li class="swiper-slide"><img src="/common/images/contents/cont_01_01_16_001.jpg" alt="" /></li>
+                                        </ul>
+                                    </div>  
+                                    <script>productSlide();</script>
+                                    <div class="productPay">
+                                        <p class="tit">5,000韓元加值交通卡</p>
+                                        <p class="subTit">10,000韓元</p>
+                                        
+                                        <div class="infoOption">
+                                            <div class="box">
+                                                <div class="txt">選項名稱</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox">
+                                                        <select class="iptSlt" title="選項分類">
+                                                            <option value="">選擇</option>
+                                                            <option value="">選擇1</option>
+                                                            <option value="">選擇2</option>
+                                                            <option value="">選擇3</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="box">
+                                                <div class="txt">選項名稱</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox">
+                                                        <select class="iptSlt" title="選項分類">
+                                                            <option value="">選擇</option>
+                                                            <option value="">選擇1</option>
+                                                            <option value="">選擇2</option>
+                                                            <option value="">選擇3</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <dl class="info">
+                                            <dt class="top"><span class="cardTxt">5,000韓元加值交通卡</span></dt>
+                                            <dd class="desc">
+                                                <div class="pubIncDec">
+                                                    <button type="button" class="btnNum minus" disabled="">-1</button><span class="textNum">0<span class="blind">個</span></span><button type="button" class="btnNum plus">+1</button>
+                                                </div>
+                                            </dd>
+                                        </dl>
+                                        
+                                        <dl class="info">
+                                            <dt class="top"><span class="cardTxt">5,000韓元加值交通卡/選項1/選項2<button type="button" class="deleteBtn">刪除</button></span></dt>
+                                            <dd class="desc">
+                                                <div class="pubIncDec">
+                                                    <button type="button" class="btnNum minus" disabled="">-1</button><span class="textNum">0<span class="blind">個</span></span><button type="button" class="btnNum plus">+1</button>
+                                                </div>
+                                            </dd>
+                                            <dd class="subDesc">10,000韓元</dd>
+                                        </dl>
+                                        <div class="payTit">
+                                            <p class="txt">總付款金額</p>
+                                            <p class="money">10,000韓元</p>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                                <div class="boxArea">
+                                    <div class="detailBox">
+                                        <div class="modTab">
+                                            <div class="tabSwiper toMob">
+                                                <ul class="tabMenu tabMenu1 on">
+                                                    <li class="tabItem"><button type="button" class="tabName" title="已選的分頁選單">商品詳情</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="分頁選單">商品領取說明</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="分頁選單">退貨/換貨方式</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="editorBox">
+                                            <p class="boxTit">商品詳情</p>
+                                            <ul class="editorList">
+                                                <li class="item">1.5,000韓元加值交通卡（總額10,000韓元）</li>
+                                                <li class="item">2.購買後由服勤員配送至指定座位</li>
+                                                <li class="item">3.於首爾站可直接轉乘1、4號線</li>
+                                                <li class="item">※ 無交通卡旅客的轉乘流程<br> <span class="space">① 於首爾站下車（走出閘門）</span> <span class="space">② 購買交通卡或單程票</span> <span class="space">③ 重新於首爾站搭乘</span> <span class="space">④ 轉乘1、4號線</span></li>
+                                            </ul>
+                                            <div class="editorImg"><img src="/common/images/contents/cont_01_01_16_002.jpg" alt="" aria-describedby="cont_01_01_16_002" /></div>
+                                            <p class="boxTit">必要資訊</p>
+                                            <div class="editorTable">
+                                                <table class="basic">
+                                                    <caption>產品資訊、其他相關表格</caption>
+                                                    <colgroup>
+                                                        <col style="width:18.9%">
+                                                        <col style="width:auto;">
+                                                    </colgroup>
+                                                    <tbody>
+                                                        
+                                                        <tr>
+                                                            <th>產品資訊</th>
+                                                            <td class="left">－種類：交通卡 －材質：PVC －尺寸：寬5.3×長8.5（單位：cm） －製造商：Tmoney股份有限公司 －製造國：韓國 －注意事項與品質保證標準：請參閱產品背面及使用說明</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <th>其他</th>
+                                                            <td class="left">－兒童/青少年優惠可於便利商店（如首爾站地下三樓等）進行登錄。－除本公告事項外，其餘相關使用條款請參閱網站下方連結。</td>
+                                                        </tr>                                            
+                                                    </tbody>
+                                                </table>                                                
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="guideBox">
+                                        <div class="modTab">
+                                            <div class="tabSwiper toMob">
+                                                <ul class="tabMenu tabMenu2">
+                                                    <li class="tabItem"><button type="button" class="tabName" title="已選的分頁選單">商品詳情</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName on" title="分頁選單">商品領取說明</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="分頁選單">退貨/換貨方式</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="editorBox">
+                                            <div class="basicText">
+                                                <ul class="list">
+                                                    <li class="listItem">商品將由服勤員直接配送至您預訂的車票座位。</li>
+                                                    <li class="listItem">為確保順利交付，請務必於指定座位就座。</li>
+                                                    <li class="listItem">為確認商品購買紀錄，請向服勤員出示車票。</li>
+                                                    <li class="listItem">如無車票或購買收據，將無法領取商品，請務必攜帶。<br>（收據將寄送至您於直達列車預訂發售系統中填寫的電子郵件地址。）</li>
+                                                </ul>
+                                                <ul class="list">
+                                                    <li class="listTit">※ 若未領取</li>
+                                                    <li class="listItem">因處理申訴或事故等不可避免的原因，可能無法於車內提供商品。</li>
+                                                    <li class="listItem">若未能領取，請於下車後洽詢服勤員。</li>
+                                                    <li class="listItem">未領取的商品將自動退款。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="methodBox">
+                                        <div class="modTab">
+                                            <div class="tabSwiper toMob">
+                                                <ul class="tabMenu tabMenu3">
+                                                    <li class="tabItem"><button type="button" class="tabName" title="已選的分頁選單">商品詳情</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="分頁選單">商品領取說明</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName on" title="分頁選單">退貨/換貨方式</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="editorBox">
+                                            <div class="basicText">
+                                                <ul class="list">
+                                                    <li class="listItem">領取商品後，如有瑕疵或單純改變心意，請立即洽詢服勤員。</li>
+                                                    <li class="listItem">如於直達列車下車後因改變心意而希望換貨或退貨，請於領取後七日內前往首爾站客服中心。（其餘內容請參閱使用條款第26條）</li>
+                                                    <li class="listItem">如因未搭車等原因未能領取商品，將自動退款。</li>
+                                                    <li class="listItem">因退貨而產生的取消付款處理所需時間約為2～3個營業日。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn blue">放入</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

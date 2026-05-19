@@ -1,0 +1,278 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTicket">
+                                <!-- 열차 검색 -->
+                                <div class="ticketSearch">
+                                    <ul class="srhList">
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh001">출발역</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="어디서 출발하세요?" id="srh001" value="인천공항 1터미널"></dd>
+                                            </dl>
+                                            <button class="btnChange">출발역/도착역 바꾸기</button>
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh002">도착역</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="어디로 갈까요?" id="srh002" value="서울역"></dd>
+                                            </dl>
+                                        </li>
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh003">날짜</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="언제 떠나실 건가요?" id="srh003" value="2025-10-23 00:00"></dd>
+                                            </dl>
+                                        </li>
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh004">인원</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="몇명에서 가시나요?" id="srh004" value="성인 2명, 어린이 1명"></dd>
+                                            </dl>
+
+                                            <button class="btnSearch">열차 조회</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>여행정보를 확인하고, 열차를 선택해 주세요.</h3>
+                                <div class="alignR">
+                                    <button type="button" class="pubCaption gray" onclick="openPopup('sample01')">운임안내</button> <!-- 20251211 태그 변경 -->
+                                </div>
+                            </div>
+
+                            <!-- 열차 선택 -->
+                            <div class="comTicket">
+                                <div class="ticketSelect">
+                                    <ul class="ticketGroup">
+                                        <li class="ticketItem">
+                                            <div class="num"><span>열차번호</span><em>A1026</em></div>
+                                            <div class="stationInfo">
+                                                <div class="station">
+                                                    <span class="time">05:23</span>
+                                                    <span class="name">인천공항 1터미널</span>
+                                                </div>
+                                                <div class="allTime">43분</div>
+                                                <div class="station">
+                                                    <span class="time">06:07</span>
+                                                    <span class="name">서울역</span>
+                                                </div>
+                                            </div>
+                                            <div class="stationM">
+                                                <span class="name">인천공항 1터미널 - 서울역</span>
+                                            </div>
+                                            <button class="btn dkBlue">에약 <span class="inMsg">매진임박</span></button>
+                                        </li>
+                                        <li class="ticketItem">
+                                            <div class="num"><span>열차번호</span><em>A1026</em></div>
+                                            <div class="stationInfo">
+                                                <div class="station">
+                                                    <span class="time">05:58</span>
+                                                    <span class="name">인천공항 1터미널</span>
+                                                </div>
+                                                <div class="allTime">43분</div>
+                                                <div class="station">
+                                                    <span class="time">06:41</span>
+                                                    <span class="name">서울역</span>
+                                                </div>
+                                            </div>
+                                            <div class="stationM">
+                                                <span class="name">인천공항 1터미널 - 서울역</span>
+                                            </div>
+                                            <button class="btn dkBlue" disabled>매진</button>
+                                        </li>
+                                        <li class="ticketItem">
+                                            <div class="num"><span>열차번호</span><em>A1026</em></div>
+                                            <div class="stationInfo">
+                                                <div class="station">
+                                                    <span class="time">06:38</span>
+                                                    <span class="name">인천공항 1터미널</span>
+                                                </div>
+                                                <div class="allTime">43분</div>
+                                                <div class="station">
+                                                    <span class="time">07:21</span>
+                                                    <span class="name">서울역</span>
+                                                </div>
+                                            </div>
+                                            <div class="stationM">
+                                                <span class="name">인천공항 1터미널 - 서울역</span>
+                                            </div>
+                                            <button class="btn dkBlue" disabled>매진</button>
+                                        </li>
+                                        <li class="ticketItem">
+                                            <div class="num"><span>열차번호</span><em>A1026</em></div>
+                                            <div class="stationInfo">
+                                                <div class="station">
+                                                    <span class="time">07:13</span>
+                                                    <span class="name">인천공항 1터미널</span>
+                                                </div>
+                                                <div class="allTime">43분</div>
+                                                <div class="station">
+                                                    <span class="time">07:57</span>
+                                                    <span class="name">서울역</span>
+                                                </div>
+                                            </div>
+                                            <div class="stationM">
+                                                <span class="name">인천공항 1터미널 - 서울역</span>
+                                            </div>
+                                            <button class="btn dkBlue">예약</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <button type="button" class="btn dkLine list">더보기</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 열차 티켓 전용 정보박스 -->
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>이용안내</h4></div>
+                                    <div class="boxTitle">승차권예약</div>
+                                    <ul class="boxList">
+                                        <li class="item">승차권 예약은 <em>출발 20분 전까지 가능</em>하며, <em>예약 후 20분 이내 결제</em>가 필요합니다. (최대 60일 이내 예약 가능)</li>
+                                        <li class="item">어른, 어린이를 포함하여 총 12명까지 예약이 가능합니다.</li>
+                                        <li class="item">유아가 1인을 초과하거나 좌석이 필요한 경우 어린이로 승차권 구매하셔야 합니다.</li>
+                                    </ul>
+                                    <div class="boxTitle">열차 탑승</div>
+                                    <ul class="boxList">
+                                        <li class="item">직통열차 출발 30분 전부터 게이트 진입이 가능하며, <em>출발시각 3분 전까지</em> 직통열차 승강장에 도착하셔야 합니다.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">운임안내</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        
+                        <div class="comDataTable">
+                            <table class="basic">
+                                <caption>구분, 비회원 및 회원을 나타낸 표</caption>
+                                <colgroup>
+                                    <col>
+                                    <col>
+                                    <col>
+                                </colgroup>
+                                <thead>
+                                    <tr>
+                                        <th>구분</th>
+                                        <th>비회원</th>
+                                        <th>회원</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- thead 있을때 -->
+                                    <tr>
+                                        <td>어른</td>
+                                        <td>13,000원</td>
+                                        <td>12,500원</td>
+                                    </tr>
+                                    <tr>
+                                        <td>어린이</td>
+                                        <td>13,000원</td>
+                                        <td>12,500원</td>
+                                    </tr>
+                                    <tr>
+                                        <td>경로, 장애인, 국가유공자</td>
+                                        <td>13,000원</td>
+                                        <td>12,500원</td>
+                                    </tr>                                                
+                                </tbody>
+                            </table>                                                
+                        </div>
+
+                        <!-- 열차 티켓 전용 정보박스 -->
+                        <div class="comTicketBox type02">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">교환번호, 제휴카드 <em>쿠폰</em> 등의 할인 적용 시 해당좌석은 "어른"으로 변경됩니다.</li><!--20251028 문구변경-->
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

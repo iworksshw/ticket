@@ -1,0 +1,213 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 FAQ",
+                    menu01: "고객서비스",
+                    menu02: "회의실",
+                    menu03: "회의실 FAQ",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 FAQ -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comQnaAcro">
+                                <dl class="qnaBox">
+                                    <dt class="question">프린터 및 복사는 어떻게 해야 하나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            지하3층 회의실 앞 무인 키오스크에서 셀프로 가능하며, 유료 입니다. (인터넷, 출력, 복사, 팩스 가능)
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 내부에 현수막을 걸 수 있나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 현수막은 가로 3,550mm를 맞춰 제작하셔야 설치 가능합니다.<br>
+                                            - 회의실 내부에 현수막 지정장소에만 걸수 있으며, 위쪽 양끝 타공 필수입니다. 지정 장소 외 임의 설치하여 벽체 훼손시 배상 청구됨을 유의하시기 바랍니다.
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의 테이블 이동이 가능한가요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            회의실 내부 회의 테이블은 고정되어 있어 이동이 불가합니다. 단, AREX B3-8 회의실은 테이블 이동이 가능하며, 사용 후 원래의 상태로 정리해놓으셔야 합니다.
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 예약시간을 변경하려면 어떻게 해야 하나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 시간변경은 사전에 홈페이지를 통해서 취소 후 다시 결제 하셔야 합니다.<br>
+                                            - 취소시 이용일 기준 6일 이내는 수수료가 발생하니 유의하시기 바랍니다.
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">견적서/거래명세서 or 영수증 발급은 어디서 받나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 홈페이지에서 자가 발급 가능합니다.<br>
+                                            - 견적서/거래명세서 : 로그인→내정보→회의실예약→전체내역 바로가기 클릭<br>
+                                            - 결제영수증 : 로그인→내정보→회의실예약→전체내역 바로가기→예약번호클릭→결제정보, 상세내역 자세히보기 클릭
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">인터넷 결제 후 현장에서 카드 변경은 가능한가요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 법인카드 온라인결제가 어려운 경우, 개인카드로 결제 후 예약당일 현장에서 법인카드로 교체하여 결제 가능합니다.<br>
+                                            (사전 협의 필요하오니 사무실로 문의하시길 바랍니다.)<br>
+                                            - 그 외 카드변경은 사전에 홈페이지를 통해서 취소 후 다시 결제하셔야 합니다.<br>
+                                            - 취소 시 이용일 기준 수수료가 발생하오니 유의하시기 바랍니다.<br><br>
+                                            ※ 취소수수료 발생 기준<br>
+                                            - 이용일로부터 7일 전 취소 시 : 전액환불<br>
+                                            - 이용일로부터 6~3일전 취소 시 : 사용료 10% 공제 후 환불<br>
+                                            - 이용일로부터 2~당일 취소 시 : 사용료의 100% 공제 (환불금액X) 
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 찾아오는 길은 어떻게 되나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 서울특별시 용산구 청파로 378(동자동 43-227)이며, 공항철도 서울역 비운임구역 (게이트 밖) 지하1층에서 지하3층에 위치하고 있습니다.<br>
+                                            - 지하1층 : AREX B1 1~3회의실<br>
+                                            - 지하2층 : AREX B2 4~7회의실<br>
+                                            - 지하3층 : AREX B3 8~10회의실
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 이용 가능시간은 어떻게 되나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 2시간 이상(1시간 단위 추가) 이용이 가능하며 이용일 20일전부터 예약이 가능합니다.<br>
+                                            - 5시간 이상 예약은 이용일 30일 전부터 예약이 가능합니다.
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 비밀번호는 어떻게 받나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 회의시간 30분전에 문자를 통해 예약하신 휴대전화 번호로 발송됩니다.<br>
+                                            - 예약시간 정시 입실 및 퇴실 바랍니다.
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 이용고객은 서울역 주차 할인은 가능한가요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            `23. 9. 1.부터 회의실 이용고객 대상 공항철도 주차장 할인이 폐지되었습니다.
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">인터넷에서 법인카드 결제가 되지 않으면 어떻게 해야하나요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 개인카드로 결제 후 예약당일 현장에서 법인카드로 결제 가능합니다. (사전 협의 필요)<br>
+                                            - 예약완료 후 24시간 이내 카드결제가 없는 경우 시스템 자동취소 됩니다.<br>
+                                            - 계좌이체, 나라빌 결제는 불가합니다. 
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실에 음료 및 도시락 반입 가능한가요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            - 회의실에 음료 및 도시락 반입 및 취식 가능합니다.<br>
+                                            - 회의실 음료, 도시락 드실 때 아래 사항 지켜주시면서 이용 바랍니다.<br>
+                                            (다음 회의 이용고객들을 위한 배려입니다.)<br><br>
+                                            1. 공기청정기 틀어놓은 상태에서 음식물 섭취<br>
+                                            2. 퇴실 시 회의실에 발생한 쓰레기 정리 후 퇴실 
+                                        </div>
+                                    </dd>
+                                </dl>
+                                <dl class="qnaBox">
+                                    <dt class="question">회의실 연일 이용 시 물품보관 가능한가요?</dt>
+                                    <dd class="answer">
+                                        <div class="answerText">
+                                            회의실을 연일 이용하시더라도 회의실 내부에 물품 보관 불가합니다.<br>
+                                            (회의실 이용 종료 후 즉시 퇴실 원칙, 물품도 해당) 
+                                        </div>
+                                    </dd>
+                                </dl>
+                            </div>                 
+                        </div>
+                    </div>
+                    <!--// 회의실 FAQ -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

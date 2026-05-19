@@ -1,0 +1,164 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">輸入合作卡資訊</div>
+                    <div class="popCont">
+                        
+
+                        <div class="comCardInfomation">
+
+                            <div class="comTicketBox type02">
+                                <div class="boxArea">
+                                    <ul class="boxList">
+                                        <li class="item">合作卡優惠僅能透過線上方式使用。</li>
+                                        <li class="item">優惠僅在符合各合作卡的使用條件時適用，詳細條件請洽各發卡銀行。</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>卡號、有效期限相關表格</caption>
+                                    <colgroup>
+                                        <col style="width:200px;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        
+                                        <tr>
+                                            <th class="left">卡號</th>
+                                            <td class="left">
+                                                <div class="moLabel">卡號</div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox">
+                                                        <input type="text" class="iptText" title="請輸入卡號第一組4位數。">
+                                                    </div><span>-</span><div class="frmBox">
+                                                        <input type="text" class="iptText" title="請輸入卡號第二組4位數。">
+                                                    </div><span>-</span><div class="frmBox">
+                                                        <input type="text" class="iptText" title="請輸入卡號第三組4位數。">
+                                                    </div><span>-</span><div class="frmBox">
+                                                        <input type="text" class="iptText" title="請輸入卡號第四組4位數。">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">有效期限</th>
+                                            <td class="left">
+                                                <div class="moLabel">有效期限</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="輸入月份"><span>月</span></div>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="輸入年份"><span>年</span></div>
+                                                </div>
+                                            </td>
+                                        </tr>                                   
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comAgreement">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">同意個人資料蒐集/使用</label></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="descArea">
+                                        <div class="descBox">【個人資料蒐集與使用目的】<br> 使用車票預訂與發售服務使用​<br><br> 【蒐集的個人資料項目】<br> 卡號、有效期限​<br><br> 【個人資料的保存及使用期間】<br> 契約或撤回申請等相關紀錄（保存期間：5年）：電子商務等消費者保護法 <br> 付款及商品等供應相關紀錄（保存期間：5年）：電子商務等消費者保護法 <br> 消費者申訴或紛爭處理相關紀錄（保存期間：3年）：電子商務等消費者保護法 <br><br> ▶拒絕同意個人資料蒐集與使用<br>您有權拒絕同意提供個人資料。但若拒絕提供，可能無法使用車票預訂服務。</div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">取消</button>
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

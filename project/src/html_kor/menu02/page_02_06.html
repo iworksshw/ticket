@@ -1,0 +1,145 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "제휴호텔",
+                    menu01: "직통열차",
+                    menu02: "제휴호텔",
+                    url: "../../",
+                }) %>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 제휴호텔 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>제휴호텔 셔틀버스 운행시각표</h2>
+                            </div>
+                            <div class="comDataTable xl">
+                                <table class="basic">
+                                    <caption>프레이저 플레이스 남대문 서울행 셔틀버스 운행시간 표(목적지/출발시각 오전 10시~오후 6시)</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:20%;">
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>목적지/출발시각</th>
+                                            <th>10시</th>
+                                            <th>11시</th>
+                                            <th>12시</th>
+                                            <th>13시</th>
+                                            <th>14시</th>
+                                            <th>15시</th>
+                                            <th>16시</th>
+                                            <th>17시</th>
+                                            <th>18시</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>프레이저 플레이스 남대문 서울</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>20</td>
+                                            <td>00, 40</td>
+                                            <td>20</td>
+                                            <td>00, 40</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>  
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <span class="pubRefer dark">※ 서울역 출발 기준</span>
+                            <span class="pubRefer dark">※ 출발시각은 교통상황에 따라 변경될 수 있음</span>
+                            <span class="pubRefer dark">※ 셔틀버스 타는 곳 : 공항철도 서울역 1층</span>
+                            <div class="comTitH2">
+                                <h2>제휴호텔 셔틀버스 타는 곳(공항철도 서울역 1층)</h2> <!-- 20251208 텍스트 수정 -->
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_06_01.jpg" alt="캐리어를 들고 에스컬레이터를 오르려고 하는 사람들 이미지">
+                                        <p class="imgTxt">지하2층 → 1층</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_06_02.jpg" alt="캐리어를 들고 에스컬레이터를 벗어나는 사람들 이미지">
+                                        <p class="imgTxt">1층 (오른쪽)</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_06_03.jpg" alt="셔틀버스 타는 승강장 입구 이미지(shuttle bus boarding area라고 적혀있음)">
+                                        <p class="imgTxt">셔틀버스 승강장 입구</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_06_04.jpg" alt="셔틀버스를 타려고 줄서고 있는 사람들 이미지">
+                                        <p class="imgTxt">셔틀버스 타는 곳</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 제휴호텔 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

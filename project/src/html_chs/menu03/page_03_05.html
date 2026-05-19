@@ -1,0 +1,631 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车站便利设施",
+                    menu01: "普通列车",
+                    menu02: "车站便利设施",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="modTab">
+                        <div class="tabSwiper swiper-container toMob">
+                            <ul class="swiper-wrapper tabMenu tab3">
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="选中的标签菜单">便利设施配备现况</button></li> 
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">关怀设施现况</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">无障碍乘车位置</button></li> <!-- 20260130 수정 -->
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on"> 
+                                <div class="comTitH2">
+                                    <h2>车站便利设施配备现况</h2>
+                                </div> 
+                                <div class="comBasicText">
+                                    <p class="bText">幸福同行！机场铁路与您同行，提供最安全快捷的路径。</p>
+                                </div> 
+                                
+                                <!-- 20260114 삭제 -->
+                                <!-- <div class="comImgWrap">
+                                    <div class="imgGroup">
+                                        <div class="imgArea noBdr"><img src="/common/images/contents/cont_03_05_001.jpg" alt="" aria-describedby="cont_03_05_001"></div>                                            
+                                    </div>
+                                </div> -->
+                                <!-- //20260114 삭제 -->
+
+                                <!-- 20260113 수정 -->
+                                <div class="comDataTable xl">
+                                    <table class="basic">
+                                        <caption>表格：包含车站名、停车场（车位数量）、自行车停放架（个）、吸烟室、物品寄存柜、无人政务服务终端、现金取款机及自动售货机</caption>
+                                        <colgroup>
+                                            <col style="width:13%;">
+                                            <col style="width:5%;">
+                                            <col style="width:5%;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>车站名</th>
+                                                <th colspan="2">停车场（车位数量）</th>
+                                                <th>自行车停放架（个）</th>
+                                                <th>吸烟室</th>
+                                                <th>物品寄存柜</th>
+                                                <th>无人政务服务终端</th>
+                                                <th>公铁地板</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            
+                                            <tr>
+                                                <td>首尔站</td>
+                                                <td>120</td>
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td>20</td>
+                                                <td>O</td>
+                                                <td>O (B3)</td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr>
+                                            <tr>
+                                                <td>孔德站</td>
+                                                <td>88</td>
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr>
+                                            <tr>
+                                                <td>弘益大学站</td>
+                                                <td colspan="2"></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>O (B2)</td>
+                                                <td>O (B2)</td>
+                                                <td></td>
+                                            </tr>
+                                            <tr>
+                                                <td>数码媒体城站</td>
+                                                <td>194</td> <!-- 202601028 수정 -->
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td>105</td>
+                                                <td></td>
+                                                <td>O (B1)</td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr>  
+                                            <tr>
+                                                <td>麻谷渡口站</td>
+                                                <td colspan="2"></td>
+                                                <td>80</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr> 
+                                            <tr>
+                                                <td>金浦机场站</td>
+                                                <td colspan="2"></td>
+                                                <td>24</td>
+                                                <td></td>
+                                                <td>O (B1)</td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr> 
+                                            <tr>
+                                                <td>桂阳站</td>
+                                                <td>257</td>
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td>320</td>
+                                                <td>O</td>
+                                                <td></td>
+                                                <td>O (1F)</td>
+                                                <td></td>
+                                            </tr> 
+                                            <tr>
+                                                <td>黔岩站</td>
+                                                <td>213</td> <!-- 202601028 수정 -->
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td>244</td>
+                                                <td>O</td>
+                                                <td>O (1F)</td>
+                                                <td>O (1F)</td>
+                                                <td></td>
+                                            </tr> 
+                                            <tr>
+                                                <td>青罗国际城站</td>
+                                                <td>222</td>
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td>136</td>
+                                                <td>O</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>O (铁路轨道)</td>
+                                            </tr> 
+                                            <tr>
+                                                <td>永宗站</td>
+                                                <td>176</td>
+                                                <td><a href="javascript:void();" class="btn blue line">票价</button></td>
+                                                <td>120</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>O (上行线)</td>
+                                            </tr> 
+                                            <tr>
+                                                <td>云西站</td>
+                                                <td colspan="2"></td>
+                                                <td>441</td>
+                                                <td>O</td>
+                                                <td>O (1F)</td>
+                                                <td>O (1F)</td>
+                                                <td>O (上/下行线)</td>
+                                            </tr> 
+                                            <tr>
+                                                <td>机场货物办公楼站</td>
+                                                <td colspan="2"></td>
+                                                <td>46</td>
+                                                <td>O</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr> 
+                                            <tr>
+                                                <td>仁川国际机场第一航站楼站</td>
+                                                <td colspan="2"></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr> 
+                                            <tr>
+                                                <td>仁川国际机场第二航站楼站</td>
+                                                <td colspan="2"></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                            </tr>                                                 
+                                        </tbody>
+                                    </table>                                                
+                                </div>
+                                <span class="pubCaption">如需咨询各项设施的位置等其他详细使用信息，请联系相应车站或拨打客服热线（1599-7788）。</span>
+                                <!-- //20260113 수정 -->
+                            </div>
+
+
+
+
+                            <div class="tabCont">
+                                <div class="comTitH2">
+                                    <h2>关怀设施现况</h2>
+                                </div> 
+                                <div class="comBasicText">
+                                    <p class="bText">幸福同行！机场铁路与您同行，提供最安全快捷的路径。</p>
+                                </div> 
+                                
+                                <!-- 20260114 삭제 -->
+                                <!-- <div class="comImgWrap">
+                                    <div class="imgGroup">
+                                        <div class="imgArea noBdr"><img src="/common/images/contents/cont_03_05_001.jpg" alt="" aria-describedby="cont_03_05_001"></div>                                            
+                                    </div>
+                                </div> -->
+                                <!-- //20260114 삭제 -->
+
+                                <div class="comDataTable xl">
+                                    <table class="basic">
+                                        <caption>表格：包含车站名、电梯、自动扶梯、自动步道、电动轮椅快速充电器、残疾人洗手间、紧急呼叫电话（站台、洗手间等）、触觉地图、残疾人自动闸机（通道数量）、哺乳室及AED</caption>
+                                        <colgroup>
+                                            <col style="width:13%;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>车站名</th>
+                                                <th>电梯</th>
+                                                <th>自动扶梯</th>
+                                                <th>自动步道</th>
+                                                <th>电动轮椅快速充电器</th>
+                                                <th>残疾人洗手间</th>
+                                                <th>紧急呼叫电话（站台、洗手间等）</th>
+                                                <th>触觉地图</th>
+                                                <th>残疾人自动闸机（通道数量）</th>
+                                                <th>哺乳室</th>
+                                                <th>AED</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            
+                                            <tr>
+                                                <td>首尔站</td>
+                                                <td>10</td>
+                                                <td>19</td>
+                                                <td>4</td>
+                                                <td>O (B3)</td>
+                                                <td>3</td>
+                                                <td>95</td>
+                                                <td>3</td>
+                                                <td>4</td>
+                                                <td></td>
+                                                <td>5</td>
+                                            </tr>
+                                            <tr>
+                                                <td>孔德站</td>
+                                                <td>6</td>
+                                                <td>11</td>
+                                                <td></td>
+                                                <td>O (B3)</td>
+                                                <td>2</td>
+                                                <td>44</td>
+                                                <td>1</td>
+                                                <td>2</td>
+                                                <td></td>
+                                                <td>4</td>
+                                            </tr>
+                                            <tr>
+                                                <td>弘益大学站</td>
+                                                <td>6</td>
+                                                <td>18</td>
+                                                <td>2</td>
+                                                <td>O (B2)</td>
+                                                <td>1</td>
+                                                <td>31</td>
+                                                <td>1</td>
+                                                <td>3</td>
+                                                <td></td>
+                                                <td>4</td>
+                                            </tr>
+                                            <tr>
+                                                <td>数码媒体城站</td>
+                                                <td>7</td>
+                                                <td>16</td>
+                                                <td>2</td>
+                                                <td>O (B1)</td>
+                                                <td>1</td>
+                                                <td>42</td>
+                                                <td>2</td>
+                                                <td>4</td>
+                                                <td></td>
+                                                <td>4</td>
+                                            </tr>
+                                            <tr>
+                                                <td>麻谷渡口站</td>
+                                                <td>7</td>
+                                                <td>14</td>
+                                                <td>2</td>
+                                                <td></td>
+                                                <td>1</td>
+                                                <td>38</td>
+                                                <td>2</td>
+                                                <td>3</td>
+                                                <td>O (B1)</td>
+                                                <td>3</td>
+                                            </tr>
+                                            <tr>
+                                                <td>金浦机场站</td>
+                                                <td>5</td>
+                                                <td>12</td>
+                                                <td></td>
+                                                <td>O (B1)</td>
+                                                <td>1</td>
+                                                <td>41</td>
+                                                <td>2</td>
+                                                <td>1</td>
+                                                <td></td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>桂阳站</td>
+                                                <td>2</td>
+                                                <td>8</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>2</td>
+                                                <td>22</td>
+                                                <td>1</td>
+                                                <td>2</td>
+                                                <td></td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>黔岩站</td>
+                                                <td>4</td>
+                                                <td>8</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>1</td>
+                                                <td>42</td>
+                                                <td>1</td>
+                                                <td>2</td>
+                                                <td>O (1F)</td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>青罗国际城站</td>
+                                                <td>2</td>
+                                                <td>6</td>
+                                                <td>4</td>
+                                                <td>O (1F)</td>
+                                                <td>1</td>
+                                                <td>23</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>O (1F)</td>
+                                                <td>2</td>
+                                            </tr>
+                                            <tr>
+                                                <td>永宗站</td>
+                                                <td>4</td>
+                                                <td>8</td>
+                                                <td></td>
+                                                <td>O (2F)</td>
+                                                <td>1</td>
+                                                <td>27</td>
+                                                <td>2</td>
+                                                <td>1</td>
+                                                <td>O (3F)</td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>云西站</td>
+                                                <td>2</td>
+                                                <td>8</td>
+                                                <td></td>
+                                                <td>O (1F)</td>
+                                                <td>2</td>
+                                                <td>31</td>
+                                                <td>2</td>
+                                                <td>2</td>
+                                                <td></td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>机场货物办公楼站</td>
+                                                <td>3</td>
+                                                <td>6</td>
+                                                <td></td>
+                                                <td>O (B1)</td>
+                                                <td>1</td>
+                                                <td>31</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td></td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>仁川国际机场第一航站楼站</td>
+                                                <td>3</td>
+                                                <td>8</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>-</td>
+                                                <td>11</td>
+                                                <td>2</td>
+                                                <td>2</td>
+                                                <td></td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>仁川国际机场第二航站楼站</td>
+                                                <td>6</td>
+                                                <td>8</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td>-</td>
+                                                <td>18</td>
+                                                <td>-</td>
+                                                <td>4</td>
+                                                <td></td>
+                                                <td>2</td>
+                                            </tr>
+                                                                                        
+                                        </tbody>
+                                    </table>                                                
+                                </div>
+
+                            </div>
+
+                            <div class="tabCont">
+                                
+                                <!-- 20260130 수정 -->
+                                <div class="comTitH2">
+                                    <h2>无障碍乘车位置</h2>
+                                </div> 
+
+                                <div class="comImgWrap">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_03_05_002.jpg" class="imgPC" aria-describedby="cont_03_05_002" alt="객실정보 안내">
+                                            <img src="/common/images/contents/cont_03_05_002_m.jpg" class="imgMO" aria-describedby="cont_03_05_002_m" alt="객실정보 안내">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="comImgWrap">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_03_05_003.jpg" class="imgPC" aria-describedby="cont_03_05_002" alt="객실정보 안내">
+                                            <img src="/common/images/contents/cont_03_05_003_m.jpg" class="imgMO" aria-describedby="cont_03_05_002_m" alt="객실정보 안내">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="comTitH2">
+                                    <h2>无障碍下车位置</h2>
+                                </div> 
+                                 
+                                <div class="comDataTable xl">
+                                    <table class="basic">
+                                        <caption>表格：包含车站名、轮椅专用上下车位置、电梯邻近上下车位置及自动扶梯邻近上下车位置</caption>
+                                        <colgroup>
+                                            <col style="width:30%;">
+                                            <col style="width:auto;">
+                                            <col style="width:auto;">
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>车站名</th>
+                                                <th>电梯邻近上下车位置</th>
+                                                <th>自动扶梯邻近上下车位置</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            
+                                            <tr>
+                                                <td>首尔站(B7)</td>
+                                                <td class="left">（下行）4-1、4-3</td>
+                                                <td class="left">（以上行到达为准）2-1、5-1</td>
+                                            </tr>  
+                                            <tr>
+                                                <td>孔德站(B5)</td>
+                                                <td class="left">（上行）3-4、4-1<br>（下行）3-4、4-1</td>
+                                                <td class="left">（上行）1-3、5-4<br>（下行）2-1、6-2</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>弘益大学站(B4)</td>
+                                                <td class="left">（上行）3-2、3-3<br>（下行）4-2、4-3</td>
+                                                <td class="left">（上行）1-2、5-4<br>（下行）2-1、6-3</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>数码媒体城站(B3)</td>
+                                                <td class="left">（上行）4-3、5-1<br>（下行）4-4、5-2</td>
+                                                <td class="left">（上行）2-3、6-4<br>（下行）3-1、6-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>麻谷渡口站(B3)</td>
+                                                <td class="left">（上行）1-4、5-4<br>（下行）3-1、6-4</td>
+                                                <td class="left">（上行）2-2、6-4<br>（下行）1-2、6-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>金浦机场站(上行B3, 下行B4)</td>
+                                                <td class="left">（上行）5-4 <br>（下行）2-1</td>
+                                                <td class="left">（上行）1-1、 2-1、2-3、5-1 <br>（下行）3-4、6-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>桂阳站(2F)</td>
+                                                <td class="left">（上行）1-3<br>（下行）6-2</td>
+                                                <td class="left">（上行）1-1、5-4<br>（下行）2-1、6-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>黔岩站(2F)</td>
+                                                <td class="left">（上行）3-4、4-3<br>（下行）5-2、6-1</td>
+                                                <td class="left">（上行）2-2、6-4<br>（下行）2-1、6-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>青罗国际城站(2F)</td>
+                                                <td class="left">（上行）3-4<br>（下行）4-1</td>
+                                                <td class="left">（上行）2-1、5-4<br>（下行）2-1、5-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>永宗站(2F)</td>
+                                                <td class="left">（上行）4-2<br>（下行）3-3</td>
+                                                <td class="left">（上行）3-1<br>（下行）5-2</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>云西站(2F)</td>
+                                                <td class="left">（上行）5-2<br>（下行）4-3</td>
+                                                <td class="left">（上行）3-2、 6-2<br>（下行）3-1、6-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>机场货物办公楼站(B2)</td>
+                                                <td class="left">（上行）5-1<br>（下行）4-4</td>
+                                                <td class="left">（上行）3-2、 6-4<br>（下行）3-3、6-3</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>仁川国际机场第一航站楼站(B4)</td>
+                                                <td class="left">（上行）2-3<br>（下行）</td>
+                                                <td class="left">（上行）1-1、5-2<br>（下行）1-1、4-3、5-4</td>
+                                            </tr>   
+                                            <tr>
+                                                <td>仁川国际机场第二航站楼站(B3)</td>
+                                                <td class="left">（以下行到达为准）3-2、4-2</td>
+                                                <td class="left">（以下行到达为准）1-1、6-4</td>
+                                            </tr>                                              
+                                        </tbody>
+                                    </table>                                                
+                                </div>
+                                <!-- //20260130 수정 -->
+
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>负责部门</dt>
+                                <dd>
+                                    <ul>
+                                        <li>营业企划处、营业开发处</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                
+            </div>
+            
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,150 @@
+
+<%- include('./_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('./_ejs/gnb.ejs', {
+                url: "../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('./_ejs/sub_top.ejs', {
+                    subTitle: "普通列车介绍",
+                    menu01: "普通列车",
+                    menu02: "普通列车介绍",
+                    url: "../",
+                }) %>
+
+                
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <div class="infoText">普通列车<em>通过连续8个换乘车站与首都圈城市铁路便捷衔接，在仁川国际机场与首尔市区之间提供卓越的可达性。</em></div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>普通列车</h2>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>所需时间</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">首尔站 ~ 仁川国际机场第一航站楼： <em>59分钟</em>（部分列车需增加2～6分钟左右）</li>
+                                    <li class="listItem">首尔站 ~ 仁川国际机场第二航站楼： <em>66分钟</em> （部分列车需增加2～6分钟左右）</li>
+                                </ul>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>列车信息</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">编组：6 节车厢为1列车编组</li>
+                                    <li class="listItem">最高速度：110 km/h</li>
+                                    <li class="listItem">最大载客量：918 人</li>
+                                    <li class="listItem">驾驶方式：单人驾驶</li>
+                                </ul>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>购票及乘车地点</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">一次性交通卡：各车站自动售票机</li>
+                                    <li class="listItem">预付交通卡：交通卡销售点（便利店等）、交通卡自动售卡机 <span class="pubRefer">※ 预付交通卡可在自动售票机进行充值</span></li>
+                                </ul>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>机场铁路的优势</h3>
+                            </div> 
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_03_01_001.jpg" alt="行驶在机场铁路轨道上的列车照片"><p class="imgTxt">高速运行</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_03_01_002.jpg" alt="母女在列车内微笑着指向窗外景色的照片"><p class="imgTxt">车窗外景色</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_03_01_003.jpg" alt="为换乘在车站内往来的人群照片"><p class="imgTxt">便捷换乘</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_03_01_004.jpg" alt="列车从花田旁驶过的照片"><p class="imgTxt">旅游列车</p>
+                                    </div>
+                                </div>
+                            </div>                
+                        </div>
+                    </div>
+                    
+
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>负责部门</dt>
+                                <dd>
+                                    <ul>
+                                        <li>营业企划处</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                
+
+                <div class="comTopFloating" aria-label="플로팅 네비게이션 메뉴와 탑버튼">
+                    <div class="topFloatArea">
+                        <nav>
+                            <ul class="topFloatMenu">
+                                <li class="menuItem">
+                                    <button class="btnItem" type="button">车票预订</button>
+                                </li>
+                                <li class="menuItem">
+                                    <button class="btnItem" type="button">有效车票</button>
+                                </li>
+                            </ul>
+                        </nav>
+                        <div class="floatTopBox">
+                            <button class="btnFloatTop" type="button">TOP</button>
+                        </div>
+                    </div>
+                </div>
+                        
+            </div>
+            
+        </div>
+        
+         
+        
+        <div class="layoutFooter">
+            
+            <%- include('./_ejs/footer.ejs', {
+                url: "../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('./_ejs/bottom.ejs', { }) %>

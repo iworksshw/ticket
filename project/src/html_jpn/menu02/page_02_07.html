@@ -1,0 +1,224 @@
+
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "提携カード",
+                    menu01: "直通列車",
+                    menu02: "提携カード",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">​<em>空港鉄道のオンライン予約サイト</em>で<em>提携カード</em>をご利用のお客様に<em>直通列車の片道無料乗車券</em>を提供します。</div>
+                            </div>
+                            <div class="comTitH2">
+                                <h2>提携カードサービス</h2>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>ご利用方法</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">空港鉄道のオンライン予約サイトで提携カードを確認後、乗車券の無料特典を提供<br> 
+                                        上段の『乗車券予約』メニュー、またはGoogle Play、App Storeで空港鉄道アプリを検索してダウンロード
+                                    </li> <!-- 20260128 수정 -->
+                                    <li class="listItem">出発・到着駅と列車を選択 → 割引を選択 → 提携カード → カード番号と有効期限を入力</li>
+                                    <li class="listItem">オフライン(空港鉄道のお客様センター)での無料乗車券提供は不可</li>
+                                </ul>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>ご利用案内</h4>
+                            </div>        
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">空港鉄道のお客様案内センター<br> <em class="colorBlue">① ソウル駅：空港鉄道地下2階の直通列車お客様案内センター</em><br> <em class="colorBlue">② 仁川空港駅：地下1階お客様センター西ウィングの空港鉄道直通列車お客様案内センター</em><br> <em class="colorBlue">③ お問い合わせ：1599-7788</em></li>
+                                    <li class="listItem">ソウル駅と仁川空港駅から出発する直通列車に限って、片道乗車券が無料で提供されます。</li>
+                                    <li class="listItem">やむを得ない事情で乗車券を払い戻す場合、払戻手数料はお客様の負担となります。</li>
+                                    <li class="listItem">一ヵ月の乗車券提供回数は、各カード会社の商品ごとに異なります。</li>
+                                </ul>
+                            </div>   
+                            <div class="comTitH2">
+                                <h2>直通列車無料チケット提携カード</h2>
+                            </div>     
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">サムスンカード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_01.jpg" alt=""><p class="imgTxt">THE Platinum Card<br>(一日1回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_02.jpg" alt=""><p class="imgTxt">American Express Gold<br>(一日1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_03.jpg" alt=""><p class="imgTxt">サムスンS CORPORATEプラチナ<br>(一日1回 / 年2回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_04.jpg" alt=""><p class="imgTxt">サムスンカード 1<br>(一日1回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_05.jpg" alt=""><p class="imgTxt">THE 1<br>(一日1回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_06.jpg" alt=""><p class="imgTxt">THE 1(Mercedes-Benz)<br>(一日1回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_07.jpg" alt=""><p class="imgTxt">American Express Platinum<br>(一日1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_08.jpg" alt=""><p class="imgTxt">American Express Gold<br>(ローズゴールドエディション)<br>(一日1回 / 年12回)</p>
+                                    </div>   
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_09.jpg" alt=""><p class="imgTxt">American Express Reserve<br>(一日1回 / 年12回)</p>
+                                    </div>                                  
+                                </div>
+                            </div>    
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">新韓カード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_10.jpg" alt=""><p class="imgTxt">新韓レッスンプラチナ#<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_11.jpg" alt=""><p class="imgTxt">新韓キューブプラチナ#<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_12.jpg" alt=""><p class="imgTxt">新韓RPMプラチナ#<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_13.jpg" alt=""><p class="imgTxt">新韓THE Classic+<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_14.jpg" alt=""><p class="imgTxt">新韓Air oneプラチナ<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_15.jpg" alt=""><p class="imgTxt">新韓The Classic lite<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_16.jpg" alt=""><p class="imgTxt">新韓The best T<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_17.jpg" alt=""><p class="imgTxt">新韓Unboxing<br>(月1回 / 年12回)</p>
+                                    </div>   
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_18.jpg" alt=""><p class="imgTxt">Weverse新韓カード [SEVENTEEN]<br>*AMEXブランドのみ可能<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_19.jpg" alt=""><p class="imgTxt">Weverse新韓カード [TXT]<br>*AMEXブランドのみ可能<br>(月1回 / 年12回)</p>
+                                    </div>  
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_20.jpg" alt=""><p class="imgTxt">Weverse新韓カード [BTS]<br>*AMEXブランドのみ可能<br>(月1回 / 年12回)</p>
+                                    </div>      
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_21.jpg" alt=""><p class="imgTxt">Weverse新韓カード [ENHYPEN]<br>*AMEXブランドのみ可能<br>(月1回 / 年12回)</p>
+                                    </div>                                                                                                                                           
+                                </div>
+                            </div>   
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">KB国民カード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_22.jpg" alt=""><p class="imgTxt">Kb国民 TANTUM<br>(一日1回)</p>
+                                    </div>                                                                                                                                          
+                                </div>
+                            </div>
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">ロッテカード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_23.jpg" alt=""><p class="imgTxt">ロッテ UBERSKY<br>(月1回 / 年2回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_24.jpg" alt="a"><p class="imgTxt">ロッテ ザ・プラチナ 法人<br>(月1回 / 年2回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_25.jpg" alt=""><p class="imgTxt">ロッテ AMEX NEWプラチナ<br>(一日1回 / 年2回)</p>
+                                    </div>                                    
+                                </div>
+                            </div>
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">ハナカード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_26.jpg" alt=""><p class="imgTxt">ハナ クロスマイル<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_27.jpg" alt=""><p class="imgTxt">ハナ スカイパス<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_28.jpg" alt=""><p class="imgTxt">ハナ 済州航空プラチナ<br>(月1回 / 年12回)</p>
+                                    </div>    
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_29.jpg" alt=""><p class="imgTxt">LEGEND ONE スカイパス<br>(月3回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_30.jpg" alt=""><p class="imgTxt">LEGEND スカイパス<br>(月2回 / 年6回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_31.jpg" alt=""><p class="imgTxt">プラチナ スカイパス<br>(月1回 / 年3回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_32.jpg" alt=""><p class="imgTxt">ハナCLUB H アメリカン<br>エクスプレス リザーブカード<br>(一日1回 / 年12回)</p>
+                                    </div>                                                                 
+                                </div>
+                            </div>   
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">現代カード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_33.jpg" alt=""><p class="imgTxt">現代AMEX ザ・プラチナ<br>(月1回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_34.jpg" alt=""><p class="imgTxt">現代AMEX グリーン<br>(月1回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_35.jpg" alt=""><p class="imgTxt">現代AMEX ゴールド<br>(月1回)</p>
+                                    </div>                                    
+                                </div>
+                            </div>
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">ウリィカード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_36.jpg" alt=""><p class="imgTxt">ウリィ ブルーダイヤモンドⅡ<br>(統合月1回 / 年5回)</p>
+                                    </div>                              
+                                </div>
+                            </div>
+                            <div class="comSubInfo comSubInfoSm">
+                                <div class="infoText">BCカード</div>
+                            </div>
+                            <div class="comImgWrap col5 card5">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_37.jpg" alt=""><p class="imgTxt">BLISS.7<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_38.jpg" alt=""><p class="imgTxt">BLISS.3<br>(月1回 / 年12回)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_39.jpg" alt=""><p class="imgTxt">国民年金証 NEWウリィVカード<br>(統合年1回)</p>
+                                    </div>    
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_07_40.jpg" alt=""><p class="imgTxt">国民年金証 NEWウリィVチェックカード<br>(統合年1回)</p>
+                                    </div>                                                                       
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

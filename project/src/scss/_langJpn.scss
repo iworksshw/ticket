@@ -1,0 +1,69 @@
+/* 일본어 */
+
+.jpn * {font-family:'Roboto', 'Noto Sans JP', sans-serif;}
+
+/* 일본어 기본 언어 떨어지는 방식 */
+.jpn * {
+    word-break: normal;
+}
+
+/* 메인 */
+.jpn .cptMain .mainInner .leftBox .leftInner .tabCont .standardTrain .standardOpt ul > li > a > p {
+    font-size: rem(19px);
+}
+.jpn .cptMain .mainInner .leftBox .leftInner .tabCont .standardTrain .reserveBox .iptArea .iptSlt {
+    font-size: 13px;
+}
+.jpn .cptMain .mainInner > .rightBox .rightInner .optionFrame > ul > li > a {
+    min-height: 80px;
+}
+
+/* 승차권예약 경로선택 팝업 */
+.jpn .comStaSelect .terminalList li .tmlBox .tmlScroll .airList li span {word-break: break-all; text-align: left;}
+
+/* 승차권 > 승차권 예약 > 승차권 결제 (원화 선택 시) > 신용카드 (국내카드) */
+.jpn .comTicket .payOption ul li .radCov .inner label {
+    @include media ('mobile') {
+        font-size: rem(15px);
+    }
+}
+
+/* 승차권 > 승차권 예약 > 승차권 예약완료 */
+.jpn .comTicket .ticketInfo.view .infoTop .stationBox .station:first-child {
+    width: 280px;
+}
+
+/* 승차권 > 예약조회/변경/취소 > 승차권 변경 > 열차변경 > 조회 후 */
+.jpn .btn.list {
+    @include media ('mobile') {
+        width: max-content;
+    }
+}
+
+/* 승차권 > 유효승차권 */
+.jpn .comTicket .ticketInfo .infoTop .stationBox .statusGroup .status.print {
+    width: 100px;
+}
+
+/* 마이페이지 > 대시보드 - 나의 신청정보 */
+.jpn .cptMypage .boardingBox .boardingArea .myCont > div {
+    width: 100%;
+}
+
+/* 회원 > 회원가입 > 	인증번호 및 필수정보 등록 */
+.jpn .comLog .fnTxtCont .fnTxt {
+    word-break: break-all;
+}
+
+
+/* Footer 운영방침 */
+.jpn .cptAgCover ~ .modTab .tabMenu .tabItem .tabName {height: 100%;}
+
+.jpn .comCoupon .couponBox .txt .date .dateTxt {word-break: keep-all;}
+
+.jpn .modTab .tabMenu.tab12 .tabItem button {
+    padding: 15px 5px;
+    @include media('pcs') {
+        padding: 15px 20px;
+    }
+}

@@ -1,0 +1,1223 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票确认",
+                    menu01: "车票",
+                    menu02: "车票确认",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="选中的标签菜单">有效车票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName on" title="标签菜单">合作服务</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont">有效车票</div>
+                            <div class="tabCont on">
+                                <div class="comTicketH3">
+                                    <h3>为机场铁路直达列车乘客提供专属合作优惠服务。</h3>
+                                </div>                                
+                                <div class="tabInTab">
+                                    <div class="inTabSwiper swiper-container swiper-container-initialized swiper-container-horizontal">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide swiper-slide-active" style="margin-right: 4px;"><button type="button" class="inTabName on" title="选中的标签内标签菜单">全部</button></li> 
+                                            <li class="inTabItem swiper-slide swiper-slide-next" style="margin-right: 4px;"><button type="button" class="inTabName" title="标签内标签菜单">便利·文化</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="标签内标签菜单">酒店·住宿</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="标签内标签菜单">旅行</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="标签内标签菜单">购物</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="标签内标签菜单">酒店·接驳巴士</button></li>
+                                        </ul><span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on"> 
+                                            
+                                            <div class="inTabServ type0 on">
+
+                                            </div>
+                                            
+                                            <div class="inTabServ type1 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSky');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSky');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Cafe de Sky</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">饮品价格10%折扣（套餐、餐食及MD商品除外）</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_cafeSky.png" alt=""></div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLounge');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLounge');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">The Lounge</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">1.仁川国际机场贵宾室43.3%折扣 2.全球机场贵宾室38.8%折扣<br> 3.机场餐饮9.4%折扣 4.机场咖啡6.0%折扣</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lounge.png" alt=""></div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSeoul');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSeoul');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">SEOUL SKY</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">门票20%折扣</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_seoulSky.png" alt=""></div>                                                        
+                                                    </div>                                                    
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteAqua');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteAqua');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">乐天世界水族馆</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">门票30%折扣</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lotteAqua.png" alt=""></div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteWorld');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteWorld');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">乐天世界探险世界</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">乐园门票30%折扣</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lotteWorld.png" alt=""></div>                                                        
+                                                    </div>  
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type2 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popFp');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popFp');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">首尔站朝昕福朋喜来登酒店及度假村</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">限持有机场铁路车票者<br> 1.客房季节套餐5%折扣 2.免费赠送1杯F&amp;B高杯酒（普通高杯酒 / 姜汁汽水高杯酒中任选一）</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_fp.png" alt=""></div>                                                        
+                                                    </div>                                                    
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type3 on">
+                                                <div class="comPartner">
+                                                    <div class="comPartner">
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popNol');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popNol');">                                                          
+                                                            <div class="boxTxt">
+                                                                <p class="tit">NOL Interpark Tour</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">1.海外住宿8%折扣（需至少支付10万韩元，折扣金额无上限）<br> 2.国外旅游票券5%折扣（无最低消费限制，最高可减3万韩元）</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_nol.png" alt=""></div>                                                              
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popClub');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popClub');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">All That Honors Club</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">1.All That Honors Club所有机场礼宾服务10%折扣<br> 2.Proud Mom、Family Care服务商品50%折扣</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_club.png" alt=""></div>                                                            
+                                                        </div>   
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEsim');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEsim');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">eSIM Easy</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">eSIM Easy 10%折扣</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_esim.png" alt=""></div>                                                            
+                                                        </div>     
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popKt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popKt');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">KT</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">Roaming Egg 20%折扣</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_kt.png" alt=""></div>
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEland');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEland');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">Eland Cruise</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">常规航线10%折扣</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_elandCruise.png" alt=""></div>
+                                                        </div>  
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popWifi');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popWifi');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">WiFi Dosirak</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">WiFi Dosirak 10%折扣、长途飞行目的地国家1日免费、海外漫游通话120分钟免费</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_wifi.png" alt=""></div>                                                            
+                                                        </div>          
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSkRent');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSkRent');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">SK租车</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">优惠</dt>
+                                                                    <dd class="listDesc">济州最高85%折扣、韩国本土最高60%折扣</dd>
+                                                                </dl>
+                                                            </div>  
+                                                            <div class="boxImg"><img src="/common/images/common/logo_skRent.png" alt=""></div>                                                                                                                      
+                                                        </div>                                                                                                            
+                                                    </div>                                                    
+                                                </div>                                                
+                                            </div>
+                                            <div class="inTabServ type4 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popShilla');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popShilla');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">新罗免税店</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">赠送积分及购物满额赠额外礼品券<br> ① 新罗免税店购物$30以上，赠送8,000积分(仅限当日使用)<br> ② 购物$100/200/300/500以上，分别提供5,000 / 10,000 / 20,000 / 30,000韩元优惠</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_shilla.png" alt=""></div>                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type5 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popCourt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popCourt');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">首尔南大门万怡酒店</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">首尔站↔至酒店的免费接驳巴士服务</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_court.png" alt=""></div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popPlace');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popPlace');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">首尔南大门辉盛坊国际公寓</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">优惠</dt>
+                                                                <dd class="listDesc">首尔站↔至酒店的免费接驳巴士服务</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_place.png" alt=""></div>                                                        
+                                                    </div>                                                                                                      
+                                                </div>                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="popNol" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popNol');">关闭</button>
+                    <div class="popTitle">NOL Interpark Tour</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_nol.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">NOL Interpark Tour</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">1.海外住宿8%折扣（需至少支付10万韩元，折扣金额无上限）<br> 2.海外旅游票券5%折扣（无最低消费限制，最高可减3万韩元）</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://events.interpark.com/exhibition?exhibitionCode=251010002" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在促销页面下载优惠券后，购买商品时使用优惠券</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">京畿道城南市寿井金土路70（金土洞TenX Tower）</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">客服中心电话号码 1588-3443</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_01.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popCourt" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popCourt');">关闭</button>
+                    <div class="popTitle">首尔南大门万怡酒店</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_court.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">首尔南大门万怡酒店</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">首尔站↔至酒店的免费接驳巴士服务</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://www.marriott.com/ko/hotels/selsn-courtyard-seoul-namdaemun/overview/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在首尔站地上1层后侧停车场乘坐接驳巴士<br> - 出发时间：8:45 / 9:45 / 10:45 / 11:45 / 13:45 / 14:45 / 15:45 / 16:45</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔市中区南大门路9</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">02-2211-8000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_02.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_03.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_04.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_05.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popSky" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSky');">关闭</button>
+                    <div class="popTitle">Cafe de Sky</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_cafeSky.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Cafe de Sky</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">饮品价格10%折扣 （套餐、餐食及MD商品除外）</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">点餐时出示当日直达列车车票</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市龙山区青坡路378，机场铁路地下2层（东子洞）</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">02-569-5437（Cafe de Sky）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_06.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_07.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popClub" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popClub');">关闭</button>
+                    <div class="popTitle">All That Honors Club</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_club.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">All That Honors Club</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">1.All That Honors Club所有机场礼宾服务10%折扣<br> 2.Proud Mom、Family Care服务商品50%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://allthathonorsclub.com/#page-5" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在All That Honors Club客服中心进行预约时，需声明为直达列车预订客户</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市江西区麻谷中央6路11，首尔植物园3期719号</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">客服中心 1600-0595（工作日 10:00~17:00）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_08.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_09.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_10.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popEsim" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEsim');">关闭</button>
+                    <div class="popTitle">eSIM Easy</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_esim.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">eSIM Easy</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">eSIM Easy 10%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://esimeasy.co.kr/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">访问机场铁路专用预订页面</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left"><a href="https://esimeasy.co.kr/" target="_blank" title="打开新窗口">https://esimeasy.co.kr/</a></td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">02-6949-3986</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_11.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_12.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_13.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLounge" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLounge');">关闭</button>
+                    <div class="popTitle">The Lounge</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lounge.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">The Lounge</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">1.仁川国际机场贵宾室43.3%折扣<br> 2.全球机场贵宾室38.8%折扣<br> 3.机场餐饮9.4%折扣<br> 4.机场咖啡6.0%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://arex.theloungemembers.com/sale/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">访问机场铁路专用预订页面</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国际机场免税区内贵宾休息室等<br>（查看具体位置 : <a href="https://vvd.im/nearestlounge-ICN" target="_blank" title="打开新窗口">https://vvd.im/nearestlounge-ICN</a>）</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">The Lounge客服中心 02-1811-7437</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_14.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_15.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popKt" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popKt');">关闭</button>
+                    <div class="popTitle">KT</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_kt.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">KT</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">Roaming Egg 20%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://roaming.kt.com/ib/jpn/main.asp" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">访问机场铁路专用预订页面进行预订</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国际机场第一航站楼3楼H区柜台（06:00~14:00）<br> 仁川国际机场第一航站楼3楼F区柜台（06:00&ndash;22:00）<br> 仁川国际机场第二航站楼3楼D&ndash;E区柜台（06:00&ndash;22:00）</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">02-2190-0901</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_16.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popPlace" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popPlace');">关闭</button>
+                    <div class="popTitle">首尔南大门辉盛坊国际公寓</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_place.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">首尔南大门辉盛坊国际公寓</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">首尔站↔至酒店的免费接驳巴士服务</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://fpns.co.kr/jp/main" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在首尔站地上1层后侧停车场乘坐接驳巴士<br> - 出发时间： 13:20 / 14:00 / 14:40 / 15:20 / 16:00 / 16:40</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市中区世宗大路58</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">0507-1417-0800</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_17.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_18.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_19.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_20.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<div id="popSeoul" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSeoul');">关闭</button>
+                    <div class="popTitle">SEOUL SKY</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_seoulSky.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">SEOUL SKY</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">门票20%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://seoulsky.lotteworld.com/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在售票处出示直达列车车票（自乘车日起7日内有效）</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市松坡区奥林匹克路300
+117~123层</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">1661-2000（SEOUL SKY）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_21.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_22.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLotteAqua" class="modPopup md">  
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteAqua');">关闭</button>
+                    <div class="popTitle">乐天世界水族馆</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lotteAqua.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">乐天世界水族馆</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">门票30%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://aquarium.lotteworld.com/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在售票处出示直达列车车票（自乘车日起7日内有效）</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市松坡区奥林匹克路300
+乐天世界购物中心B1层</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">1661-2000（乐天世界探险世界）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_23.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_24.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLotteWorld" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteWorld');">关闭</button>
+                    <div class="popTitle">乐天世界探险世界</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lotteWorld.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">乐天世界探险世界</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">乐园门票30%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://adventure.lotteworld.com/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在售票处出示直达列车车票（自乘车日起7日内有效）</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市松坡区奥林匹克路240</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">1661-2000（乐天世界探险世界）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_25.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_26.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popFp" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popFp');">关闭</button>
+                    <div class="popTitle">首尔站朝昕福朋喜来登酒店及度假村</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_fp.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">首尔站朝昕福朋喜来登酒店及度假村</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">限持有机场铁路车票者<br> 1.客房季节套餐5%折扣<br> 2.免费赠送1杯F&amp;B高杯酒（普通高杯酒 / 姜汁汽水高杯酒中任选一）</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://www.marriott.com/ko/hotels/selfp-four-points-josun-seoul-station/overview/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">（客房）电话总机 / 前台预订<br> （F&amp;B）咨询The Eatery <br> * 预订时须提前告知持有直达列车车票，办理入住时须出示车票原件<br> * 车票自乘车日起7日内有效</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市龙山区汉江大路366
+首尔站福朋喜来登朝昕酒店</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">02-6070-7000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_27.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_28.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_29.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popShilla" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popShilla');">关闭</button>
+                    <div class="popTitle">新罗免税店</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_shilla.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">新罗免税店</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">赠送积分及购物满额赠额外礼品券<br> ① 新罗免税店购物$30以上，赠送8,000积分(仅限当日使用)<br> ② 购物$100/200/300/500以上，分别提供5,000 / 10,000 / 20,000 / 30,000韩元优惠</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://m.shilladfs.com/estore/kr/ko/shilladfscustomercenter/store?uiel=Mobile" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">前往新罗免税店服务台，出示直达列车车票</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国际机场第一、二航站楼</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">032-743-1700（新罗免税店服务台）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_30.jpg" alt="" aria-describedby="cont_01_02_02_30"></div>
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_37.jpg" alt=""></div><!-- //20251222 추가 -->
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popEland" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEland');">关闭</button>
+                    <div class="popTitle">Eland Cruise</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_elandCruise.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Eland Cruise</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">常规航线10%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="http://www.elandcruise.com/" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">在售票处出示直达列车车票（自乘车日起7日内有效）</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">首尔特别市永登浦区汝矣岛路290</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">02-6291-6900（Eland Cruise）</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_31.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_32.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popWifi" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popWifi');">关闭</button>
+                    <div class="popTitle">WiFi Dosirak</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_wifi.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">WiFi Dosirak</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">WiFi Dosirak 10%折扣、<br>长途飞行目的地国家1日免费、<br>海外漫游通话120分钟免费</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://ap.wifidosirak.com/?arexout" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">访问机场铁路专用预订页面</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国际机场第一航站楼1层7号出口前<br> 仁川国际机场第二航站楼1层1号出口前<br> 首尔特别市西大门区统一路135，忠正大厦6层</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">1566-9070（WiFi Dosirak客服中心），<br> info@widemobile.com</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_33.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_34.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popSkRent" class="modPopup md"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSkRent');">关闭</button>
+                    <div class="popTitle">SK租车</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_skRent.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">SK租车</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">优惠</dt>
+                                        <dd class="listDesc">济州最高85%折扣、韩国本土最高60%折扣</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://rent.skdirect.co.kr/short-rent/?dcnm=AREX" class="btn blue link" target="_blank" title="打开新窗口">前往查看</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>表格：使用方法、位置、咨询处</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">使用方法</th>
+                                            <td class="left">访问机场铁路顾客专用预订页面</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">（济州分店）济州市龙潭二洞730-10，其他韩国本土分店请参考官网</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">咨询处</th>
+                                            <td class="left">1599-9111</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_35.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_36.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

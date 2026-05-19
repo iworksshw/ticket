@@ -1,0 +1,133 @@
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+<div class="lytMember">
+    <div class="memberArea">
+
+        
+        <div class="memberTop">
+            
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="Arex Logo"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">韓文</button>
+                            <ul class="dropMenu">
+                                <li><a href="#">英文</a></li>
+                                <li><a href="#">中文</a></li>
+                                <li><a href="#">日文</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="closeBtn" type="button"><span class="blind">全部選單　關閉</span></button>
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="memberContainer" id="container">
+
+            
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop"><strong class="eyebrow">機場鐵路會員註冊</strong><h1 class="loginHeadline">輸入選填資料</h1>
+                            <p class="loginHeadText">為提升服務的使用便利，請完成會員資料登錄。</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            
+                            <div class="comLog">
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="nation1">國籍</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="nation1" id="nation1" class="iptSlt lg" aria-label="첫 번째 대륙 정보">
+                                                <option value="" disabled="" selected="">請選擇您所在大陸</option> 
+                                                <option value="">東北亞</option>
+                                                <option value="">東南亞</option>
+                                            </select>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="nation2" id="nation2" class="iptSlt lg" aria-label="두 번째 국적">
+                                                <option value="" disabled="" selected="">請選擇國籍</option>
+                                                <option value="">韓國</option>
+                                                <option value="">泰國</option>
+                                            </select>                                    
+                                        </div>
+                                    </div>   
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="birth">出生年份</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="birth" id="birth" class="iptSlt lg">
+                                                <option value="">2000</option>
+                                                <option value="">1999</option>
+                                            </select>
+                                        </div>
+                                    </div>      
+                                    <div class="fnGroup">
+                                        <div class="labelBox" id="genderLabel">性別</div>
+                                        <div class="fnChoGroup" aria-labelledby="genderLabel">
+                                            <div class="frmChoBox">
+                                                <input id="rdo301" type="radio" class="iptRdo" name="rdo301">
+                                                <label for="rdo301" class="iptLbl">男性</label>
+                                            </div>
+                                            <div class="frmChoBox">
+                                                <input id="rdo302" type="radio" class="iptRdo" name="rdo301">
+                                                <label for="rdo302" class="iptLbl">女性</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="nationCode">電話號碼</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <select name="nationCode" id="nationCode" class="iptSlt lg">
+                                                <option value="" disabled="" selected="">請選擇國碼</option>
+                                                <option value="">+82 韓國</option>
+                                                <option value="">+82 韓國</option>
+                                            </select>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmBox">
+                                                <input type="tel" class="iptText lg" id="phoneNum" placeholder="電話號碼僅限輸入數字。" name="phoneNum" aria-label="전화번호 입력">
+                                                <button class="btnReset">清除文字</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">稍後登錄</button>
+                                <button type="button" class="btn dkBlue lg">登錄完成</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+
+        </div>
+        
+
+        
+
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

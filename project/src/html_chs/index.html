@@ -1,0 +1,281 @@
+<!-- Header -->
+<%- include('_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../",
+    page: "main"
+}) %>
+<!-- 레이아웃 -->
+<div class="lytLayout main">
+    <div class="layoutArea">
+        
+        <div class="cptMain">
+            
+            <!-- 상단영역 -->
+            <div class="layoutTop">
+                <!-- Top -->
+                <%- include('_ejs/gnb.ejs', {
+                    url: "../"
+                }) %>
+            </div>
+            <!-- //상단영역 -->
+            
+
+            <div class="mainInner">
+                <div class="leftBox tabExpress">
+                    <div class="leftInner">
+                        <div class="trainTab">
+                            <ul>
+                                <li><a href="javascript:void(0);" class="express active" title="选中的标签菜单">直达列车</a></li>
+                                <li><a href="javascript:void(0);" class="standard" title="标签菜单">普通列车</a></li>
+                            </ul>
+                        </div>
+                        <div class="tabCont">
+                            <div class="expressTrain on">
+                                <p class="title"><b>从首尔到机场，</b>一站直达！<br/>请开启最快捷舒适的旅程吧。</p>
+
+                                <div class="reserveBox">
+                                    <div class="iptArea flexType">
+                                        <div class="left">
+                                            <label for="departure">出发站</label>
+                                            <input type="text" id="departure" placeholder="어디서 출발하세요?">
+                                        </div>
+                                        <div class="right">
+                                            <label for="arrival">到达站</label>
+                                            <input type="text" id="arrival" placeholder="어디로 갈까요?">
+                                            <button type="button" class="stnChange"><span class="blind">左右切换按钮</span></button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="iptArea">
+                                        <label for="pax">乘车人数</label>
+                                        <input type="text" id="pax" placeholder="몇명이서 가시나요?">
+                                    </div>
+
+                                    <div class="iptArea">
+                                        <label for="date">日期</label>
+                                        <input type="text" id="date" placeholder="언제 떠나실 건가요?">
+                                    </div>
+
+                                    <div class="btnArea">
+                                        <button type="button" disabled>查询列车</button>
+                                    </div>
+                                </div>
+
+                                <div class="expressOpt">
+                                    <ul>
+                                        <li><a href="javascript:void(0);"><p>使用指南<span>直达列车的全部信息</span></p></a></li>
+                                        <li><a href="javascript:void(0);"><p>我的车票 <span>扫描二维码即可快速通行！</span></p></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="standardTrain">
+                                <p class="title"><b>可在首都圈任意站点
+</b>便捷换乘！<br/>轻松往返机场与市区。
+</p>
+
+                                <div class="reserveBox">
+                                    <div class="iptArea flexType">
+                                        <div class="left">
+                                            <label for="departure">出发站</label>
+                                            <input type="text" id="departure" placeholder="어디서 출발하세요?">
+                                        </div>
+                                        <div class="right">
+                                            <label for="arrival">到达站</label>
+                                            <input type="text" id="arrival" placeholder="어디로 갈까요?">
+                                            <button type="button" class="stnChange"><span class="blind">左右切换按钮</span></button>
+                                        </div>
+                                    </div>
+
+                                    <div class="btnArea">
+                                        <button type="button">查询</button>
+                                    </div>
+                                </div>
+
+                                <div class="reserveInfo">
+                                    <button type="button">今日<span class="boundary">上午</span> <span class="time"><span class="hour">10</span> <span class="minute">35</span></span>出发</button>
+                                </div>
+
+                                <div class="reserveInfo">
+                                    <div class="reserveInfoStart">
+                                        <span class="time">出发 : </span>
+                                        <select class="sltHour" title="시간 선택">
+                                            <option value="13">13点</option>
+                                            <option value="14">14点</option>
+                                            <option value="15">15点</option>
+                                            <option value="16">16点</option>
+                                            <option value="17">17点</option>
+                                            <option value="18">18点</option>
+                                            <option value="19">19点</option>
+                                            <option value="20">20点</option>
+                                            <option value="21">21点</option>
+                                            <option value="22">22点</option>
+                                            <option value="23">23点</option>
+                                        </select>
+                                        <select class="sltMinute" title="분 선택">
+                                            <option value="38">38分</option>
+                                            <option value="50">50分</option>
+                                            <option value="59">59分</option>
+                                        </select>
+                                    </div>
+                
+                                    <!-- 20260219 추가 -->
+                                    <div class="reserveInfoNav">
+                                        <button class="btnPrev" type="button">上一个</button>
+                                        <button class="btnNext" type="button">下一个</button>
+                                    </div>
+                                    <!-- //20260219 추가 -->
+                                </div>
+
+                                <!-- 20260219 수정 -->
+                                <div class="trainInformation">
+                                    <div class="basic">
+                                        <p><span>67</span>分钟</p>
+                                        <p><span>13</span>个车站</p>
+                                        <p>
+                                            首班车 05:20，末班车 00:00
+                                        </p>
+                                    </div>
+
+                                    <div class="detail">
+                                        <ul>
+                                            <li>
+                                                <span class="stnMark arex">机场</span> 
+                                                <span class="time">10:37</span>
+                                                <span class="stnNm">首尔站</span>
+                                                <!-- <p>(首班车 <span class="time"><span class="hour">05</span> <span class="minute">20</span></span>，末班车<span class="time"><span class="hour">00</span> <span class="minute">00</span></span>)</p> -->
+                                            </li>
+                                            <li>
+                                                <span class="stnMark arex">机场</span> 
+                                                <span class="time">11:44</span>
+                                                <span class="stnNm">仁川国际机场第二航站楼</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="discount">
+                                        <span>普通 : 5,350韩元, 青少年 : 3,800韩元, 儿童 : 2,350韩元</span>
+                                    </div>
+                                </div>
+                                <!-- //20260219 수정 -->
+
+                                <div class="standardOpt">
+                                    <ul>
+                                        <li><a href="javascript:void(0);"><p>使用指南<span>普通列车的全部信息</span></p></a></li>
+                                        <li><a href="javascript:void(0);"><p>实时列车信息<span>到达·出发时刻一目了然！</span></p></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rightBox">
+                    <div class="rightInner">
+                        <div class="contentsFrame">
+                            <div class="linkArea">
+                                <div class="quickLink">
+
+                                    <ul class="express on">
+                                        <li><a href="javscript:void(0);">都心机场<br/>航站楼</a></li>
+                                        <li><a href="javscript:void(0);">直达列车<br>票价指南</a></li>
+                                        <li><a href="javscript:void(0);">合作服务</a></li>
+                                        <li><a href="javscript:void(0);">直达列车<br/>时刻表</a></li>
+                                    </ul>
+
+
+                                    <ul class="standard">
+                                        <li><a href="javscript:void(0);">普通列车<br/>票价指南</a></li>
+                                        <li class="forPc" ><a href="javscript:void(0);">普通列车介绍</a></li>
+                                        <li class="forMo"><a href="javscript:void(0);">空调温度不适<br/>简便受理</a></li>
+                                        <li><a href="javscript:void(0);">购票<br>指南</a></li>
+                                        <li><a href="javscript:void(0);">车站便利设施</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="notice">
+                                    <p class="title"><span>公告事项</span> <a href="javascript:void(0);"><span class="blind">查看更多</span></a></p>
+                                    <div class="list">
+                                        <ul>
+                                            <li><a href="javscript:void(0);"><span class="ntTit">釜山航空迁至仁川国际机场第二航站楼通知</span> <span class="date">2025.07.28</span></a></li>
+                                            <li><a href="javscript:void(0);"><span class="ntTit">机场铁路列车内食品携带限制（禁止携带）标准修订案 2025年版 2025年版 2025年版 2025年版 2025年版 2025年版</span> <span class="date">2025.07.28</span></a></li>
+                                            <li><a href="javscript:void(0);"><span class="ntTit">都心机场航站楼使用指南</span> <span class="date">2025.07.28</span></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bannerArea">
+                                <div class="banCover">
+                                    <div class="banInner swiper-container">
+                                        <div class="optionArea">
+                                            <div class="swiper-pagination"></div>
+                                            <div class="control">
+                                                <button type="button" id="playBtn" title="播放"><span class="blind">play</span></button>
+                                                <button type="button" id="pauseBtn" class="on" title="暂停"><span class="blind">pause</span></button>
+                                            </div>
+                                        </div>
+                                        <ul class="swiper-wrapper">
+                                            <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide01.svg" alt=""></a></li>
+                                            <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide02.svg" alt=""></a></li>
+                                            <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide03.svg" alt=""></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="optionFrame">
+                            <ul>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_05.svg" alt=""></span><span class="txt">机场铁路车站信息</span></a></li>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_02.svg" alt=""></span><span class="txt">失物招领中心</span></a></li>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_03.svg" alt=""></span><span class="txt">常见问题</span></a></li>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_04.svg" alt=""></span><span class="txt">客户心声</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    
+                    <div class="layoutFooter">
+                        
+                        <div class="cptFooter">
+                            <div class="footArea">
+                                <div class="copyArea">
+                                    <div class="quickGroup">
+                                        <ul>
+                                            <li class="hglt"><a href="javascript:void(0)">机场铁路</a></li>
+                                            <li><a href="javascript:void(0)">旅客运输条款</a></li>
+                                            <li><a href="javascript:void(0)">网站使用条款</a></li>
+                                            <li><a href="javascript:void(0)">个人信息处理方针</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="copyGroup">
+                                        <div class="infoArea">
+                                            <ul>
+                                                <li class="add">（邮政编码:22694）仁川广域市西区黔岩路46(黔岩洞) 机场铁路(株)</li>
+                                                <li class="tel">电话 <span>1599-7788</span></li>
+                                                <li class="fax">传真 <span>032-745-8899</span></li>
+                                                <li class="name">代表人：朴大寿</li>
+                                                <li class="lcn">营业者登记号码：101-81-68490</li>
+                                            </ul>
+                                        </div>
+                                        <div class="copyBox">
+                                            <p>Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="markArea">
+                                    <ul>
+                                        <li><img src="/common/images/common/eprivacy.svg" alt=""></li>
+                                        <li><img src="/common/images/common/wa_mark.svg" alt=""></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<%- include('./_ejs/bottom.ejs', { }) %>

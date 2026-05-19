@@ -1,0 +1,116 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "空调温度不适",
+                    menu01: "客户服务",
+                    menu02: "空调温度不适",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+                    <div class="cptComplain">
+                        <p class="pgSubTit">在使用机场铁路过程中，可以<br/><em>实时提交</em>有关空调温度不适的反馈。</p>
+                        
+                        <div class="imgRadio">
+                            <ul>
+                                <li class="cold">
+                                    <input type="radio" id="cold" name="complain">
+                                    <label for="cold"><span>冷</span></label>
+                                </li>
+                                <li class="hot">
+                                    <input type="radio" id="hot" name="complain">
+                                    <label for="hot"><span>热</span></label>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <p class="pgDesc"><span>稍等！您知道&ldquo;弱冷车厢&rdquo;吗？</span>开往首尔站方向的4号车厢、开往仁川国际机场方向的3号车厢，温度较其他车厢高2℃。</p>
+
+                        <div class="comLog">
+                            <div class="fnCont">
+                                <div class="fnGroup">
+                                    <div class="labelBox">
+                                        <label for="trainNumber">车厢号</label>
+                                    </div>
+                                    <div class="frmGroup">
+                                        <div class="frmBox">
+                                            <input type="text" class="iptText lg" id="trainNumber" placeholder="비밀번호를 입력해주세요." name="trainNumberBox">
+                                            <button class="btnReset">清除文本</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comBtnGroup">
+                            <div class="alignC">
+                                <div class="btnBox">
+                                    <button type="button" class="btn blue lg">提交</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comGrayBox">
+                            <dl class="boxGroup">
+                                <dt class="boxTitle"><em>在哪里查看车厢号？</em></dt>
+                                <dd class="boxCont">请在车门及车厢信息显示屏右上角，或列车车厢连接通道上方查看车厢号。<div class="imgBox">
+                                        <ul>
+                                            <li><img src="../../common/images/contents/cont05_02_001.png" alt=""></li>
+                                            <li><img src="../../common/images/contents/cont05_02_002.png" alt=""></li>
+                                        </ul>
+                                    </div>                                    
+                                </dd>
+                            </dl>
+                        </div>
+                    </div>
+                
+                </div>
+                
+                
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

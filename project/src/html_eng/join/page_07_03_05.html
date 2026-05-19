@@ -1,0 +1,117 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "Airport Railroad",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="#">영어</a></li>
+                                <li><a href="#">중국어</a></li>
+                                <li><a href="#">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">close</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <h1 class="loginHeadline">Password Change Guide</h1>
+                            <p class="loginHeadText">To safely protect your personal information and prevent damage from identity theft, we recommend changing your password regularly.</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            <!-- 비밀번호 확인/등록 영역-->
+                            <div class="comLog">
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passNow">Current Password</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="text" class="iptText lg" id="passNow" placeholder="Please enter your password." name="passNow">
+                                                <button class="btnReset">delete</button>
+                                                <span class="errMsg" id="passwordCfmError">Please enter your password. (10–20 characters including letters and numbers) </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passAfter">New Password</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passAfter" placeholder="Please enter your new password." name="passAfter">
+                                                <button class="btnReset">delete</button>
+                                            </div>
+                                        </div>
+                                        <div class="chkGroup">
+                                            <div class="chkItem chkBlue">10-20 characters</div> <!-- 클래스명 => chkGray : off 기본 / chkBlue : on 상태 -->
+                                            <div class="chkItem chkGray">Letters</div>
+                                            <div class="chkItem chkGray">Numbers</div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passwordCfm">Confirm Password</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passwordCfm" placeholder="Please confirm your password." name="passwordCfm" aria-describedby="passwordCfmError">
+                                                <button class="btnReset">delete</button>
+                                                <span class="errMsg" id="passwordCfmError">The password does not match..</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">Change in 30 Days</button>
+                                <button type="button" class="btn dkBlue lg">Change Password</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

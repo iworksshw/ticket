@@ -1,0 +1,202 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "직통열차 운임안내",
+                    menu01: "직통열차",
+                    menu02: "직통열차 운임안내",
+                    url: "../../",
+                }) %>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 직통열차 운임안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>직통열차 기준 운임</h2>
+                            </div>
+
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        어른 : 13,000원
+                                        <span class="pubRefer">※ 정상운임 : 18,100원(서울역~인천공항1터미널), 18,700원(서울역~인천공항2터미널)</span>
+                                    </li>
+                                    <li class="listItem">어린이/경로/장애/유공자 : 9,500원</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>직통열차 할인 정보</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>직통열차 할인 정보_할인종류, 할인요금, 적용대상, 비고에 관한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!-- 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>할인 종류</th>
+                                            <th>할인 요금</th>
+                                            <th>적용 대상</th>
+                                            <th>비고</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>어린이</td>
+                                            <td rowspan="4">9,500원</td>
+                                            <td>만 6세 이상 13세 미만</td>
+                                            <td></td>
+                                        </tr>        
+                                        <tr>
+                                            <td>경로</td>
+                                            <td>만 65세 이상 내국인</td>
+                                            <td>신분증 제시 필요</td>
+                                        </tr>
+                                        <tr>
+                                            <td>장애인</td>
+                                            <td>장애인등록증 소지자</td>
+                                            <td>증명서 제시 필요</td>
+                                        </tr>
+                                        <tr>
+                                            <td>국가유공자</td>
+                                            <td>국가유공자 증명서 소지자</td>
+                                            <td>증명서 제시 필요</td>
+                                        </tr>
+                                        <tr>
+                                            <td>제휴할인</td>
+                                            <td>제휴사별 상이</td>
+                                            <td>제휴사 할인매체 (홈페이지, QR코드 등) 접속자</td>
+                                            <td>온라인 전용</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <span class="pubCaption">할인은 중복 적용되지 않습니다.</span>
+
+                            <div class="comTitH2">
+                                <h2>직통열차 할인 승차권 구입 및 이용 순서</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>제휴할인</h3>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon002">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 1</em> 직통열차 예약발매시스템 접속</dt>
+                                            <dd class="desc">제휴사(홈페이지 배너 및 QR코드 등)를 통해 직통열차 예약발매시스템 접속</dd>
+                                        </dl>
+                                    </div>
+                                    <div class="infoBtn">
+                                        <a href="https://www.airportrailroad.com" target="_blank" class="btn gLine">직통열차 예약발매</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon003">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 2</em> 직통열차 승차권 예매</dt>
+                                            <dd class="desc">
+                                                예약발매시스템 회원가입 후 승차권 예약·발매(자동 할인 적용)
+                                                <span class="pubCaption">예약 중 페이지를 벗어날 경우 할인이 미적용 될 수 있습니다.</span>
+                                                <span class="pubCaption">운임할인이 적용되지 않을 경우 제휴사를 통해 다시 접속하여 주세요.</span>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon004">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 3</em> 직통열차 승차</dt>
+                                            <dd class="desc">승차권 QR코드를 직통열차 게이트에 스캔 후 승강장 이동</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <!--// 직통열차 운임안내 -->
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

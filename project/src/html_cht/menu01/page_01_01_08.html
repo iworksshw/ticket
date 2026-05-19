@@ -1,0 +1,98 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>已將驗證碼發送至您的電子郵件地址（<em>id@domain.com</em>）<br>請輸入寄送至您電子郵件信箱的<em>「驗證碼」</em>。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>驗證碼</th>
+                                            <td>
+                                                <div class="moLabel">驗證碼</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" placeholder="숫자 6자리를 입력 해주세요." title="輸入驗證碼">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">確認</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

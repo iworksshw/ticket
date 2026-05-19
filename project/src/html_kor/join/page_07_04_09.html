@@ -1,0 +1,107 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="javascript:void(0)">영어</a></li>
+                                <li><a href="javascript:void(0)">중국어</a></li>
+                                <li><a href="javascript:void(0)">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">전체메뉴 닫기</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <strong class="eyebrow">공항철도 회원가입</strong>
+                            <h1 class="loginHeadline">회원ID 확인</h1>
+                            <p class="loginHeadText">공항철도 회원가입으로 다양한 혜택을 누리세요!<br>
+                                고객님의 ID로 사용하실 <em>‘이메일 주소’</em>를 확인해 주세요.</p>
+                        </div>
+                        <div class="loginCont">
+                            <div class="loginIptGroup">
+                                <div class="frmGroup">
+                                    <div class="frmBox">
+                                        <input type="text" class="iptText lg" title="아이디(이메일) 입력" placeholder="아이디(이메일)를 입력해주세요." value="email_id@domain.com" disabled>
+                                        <button class="btnReset">입력 지우기</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">취소</button>
+                                <button type="button" class="btn dkBlue lg">확인</button>
+                            </div>
+
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg">인증번호 전송</button>
+                            </div>
+
+                            <div class="comLog mt40">
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox flexLR">
+                                            <label for="authCode">인증번호</label> <button class="btnLine">[인증번호 재발송하기]</button>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="text" class="iptText lg" id="authCode" placeholder="인증번호 6자리" name="authCode">
+                                                <button class="btnReset">텍스트 지우기</button>
+                                                <span class="errMsg">유효하지 않은 인증번호입니다.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">취소</button>
+                                <button type="button" class="btn dkBlue lg">확인</button>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

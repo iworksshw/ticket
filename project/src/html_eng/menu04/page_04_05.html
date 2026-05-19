@@ -1,0 +1,150 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "Lost & Found",
+                    menu01: "고객서비스",
+                    menu02: "Lost & Found",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comCenter">
+                                <div class="comInfoBox">
+                                    <div class="boxArea icon014">
+                                        <!-- 20260130 수정 -->
+                                        <div class="infoCont">
+                                            <dl class="infoBox">
+                                                <dt class="tit">LOST112: Lost & Found information</dt>
+                                                <dd class="desc">Starting January 26, 2026, LOST112 will operate under the name <em>Police Civil Service 24.</em></dd>
+                                            </dl>
+                                        </div>
+                                        <div class="infoBtn">
+                                            <a href="#" target="_blank" class="btn dkBlue">Police Civil Service 24.</a>
+                                        </div>
+                                        <!-- 20260130 수정 -->
+                                    </div>
+                                </div>
+                                <div class="comTitH2">
+                                    <h2>AREX Lost & Found Center</h2>
+                                </div>
+                            
+                                <div class="comImgWrap imgTxtBox3">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_04_05.jpg" alt="고객안내센터 이미지">
+                                        </div>
+                                    </div>
+                                    <div class="rightBox">
+                                        <div class="comTitH4">
+                                            <h4>Location</h4>
+                                        </div>
+                                        <div class="comBasicText">
+                                            <p class="bText">
+                                                Customer Information Center near Exit 1 of Geomam Station
+                                            </p>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>Operating Hours</h4>
+                                        </div>
+                                        <div class="comBasicText">
+                                            <p class="bText">
+                                                06:30 ~ 23:00
+                                            </p>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>Contact Information (Korean)</h4>
+                                        </div>
+                                        <div class="comBasicText">
+                                            <p class="bText">
+                                                1599-7788<br/>
+                                                ※ If you need service in English, please contact (02)1330.
+                                            </p>
+                                        </div>
+                                    </div>                                        
+                                </div>
+                                <div class="comGrayBox">
+                                    <dl class="boxGroup">
+                                        <dt class="boxTitle">
+                                            <em>Notice</em>
+                                            <span>Lost & Found</span>
+                                        </dt>
+                                        <dd class="boxCont">
+                                            <div class="comBasicText">
+                                                <ul class="bList">
+                                                    <li class="listItem">Lost items can only be clained in person, and <em>delivery services are not available</em>.</li>
+                                                    <li class="listItem">When claiming a lost item, be <em>sure to bring proper identification (passport, etc.) for verification</em>. </li>
+                                                    <li class="listItem">We may dispose of food items that are past their expiration date, visibly spoiled, or suspected to be spoiled.</li>
+                                                </ul>
+                                            </div>
+                                        </dd>
+                                    </dl>
+                                </div>                                
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 회의실 이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>Lost & Found</dt>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

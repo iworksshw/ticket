@@ -1,0 +1,43 @@
+<!-- Header -->
+<%- include('_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../",
+    page: "로딩페이지"
+}) %>
+<!-- 레이아웃 -->
+<div class="lytLayout main">
+    <div class="layoutArea">
+        <!-- 중단영역 -->
+        <div class="cptMain">
+            <!-- 상단영역 -->
+            <div class="layoutTop">
+                <!-- Top -->
+                <%- include('_ejs/gnb.ejs', {
+                    url: "../"
+                }) %>
+            </div>
+            <!-- //상단영역 -->
+
+            <!-- 로딩페이지 -->
+            <div class="cptLoading">
+                <div class="loadingArea">
+                    <div class="loadingBox4">
+                        <div class="boxArea">
+                            <img src="/common/images/contents/loading.png" alt="arex 열차 아이콘" />
+                            <p class="tit">Loading the page you requested.</p>
+                            <p class="subTit">Please wait a moment!</p>
+                        </div>
+                        <div class="loader">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--// 로딩페이지 -->
+
+        </div>
+    </div>
+</div>

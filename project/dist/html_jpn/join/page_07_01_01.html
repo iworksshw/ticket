@@ -1,0 +1,158 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>空港鉄道(A’REX)</title>
+
+	<link rel="preload" as="style" href="/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/common/css/style.css" />
+
+	<link rel="stylesheet" href="/common/css/font_jp.css" />
+	<link rel="stylesheet" href="/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/common/css/swiper.css" />
+	<link rel="stylesheet" href="/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/common/js/swiper.js"></script>
+	<script src="/common/js/common.js"></script>
+	<script src="/common/js/tui-date-picker.js"></script>
+	<script src="/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+<div class="wrap jpn"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="#">영어</a></li>
+                                <li><a href="#">중국어</a></li>
+                                <li><a href="#">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">close</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <h1 class="loginHeadline">ログイン</h1>
+                        </div>
+                        <div class="loginCont">
+                            <div class="loginIptGroup">
+                                <div class="frmGroup">
+                                    <div class="frmBox error">
+                                        <input type="text" class="iptText lg" title="ID（メール）を入力してください。" placeholder="ID（メール）を入力してください。">
+                                        <button class="btnReset">입력 지우기</button>
+                                        <span class="errMsg">ID（メール）を入力してください。</span>
+                                    </div>
+                                </div>
+                                <div class="frmGroup">
+                                    <div class="frmBox error">
+                                        <input type="password" class="iptText lg" title="비밀번호 입력" placeholder="パスワードを入力してください。">
+                                        <button class="btnReset">입력 지우기</button>
+                                        <span class="errMsg">パスワードを入力してください。<br>(英文、数字を含む10〜20文字)</span>
+                                    </div>
+                                </div>
+                                <div class="frmGroup">
+                                    <div class="frmChoBox"><input id="chk001" type="checkbox" class="iptChk"><label for="chk001" class="iptLbl">IDを保存</label></div>
+                                </div>
+                                <div class="loginBtn">
+                                    <button type="button" class="btn dkBlue lg" disabled>ログイン</button>
+                                </div>
+                                <div class="loginBtmMenu">
+                                    <ul class="btmMenuList">
+                                        <li class="btmItem"><a href="javascript:void(0)">クイック登録</a></li>
+                                        <li class="btmItem"><a href="javascript:void(0)">会員登録確認</a></li>
+                                        <li class="btmItem"><a href="javascript:void(0)">パスワード再設定</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="loginSns">
+                                <dl class="snsGroup">
+                                    <dt class="snsTitle">SNS簡易会員登録</dt>
+                                    <dd class="snsCont">
+                                        <ul class="snsList">
+                                            <li class="snsItem naver"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Googleアカウントでログイン</a></li>
+                                            <li class="snsItem google"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">NAVERアカウントでログイン</a></li>
+                                            <li class="snsItem kakao"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Kakaoアカウントでログイン</a></li>
+                                            <li class="snsItem apple"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Appleアカウントでログイン</a></li>
+                                        </ul>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 20250922 삭제-->
+        <!-- <div class="memberFooter">
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="javascript:void(0)" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div> -->
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+
+</div>
+</body>
+</html>

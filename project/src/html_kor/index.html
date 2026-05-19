@@ -1,0 +1,360 @@
+<!-- Header -->
+<%- include('_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../",
+    page: "main"
+}) %>
+<!-- 레이아웃 -->
+<div class="lytLayout main">
+    <div class="layoutArea">
+        <!-- 중단영역 -->
+        <div class="cptMain">
+            <!-- 상단영역 -->
+            <div class="layoutTop">
+                <!-- Top -->
+                <%- include('_ejs/gnb.ejs', {
+                    url: "../"
+                }) %>
+            </div>
+            <!-- //상단영역 -->
+
+            <!--main 본문-->
+            <div class="mainInner" id="container"><!-- 20251217 수정 -->
+                <div class="leftBox tabExpress">
+                    <div class="leftInner">
+                        <div class="trainTab">
+                            <ul>
+                                <li><a href="javascript:void(0);" class="express active" title="선택 된 탭메뉴">직통열차</a></li>
+                                <li><a href="javascript:void(0);" class="standard" title="탭메뉴">일반열차</a></li>
+                            </ul>
+                        </div>
+                        <div class="tabCont">
+                            <div class="expressTrain on">
+                                <p class="title">
+                                    <b>서울에서 공항까지</b> 한번에!<br>가장 빠르고 편안하게 시작하세요.
+                                </p>
+
+                                <div class="reserveBox">
+                                    <div class="iptArea flexType">
+                                        <div class="left">
+                                            <label for="departure">출발역</label>
+                                            <input type="text" id="departure" placeholder="어디서 출발하세요?">
+                                        </div>
+                                        <div class="right">
+                                            <label for="arrival">도착역</label>
+                                            <input type="text" id="arrival" placeholder="어디로 갈까요?">
+                                            <button type="button" class="stnChange">
+                                                <span class="blind">좌우 변경 버튼</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="iptArea">
+                                        <label for="pax">인원</label>
+                                        <input type="text" id="pax" placeholder="몇명이서 가시나요?">
+                                    </div>
+
+                                    <div class="iptArea">
+                                        <label for="date">날짜</label>
+                                        <input type="text" id="date" placeholder="언제 떠나실 건가요?">
+                                    </div>
+
+                                    <div class="btnArea">
+                                        <button type="button" disabled>열차 조회</button>
+                                    </div>
+                                </div>
+
+                                <div class="expressOpt">
+                                    <ul>
+                                        <li>
+                                            <a href="javascript:void(0);">
+                                                <p>
+                                                    이용안내
+                                                    <span>직통열차의 모든정보</span>
+                                                </p>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);">
+                                                <p>
+                                                    나의 승차권
+                                                    <span>QR로 한번에 패스!</span>
+                                                </p>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="standardTrain">
+                                <p class="title">
+                                    <b>수도권 어디서나</b> 환승 연결!<br>공항과 도심을 편리하게 경험하세요.
+                                </p>
+
+                                <div class="reserveBox">
+                                    <div class="iptArea flexType">
+                                        <div class="left">
+                                            <label for="departure2">출발역</label>
+                                            <!-- <input type="text" id="departure" placeholder="어디서 출발하세요?"> -->
+                                            <select class="iptStation" id="departure2">
+                                                <option>서울역</option>
+                                                <option>서울역</option>
+                                                <option>서울역</option>
+                                            </select>
+                                        </div>
+                                        <div class="right">
+                                            <label for="departure3">도착역</label>
+                                            <!-- <input type="text" id="arrival" placeholder="어디로 갈까요?"> -->
+                                            <select class="iptStation" id="departure3">
+                                                <option>인천공항 제2터미널</option>
+                                                <option>인천공항 제2터미널</option>
+                                                <option>인천공항 제2터미널</option>
+                                            </select>
+                                            <button type="button" class="stnChange">
+                                                <span class="blind">좌우 변경 버튼</span>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="btnArea">
+                                        <button type="button">조회</button>
+                                    </div>
+                                </div>
+
+                                <div class="reserveInfo">
+                                    
+                                    <div class="reserveInfoStart">
+                                        <span class="time">출발시간 : </span>
+                                        <select class="sltHour" title="시간 선택">
+                                            <option>15시</option>
+                                            <option>16시</option>
+                                            <option>17시</option>
+                                            <option>18시</option>
+                                        </select>
+                                        <select class="sltMinute" title="분 선택">
+                                            <option>15분</option>
+                                            <option>16분</option>
+                                            <option>17분</option>
+                                            <option>18분</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <!-- 20260219 추가 -->
+                                    <div class="reserveInfoNav">
+                                        <button class="btnPrev" type="button">이전</button>
+                                        <button class="btnNext" type="button">다음</button>
+                                    </div>
+                                    <!-- //20260219 추가 -->
+
+                                </div>
+
+                                <!-- 20260219 수정 -->
+                                <div class="trainInformation">
+                                    <div class="basic">
+                                        <p>
+                                            <span>67</span>분
+                                        </p>
+                                        <p>
+                                            <span>13</span>개역
+                                        </p>
+                                        <p>
+                                            첫차 05:20, 막차 00:00
+                                        </p>
+                                    </div>
+
+                                    <div class="detail">
+                                        <ul>
+                                            <li>
+                                                <span class="stnMark arex">출발</span>
+                                                <span class="time">10:37</span>
+                                                <span class="stnNm">서울역</span>
+                                                <!-- 삭제(위로 이동) <p>
+                                                    (첫차
+                                                    <span class="time">
+                                                        <span class="hour">05</span>
+                                                        <span class="minute">20</span>
+                                                    </span>, 
+                                                    막차
+                                                    <span class="time">
+                                                        <span class="hour">00</span>
+                                                        <span class="minute">00</span>
+                                                    </span>)
+                                                </p> -->
+                                            </li>
+                                            <li>
+                                                <span class="stnMark arex">도착</span>
+                                                <span class="time">11:44</span>
+                                                <span class="stnNm">인천공항 제2터미널</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="discount">
+                                        <span>일반: 5,350원, 청소년: 3,800원, 어린이: 2,350원</span>
+                                    </div>
+                                </div>
+                                <!-- //20260219 수정 -->
+
+                                <div class="standardOpt">
+                                    <ul>
+                                        <li>
+                                            <a href="javascript:void(0);">
+                                                <p>
+                                                    이용안내
+                                                    <span>일반열차의 모든정보</span>
+                                                </p>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);">
+                                                <p>
+                                                    실시간 열차정보
+                                                    <span>도착·출발을 한눈에!</span>
+                                                </p>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rightBox">
+                    <div class="rightInner">
+                        <div class="contentsFrame">
+                            <div class="linkArea">
+                                <div class="quickLink">
+                                    <!--직통열차 메뉴-->
+
+                                    <ul class="express on">
+                                        <li><a href="javscript:void(0);">도심공항 <br>터미널</a></li>
+                                        <li><a href="javscript:void(0);">체험학습</a></li>
+                                        <li><a href="javscript:void(0);">제휴서비스</a></li>
+                                        <li><a href="javscript:void(0);">직통열차 <br>열차시간표</a></li>
+                                    </ul>
+
+                                    <!--일반열차 메뉴-->
+
+                                    <ul class="standard">
+                                        <!-- 20260219 수정 -->
+                                        <li><a href="javscript:void(0);">일반열차 <br>운임안내</a></li>
+                                        <li><a href="javscript:void(0);">일반열차 시간표</a></li>
+                                        <li class="forMo">
+                                            <a href="javscript:void(0);">간편 냉난방 <br>민원접수</a>
+                                        </li>
+                                        <li><a href="javscript:void(0);">서울 <br>회의실 예약</a></li>
+                                        <li class="forPc"><a href="javscript:void(0);">역 편의시설</a></li> 
+                                        <!-- //20260219 수정 -->
+                                    </ul>
+                                </div>
+                                <div class="notice">
+                                    <p class="title">
+                                        <span>공지사항</span>
+                                        <a href="javascript:void(0);">
+                                            <span class="blind">공지사항 더보기</span><!-- 20251217 수정 -->  
+                                        </a>
+                                    </p>
+                                    <div class="list">
+                                        <ul>
+                                            <li>
+                                                <a href="javscript:void(0);">
+                                                    <span class="ntTit">에어부산 인천공항2터미널 이전 안내</span>
+                                                    <span class="date">2025.07.28</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javscript:void(0);">
+                                                    <span class="ntTit">공항철도 열차 내 음식물 휴대제한(반입) 기준 개정안 2025년 버전2025년 버전2025년 버전2025년 버전2025년 버전2025년 버전</span>
+                                                    <span class="date">2025.07.28</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javscript:void(0);">
+                                                    <span class="ntTit">도심공항터미널 이용안내</span>
+                                                    <span class="date">2025.07.28</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bannerArea">
+                                <div class="banCover">
+                                    <div class="banInner swiper-container">
+                                        <div class="optionArea">
+                                            <div class="swiper-pagination"></div>
+                                            <div class="control">
+                                                <button type="button" id="playBtn" title="재생"><span class="blind">play</span></button>
+                                                <button type="button" id="pauseBtn" class="on" title="일시정지"><span class="blind">pause</span></button>
+                                            </div>
+                                        </div>
+                                        <!-- 20251217 수정 -->
+                                        <ul class="swiper-wrapper">
+                                            <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide01.jpg" alt="모바일 앱으로 편하게 이용해 보세요! 앱으로 손쉽게 공항철도를 만나보세요. '자세히보기'버튼, 공항철도 직통열차 arex."></a></li>
+                                            <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide02.jpg" alt="공항철도 누리집 리뉴얼 open 새로워진 공항철도 영업 누리집, 다양하고 편리한 서비스를 만나보세요! '자세히보기'버튼, arex."></a></li>
+                                            <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide03.jpg" alt="공항철도 기업누리집 바로가기. 더 자세한 공항철도 정보는 공항철도 기업 누리집에서 안내드립니다. '바로가기'버튼, arex."></a></li>
+                                        </ul>
+                                        <!--// 20251217 수정 -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="optionFrame">
+                            <ul>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_01.svg" alt=""></span><span class="txt">간편 지연증명서</span></a></li>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_02.svg" alt=""></span><span class="txt">유실물 센터</span></a></li>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_03.svg" alt=""></span><span class="txt">자주하는 질문</span></a></li>
+                                <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_04.svg" alt=""></span><span class="txt">고객의 소리</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 하단영역 -->
+                    <div class="layoutFooter">
+                        <!-- Footer -->
+                        <div class="cptFooter">
+                            <div class="footArea">
+                                <div class="copyArea">
+                                    <div class="quickGroup">
+                                        <ul>
+                                            <li class="hglt"><a href="javascript:void(0)">공항철도</a></li>
+                                            <li><a href="javascript:void(0)">여객운송약관</a></li>
+                                            <li><a href="javascript:void(0)">누리집 이용약관</a></li>
+                                            <li><a href="javascript:void(0)">개인정보처리방침</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="copyGroup">
+                                        <div class="infoArea">
+                                            <ul>
+                                                <li class="add">(22694) 인천광역시 서구 검바위로 46 (검암동) 공항철도(주)</li>
+                                                <li class="tel">전화 <span>1599-7788</span></li>
+                                                <li class="fax">팩스 <span>032-745-8899</span></li>
+                                                <li class="name">대표자 : 박대수</li>
+                                                <li class="lcn">사업자등록번호 : 101-81-68490</li>
+                                            </ul>
+                                        </div>
+                                        <div class="copyBox">
+                                            <p>Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="markArea">
+                                    <!-- 20251217 수정 (마크 획득 후 로고 들어갈 예정입니다.) -->
+                                    <ul>
+                                        <li><img src="/common/images/common/eprivacy.svg" alt="e-privaacy 마크 텍스트"></li>
+                                        <li><img src="/common/images/common/wa_mark.svg" alt="wa 웹접근성 마크 텍스트"></li>
+                                    </ul>
+                                    <!--// 20251217 수정 -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- //하단영역 -->
+                </div>
+            </div>
+            <!--main 본문-->
+
+        </div>
+    </div>
+</div>
+<!-- Bottom -->
+<%- include('_ejs/bottom.ejs', { }) %>

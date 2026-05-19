@@ -1,0 +1,257 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "VOC",
+                    menu01: "Customer Center",
+                    menu02: "VOC",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem">带“*”号的为必填项，请务必填写。</li>
+                                    <li class="descItem"><em class="blue">为了能够向您提供准确的答复，请填写准确的个人信息，如真实姓名、联系方式等。</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>填写客户心声</h2>
+                                <p>
+                                    <span class="required">*</span>必填项目
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px" />
+                                        <col width="*" />
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>填写人
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>填写人
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="작성자 입력"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                护照姓名
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    护照姓名
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="Please enter the English name of your passport." placeholder="请输入护照상의英文姓名。" />
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>联系电话
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>联系电话
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리" />
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리" />
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>标题
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>标题
+                                                </div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="제목 입력"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>类别</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>类别</div>
+                                                <select name="" id="" title="请选择类别" class="iptSlt frmMd" title="请选择类别">
+                                                    <option value="">选择</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>使用区间</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>使用区间</div>
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="使用区间 出发 选择" class="iptSlt tiny" title="使用区间 出发 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow"><span class="blind">从左向右2个箭头重叠的图示</span></div>
+                                                    <select name="" id="" title="使用区间 到达 选择" class="iptSlt tiny" title="使用区间 到达 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>乘车时间</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>乘车时间</div>
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="乘车时间 出发 选择" class="iptSlt tiny" title="乘车时间 出发 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow"><span class="blind">从左向右2个箭头重叠的图示</span></div>
+                                                    <select name="" id="" title="下车时间 到达 选择" class="iptSlt tiny" title="下车时间 到达 选择">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>电子邮箱地址</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>电子邮箱地址</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="请输入电子邮箱地址"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>内容</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>内容</div>
+                                                <textarea name="" id="" class="iptTextArea" placeholder="请输入内容" title="请输入内容"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>密码
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>密码
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="password" class="iptText" placeholder="4位数字" title="4位数字"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>附件</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>附件</div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">删除</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">选择文件</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">添加附件</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">* 容量限制：5MB</div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">取消</button>
+                                        <button type="button" class="btn blue lg">提交</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

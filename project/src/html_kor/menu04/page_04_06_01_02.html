@@ -1,0 +1,207 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "지연증명서 신청",
+                    menu01: "고객서비스",
+                    menu02: "간편지연증명서",
+                    menu03: "지연증명서 신청",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem">해당 시간대 최대 지연 열차기준으로 발행합니다.</li>
+                                    <li class="descItem"><em class="blue">이메일 주소가 명확하지 않거나 스팸으로 지정된 경우에는 반송될 수 있습니다.</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>지연증명 신청서 작성</h2>
+                                <p>
+                                    <span class="required">*</span>필수입력
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <caption>지연증명 신청서_열차종별, 승차일자, 승차시간, 이용구간, 이메일을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>열차종별
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>열차종별
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked><label for="rdo001" class="iptLbl">직통열차</label></div>
+                                                    <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">일반열차</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>승차일자
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>승차일자
+                                                </div>
+                                                <div class="fnGroupWrap">
+                                                    <div class="frmGroup">                                   
+                                                        <div class="tui-datepicker-input tui-datetime-input tui-has-focus frmMd moFull"><!-- 20251128 수정 -->
+                                                            <input type="text" id="datepicker-input02" aria-label="Date-Time">
+                                                            <div id="datepicker-container02" style="margin-top: -1px;"></div>
+                                                        </div>
+                                                    </div>
+                                                    <script>
+                                                        // input text datepicker
+                                                        datePicker("datepicker-input02","datepicker-container02");
+                                                    </script>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>승차시간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>승차시간
+                                                </div>
+                                                <select class="iptSlt frmMd" title="승차시간 선택"><!-- 20251211 수정 -->
+                                                    <option value="">선택</option>
+                                                    <option value="">aaa</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이용구간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이용구간
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select class="iptSlt tiny" title="이용구간 출발 선택"><!-- 20251211 수정 -->
+                                                        <option value="">선택</option>
+                                                        <option value="">aaa</option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select class="iptSlt tiny" title="이용구간 도착 선택"><!-- 20251211 수정 -->
+                                                        <option value="">선택</option>
+                                                        <option value="">aaa</option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이메일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이메일
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">취소</button>
+                                        <button type="button" class="btn blue lg">등록</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업개발처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

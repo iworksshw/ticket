@@ -1,0 +1,190 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "마이페이지",
+                    menu01: "마이페이지",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptMypage">
+                        <div class="boardingBox">
+                            <!-- 승차권 없을때 이 부분 삭제 처리 -->
+                            <div class="boardingArea">
+                                <p class="tit ticketTit">マイ乗車券情報</p>
+                                <p class="expectTicket">乗車予定乗車券</p>
+                                <div class="swiper-container mypageSlide">
+                                    <ul class="swiper-wrapper">
+                                        <li class="swiper-slide">
+                                            <div class="comTicket">
+                                                <div class="ticketInfo view">
+                                                    <div class="infoTop">
+                                                        <div class="infoL">
+                                                            <ul class="infoName">
+                                                                <li class="item"><span>乗車日</span><span class="em">2025-10-05</span></li> 
+                                                                <li class="item"><span>列車番号</span><span class="em">A1026</span></li>
+                                                            </ul>
+                                                            <div class="stationBox">
+                                                                <div class="station">
+                                                                    <span class="name">仁川空港第1ターミナル</span>
+                                                                    <span class="time">(05:23)</span>
+                                                                </div>
+                                                                <div class="station">
+                                                                    <span class="name">ソウル駅</span>
+                                                                    <span class="time">(06:07)</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoCont on">
+                                                        <ul class="infoList">
+                                                            <li class="item">
+                                                                <dl class="info">
+                                                                    <dt class="tit">乗車人数</dt>
+                                                                    <dd class="desc">大人5名/子供 1名</dd>
+                                                                </dl>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            2nd                                          
+                                        </li>
+                                        <li class="swiper-slide">
+                                            3rd
+                                        </li>
+                                    </ul>
+                                    <div class="arrowBox">
+                                        <button class="btnArrow prev"></button>
+                                        <button class="btnArrow next"></button>
+                                    </div>
+                                    <div class="swiper-pagination"></div>                                    
+                                </div>
+                                <script>mypageSlide();</script>
+                                <div class="ticketList">
+                                    <p class="vaild"><a href="#">有効乗車券</a></p>
+                                    <p class="change"><a href="#">乗車券の変更・払戻し</a></p>
+                                    <p class="check"><a href="#">利用履歴/領収書照会</a></p>
+                                </div>                                
+                            </div>
+                            <!--// 승차권 없을때 이 부분 삭제 처리 -->
+                            <div class="boardingArea">
+                                <p class="tit">
+                                    <span>マイA‘REX利用情報 <em>(直近1年)</em></span>
+                                </p>
+                                <div class="infoCont">
+                                    <div class="box">
+                                        <p class="txt">A'REX直通列車利用実績</p>
+                                        <p class="count"><span class="num">59</span>件</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">都心空港ターミナル利用実績</p>
+                                        <p class="count"><span class="num">2</span>件</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">保有メンバーシップクーポン</p>
+                                        <p class="count"><span class="num">+999</span>件</p>
+                                    </div>        
+                                </div>
+                                <button type="button" class="coupon">クーポン受取</button>                                  
+                            </div>
+                            <div class="boardingArea">
+                                <p class="tit">マイ基本情報</p>
+                                <div class="myCont">
+                                    <div class="box">
+                                        <p class="txt">お問い合わせ</p>
+                                        <p class="count"><span class="blueTxt">5</span>件 / <span>10</span>件</p>
+                                    </div>                              
+                                </div>
+                            </div>
+                        </div>
+                        <div class="infoBox">
+                            <div class="infoArea">
+                                <p class="topTit"><span class="infoTxt">マイ基本情報</span><button type="button" class="memberTxt">会員情報</button></p>
+                                <div class="box">
+                                    <p class="subTit">ID(Email)</p>
+                                    <p class="desc">idid1234@naver.com</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">連携したSNSアカウント</p>
+                                    <p class="desc">
+                                        <span class="naver">Naver</span>
+                                        <span class="google">Google</span>
+                                        <span class="kakao">Kakao</span>
+                                        <span class="apple">Apple</span>
+                                    </p> 
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">国籍</p>
+                                    <p class="desc">大韓民国</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">基本言語/通貨</p>
+                                    <p class="desc">韓国語 / ウォン</p>
+                                </div>                                                    
+                            </div>
+                            <!-- 25.11.19 수정 -->
+                            <div class="boxArea">
+                                <a href="#">
+                                    <p class="topTit">ソウル駅都心空港タ<br>ーミナルのリワードプログラム</p>
+                                    <p class="baseTit">直近1年間の都心空港<br>ターミナル利用実績に基づき、<br>毎月初めにリワード<br>割引クーポンを配布いたします。</p>                                    
+                                </a>
+                            </div>
+                            <!--// 25.11.19 수정 -->
+                        </div>                        
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

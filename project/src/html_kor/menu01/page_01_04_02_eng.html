@@ -1,0 +1,227 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">View Receipt</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+
+                        <div class="cptListGroup">
+                            <div class="comReceipt">
+                                <div class="receiptBox">
+                                    <p class="logoImg"><img src="/common/images/common/logo_160_arex.svg" alt="arex 로고"></p>
+                                    <p class="txt">Receipt <em>(Refunded)</em></p>
+                                </div>
+                                <div class="receiptBox">
+                                    <p class="num">A1035</p>
+                                    <p class="info">Seoul Station (10:30) → Incheon Int’l Airport Terminal 1(11:10) <span class="seat">(2)</span></p>
+                                </div>
+                            </div>
+                            <div class="comApplicant type03">
+                                <table class="basic">
+                                    <caption>영수증 조회 표(승인번호, 승인일시, 카드사, 카드번호, 할부개월, 결제, 수수료, 반환금액, 영수증 발행으로 구성)</caption>
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:31.45%;">
+                                        <col>
+                                    </colgroup>
+                                    <!-- 20251217 수정 -->
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <th class="left">Transaction Numer</th>
+                                            <td class="left">Railroad4m010125~~~~</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">Approval Number</th>
+                                            <td class="left">0000000</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">Date/Time</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">Card Company</th>
+                                            <td class="left"><span class="card">VISA</span></td>
+                                        </tr>      
+                                        <tr>
+                                            <th class="left">Card No.</th>
+                                            <td class="left">0000-****-****-0000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Date</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>                                                                                 
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <!-- 20260116 추가 -->
+                            <div class="comReceipt">
+                                <ul class="receiptListGroup">
+                                    <li class="item"><dl class="receiptList"><dt>Sale Amount</dt><dd>26,000 KRW</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Refund Fee</dt><dd>-13,000 KRW</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Exchange Rate</dt><dd>1,400 KRW = 1.00 USD</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Currency Conversion Fee</dt><dd>0.00%</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Transaction Currency</dt><dd>USD</dd></dl></li>
+                                </ul>
+                                <dl class="receiptTotal"><dt>Total Transaction Amount</dt><dd>10.00 USD</dd></dl>
+                                <div class="receiptCmt">
+                                    <p> * A 2.5% Dynamic Currency Conversion Fee will be added.</p>
+                                    <p>I accept I have been offered a choice of currencies for payment. I accept the conversion rate and final amount and that the selected currency is <em>USD</em>. <br> 
+                                        I acknowledge I had a choice to pay in KRW. Currency Conversion for this transaction is offered by the Merchant and is based on Global Blue reference 
+                                        rate of today. (www.globalblue.com)</p>
+                                </div>
+                            </div>
+                            <!-- 20260116 추가 -->
+                        </div>
+                        <div class="cptListGroup">
+                            <div class="comReceipt">
+                                <div class="receiptBox">
+                                    <p class="logoImg"><img src="/common/images/common/logo_160_arex.svg" alt="arex 로고"></p>
+                                    <p class="txt">Receipt <em>(Refunded)</em></p>
+                                </div>
+                                <div class="receiptBox">
+                                    <p class="num">A1035</p>
+                                    <p class="info">Seoul Station (10:30) → Incheon Int’l Airport Terminal 1(11:10) <span class="seat">(2)</span></p>
+                                </div>
+                            </div>
+                            <div class="comApplicant type03">
+                                <table class="basic">
+                                    <caption>영수증 조회 표(승인번호, 승인일시, 카드사, 카드번호, 할부개월, 결제, 수수료, 반환금액, 영수증 발행으로 구성)</caption>
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:31.45%;">
+                                        <col>
+                                    </colgroup>
+                                    <!-- 20251217 수정 -->
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <th class="left">Transaction Numer</th>
+                                            <td class="left">Railroad4m010125~~~~</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">Approval Number</th>
+                                            <td class="left">0000000</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">Date/Time</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">Card Company</th>
+                                            <td class="left"><span class="card">VISA</span></td>
+                                        </tr>      
+                                        <tr>
+                                            <th class="left">Card No.</th>
+                                            <td class="left">0000-****-****-0000</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Date</th>
+                                            <td class="left">YYYY-MM-DD 00:00</td>
+                                        </tr>                                                                                 
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <div class="comReceipt">
+                                <ul class="receiptListGroup">
+                                    <li class="item"><dl class="receiptList"><dt>Sale Amount</dt><dd>26,000 KRW</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Refund Fee</dt><dd>-13,000 KRW</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Exchange Rate</dt><dd>1,400 KRW = 1.00 USD</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Currency Conversion Fee</dt><dd>0.00%</dd></dl></li>
+                                    <li class="item"><dl class="receiptList"><dt>Transaction Currency</dt><dd>USD</dd></dl></li>
+                                </ul>
+                                <dl class="receiptTotal"><dt>Total Transaction Amount</dt><dd>10.00 USD</dd></dl>
+                                <div class="receiptCmt">
+                                    <p> * A 2.5% Dynamic Currency Conversion Fee will be added.</p>
+                                    <p>I accept I have been offered a choice of currencies for payment. I accept the conversion rate and final amount and that the selected currency is <em>USD</em>. <br> 
+                                        I acknowledge I had a choice to pay in KRW. Currency Conversion for this transaction is offered by the Merchant and is based on Global Blue reference 
+                                        rate of today. (www.globalblue.com)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta printBox">
+                                <button type="button" class="btn dkLine closeBtn">Close</button>
+                                <button type="button" class="btn blue printBtn">Print</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

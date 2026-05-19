@@ -1,0 +1,130 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "顧客意見",
+                    menu01: "客服中心",
+                    menu02: "顧客意見",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comBoardView">
+                                <div class="boardArea">
+                                    <div class="boardTop">
+                                        <h2 class="boardTitle">冷氣好像沒有運作。</h2>
+                                        <ul class="boardState">
+                                            <li class="item info">申請人：洪*東</li>
+                                            <li class="item info">申請日期：2025.08.20</li>
+                                        </ul>
+                                    </div>
+                                    <div class="boardBody">
+                                        <div class="boardCont">8月5日搭乘前往首爾方向的機場鐵路時，冷氣完全未運作，特此反映。<br/>電源雖已開啟，但完全沒有冷風。<br/>敬請儘速安排維修或檢查。</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comFileList type02">
+                                <ul class="fileGroup">
+                                    <li class="file download">
+                                        <dl>
+                                            <dt>附件</dt>
+                                            <dd><a href="#" class="fileName">冷氣未運作1.png</a> <a href="#" class="fileName">冷氣未運作2.png</a></dd>
+                                        </dl>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="comReply">
+                                <div class="repTit">
+                                    <p class="tit">回覆</p>
+                                    <p class="date">2025.08.20</p>
+                                </div>
+
+                                <div class="repCont">親愛的旅客，您好。<br/>您所遺失的Vivienne Westwood黑色帽子已尋獲，目前保管於仁川機場第二航廈站。(受理編號：V0006180K0618 0006)<br/>請於6月24日前攜帶身分證件親自前往仁川機場第二航廈站旅客服務中心領取。<br/>(6月25日起將移交至黔岩站失物中心保管)</div>
+                            </div>
+
+                             <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <button type="button" class="btn dkBlue list">刪除</button>
+                                        <button type="button" class="btn dkLine list">修改</button>
+                                        <button type="button" class="btn dkLine list">列表</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comSurvey">
+                                <p class="title">顧客意見回覆滿意度</p>
+                                <div class="rate">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="rdo101" type="radio" class="iptRdo" name="rdo101"><label for="rdo101" class="iptLbl">非常滿意</label></div>
+                                        <div class="frmChoBox"><input id="rdo102" type="radio" class="iptRdo" name="rdo101"><label for="rdo102" class="iptLbl">滿意</label></div>
+                                        <div class="frmChoBox"><input id="rdo103" type="radio" class="iptRdo" name="rdo101"><label for="rdo103" class="iptLbl">普通</label></div>
+                                        <div class="frmChoBox"><input id="rdo104" type="radio" class="iptRdo" name="rdo101"><label for="rdo104" class="iptLbl">不滿意</label></div>
+                                        <div class="frmChoBox"><input id="rdo105" type="radio" class="iptRdo" name="rdo101"><label for="rdo105" class="iptLbl">非常不滿意</label></div>
+                                    </div>
+                                </div>
+                                <div class="typeWrite">
+                                    <textarea name="" id="" placeholder="만족 또는 불만족하신 사유가 있으면 작성하여 주시기 바랍니다. (200자 이내)"></textarea>
+                                    <button type="button">登錄</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                
+                </div>
+                
+                
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,94 @@
+.cptProcess {
+    @extend .cptBasicGroup;
+}
+
+.stepBox {
+    .stepBoxArea {
+        .cont {
+            border-top: 1px solid var(--border-color-G300, #D6DBE1); padding: 60px 0; display: flex; flex-direction: row; align-items: flex-start;
+
+            &:first-child {
+                border-top: 1px solid transparent;
+            }
+
+            .icBox {
+                border-radius: 50%; background: var(--bg-color-B100, #EEF7FF); width: 120px; height: 120px; display: flex; flex-shrink: 0; justify-content: center; align-items: center; margin: 0 40px;   
+
+                @include media('mobile') {
+                    margin: 0 0 20px 0; width: 100px; height: 100px;
+                    img {
+                        width: 50px;
+                    }
+                }
+            }
+
+            .contBox {
+                width: 100%;
+                > dl {
+
+                    .tit {
+                        @extend .varTitle2;
+                        color: var(--text-color-G900, #111); margin-bottom: 12px;
+                        em {
+                            color: var(--text-color-B500, #107AF2); font-weight: 600;
+                        }
+                    }
+
+                    .desc {
+                        color: var(--text-color-G800, #24272D); font-size: rem(18px); font-weight: 400; line-height: 160%;
+                        .descArea {
+                            margin-top: 12px;
+                            .item {
+                                @extend .varBTextList;
+                                a {
+                                    display: inline-block; color: var(--text-color-G700, #3A3F49);
+
+                                    &.underline {
+                                        border-bottom: 1px solid var(--border-color-G400, #B9C1C9);
+                                    }
+                                }
+                                em {
+                                    font-weight: 600;
+                                }
+                                span {
+                                    @extend .pubRefer;
+
+                                    @include media('mobile') {
+                                        width: 100%;
+                                    }
+                                }
+                            }
+                        }                           
+                    }
+
+                    &:not(:has(.descArea)) {
+                        .desc {
+                            .descArea {
+                                margin-top: 0;
+                            }
+                        }
+                    }
+
+                }
+                .comImgWrap {
+                    img {
+                        width: 100%;
+                    }
+                    .imgTxt {
+                        color: var(--text-color-G700, #3A3F49); font-weight: 400;
+                        > a {
+                            color: var(--text-color-G700, #3A3F49);
+                        }
+                    }
+                }
+            }
+
+            @include media('mobile') {
+                flex-direction: column; padding: 40px 0;
+            }
+        }
+        .comDataTable.md table {
+            min-width: 500px;
+        }
+    }
+}

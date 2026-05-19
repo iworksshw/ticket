@@ -1,0 +1,130 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "我的优惠券",
+                    menu01: "我的页面",
+                    menu02: "我的优惠券",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                        
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">登记持有优惠券</div>
+                    <div class="popCont">
+                        
+                        <div class="comBasicText">
+                            <p class="bText">请输入下方优惠券号码。</p>
+                        </div>         
+                        <div class="comApplicant type02">
+                            <div class="basic">
+                                <table>
+                                    <colgroup>
+                                        <col width="160px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <caption>表格：包含优惠券号码输入栏及确定按钮</caption>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left border"><em>优惠券号码</em></th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <div class="frmBox">
+                                                        <input type="text" class="iptText" placeholder="쿠폰번호를 입력해주세요." title="优惠券号码">
+                                                    </div>
+                                                    <button type="button" class="btn gLine">确认优惠券号码</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>               
+                        <div class="comTicketBox">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">已过有效期的优惠券无法登记。</li>
+                                    <li class="item">输入优惠券号码时，请注意区分大小写并确保输入准确无误。</li>
+                                    <li class="item">成功登记的优惠券可在<em>[我的优惠券 - 持有优惠券]</em>中查看。</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn blue">登记优惠券号码</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

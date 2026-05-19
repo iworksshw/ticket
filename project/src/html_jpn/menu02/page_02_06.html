@@ -1,0 +1,118 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "提携ホテル",
+                    menu01: "直通列車",
+                    menu02: "提携ホテル",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>提携ホテルのシャトルバス運行時刻表</h2>
+                            </div>
+                            <div class="comDataTable xl">
+                                <table class="basic">
+                                    <caption></caption>
+                                    <colgroup>
+                                        <col style="width:20%;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>目的地/出発時刻</th>
+                                            <th>10時</th>
+                                            <th>11時</th>
+                                            <th>12時</th>
+                                            <th>13時</th>
+                                            <th>14時</th>
+                                            <th>15時</th>
+                                            <th>16時</th>
+                                            <th>17時</th>
+                                            <th>18時</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>フレイザープレイス 南大門ソウル</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>20</td>
+                                            <td>00, 40</td>
+                                            <td>20</td>
+                                            <td>00, 40</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>  
+                                    </tbody>
+                                </table>                                                
+                            </div><span class="pubRefer dark">※ ソウル駅出発基準</span> <span class="pubRefer dark">※ 出発時刻は交通事情によって変更になる場合があります。</span> <span class="pubRefer dark">※ シャトルバス乗り場：空港鉄道ソウル駅1階</span><div class="comTitH2">
+                                <h2>提携ホテルのシャトルバス乗り場(空港鉄道ソウル駅1階)</h2>
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_01.jpg" alt=""><p class="imgTxt">地下2階 → 1階</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_02.jpg" alt=""><p class="imgTxt">1階(右側)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_03.jpg" alt=""><p class="imgTxt">シャトルバス乗り場入口</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_04.jpg" alt=""><p class="imgTxt">シャトルバス乗り場</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

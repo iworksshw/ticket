@@ -1,0 +1,116 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "常見問題",
+                    menu01: "客服中心",
+                    menu02: "常見問題",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    <div class="modTab">
+                        <div class="tabSwiper swiper-container toMob">
+                            <ul class="swiper-wrapper tabMenu tab5">
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="已選的分頁選單">全部</button></li> 
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">直達列車</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">普通列車</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">都心機場航廈</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">體驗學習</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="分頁選單">會議室</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on"> 
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+
+                                        <div class="comQnaAcro">
+                                            <dl class="qnaBox">
+                                                <dt class="question">(直達列車)我已經取消預訂的車票，什麼時候才會收到刷卡退款？</dt>
+                                                <dd class="answer">
+                                                    <div class="answerText">已取消的車票退款作業時間會依您所使用的信用卡發卡銀行而有所不同。  為確保資訊正確，建議您直接洽詢發卡銀行。</div>
+                                                </dd>
+                                            </dl>
+                                            <dl class="qnaBox">
+                                                <dt class="question">(車站)為什麼麻谷渡口站的英文站名是「Magongnaru」？</dt>
+                                                <dd class="answer">
+                                                    <div class="answerText">機場鐵路的列車出發時間並非指車門關閉的時間，而是指在完成所有可使列車正常發車的事前作業後(列車車門及月台安全門操作、確認行車路徑訊號是否正常等)，列車可正式出發的時刻。上述作業約需10秒。(機場鐵路時刻表皆以出發時間為基準)<br><br>此外，在旅客較為擁擠的車站，為確保旅客上下車安全，車門操作時間可能延長，導致列車實際出發時間略有延後。
+即便如此，本公司仍將竭力遵守準點運行，以避免影響後續各站的連鎖延誤。</div>
+                                                </dd>
+                                            </dl>
+                                            <dl class="qnaBox">
+                                                <dt class="question">(都心機場航廈)我想知道仁川機場專用出境通道的使用條件。</dt>
+                                                <dd class="answer">
+                                                    <div class="answerText">
+                                                        <ul>
+                                                            <li>除保安相關規定明訂的事項外，所有可能危害航空保安的情況或事實皆可申報。</li>
+                                                        </ul>
+                                                    </div>
+                                                </dd>
+                                            </dl>
+                                            <dl class="qnaBox">
+                                                <dt class="question">(都心機場航廈)我想知道可辦理登機手續的航空公司有哪些。</dt>
+                                                <dd class="answer">
+                                                    <div class="answerText">機場鐵路的列車出發時間並非指車門關閉的時間，而是指在完成所有可使列車正常發車的事前作業後(列車車門及月台安全門操作、確認行車路徑訊號是否正常等)，列車可正式出發的時刻。上述作業約需10秒。(機場鐵路時刻表皆以出發時間為基準)<br><br>此外，在旅客較為擁擠的車站，為確保旅客上下車安全，車門操作時間可能延長，導致列車實際出發時間略有延後。
+即便如此，本公司仍將竭力遵守準點運行，以避免影響後續各站的連鎖延誤。</div>
+                                                </dd>            
+                                            </dl>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

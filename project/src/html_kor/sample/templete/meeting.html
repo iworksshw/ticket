@@ -1,0 +1,554 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../../_ejs/gnb.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../../_ejs/sub_top.ejs', {
+                    subTitle: "타이틀 / 텍스트 / 리스트",
+                    menu01: "직통열차",
+                    menu02: "직통열차 소개",
+                    url: "../../../",
+                }) %>
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="comTitH2">
+                        <h2>서울역 회의실</h2>                               
+                        <div class="fnGroupWrap">
+                            <div class="frmGroup">
+                                <div class="frmChoBox">
+                                    <input id="chk101" type="checkbox" class="iptChk" checked="">
+                                    <label for="chk101" class="iptLbl">오늘</label>
+                                </div>                                    
+                                <div class="tui-datepicker-input tui-datetime-input tui-has-focus frmMd">
+                                    <input type="text" id="datepicker-input02" aria-label="Date-Time">
+                                    <div id="datepicker-container02" style="margin-top: -1px;"><div class="tui-datepicker tui-hidden">      <div class="tui-datepicker-body tui-datepicker-type-date">      <div class="tui-calendar-container"><div class="tui-calendar">    <div class="tui-calendar-header"><div class="tui-calendar-header-inner">      <button class="tui-calendar-btn tui-calendar-btn-prev-month">Prev month</button>      <em class="tui-calendar-title tui-calendar-title-month">September 2025</em>      <button class="tui-calendar-btn tui-calendar-btn-next-month">Next month</button>    </div>    <div class="tui-calendar-header-info">    <p class="tui-calendar-title-today">Today: Tuesday, September 30, 2025</p>  </div></div>    <div class="tui-calendar-body"><table class="tui-calendar-body-inner" cellspacing="0" cellpadding="0">  <caption><span>Dates</span></caption>  <thead class="tui-calendar-body-header">    <tr>      <th class="tui-sun" scope="col">Sun</th>      <th scope="col">Mon</th>      <th scope="col">Tue</th>      <th scope="col">Wed</th>      <th scope="col">Thu</th>      <th scope="col">Fri</th>      <th class="tui-sat" scope="col">Sat</th>    </tr>  </thead>  <tbody>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-prev-month tui-calendar-sun tui-is-selectable" data-timestamp="1756566000000">31</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756652400000">1</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756738800000">2</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756825200000">3</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756911600000">4</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1756998000000">5</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1757084400000">6</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1757170800000">7</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757257200000">8</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757343600000">9</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757430000000">10</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757516400000">11</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757602800000">12</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1757689200000">13</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1757775600000">14</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757862000000">15</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1757948400000">16</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758034800000">17</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758121200000">18</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758207600000">19</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1758294000000">20</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1758380400000">21</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758466800000">22</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758553200000">23</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758639600000">24</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758726000000">25</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1758812400000">26</td>            <td class="tui-calendar-date tui-calendar-sat tui-is-selectable" data-timestamp="1758898800000">27</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-sun tui-is-selectable" data-timestamp="1758985200000">28</td>            <td class="tui-calendar-date tui-is-selectable" data-timestamp="1759071600000">29</td>            <td class="tui-calendar-date tui-calendar-today tui-is-selectable tui-is-selected" data-timestamp="1759158000000">30</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759244400000">1</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759330800000">2</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759417200000">3</td>            <td class="tui-calendar-date tui-calendar-next-month tui-calendar-sat tui-is-selectable" data-timestamp="1759503600000">4</td>          </tr>        <tr class="tui-calendar-week">            <td class="tui-calendar-date tui-calendar-next-month tui-calendar-sun tui-is-selectable" data-timestamp="1759590000000">5</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759676400000">6</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759762800000">7</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759849200000">8</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1759935600000">9</td>            <td class="tui-calendar-date tui-calendar-next-month tui-is-selectable" data-timestamp="1760022000000">10</td>            <td class="tui-calendar-date tui-calendar-next-month tui-calendar-sat tui-is-selectable" data-timestamp="1760108400000">11</td>          </tr>      </tbody></table></div></div></div>    </div>  </div></div>
+                                </div>
+                            </div>
+                            <script>
+                                // input text datepicker
+                                datePicker("datepicker-input02","datepicker-container02");
+                            </script>
+                        </div>
+                    </div>
+                    <div class="modTab">
+                        <div class="tabSwiper swiper-container toMob">
+                            <ul class="swiper-wrapper tabMenu tab5"><!--5개 탭의 경우 tab5 클래스 사용--><!--그 외 3~4개는 각각 tab3, tab4를 사용한다-->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴" disabled="">2025-08-11(월)</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴" disabled="">2025-08-12(화)</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="선택 된 탭메뉴">2025-08-13(수)</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">2025-08-14(목)</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">2025-08-15(금)</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on"> <!-- addClass - on : 컨텐츠 노출 -->
+                                <div class="cptMeeting">
+                                    <div class="meetingWrap">
+                                        <div class="meetingDate">
+                                            <div class="tit">이용시간</div>
+                                            <div class="fnGroupWrap">
+                                                <div class="frmGroup">
+                                                    <label for="timeStart" class="blind">시작 시간</label>
+                                                    <select name="timeStart" id="timeStart" class="iptSlt md">
+                                                        <option value="" disabled="" selected="">선택</option>
+                                                        <option value="09:00">09:00</option>
+                                                        <option value="10:00">10:00</option>
+                                                        <option value="11:00">11:00</option>
+                                                        <option value="12:00">12:00</option>
+                                                        <option value="13:00">13:00</option>
+                                                        <option value="14:00">14:00</option>
+                                                        <option value="15:00">15:00</option>
+                                                        <option value="16:00">16:00</option>
+                                                        <option value="17:00">17:00</option>
+                                                        <option value="18:00">18:00</option>
+                                                        <option value="19:00">19:00</option>
+                                                        <option value="20:00">20:00</option>
+                                                    </select>
+                                                </div>  
+                                                <div aria-hidden="true" class="deco">~</div>
+                                                <div class="frmGroup">
+                                                    <label for="timeEnd" class="blind">종료 시간</label>
+                                                    <select name="timeEnd" id="timeEnd" class="iptSlt md">
+                                                        <option value="" disabled="" selected="">선택</option>
+                                                        <option value="09:00">09:00</option>
+                                                        <option value="10:00">10:00</option>
+                                                        <option value="11:00">11:00</option>
+                                                        <option value="12:00">12:00</option>
+                                                        <option value="13:00">13:00</option>
+                                                        <option value="14:00">14:00</option>
+                                                        <option value="15:00">15:00</option>
+                                                        <option value="16:00">16:00</option>
+                                                        <option value="17:00">17:00</option>
+                                                        <option value="18:00">18:00</option>
+                                                        <option value="19:00">19:00</option>
+                                                        <option value="20:00">20:00</option>
+                                                    </select>
+                                                </div>  
+                                            </div>
+                                            <button type="button" class="btn dkLine">조회</button>
+                                        </div>
+                                        <div class="meetingCont">
+                                            <div class="meetHeader">
+                                                <p class="tit">※ 주말, 공휴일 미운영</p>
+                                                <div class="chkBox">
+                                                    <p class="chk">예약가능</p>
+                                                    <p class="chk">예약선택</p>
+                                                    <p class="chk">예약불가</p>
+                                                    <p class="chk">서비스점검시간(출입불가)</p>
+                                                </div>
+                                            </div>
+                                            <!-- 테이블 -->
+                                            <div class="table01 type_conf type_wscroll_s2 meetTable">
+                                                <table id="bookInfoTable">
+                                                    <caption>회의실 예약현황 시간표(회의실명, 수용인원, 1시간당 이용료, 시간으로 구성)</caption>
+                                                    <colgroup>
+                                                        <col style="width:8.8%">
+                                                        <col style="width:8.8%">
+                                                        <col style="width:8.8%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                        <col style="width:2.5%">
+                                                    </colgroup>
+                                                    <thead>
+                                                        <tr>
+                                                            <th scope="col">회의실명</th>
+                                                            <th scope="col">수용인원</th>
+                                                            <th scope="col">1시간당 이용료(원)</th>
+                                                            <th scope="col" colspan="2">09(시)</th>
+                                                            <th scope="col" colspan="2">10</th>
+                                                            <th scope="col" colspan="2">11</th>
+                                                            <th scope="col" colspan="2">12</th>
+                                                            <th scope="col" colspan="2">13</th>
+                                                            <th scope="col" colspan="2">14</th>
+                                                            <th scope="col" colspan="2">15</th>
+                                                            <th scope="col" colspan="2">16</th>
+                                                            <th scope="col" colspan="2">17</th>
+                                                            <th scope="col" colspan="2">18</th>
+                                                            <th scope="col" colspan="2">19</th>
+                                                            <th scope="col" colspan="2">20</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr id="MR201505230000000001">
+                                                            <td>AREX B1-1</td>
+                                                            <td>18명(+20명)</td>
+                                                            <td>70,000</td>
+                                                            <!-- class명 r_o => 예약가능 / r_c => 예약선택 / r_x => 예약불가 / r_xp => 출입불가 -->
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><a href="#" class="r_o" title="09시30분부터 10시00분까지">예약가능</a></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><a href="#" class="r_c" title="10시00분부터 10시30분까지">예약선택</a></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><a href="#" class="r_c" title="10시30분부터 11시00분까지">예약선택</a></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><a href="#" class="r_o" title="11시00분부터 11시30분까지">예약가능</a></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><a href="#" class="r_o" title="11시30분부터 12시00분까지">예약가능</a></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><a href="#" class="r_o" title="12시00분부터 12시30분까지">예약가능</a></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR201505230000000002">
+                                                            <td>AREX B1-2</td>
+                                                            <td>11명(+14명)</td>
+                                                            <td>45,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><a href="#" class="r_o" title="17시00분부터 17시30분까지">예약가능</a></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><a href="#" class="r_o" title="17시30분부터 18시00분까지">예약가능</a></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR201505230000000003">
+                                                            <td>AREX B1-3</td>
+                                                            <td>14명(+ 8명)</td>
+                                                            <td>45,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><a href="#" class="r_o" title="09시30분부터 10시00분까지">예약가능</a></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><a href="#" class="r_o" title="10시00분부터 10시30분까지">예약가능</a></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR202111160000000001">
+                                                            <td>AREX B2-4</td>
+                                                            <td>8명</td>
+                                                            <td>40,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><a href="#" class="r_o" title="09시30분부터 10시00분까지">예약가능</a></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><a href="#" class="r_o" title="13시00분부터 13시30분까지">예약가능</a></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><a href="#" class="r_o" title="16시30분부터 17시00분까지">예약가능</a></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><a href="#" class="r_o" title="17시00분부터 17시30분까지">예약가능</a></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><a href="#" class="r_o" title="17시30분부터 18시00분까지">예약가능</a></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR202111160000000002">
+                                                            <td>AREX B2-5</td>
+                                                            <td>13명(+ 6명)</td>
+                                                            <td>45,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><a href="#" class="r_o" title="09시30분부터 10시00분까지">예약가능</a></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><a href="#" class="r_o" title="10시00분부터 10시30분까지">예약가능</a></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><a href="#" class="r_o" title="10시30분부터 11시00분까지">예약가능</a></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><a href="#" class="r_o" title="11시00분부터 11시30분까지">예약가능</a></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><a href="#" class="r_o" title="11시30분부터 12시00분까지">예약가능</a></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><a href="#" class="r_o" title="12시00분부터 12시30분까지">예약가능</a></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><a href="#" class="r_o" title="17시30분부터 18시00분까지">예약가능</a></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR202111160000000003">
+                                                            <td>AREX B2-6</td>
+                                                            <td>13명(+ 6명)</td>
+                                                            <td>45,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><a href="#" class="r_o" title="12시30분부터 13시00분까지">예약가능</a></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><a href="#" class="r_o" title="13시00분부터 13시30분까지">예약가능</a></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><a href="#" class="r_o" title="13시30분부터 14시00분까지">예약가능</a></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR202111160000000004">
+                                                            <td>AREX B2-7</td>
+                                                            <td>20명(+ 8명)</td>
+                                                            <td>70,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><a href="#" class="r_o" title="12시30분부터 13시00분까지">예약가능</a></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><a href="#" class="r_o" title="13시00분부터 13시30분까지">예약가능</a></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><a href="#" class="r_o" title="13시30분부터 14시00분까지">예약가능</a></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><a href="#" class="r_o" title="14시00분부터 14시30분까지">예약가능</a></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR201701110000000001">
+                                                            <td>AREX B3-8</td>
+                                                            <td>14명(+14명)</td>
+                                                            <td>45,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><a href="#" class="r_o" title="09시30분부터 10시00분까지">예약가능</a></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><a href="#" class="r_o" title="17시30분부터 18시00분까지">예약가능</a></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR201701110000000002">
+                                                            <td>AREX B3-9</td>
+                                                            <td>14명(+14명)</td>
+                                                            <td>45,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                        <tr id="MR201701110000000003">
+                                                            <td>AREX B3-10</td>
+                                                            <td>21명(+20명)</td>
+                                                            <td>70,000</td>
+                                                            <td class="900" data-time="900"><label class="blind">09시00분부터 09시30분까지</label><a href="#" class="r_o" title="09시00분부터 09시30분까지">예약가능</a></td>
+                                                            <td class="930" data-time="930"><label class="blind">09시30분부터 10시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1000" data-time="1000"><label class="blind">10시00분부터 10시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1030" data-time="1030"><label class="blind">10시30분부터 11시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1100" data-time="1100"><label class="blind">11시00분부터 11시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1130" data-time="1130"><label class="blind">11시30분부터 12시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1200" data-time="1200"><label class="blind">12시00분부터 12시30분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1230" data-time="1230"><label class="blind">12시30분부터 13시00분까지</label><span class="r_xp">서비스점검시간(출입불가)</span></td>
+                                                            <td class="1300" data-time="1300"><label class="blind">13시00분부터 13시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1330" data-time="1330"><label class="blind">13시30분부터 14시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1400" data-time="1400"><label class="blind">14시00분부터 14시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1430" data-time="1430"><label class="blind">14시30분부터 15시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1500" data-time="1500"><label class="blind">15시00분부터 15시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1530" data-time="1530"><label class="blind">15시30분부터 16시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1600" data-time="1600"><label class="blind">16시00분부터 16시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1630" data-time="1630"><label class="blind">16시30분부터 17시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1700" data-time="1700"><label class="blind">17시00분부터 17시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1730" data-time="1730"><label class="blind">17시30분부터 18시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1800" data-time="1800"><label class="blind">18시00분부터 18시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1830" data-time="1830"><label class="blind">18시30분부터 19시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1900" data-time="1900"><label class="blind">19시00분부터 19시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="1930" data-time="1930"><label class="blind">19시30분부터 20시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2000" data-time="2000"><label class="blind">20시00분부터 20시30분까지</label><span class="r_x">예약불가능</span></td>
+                                                            <td class="2030" data-time="2030"><label class="blind">20시30분부터 21시00분까지</label><span class="r_x">예약불가능</span></td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <!--// 테이블 -->
+                                            <div class="meetFooter">
+                                                <div class="txtBox">
+                                                    선택하신 회의실, 예약 일자는<br>
+                                                    <span class="result">AREX B2-5, 2025-08-14 (목), 09:00 ~ 11:00</span>입니다.<br>
+                                                    정시 입퇴실 하셔야 하며, 사전 입실 불가합니다.
+                                                </div>
+                                                <div class="comBtnGroup">
+                                                    <div class="alignC">
+                                                        <div class="btnBox cta oneOne">
+                                                            <button type="button" class="btn blue lg">예약신청</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>                                 
+                                        </div>
+                                        <div class="comGrayBox">
+                                            <dl class="boxGroup">
+                                                <dt class="boxTitle">
+                                                    <em>예약안내 및 유의사항</em>
+                                                    <span>회의실</span>
+                                                </dt>
+                                                <dd class="boxCont">
+                                                    <div class="comBasicText">
+                                                        <ul class="bList">
+                                                            <li class="listItem">회의실 예약 신청 후 <em>24시간 이내에 온라인 결제가 완료</em> 되어야 정상적으로 예약이 완료되며, <em>미결제 시 자동취소</em> 됩니다.</li>
+                                                            <li class="listItem">회의실은 정시 입퇴실하셔야 하며 준비 및 정리시간 포함하여 예약하여 주십시오.(사전 입실 불가)</li>
+                                                            <li class="listItem"><em>기본 2시간부터 예약</em>할 수 있으며, 1시간씩 추가 가능합니다.</li>
+                                                            <li class="listItem">주말, 공휴일은 운영하지 않습니다.</li>
+                                                            <li class="listItem">수용인원에서 괄호 안 +인원은 배석의자 사용인원이며, 테이블 사용 불가합니다.</li>
+                                                            <li class="listItem">예약 정시 입실 및 퇴실 필수이며, 시간 초과시 초과요금 결제가 있습니다.</li>
+                                                        </ul>
+                                                    </div>
+                                                </dd>
+                                            </dl>
+                                        </div>                                      
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+                <div class="comSubBtm">
+                    <div class="subBtmArea">
+                        <dl class="manager">
+                            <dt>담당부서</dt>
+                            <dd>
+                                <ul>
+                                    <li>영업계획처</li>
+                                </ul>
+                            </dd>
+                        </dl>
+                        <ul class="btmList">
+                            <li class="phone">1599-7788</li>
+                        </ul>
+                    </div>
+                </div> 
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../../_ejs/footer.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

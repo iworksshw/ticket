@@ -1,0 +1,386 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+                    <div class="cptDivide">
+                        <div class="divideArea">
+                            <!-- 좌측 영역 -->
+                            <div class="divideL">
+                                
+                                <!-- 예약정보 + 승차권 -->
+                                <div class="divideGroup">
+                                    <div class="comTicketH3">
+                                        <h3>Reservation Information</h3>
+                                    </div>
+
+                                    <div class="comTicket">
+                                        <div class="ticketInfo"> <!-- addClass : view - 티켓형태로 보여짐 -->
+                                            <div class="infoTop">
+                                                <div class="infoL">
+                                                    <ul class="infoName">
+                                                        <li class="item"><span>Departure Date</span><span class="em">2025-10-05</span></li> <!-- 20251028 텍스트 변경 -->
+                                                        <li class="item"><span>Train No.</span><span class="em">A1026</span></li>
+                                                    </ul>
+                                                    <div class="stationBox">
+                                                        <div class="station">
+                                                            <span class="name">Incheon Int'l Airport Terminal 1</span>
+                                                            <span class="time">05:23</span>
+                                                        </div>
+                                                        <div class="station">
+                                                            <span class="name">Seoul Station</span>
+                                                            <span class="time">06:07</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="infoCont on">
+                                                <ul class="infoList">
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">Passenger(s)</dt>
+                                                            <dd class="desc">5 Adults, 1 Child</dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">Seat(s)</dt>
+                                                            <dd class="desc">[Car 3] 8A, 8B, 8C, 8D, 9A</dd>
+                                                        </dl>
+                                                        <!-- <dl class="info">
+                                                            <dt class="tit">Seat(s)</dt>
+                                                            <dd class="desc">Car 3 8A, 8B, 8C, 8D, 9A
+                                                                <br>Car 4 (8D, 9A)</dd>
+                                                        </dl> -->
+                                                    </li>
+                                                    
+                                                    <!-- 20251028 추가 -->
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">Product(s)</dt>
+                                                            <dd class="desc">T-money Card (Preloaded with KRW 5,000) <br class="onlyM">/ <span class="colorBlue">Option1, Option2</span> (1 items)
+                                                                <br>T-money Card (Preloaded with KRW 10,000) <br class="onlyM">/ <span class="colorBlue">Option1, Option2</span> (1 items)</dd>
+                                                        </dl>
+                                                    </li>
+                                                    <!-- //20251028 추가 -->
+
+                                                    <!-- 20251028 삭제                                                    
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">Fare</dt>
+                                                            <dd class="desc">KRW 5,000</dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">Discount</dt>
+                                                            <dd class="desc"><span class="colorBlue">KRW 14,500</span></dd>
+                                                        </dl>
+                                                    </li> -->
+                                                </ul>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="comTicketH3">
+                                        <h3>Payment Method</h3>
+                                    </div>
+                                    <div class="comTicket">
+                                        <div class="payOption">
+                                            <ul>
+                                                <li>
+                                                    <div class="radCov">
+                                                        <div class="inner">
+                                                            <input type="radio" name="pay" id="pay01" checked>
+                                                            <label for="pay01">Credit Card</label>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="radCov">
+                                                        <div class="inner">
+                                                            <input type="radio" name="pay" id="pay02">
+                                                            <label for="pay02">Easy Payment</label>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="payInfoBox">
+                                            <div class="cont01">
+                                                <div class="cardList">
+                                                    <div class="slideOption">
+                                                        <button type="button" class="prev">preview</button>
+                                                        <button type="button" class="next">next</button>
+                                                    </div>
+                                                    <div class="swiper-container cardSlide">
+                                                        <ul class="swiper-wrapper">
+                                                            <li class="swiper-slide">
+                                                                <input type="radio" name="card" id="card01">
+                                                                <label for="card01">
+                                                                    <span class="cardInfo"> 
+                                                                        <span>Card Name</span>
+                                                                        <span>1234-****-****-5678</span>
+                                                                    </span>
+                                                                </label>
+                                                            </li>
+                                                            <li class="swiper-slide">
+                                                                <input type="radio" name="card" id="card02">
+                                                                <label for="card02">
+                                                                    <span class="cardInfo"> 
+                                                                        <span>Card Name</span>
+                                                                        <span>1234-****-****-5678</span>
+                                                                    </span>
+                                                                </label>
+                                                            </li>
+                                                            <li class="swiper-slide">
+                                                                <input type="radio" name="card" id="card03">
+                                                                <label for="card03">
+                                                                    <span class="cardInfo"> 
+                                                                        <span>Card Name</span>
+                                                                        <span>1234-****-****-5678</span>
+                                                                    </span>
+                                                                </label>
+                                                            </li>
+                                                            <li class="swiper-slide directType">
+                                                                <input type="radio" name="card" id="direct">
+                                                                <label for="direct">
+                                                                    <div class="direct">
+                                                                        <span>
+                                                                            Enter Manually
+                                                                        </span>
+                                                                    </div>
+                                                                </label>
+                                                            </li>
+                                                        </ul>
+                                                    </div>  
+                                                </div>
+
+                                                <div class="comApplicant type02">
+                                                    <table class="basic">
+                                                        <caption>
+                                                            카드구분, 카드번호, 유효기간, 카드비밀번호, 카드종류, 인증번호로 구성된 표
+                                                        </caption>
+                                                        <colgroup>
+                                                            <col style="width:200px;">
+                                                            <col style="width:auto;">
+                                                        </colgroup>
+                                                        <tbody>
+                                                            <tr>
+                                                                <th class="left">Card Holder Type</th>
+                                                                <td class="left">
+                                                                    <div class="moLabel">Card Classification</div>
+                                                                    <div class="frmGroup">
+                                                                        <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001"><label for="rdo001" class="iptLbl">Domestic Card</label></div>
+                                                                        <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo002" class="iptLbl">International Card</label></div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <th class="left">Card Number</th>
+                                                                <td class="left">
+                                                                    <div class="moLabel">Card Number</div>
+                                                                    <div class="frmGroup gap04">
+                                                                        <div class="frmBox">
+                                                                            <input type="text" class="iptText" title="카드번호 첫번째" disabled value="1234">
+                                                                        </div>
+                                                                        <span>-</span>
+                                                                        <div class="frmBox">
+                                                                            <input type="text" class="iptText" title="카드번호 두번째">
+                                                                        </div>
+                                                                        <span>-</span>
+                                                                        <div class="frmBox">
+                                                                            <input type="text" class="iptText" title="카드번호 세번째">
+                                                                        </div>
+                                                                        <span>-</span>
+                                                                        <div class="frmBox">
+                                                                            <input type="text" class="iptText" title="카드번호 네번째">
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr>
+                                                                <th class="left">Expiration Date</th>
+                                                                <td class="left">
+                                                                    <div class="moLabel">Expiration Departure Date</div>
+                                                                    <div class="frmGroup">
+                                                                        <div class="frmBox frmTini">
+                                                                            <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                                            <span>Month</span>
+                                                                        </div>
+                                                                        <div class="frmBox frmTini">
+                                                                            <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                                            <span>Year</span>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>                                                
+                                                </div>
+
+                                                <div class="comAgreement">
+                                                    <div class="agreeInner">
+                                                        <div class="checkArea">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[Required]</em> 개인정보 수집/이용 동의</label></div>
+                                                            </div>
+                                                            <div class="showDesc">
+                                                                <button type="button" class="btn btnText ico" onclick="openPopup('sample01');">View Details</button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="cont02">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- 우측 영역 -->
+                            <div class="divideR">
+                                <div class="divideGroup">
+                                    <div class="comTicketH3">
+                                        <h3>Payment Information</h3>
+                                    </div>
+                                    
+                                    <div class="comTicket sticky">
+                                        <div class="ticketPriceInfo">
+                                            <dl class="info">
+                                                <dt class="tit">Fare</dt>
+                                                <dd class="desc">KRW 5,000</dd>
+                                            </dl>
+                                            <dl class="info">
+                                                <dt class="tit">Discount</dt>
+                                                <dd class="desc"><span class="colorBlue">KRW 14,500</span></dd>
+                                            </dl>
+                                            <dl class="info">
+                                                <dt class="tit">Product(s)</dt>
+                                                <dd class="desc">KRW 2,000</dd>
+                                            </dl>
+                                            <dl class="info total">
+                                                <dt class="tit">Total Amount</dt>
+                                                <dd class="desc">KRW 75,500</dd>
+                                            </dl>
+                                            <div class="comBtnGroup">
+                                                <div class="alignC">
+                                                    <div class="btnBox cta">
+                                                        <button type="button" class="btn dkLine lg">Cancel</button> <!-- 20251105 추가 -->
+                                                        <button type="button" class="btn blue lg">Pay</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+<script>cardList();</script>
+
+<!-- 251106 수정 -->
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">Close</button>
+                    <div class="popTitle">[Required] 개인정보 수집 및 이용 동의​</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comTitH4">
+                            <h4>[개인정보의 수집 및 이용 목적]</h4>
+                        </div>
+                        <div class="agText">
+                            승차권 예약발매서비스 이용
+                        </div>
+                        <div class="comTitH4">
+                            <h4>[개인정보 수집 항목]</h4>
+                        </div>
+                        <div class="agText">
+                            카드번호, 유효기간, 카드 비밀번호, 카드종류, 인증번호
+                        </div>
+                        <div class="comTitH4">
+                            <h4>​[개인정보의 보유 및 이용기간]</h4>
+                        </div>
+                        <div class="agText">
+                            - 계약 또는 청약철회 등에 관한 기록 (보존기간 : 5년) : 전자상거래 등에서의 소비자 보호에 관한 법률<br>
+                            - 대금결제 및 재화 등의 공급에 관한 기록 (보존기간 : 5년) : 전자상거래 등에서의 소비자 보호에 관한 법률<br>
+                            - 소비자의 불만 또는 분쟁처리에 관한 기록 (보존기간 : 3년) : 전자상거래 등에서의 소비자 보호에 관한 법률
+                        </div>
+                        <div class="comTitH4">
+                            <h4>개인정보 수집 및 이용 동의 거부</h4>
+                        </div>
+                        <div class="agText">
+                            개인정보 수집 및 이용 동의를 거부하실 수 있습니다. 다만, 이 경우 승차권 예약 서비스 이용이 제한될 수 있습니다
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--// 251106 수정 -->
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,247 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "会员信息",
+                    menu01: "我的页面",
+                    menu02: "会员信息",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>您可以修改希望变更的会员信息。</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>申请人信息</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>表格：ID（电子邮箱地址）、密码</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>ID（电子邮箱地址）</th>
+                                            <td><span class="hglt">id@domain.com</span><button type="button" class="btn gLine detBtn">会员注销</button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>密码</th>
+                                            <td>
+                                                <button type="button" class="btn gLine">重置密码</button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="marketingInfo">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk101" type="checkbox" class="iptChk">
+                                            <label for="chk101" class="iptLbl">同意接收电子邮件。（提供丰富多彩的机场铁路信息）<span>/ 同意日期： YYYY-MM-DD</span></label>
+                                        </div>
+                                        <div class="frmChoBox"><input id="chk102" type="checkbox" class="iptChk">
+                                            <label for="chk102" class="iptLbl">同意收集／使用个人信息选填项目（国籍、出生年份、性别、电话号码） <span>/ 同意日期： YYYY-MM-DD</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>会员选填信息</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>表格：国籍、出生年份、性别、电话号码</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>国籍</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select name="" id="" class="iptSlt frmMd" title="选择洲别">
+                                                        <option value="">选择洲别</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <select name="" id="" class="iptSlt frmMd" title="选择国籍">
+                                                        <option value="">选择国籍</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>出生年份</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select name="" id="" class="iptSlt frmMd" title="选择出生年份">
+                                                        <option value="">选择</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>性别</th>
+                                            <td>
+                                                <div class="frmGroup gap32">
+                                                    <div class="frmChoBox"><input id="rdo301" type="radio" class="iptRdo" name="rdo301"><label for="rdo301" class="iptLbl">男</label></div>
+                                                    <div class="frmChoBox"><input id="rdo302" type="radio" class="iptRdo" name="rdo301"><label for="rdo302" class="iptLbl">女</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>电话号码</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select name="" id="" class="iptSlt frmMd" title="选择洲别">
+                                                        <option value="">选择国家代码</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" title="电话号码输入栏" class="iptText frmMd" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">保存</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH3 withBtn">
+                                <h3>常用卡管理</h3>
+                                <button type="button" class="newCard">新增卡</button>
+                            </div>
+
+                            <div class="comDataTable type02">
+                                <table>
+                                    <caption>表格：卡名、卡号</caption>
+                                    <colgroup>
+                                        <col width="320px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>卡名</th>
+                                            <th>卡号</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="noLtPad">My Card</td>
+                                            <td class="flexArrange noLtPad"><span>[韩国卡]</span><p>0000-****-****-0000</p>
+                                                <button type="button" class="del"><span class="blind">删除</span></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="noLtPad">公司卡</td>
+                                            <td class="flexArrange noLtPad"><span>[海外卡]</span><p>0000-****-****-0000</p>
+                                                <button type="button" class="del"><span class="blind">删除</span></button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table><span class="pubRefer">※ 注册常用卡，即可便捷进行支付。</span></div>
+                            
+
+                            <div class="comTitH3">
+                                <h3>SNS登录设置</h3>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="loginSet">
+                                    <ul>
+                                        <li>
+                                            <div><span class="snsLogo01"><span class="blind">Google</span></span><p><span class="email">id****@gmail.com</span> <span class="loginDate">YYYY-MM-DD</span></p>
+                                            </div>
+                                            
+                                            <button type="button" class="snsCont disconnect">解除绑定</button>
+                                        </li>
+                                        <li>
+                                            <div><span class="snsLogo02"><span class="blind">Naver</span></span><p><span class="email">id****@naver.com</span> <span class="loginDate">YYYY-MM-DD</span></p>
+                                            </div>
+                                            
+                                            <button type="button" class="snsCont disconnect">解除绑定</button>
+                                        </li>
+                                        <li>
+                                            <div><span class="snsLogo03"><span class="blind">Kakao</span></span><p><span class="notConnect">未绑定</span></p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">绑定</button>
+                                        </li>
+                                        <li>
+                                            <div><span class="snsLogo04"><span class="blind">Apple</span></span><p><span class="notConnect">未绑定</span></p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">绑定</button>
+                                        </li>
+                                    </ul><span class="pubRefer">※ 完成SNS登录设置后，可便捷地登录会员账户。</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

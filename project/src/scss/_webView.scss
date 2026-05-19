@@ -1,0 +1,148 @@
+
+/* 웹뷰용 */
+.popupArea.webview {
+    .popupContArea {
+        width: 100%; position: relative;
+        .btnPopClose {
+            width: 40px; height: 40px; font-size: 0; border: 0; background: url(/common/images/common/ic_24_close.svg) center no-repeat; position: fixed;  right: 20px; top: 10px; z-index: 11;
+        }
+        .popTitle {
+            width: 100%; min-height: 60px; padding: 16px 80px 16px 16px; font-size: rem(22px); font-weight: 600; color: #000; line-height: 150%; border-bottom: 1px solid var(--border-color-G400); position: sticky; left: 0; top: 0; 
+            word-break: keep-all; background: #fff; z-index: 10;
+        }
+        .popCont {
+            width: 100%; padding: 20px 20px 85px; overflow-y: scroll; background: #fff; overflow: auto;
+        }
+        .popBtm {width: 100%; padding: 16px; background-color: #fff; position: fixed; left: 0; bottom: 0; z-index: 11;}
+        .btnBox {
+            display: flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap: 12px;
+        }
+        .alignC {
+            .btnBox {
+                justify-content: center;
+                .btn {
+                    width: 100%; flex-shrink: 1; height: 53px; line-height: 53px;
+                }
+            }
+        }
+        .modTab .tabSwiper {
+            width: 100%; margin-left: 0; padding: 0;
+        }
+    }
+}
+
+/* ------------------------------------- 다국어 ------------------------------------- */
+/* 영어 eng */
+.eng {
+    .popupArea.webview {
+        .popupContArea {
+            .popTitle {word-break: normal; font-size: rem(18px);}
+
+            .cptAgCover {
+                .titMain {
+                    font-size: rem(18px);
+                }
+                .tit02 {
+                    font-size: rem(16px);
+                    &::before {top: 5px;}
+                }
+                .desc, .desc02 {
+                    font-size: rem(15px);
+                }
+            }
+            .comTitH4 h4 {
+                font-size: rem(16px);
+            }
+            .agText {
+                font-size: rem(15px); line-height: 150%;
+            }
+        }
+    }
+}
+
+/* 일어 jpn */
+.jpn {
+    .popupArea.webview {
+        .popupContArea {
+            .popTitle {word-break: normal; font-size: rem(18px);}
+
+            .cptAgCover {
+                .titMain {
+                    font-size: rem(18px);
+                }
+                .tit02 {
+                    font-size: rem(16px);
+                    &::before {top: 5px;}
+                }
+                .desc, .desc02 {
+                    font-size: rem(15px);
+                }
+
+                .comTitH4 h4 {
+                    font-size: rem(16px);
+                }
+                .agText {    
+                    font-size: rem(15px); line-height: 150%;
+                }
+            }
+        }
+    }
+}
+
+/* 번체 cht */
+.cht {
+    .popupArea.webview {
+        .popupContArea {
+            .popTitle {word-break: normal; font-size: rem(18px);}
+
+            .cptAgCover {
+                .titMain {
+                    font-size: rem(18px);
+                }
+                .tit02 {
+                    font-size: rem(16px);
+                    &::before {top: 5px;}
+                }
+                .desc, .desc02 {
+                    font-size: rem(15px);
+                }
+
+                .comTitH4 h4 {
+                    font-size: rem(16px);
+                }
+                .agText {
+                    font-size: rem(15px); line-height: 150%;
+                }
+            }
+        }
+    }
+}
+
+/* 간체 chs */
+.chs {
+    .popupArea.webview {
+        .popupContArea {
+            .popTitle {word-break: normal; font-size: rem(18px);}
+
+            .cptAgCover {
+                .titMain {
+                    font-size: rem(18px);
+                }
+                .tit02 {
+                    font-size: rem(16px);
+                    &::before {top: 5px;}
+                }
+                .desc, .desc02 {
+                    font-size: rem(15px);
+                }
+
+                .comTitH4 h4 {
+                    font-size: rem(16px);
+                }
+                .agText {
+                    font-size: rem(15px); line-height: 150%;
+                }
+            }
+        }
+    }
+}

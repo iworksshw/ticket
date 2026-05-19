@@ -1,0 +1,109 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "Airport Railroad",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="#">영어</a></li>
+                                <li><a href="#">중국어</a></li>
+                                <li><a href="#">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">close</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <strong class="eyebrow">AREX Membership Registration</strong>
+                            <h1 class="loginHeadline">Email Verification</h1>
+                            <p class="loginHeadText">Enjoy various benefits with AREX membership registration!<br>Please enter an email address to use for your ID.</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            <div class="loginIptGroup">
+                                <div class="frmGroup error">
+                                    <div class="frmBox">
+                                        <input type="text" class="iptText lg" title="아이디(이메일) 입력" placeholder="Please enter your ID (email address)">
+                                        <button class="btnReset">delete</button>
+                                        <span class="errMsg">Please check the email address format.</span>
+                                    </div>
+                                </div>
+                                <div class="loginBtn">
+                                    <button type="button" class="btn dkBlue lg">Send Verification Code</button>
+                                </div>
+                            </div>
+                            
+                            <div class="loginSns">
+                                <dl class="snsGroup">
+                                    <dt class="snsTitle">SNS Quick Registration</dt>
+                                    <dd class="snsCont">
+                                        <ul class="snsList">
+                                            <li class="snsItem naver"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Naver</a></li>
+                                            <li class="snsItem google"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Google</a></li>
+                                            <li class="snsItem kakao"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Kakao</a></li>
+                                            <li class="snsItem apple"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">Apple</a></li>
+                                        </ul>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 20250922 삭제-->
+        <!-- <div class="memberFooter">
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="javascript:void(0)" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div> -->
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

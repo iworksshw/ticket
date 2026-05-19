@@ -1,0 +1,283 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "홍대입구역",
+                    menu01: "일반열차",
+                    menu02: "역정보",
+                    menu03: "홍대입구역",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 서울역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comLocaTab">
+                                <div class="present">
+                                    <a href="javascript:void(0)">
+                                        <span class="stnNum">A03</span>
+                                        <span class="stnNm">弘大入口</span>
+                                    </a>
+                                </div>
+
+                                <!--좌우 정차역 있을 경우-->
+                                <div class="stnLink">
+                                    <a href="javascript:void(0)" class="prev">デジタルメディアシティ</a>
+                                    <a href="javascript:void(0)" class="next">孔徳</a>
+                                </div>
+
+                                <!--좌측 정차역 만 있을 경우-->
+                                <!-- <div class="stnLink jsStart">
+                                    <a href="javascript:void(0)" class="prev">공덕</a>
+                                </div> -->
+
+                                <!--우측 정차역 만 있을 경우-->
+                                <!-- <div class="stnLink jsEnd">
+                                    <a href="javascript:void(0)" class="next">공항화물청사</a>
+                                </div> -->
+                            </div>
+
+                            <div class="modTab">
+                                <div class="tabSwiper swiper-container toMob">
+                                    <ul class="swiper-wrapper tabMenu tab3"><!--5개 탭의 경우 tab5 클래스 사용--><!--그 외 3~4개는 각각 tab3, tab4를 사용한다-->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="선택 된 탭메뉴">列車時刻表(平日)</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">列車時刻表(休日)</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="탭메뉴">基本情報</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <!-- 열차시각표(평일) -->
+                                    <div class="tabCont"> <!-- addClass - on : 컨텐츠 노출 -->
+                                        列車時刻表(平日)
+                                    </div>
+                                    <!-- 열차시각표(휴일) -->
+                                    <div class="tabCont">
+                                        列車時刻表(休日)
+                                    </div>
+                                    <!-- 기본정보 -->
+                                    <div class="tabCont on">
+                                        <div class="comInfoBox comInfoBoxImg">
+                                            <div class="boxArea">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_03_04_03_01.jpg" alt="홍대입구역 지하철 외관 이미지">
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <dl class="infoBox">
+                                                        <dt class="tit"><em>弘大入口</em></dt>
+                                                        <dd class="desc">
+                                                            <div class="comBasicText">
+                                                                <ul class="bList">
+                                                                    <!-- <li class="listItem"><em>電話番号</em> : +82-1599-7788</li> -->
+                                                                    <li class="listItem"><em>住所</em> : ソウル特別市麻浦区楊花路地下188(東橋洞) 空港鉄道弘大入口駅​</li>
+                                                                    <li class="listItem"><em>駐車台数</em> : 駐車場・自転車置き場 無し</li>
+                                                                    <li class="listItem"><em>乗換路線</em> : ソウル地下鉄2号線、京義・中央線と乗り換え</li>
+                                                                    <li class="listItem"><em>説明</em> : 文化と芸術、ショッピング、若さが共存する場所として、京義線森の道など周辺の観光地を訪れる人々が集中している。</li>
+                                                                </ul>
+                                                            </div>
+                                                        </dd>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </div>  
+                                        <div class="comTitH2">
+                                            <h2>Google Street View</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>弘大入口駅</h4>
+                                        </div>                                                                                                     
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_02.jpg" alt="지하철 내부 개찰구를 지나다니는 사람들 이미지">
+                                                    <p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5578359,126.9263977,2a,75y,356.89h,81.36t/data=!3m6!1e1!3m4!1sGS04rr6TgYnK8taN43vg7g!2e0!7i16384!8i8192?hl=ko" target="_blank" title="새 창 열림">B2 Link​</a></p>
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_03.jpg" alt="지하철내의 스크린도어 앞에서 기다리는 사람 이미지">
+                                                    <p class="imgTxt"><a href="https://www.google.co.kr/maps/@37.5578229,126.9263534,2a,75y,356.89h,81.36t/data=!3m6!1e1!3m4!1sM8M_-zFf5z2nQQ_5qzWqeA!2e0!7i16384!8i8192?hl=ko" target="_blank" title="새 창 열림">B4 Link​</a></p>
+                                                </div>                                        
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>主な設備</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>主な施設の案内</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>주요시설 안내 표(역사구조, 승강 및 승강장 안전문시설, 주차대수, 역무자동화 설비, 기타로 구성)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>歴史の構造</th>
+                                                        <td class="left">相対式ホーム、地下4階</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>エレベーター・ホームドア​</th>
+                                                        <td class="left">エレベーター 6台、エスカレーター20台(ムービングウォーク 2台を含む)、ホームドア 64ドア (エレベーターの位置：ソウル駅行き 3-3、黔岩/仁川空港第2ターミナル行き 4-3)</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>自転車置き場</th>
+                                                        <td class="left">無し</td>
+                                                    </tr> 
+                                                    <tr>
+                                                        <th>駅務自動化システム​</th>
+                                                        <td class="left">自動券売機 7台、自動精算機 2台、デポジット払戻機 3台、自動改札機 31台</td>
+                                                    </tr>  
+                                                    <tr>
+                                                        <th>その他​</th>
+                                                        <td class="left">コーヒー専門店、コンビニ、飲食店、アクセサリーショップ</td>
+                                                    </tr>                                                            
+                                                </tbody>
+                                            </table>                                                
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>障がい者用施設の案内​</h4>
+                                        </div> 
+                                        <div class="comDataTable md">
+                                            <table class="basic">
+                                                <caption>장애인 편의시설 안내 표(지체장애인, 시각장애인으로 구성)</caption>
+                                                <colgroup>
+                                                    <col style="width:20%;">
+                                                    <col style="width:auto;">
+                                                </colgroup>
+                                                <tbody>
+                                                    <tr>
+                                                        <th>肢体不自由者</th>
+                                                        <td class="left">車いす対応の自動改札機設置、階段の手すり設置、バリアフリー専用エレベーター設置</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>視覚障がい者</th>
+                                                        <td class="left">ホームに安全タイル設置、点字誘導タイル設置、階段の手すりに点字表示設置、視覚障がい者用の音声誘導器と触地図</td>
+                                                    </tr>    
+                                                    <tr>
+                                                        <th>聴覚障がい者</th>
+                                                        <td class="left">案内標識の設置</td>
+                                                    </tr>                                                             
+                                                </tbody>
+                                            </table>                                                
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>駅舎の写真</h2>
+                                        </div>   
+                                        <div class="comTitH4">
+                                            <h4>弘大入口駅の写真</h4>
+                                        </div>
+                                        <div class="comImgWrap col4">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_04.jpg" alt="홍대입구역 외관 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_05.jpg" alt="지하철 내부 시설 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_06.jpg" alt="지하철 내부 시설 이미지">
+                                                </div>
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_07.jpg" alt="지하철 통로에 있는 표지판에 인천국제공항, 서울역 방향은 앞쪽으로 가라고 나와있는 이미지">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comTitH2">
+                                            <h2>弘大入口駅の避難経路図</h2>
+                                        </div>
+                                        <div class="comImgWrap">
+                                            <div class="imgGroup">
+                                                <div class="imgArea">
+                                                    <img src="/common/images/contents/cont_03_04_03_08.jpg" alt="" aria-describedby="cont_03_04_03_08">
+                                                    <p id="cont_03_04_03_08" class="blind">
+                                                        공항철도 홍대입구역 안내도입니다. 모든 층은 엘레베이터와 에스컬레이터로 이동이 가능합니다. 지하1층에는 경의중앙선 승강장이 존재합니다. 좌측 방향으로는 경의중앙선 가좌역과 피난 계단 출구가 2개 존재하며, 5번출구가 근처에 있습니다. 우측 끝에는 6번출구가 존재하며, 경의중앙선 서강대역 방향이 있고 근처에 피난계단출구가 1개 있습니다. 또한 근처에 7번출구가 있습니다.
+                                                        지하2층에는 경의중앙선 대합실이 있습니다. 수유실이 우측 끝에 있으며, 비상피난계단이 존재합ㅂ니다. 이 층에는 소화기가 15개가 있고, 고객안내센터가 중앙에 위치하며, 승차권자동발매기가 4개가 근처에 존재합니다. 또한 좌측 끝쪽에는 3번출구가 있고 우측에 4번출구가 존재하며 이 근처에 비상피난계단이 2개가 있습니다.
+                                                        지하3층에는 공항철도 승강장이 있습니다. 현위치는 이곳으로 표시되고 있으며, 좌측과 우측 끝에 비상피난계단 입구가 2개씩 존재합니다. 소화기가 11개, 승객구호장비함이 중앙에 2개 위치합니다. 이곳에서 우측으로 향하면 공항철도 공덕역 방향입니다. 좌측으로 향하면 디지털미디어시티역 방향입니다.
+                                                        지하2층에서는 좌측 끝 방향으로 향하면 환승통로가 존재하며, 2호선 라인으로 이어집니다.
+                                                        2호선 라인이 있는 지하1층에는 좌측 끝에 1번출구, 9번출구가 있고 우측 끝에는 2번출구, 8번출구가 있으며 중앙에은 고객안내센터가 존재합니다. 또한 승차권발매기가 중앙에 3개 있습니다.
+                                                        지하2층에는 좌측 방향 끝으로 가면 2호선 합정역 방향이 있고, 우측 방향 끝으로 가면 2호선 신촌역 방향이 있습니다.
+                                                        - 문의안내: 공항철도 이용안내 1599-7788, 유실물센터(공항철도 검암역) 032-745-7777,  주의사항: 화재 및 비상시 역직원의 안내에 따라 대피하여 주시기 바랍니다.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="infoBtn">
+                                                    <a href="#" target="_blank" class="btn dkLine downIcon  lg">弘大入口駅の避難経路図 PDFダウンロード ​</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 서울역 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,286 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "VOC",
+                    menu01: "Customer Center",
+                    menu02: "VOC",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem"><em class="blue">Please enter your personal information accurately, including your real name and contact information, to ensure an accurate response.</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>VOC</h2>
+                                <p>
+                                    <span class="required">* </span> Required field
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px" />
+                                        <col width="*" />
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Registrant
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Registrant
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="작성자 입력"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                Name in Passport
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Name in Passport
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="Please enter the English name of your passport." placeholder="Please enter your English name as it appears on your passport." />
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Contact No.
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Contact No.
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리" />
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리" />
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Title
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Title
+                                                </div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="제목 입력"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Category
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Category
+                                                </div>
+                                                <select title="년도" class="iptSlt frmMd" title="카테고리 선택">
+                                                    <option value="">Select category</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                Journey Route
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Journey Route
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select title="년도" class="iptSlt tiny" title="departure station">
+                                                        <option value="">Departure station</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select title="년도" class="iptSlt tiny" title="arrival station">
+                                                        <option value="">Arrival station</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                Journey Time
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Journey Time
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select title="년도" class="iptSlt tiny" title="select time">
+                                                        <option value="">Select hour</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select title="년도" class="iptSlt tiny" title="select minutes">
+                                                        <option value="">Select minutes</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>*Email Address
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>*Email Address
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Details
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Details
+                                                </div>
+                                                <textarea name="" id="" class="iptTextArea" placeholder="Please enter the details." title="내용입력"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Password
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Password
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="password" class="iptText" placeholder="4 digit number" title="4 digit number"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>Attachments
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>Attachments
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">Delete</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">Select file</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">Add</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">
+                                                        * Maximum Size: 5 MB
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">Cancel</button>
+                                        <button type="button" class="btn blue lg">Register</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

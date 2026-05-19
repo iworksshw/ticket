@@ -1,0 +1,289 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약변경/반환",
+                    menu01: "승차권",
+                    menu02: "승차권 예약변경/반환",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약변경/반환 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName" title="선택 된 탭메뉴">乗車券の払戻し</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem"><button type="button" class="tabName on" title="탭메뉴">乗車券の変更</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>아래 ‘할인선택’ 버튼을 눌러서 할인정보를 선택하세요.</h3> 
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <ul class="infoName">
+                                                            <li class="item"><span>乗車日</span><span class="em">2025-10-05</span></li>
+                                                        </ul>
+                                                        <div class="stationBox">
+                                                            <div class="station">
+                                                                <span class="name">仁川国際空港第1ターミナル</span>
+                                                                <span class="time">(05:23)</span>
+                                                            </div>
+                                                            <div class="station">
+                                                                <span class="name">ソウル駅</span>
+                                                                <span class="time">(06:07)</span>
+                                                            </div>
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">予約番号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列車番号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">乗車人数</dt>
+                                                                <dd class="desc">大人 5名, 子供 1名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">座席</dt>
+                                                                <dd class="desc">3号車 8A, 8B, 8C, 8D, 9A</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    <!-- 승차권+상품=총결제금액 -->
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">乗車券</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">50,500₩</span> 
+                                                                <!-- <span class="won">(50,500₩)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold">20,000₩</span> 
+                                                                <!-- <span class="won">(20,000₩)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">合計金額</dt>
+                                                            <dd class="desc">
+                                                                <span class="bold colorBlue">75,500₩</span> 
+                                                                <!-- <span class="won">(75,500₩)</span> -->
+                                                            </dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+
+                                        <div class="comTicketH3">
+                                            <h3>승차권 할인 선택</h3>
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketDiscount">
+                                                <ul class="discountList">
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL">
+                                                                <span>3号車</span>
+                                                                <span>5D</span>
+                                                            </div>
+                                                            <div class="alignR">
+                                                                <span class="oldPrice">US $9.37</span>
+                                                                <span class="price">
+                                                                    <span class="bold">US $9.01</span>
+                                                                    <span class="won">(₩12,500)</span>
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine">割引選択</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL">
+                                                                <span>3号車</span>
+                                                                <span>6A</span>
+                                                                <span class="colorBlue">子供</span>
+                                                            </div>
+                                                            <div class="alignR">
+                                                                <span class="oldPrice">13,000₩</span>
+                                                                <span class="price">
+                                                                    <span class="bold">9,500₩</span>
+                                                                    <!-- <span class="won">(₩12,500)</span> -->
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>변경불가</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL">
+                                                                <span>3号車</span>
+                                                                <span>6B</span>
+                                                                <span class="colorBlue">子供</span>
+                                                            </div>
+                                                            <div class="alignR">
+                                                                <span class="oldPrice">13,000₩</span>
+                                                                <span class="price">
+                                                                    <span class="bold">9,500₩</span>
+                                                                    <!-- <span class="won">(₩12,500)</span> -->
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>변경불가</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL">
+                                                                <span>3号車</span>
+                                                                <span>6C</span>
+                                                                <span class="colorBlue">敬老</span>
+                                                            </div>
+                                                            <div class="alignR">
+                                                                <span class="oldPrice">13,000₩</span>
+                                                                <span class="price">
+                                                                    <span class="bold">9,500₩</span>
+                                                                    <!-- <span class="won">(₩12,500)</span> -->
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>변경불가</button>
+                                                        </div>
+                                                    </li>
+                                                    <li class="discItem">
+                                                        <div class="infoBox">
+                                                            <div class="alignL">
+                                                                <span>3号車</span>
+                                                                <span>6D</span>
+                                                                <span class="colorBlue">クーポン</span>
+                                                            </div>
+                                                            <div class="alignR">
+                                                                <span class="oldPrice">13,000₩</span>
+                                                                <span class="price">
+                                                                    <span class="bold">9,500₩</span>
+                                                                    <!-- <span class="won">(₩12,500)</span> -->
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="btnBox">
+                                                            <button type="button" class="btn dkLine" disabled>변경불가</button>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                                <!-- 20251028 추가 -->
+                                                <ul class="infoList">
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">추가 할인</dt>
+                                                            <dd class="desc">
+                                                                <span class="price">
+                                                                    <span class="bold colorBlue">-3,500₩</span>
+                                                                    <!-- <span class="won">(-₩3,500)</span> -->
+                                                                </span>
+                                                            </dd>
+                                                        </dl>
+                                                    </li>
+                                                </ul>
+                                                <!-- //20251028 추가 -->
+                                            </div>
+                                            <!-- 202510258 삭제 (좌석변경 버튼 상단 타이틀 옆으로 이동)
+                                            <div class="grayBox">
+                                                <span class="pubCaption gray">좌석을 변경하시겠어요? <a href="#" class="underline">座席変更</a></span>
+                                                <span class="text">좌석을 변경하시면 적용된 쿠폰 및 할인이 초기화됩니다.</span>
+                                            </div>-->
+                                        </div>
+                                        
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn dkLine lg">キャンセル</button>
+                                                    <button type="button" class="btn blue lg">確認</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 승차권 예약변경/반환 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

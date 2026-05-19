@@ -1,0 +1,110 @@
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+<div class="lytMember">
+    <div class="memberArea">
+
+        
+        <div class="memberTop">
+            
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="arex LOGO"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">韩语</button>
+                            <ul class="dropMenu">
+                                <li><a href="#">英语</a></li>
+                                <li><a href="#">中国语</a></li>
+                                <li><a href="#">日语</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="closeBtn" type="button"><span class="blind">关闭全部菜单</span></button>
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="memberContainer" id="container">
+
+            
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop"><strong class="eyebrow">机场铁路会员注册</strong><h1 class="loginHeadline">填写必填信息</h1>
+                            <p class="loginHeadText">请输入验证码及必填信息以完成注册。</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            
+                            <div class="comLog">
+                                <div class="fnTxtCont">
+                                    <p class="fnTxt">已向您的电子邮箱（<em>id@domain.com</em>)发送了用于会员注册的<br> <em>&ldquo;验证码&rdquo;。</em><br>验证邮件的有效期为接收邮件后<em>30分钟以内</em>。</p>
+                                </div>
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="authCodeRe">验证码</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="text" class="iptText lg" id="authCodeRe" placeholder="인증번호 6자리" name="authCodeRe">
+                                                <button class="btnReset">清除文本</button><span class="errMsg" id="passwordCfmError">验证码无效。</span></div>
+                                            <button type="button" class="btn dkLine lg">重新发送验证码</button>                                          
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="password">密码</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="password" placeholder="비밀번호를 입력해주세요." name="password">
+                                                <button class="btnReset">清除文本</button>
+                                            </div>
+                                        </div>
+                                        <div class="chkGroup">
+                                            <div class="chkItem chkBlue">10～20个字符</div> 
+                                            <div class="chkItem chkGray">英文字母</div>
+                                            <div class="chkItem chkGray">数字</div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passwordCfm">确认密码</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passwordCfm" placeholder="비밀번호를 입력해주세요." name="passwordCfm" aria-describedby="passwordCfmError">
+                                                <button class="btnReset">清除文本</button><span class="errMsg" id="passwordCfmError">密码不一致。</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg">完成会员注册</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+
+        </div>
+        
+
+        
+
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

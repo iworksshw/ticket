@@ -1,0 +1,117 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "非会员车票预订",
+                    menu01: "车票",
+                    menu02: "非会员车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>请填写以下信息以进行非会员车票预订：<br>需进行<em>邮箱验证</em>以发送车票购买记录。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>电子邮箱</th>
+                                            <td>
+                                                <div class="moLabel">电子邮箱</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="输入电子邮箱地址">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comAgreement">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[必选]</em>同意收集及使用个人信息</label></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="descArea">
+                                        <div class="descBox">[个人信息收集及使用目的]<br> a.为提供服务而履行合同<br> 车票预订及出票、会员管理、通知事项传达、内容提供、金融交易本人身份认证及金融服务<br><br> [个人信息收集项目]<br> a.预订车票时- 电子邮箱地址（ID）、车票确认码​<br> b.自动生成的个人信息 - 服务使用记录、访问日志、Cookie、访问IP信息、支付记录<br><br> [个人信息的保存及使用期限]<br> a.用户提供的个人信息将由机场铁路保存并使用5年。<br>b.机场铁路的个人信息保存期限及销毁程序，按照机场铁路《个人信息处理方针》执行。<br>c.根据《电子商务交易消费者保护法》等相关法律规定须保存的记录，将于规定期限内保存后销毁：<br>-关于合同或撤销申购等的记录（保存期限：5年）: 《电子商务消费者保护法》<br> -关于款项支付及商品等供应的记录（保存期限：5年）：《电子商务消费者保护法》<br> -关于消费者投诉或纠纷处理的记录（保存期限：3年）：《电子商务消费者保护法》<br> -关于网站访问的记录（保存期限：3个月）：《通信秘密保护法》<br> d.尽管有前述规定，如依据《商法》《电子商务交易消费者保护法》等相关法律规定有保存必要，或为费用结算、诉讼等法律纠纷做准备而确有持续保存个人信息的必要，且已明确告知保存目的、期限及保存的个人信息项目时，可继续保存用户的个人信息。<br><br>▶拒绝同意收集及使用个人信息​<br> 您可以拒绝同意收集及使用个人信息。但在此情况下，您可能无法使用车票预订服务。</div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">确认电子邮件</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

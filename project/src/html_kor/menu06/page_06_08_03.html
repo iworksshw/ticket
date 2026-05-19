@@ -1,0 +1,149 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원탈퇴",
+                    menu01: "마이페이지",
+                    menu02: "회원탈퇴",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>회원탈퇴에 앞서 유의사항을 읽고 진행해 주세요.</h2>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">회원 아이디(이메일) 삭제 및 복구 불가 안내</label></div> <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            회원탈퇴 시 해당 아이디(이메일)는 즉시 <em>삭제</em>되며, 이후 복구가 <em>불가</em> 하오니 신중하게 선택하시기 바랍니다. <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">관계 법령에 따른 예약내역은 회원탈퇴 후 5년간 보존 안내 동의</label></div>
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            전자상거래 등에서의 소비자 보호에 관한 법률 제6조(거래기록의 보존 등)에 의거, 예약내역은 회원탈퇴 후 5년간 보존됩니다.
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            </div>
+                            
+                            <!-- 20251118 수정 -->
+                            <div class="comTicketH3">
+                                <h3>아래 ‘비밀번호’ 입력 또는 ‘SNS 인증’을 하고 ‘탈퇴’ 버튼을 누르세요.</h3>
+                            </div>
+                            <!-- //20251118 수정 -->
+
+                            <!-- 20251128 수정 -->
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>회원탈퇴_비밀번호에 관한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>비밀번호</th>
+                                            <td>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="비밀번호 입력 란">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <ul class="snsList">
+                                    <li class="snsItem naver"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">네이버</a></li>
+                                    <li class="snsItem google"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">구글</a></li>
+                                    <li class="snsItem kakao"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">카카오톡</a></li>
+                                    <li class="snsItem apple"><a href="javascript:void(0)" class="link" target="_blank" title="새 창 이동">애플</a></li>
+                                </ul>                                
+                            </div>
+                            <!--// 20251128 수정 -->
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">탈퇴</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

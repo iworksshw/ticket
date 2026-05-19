@@ -1,0 +1,143 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../../_ejs/gnb.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../../_ejs/sub_top.ejs', {
+                    subTitle: "마이페이지",
+                    menu01: "승차권",
+                    menu02: "예약조회/변경/취소",
+                    menu03: "회원 예약조회",
+                    url: "../../../",
+                }) %>
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="comMypage">
+                    <div class="frmGroup">
+                        <div class="frmChoBox">
+                            <input id="chk001" type="checkbox" class="iptChk" name="chk001">
+                            <label for="chk001" class="iptLbl">전체선택</label>
+                        </div>
+                    </div>
+                    <div class="mypageWrap">
+                        <div class="mypageArea">
+                            <div class="contBox">
+                                <div class="top">
+                                    <!-- 체크박스 -->
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="chk002" type="checkbox" class="iptChk" name="chk002">
+                                            <label for="chk002" class="iptLbl">
+                                                <div class="dateBox">
+                                                    <p class="dateTxt">체험일</p>
+                                                    <p class="date">2025-11-01(수)</p>
+                                                </div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <!--// 체크박스 -->
+                                </div>
+                                <div class="top">
+                                    <p class="type group">단체</p><!-- class : group => 단체 / each => 개별 -->
+                                    <div class="dateBox">
+                                        <p class="dateTxt">체험일</p>
+                                        <p class="date">2025-11-01(수)</p>
+                                    </div>
+                                </div>
+                                <div class="middle">
+                                    <div class="txt">[코스1] 철도-항공 체험학습(서울역-인천공항 T1)</div>
+                                </div>
+                                <div class="middle">
+                                    <div class="stationBox">
+                                        <div class="station">
+                                            <span class="name">인천공항 1터미널</span>
+                                            <span class="loca">(승차역)</span>
+                                        </div>
+                                        <div class="station">
+                                            <span class="name">서울역</span>
+                                            <span class="loca">(하차역)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="base">
+                                    <p class="formerTxt">신청일 <span class="latterTxt">2025-11-01</span></p>
+                                    <p class="formerTxt">시간 <span class="latterTxt">1050</span></p>
+                                    <p class="formerTxt">인원 <span class="latterTxt">20명</span></p>
+                                    <p class="formerTxt">인솔자수 <span class="latterTxt">3명</span></p>
+                                </div>
+                            </div>
+                            <div class="stateBox">
+                                <!-- class : cancel => 예약취소 / confirmWait => 승인대기 / payWait => 결제대기 / payComplete => 결제완료 -->
+                                <p class="state cancel">예약취소</p>
+                                <p class="state confirmWait">승인대기</p>
+                                <p class="state payWait">결제대기</p>
+                                <p class="state payComplete">결제완료</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+                <div class="comSubBtm">
+                    <div class="subBtmArea">
+                        <dl class="manager">
+                            <dt>담당부서</dt>
+                            <dd>
+                                <ul>
+                                    <li>영업계획처</li>
+                                </ul>
+                            </dd>
+                        </dl>
+                        <ul class="btmList">
+                            <li class="phone">1599-7788</li>
+                        </ul>
+                    </div>
+                </div> 
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../../_ejs/footer.ejs', {
+                url: "../../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

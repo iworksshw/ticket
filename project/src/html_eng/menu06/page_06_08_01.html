@@ -1,0 +1,305 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원정보",
+                    menu01: "마이페이지",
+                    menu02: "회원정보",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>You can update your account information.</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>Basic Information</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>아이디(이메일), 비밀번호에 관한 표</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>Email Address (ID)</th>
+                                            <td>
+                                                <span class="hglt">id@domain.com</span>
+                                                <button type="button" class="btn gLine detBtn">Withdraw</button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Password</th>
+                                            <td>
+                                                <button type="button" class="btn gLine">Reset Password</button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>Member Selection Information</h3>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="marketingInfo">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk101" type="checkbox" class="iptChk">
+                                            <label for="chk101" class="iptLbl">[Optional] Consent to the Collection and Use of Personal Information <span>/ Agreement Date: YYYY-MM-DD</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>국적, 출생년도, 성별, 전화번호에 관한 표</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>Nationality</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select class="iptSlt frmMd" title="대륙 선택">
+                                                        <option value="">Select Continent</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <select class="iptSlt frmMd" title="국적 선택">
+                                                        <option value="">Select Nationality</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Birth Year</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select class="iptSlt frmMd" title="출생년도 선택">
+                                                        <option value="">Select</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Gender</th>
+                                            <td>
+                                                <div class="frmGroup gap32">
+                                                    <div class="frmChoBox"><input id="rdo301" type="radio" class="iptRdo" name="rdo301"><label for="rdo301" class="iptLbl">Male</label></div>
+                                                    <div class="frmChoBox"><input id="rdo302" type="radio" class="iptRdo" name="rdo301"><label for="rdo302" class="iptLbl">Female</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Phone Number</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select class="iptSlt frmMd" title="대륙 선택">
+                                                        <option value="">Select Country Code</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" title="전화번호입력란" class="iptText frmMd" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="marketingInfo">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk102" type="checkbox" class="iptChk">
+                                            <label for="chk102" class="iptLbl">[Optional] Consent to Marketing Use and Promotional Messages <span>/ Agreement Date: YYYY-MM-DD</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">Save</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH3 withBtn">
+                                <h3>Manage Payment Cards</h3>
+                                <button type="button" class="newCard">Add Card</button>
+                            </div>
+
+                            <div class="comDataTable type02">
+                                <table>
+                                    <caption>
+                                        카드별명, 카드번호에 관한 표
+                                    </caption>
+                                    <colgroup>
+                                        <col width="320px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Card Nickname</th>
+                                            <th>Card Number</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="noLtPad">My Card</td>
+                                            <td class="flexArrange noLtPad">
+                                                <span>[Domestic]</span>
+                                                <p>0000-****-****-0000</p>
+                                                <button type="button" class="del">
+                                                    <span class="blind">Delete</span>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="noLtPad">Company Card</td>
+                                            <td class="flexArrange noLtPad">
+                                                <span>[International]</span>
+                                                <p>0000-****-****-0000</p>
+                                                <button type="button" class="del">
+                                                    <span class="blind">Delete</span>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <span class="pubRefer">※ You can register frequently used cards for convenient payment.</span>
+                            </div>
+                            
+
+                            <div class="comTitH3">
+                                <h3>SNS Login Settings</h3>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="loginSet">
+                                    <ul>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo01">
+                                                    <span class="blind">구글</span>
+                                                </span>
+                                                <p>
+                                                    <span class="email">id****@gmail.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span>
+                                                </p>
+                                            </div>
+                                            <!-- <button type="button" class="snsCont connect">연동하기</button> -->
+                                            <button type="button" class="snsCont disconnect">Disconnect</button>
+                                        </li>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo02">
+                                                    <span class="blind">네이버</span>
+                                                </span>
+                                                <p>
+                                                    <span class="email">id****@naver.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span>
+                                                </p>
+                                            </div>
+                                            <!-- <button type="button" class="snsCont connect">연동하기</button> -->
+                                            <button type="button" class="snsCont disconnect">Disconnect</button>
+                                        </li>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo03">
+                                                    <span class="blind">카카오</span>
+                                                </span>
+                                                <p>
+                                                    <!-- <span class="email">id****@gmail.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span> -->
+                                                    <span class="notConnect">Unlinked</span><!-- 20260102 수정 -->
+                                                </p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">Connect</button>
+                                            <!-- <button type="button" class="snsCont disconnect">연동해제</button> -->
+                                        </li>
+                                        <li>
+                                            <div>
+                                                <span class="snsLogo04">
+                                                    <span class="blind">애플</span>
+                                                </span>
+                                                <p>
+                                                    <!-- <span class="email">id****@gmail.com</span>
+                                                    <span class="loginDate">YYYY-MM-DD</span> -->
+                                                    <span class="notConnect">Unlinked</span><!-- 20260102 수정 -->
+                                                </p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">Connect</button>
+                                            <!-- <button type="button" class="snsCont disconnect">연동해제</button> -->
+                                        </li>
+                                    </ul>
+
+                                    <span class="pubRefer">※ You can log in easily by setting up an SNS login.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

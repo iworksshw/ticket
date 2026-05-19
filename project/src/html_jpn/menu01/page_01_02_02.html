@@ -1,0 +1,1205 @@
+
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "乗車券確認",
+                    menu01: "乗車券",
+                    menu02: "乗車券確認",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="選択されたタブメニュー">有効乗車券</button></li>
+                                <li class="tabItem"><button type="button" class="tabName on" title="タブメニュー">提携サービス</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont">有効乗車券</div>
+                            <div class="tabCont on">
+                                <div class="comTicketH3">
+                                    <h3>空港鉄道の直通列車をご利用のお客様を対象に専用の提携割引サービスを提供します。</h3>
+                                </div>                                
+                                <div class="tabInTab">
+                                    <div class="inTabSwiper swiper-container swiper-container-initialized swiper-container-horizontal">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide swiper-slide-active" style="margin-right: 4px;"><button type="button" class="inTabName on" title="選択されたタブ内のタブメニュー">全体</button></li>
+                                            <li class="inTabItem swiper-slide swiper-slide-next" style="margin-right: 4px;"><button type="button" class="inTabName" title="タブ内のタブメニュー">利便・文化</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="タブ内のタブメニュー">ホテル・宿泊</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="タブ内のタブメニュー">旅行</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="タブ内のタブメニュー">ショッピング</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="タブ内のタブメニュー">ホテル・シャトルサービス</button></li>
+                                        </ul><span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on">
+                                            <div class="inTabServ type0 on">
+
+                                            </div>
+                                            <div class="inTabServ type1 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSky');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSky');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Cafe de Sky</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">ドリンク価格 10%オフ(セットメニュー、フード、MD商品を除く)</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_cafeSky.png" alt=""></div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLounge');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLounge');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">THE LOUNGE</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">1. 仁川国際空港ラウンジ 43.3%オフ 2.全世界の空港ラウンジ 38.8%オフ<br> 3. 空港ダイニング 9.4%オフ 4. 空港コーヒー 6.0%オフ</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lounge.png" alt=""></div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSeoul');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSeoul');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">ソウルスカイ</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">入場券 20%オフ</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_seoulSky.png" alt=""></div>                                                        
+                                                    </div>                                                    
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteAqua');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteAqua');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">ロッテワールド・アクアリウム</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">入場券 30%オフ</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lotteAqua.png" alt=""></div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteWorld');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteWorld');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">ロッテワールド・アドベンチャー</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">パーク利用券 30%オフ</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lotteWorld.png" alt=""></div>                                                        
+                                                    </div>  
+                                                </div>
+                                            </div><!-- 호텔·숙박 --><div class="inTabServ type2 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popFp');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popFp');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">ジョソンホテル&amp;リゾート フォーポイントソウル駅</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">空港鉄道の乗車券所持者対象<br> 1.客室シーズンパッケージ 5%オフ提供 2.F&amp;Bハイボール(一般ハイボール or ジンジャーエールハイボールの択一) 1杯無料提供</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_fp.png" alt=""></div>                                                        
+                                                    </div>                                                    
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type3 on">
+                                                <div class="comPartner">
+                                                    <div class="comPartner">
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popNol');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popNol');">                                                          
+                                                            <div class="boxTxt">
+                                                                <p class="tit">NOLインターパークツアー</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">1.海外ホテル 8%オフ(最低10万ウォン以上の決済が必要、最大割引額の制限無し)<br> 2.海外ツアーチケット 5%オフ(最低購入条件無し、最高3万ウォン割引)</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_nol.png" alt=""></div>                                                              
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popClub');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popClub');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">オール・ザット・オナーズ・クラブ</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">1.オール・ザット・オナーズ・クラブ空港VIPサービス全商品 10%オフ<br> 2.プラウドマム、ファミリーケアサービス商品 50%オフ</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_club.png" alt=""></div>                                                            
+                                                        </div>   
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEsim');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEsim');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">eSIM Easy</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">eSIM Easy 10%オフ</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_esim.png" alt=""></div>                                                            
+                                                        </div>     
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popKt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popKt');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">KT</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">ローミングエッグ 20%オフ</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_kt.png" alt=""></div>
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEland');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEland');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">イーランドクルーズ</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">一般運航 10%</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_elandCruise.png" alt=""></div>
+                                                        </div>  
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popWifi');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popWifi');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">WiFi弁当(Dosirak)</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">WiFi弁当 10%オフ、長距離フライト国 1日無料、海外ローミング通話 120分無料提供</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_wifi.png" alt=""></div>                                                            
+                                                        </div>          
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSkRent');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSkRent');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">skレンタカー</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">特典</dt>
+                                                                    <dd class="listDesc">済州 最大85%オフ、本土 最大60%オフ</dd>
+                                                                </dl>
+                                                            </div>  
+                                                            <div class="boxImg"><img src="/common/images/common/logo_skRent.png" alt=""></div>                                                                                                                      
+                                                        </div>                                                                                                            
+                                                    </div>                                                    
+                                                </div>                                                
+                                            </div>
+                                            <div class="inTabServ type4 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popShilla');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popShilla');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">新羅免税店</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">ポイント進呈および購入額別の割引謝恩券を追加進呈<br> ① 新羅免税店で$30以上お買い上げ時、当日使える8,000ポイントを進呈<br> ② $100/200/300/500以上お買い上げ時、それぞれ5,000ウォン/1万ウォン/2万ウォン/3万ウォンオフ</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_shilla.png" alt=""></div>                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type5 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popCourt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popCourt');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">コートヤードバイマリオット ソウル南大門</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">ソウル駅 ↔ ホテル間無料シャトルバスサービス</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_court.png" alt=""></div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popPlace');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popPlace');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">フレイザープレイス 南大門ソウル</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">特典</dt>
+                                                                <dd class="listDesc">ソウル駅 ↔ ホテル間無料シャトルバスサービス</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_place.png" alt=""></div>                                                        
+                                                    </div>                                                                                                      
+                                                </div>                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+
+    </div>
+</div>
+
+<div id="popNol" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popNol');">閉じる</button>
+                    <div class="popTitle">NOLインターパークツアー</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_nol.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">NOLインターパークツアー</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">1.海外ホテル 8%オフ(最低10万ウォン以上の決済が必要、最大割引額の制限無し)<br> 2.海外ツアーチケット 5%オフ(最低購入条件無し、最高3万ウォン割引)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://events.interpark.com/exhibition?exhibitionCode=251010002" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">プロモーションページ内でクーポンダウンロードおよび商品購入時にクーポン適用</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">京畿道城南市寿井区金土路70(金土洞 10Xタワー)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">お客様センター番号 1588-3443</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_01.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popCourt" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popCourt');">閉じる</button>
+                    <div class="popTitle">コートヤードバイマリオット ソウル南大門</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_court.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">コートヤードバイマリオット ソウル南大門</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">ソウル駅 ↔ ホテル間無料シャトルバスサービス</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://www.marriott.com/ko/hotels/selsn-courtyard-seoul-namdaemun/overview/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">ソウル駅地上1階後ろ側の駐車場からシャトルバス乗車<br> - 出発時刻：8:45 / 9:45 / 10:45 / 11:45 / 13:45 / 14:45 / 15:45 / 16:45</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市中区南大門路9</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">02-2211-8000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_02.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_03.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_04.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_05.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popSky" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSky');">閉じる</button>
+                    <div class="popTitle">Cafe de Sky</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_cafeSky.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Cafe de Sky</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">ドリンク価格 10%オフ(セットメニュー、フード、MD商品を除く)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">オーダー時に当日の直通列車の乗車券を提示</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市龍山区青坡路378 空港鉄道地下2階(東子洞)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">02-569-5437(Cafe de Sky)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_06.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_07.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popClub" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popClub');">閉じる</button>
+                    <div class="popTitle">オール・ザット・オナーズ・クラブ</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_club.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">オール・ザット・オナーズ・クラブ</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">1.オール・ザット・オナーズ・クラブ空港VIPサービス全商品 10%オフ<br> 2.プラウドマム、ファミリーケアサービス商品 50%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://allthathonorsclub.com/#page-5" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">オール・ザット・オナーズ・クラブのお客様センター予約時に直通列車の予約客であることを提示</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市江西区麻谷中央6路11 ボタニックパーク3次719号</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">お客様センター 1600-0595(平日10時～5時)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_08.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_09.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_10.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popEsim" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEsim');">閉じる</button>
+                    <div class="popTitle">eSIM Easy</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_esim.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">eSIM Easy</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">eSIM Easy 10%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://esimeasy.co.kr/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">空港鉄道の専用予約ページにアクセス</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left"><a href="https://esimeasy.co.kr/" target="_blank" title="新しいウィンドウで開く">https://esimeasy.co.kr/</a></td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">02-6949-3986</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_11.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_12.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_13.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLounge" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLounge');">閉じる</button>
+                    <div class="popTitle">THE LOUNGE</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lounge.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">THE LOUNGE</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">1. 仁川国際空港ラウンジ 43.3%オフ<br> 2.全世界の空港ラウンジ 38.8%オフ<br> 3. 空港ダイニング 9.4%オフ<br> 4. 空港コーヒー  6.0%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://arex.theloungemembers.com/sale/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">空港鉄道の専用予約ページにアクセス</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国際空港内の免税エリアラウンジなど<br> (ラウンジの位置確認：<a href="https://vvd.im/nearestlounge-ICN" target="_blank" title="新しいウィンドウで開く">https://vvd.im/nearestlounge-ICN</a>)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">THE LOUNGEお客様センター 02-1811-7437</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_14.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_15.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><!-- 07. KT --><div id="popKt" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popKt');">閉じる</button>
+                    <div class="popTitle">KT</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_kt.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">KT</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">ローミングエッグ 20%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://roaming.kt.com/ib/jpn/main.asp" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">空港鉄道の専用予約ページにアクセスして予約</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国際空港第1ターミナル3階 Hエリアカウンター(06:00～14:00)<br> 仁川国際空港第1ターミナル3階 F구エリアカウンター(06:00～22:00)<br> 仁川国際空港第2ターミナル3階 D～Eエリアカウンター(06:00～22:00)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">02-2190-0901</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_16.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popPlace" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popPlace');">閉じる</button>
+                    <div class="popTitle">フレイザープレイス 南大門ソウル</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_place.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">フレイザープレイス 南大門ソウル</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">ソウル駅 ↔ ホテル間無料シャトルバスサービス</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://fpns.co.kr/jp/main" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">ソウル駅地上1階後ろ側の駐車場からシャトルバス乗車<br> - 出発時刻：13:20 / 14:00 / 14:40 / 15:20 / 16:00 / 16:40</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市中区世宗大路58</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">0507-1417-0800</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_17.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_18.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_19.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_20.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<div id="popSeoul" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSeoul');">閉じる</button>
+                    <div class="popTitle">ソウルスカイ</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_seoulSky.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">ソウルスカイ</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">入場券 20%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://seoulsky.lotteworld.com/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">切符売り場で直通列車の乗車券を提示(乗車日から7日以内)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市松坡区オリンピック路300 117～123階</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">1661-2000(ソウルスカイ)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_21.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_22.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLotteAqua" class="modPopup md">  
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteAqua');">閉じる</button>
+                    <div class="popTitle">ロッテワールド・アクアリウム</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lotteAqua.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">ロッテワールド・アクアリウム</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">入場券 30%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://aquarium.lotteworld.com/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">切符売り場で直通列車の乗車券を提示(乗車日から7日以内)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市松坡区オリンピック路300 ロッテワールドモールB1</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">1661-2000(ロッテワールド・アドベンチャー)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_23.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_24.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLotteWorld" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteWorld');">閉じる</button>
+                    <div class="popTitle">ロッテワールド・アドベンチャー</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lotteWorld.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">ロッテワールド・アドベンチャー</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">パーク利用券 30%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://adventure.lotteworld.com/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">切符売り場で直通列車の乗車券を提示(乗車日から7日以内)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市松坡区オリンピック路240</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">1661-2000(ロッテワールド・アドベンチャー)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_25.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_26.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popFp" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popFp');">閉じる</button>
+                    <div class="popTitle">ジョソンホテル&amp;リゾート フォーポイントソウル駅</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_fp.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">ジョソンホテル&amp;リゾート フォーポイントソウル駅 </p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">空港鉄道の乗車券所持者対象<br> 1.客室シーズンパッケージ 5%オフ提供<br> 2.F&amp;Bハイボール(一般ハイボール or ジンジャーエールハイボールの択一) 1杯無料提供</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://www.marriott.com/ko/hotels/selfp-four-points-josun-seoul-station/overview/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">(客室) 代表電話 /フロント予約<br> (F&amp;B) The Eateryに問い合わせ<br> * 予約の時点で乗車券所持の事前告知およびチェックイン時に乗車券の実物を必ず提示<br> * 乗車券の乗車日から7日以内の乗車券のみ有効</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市龍山区漢江大路366 フォーポイントバイシェラトンジョソン・ソウル駅</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">02-6070-7000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_27.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_28.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_29.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popShilla" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popShilla');">閉じる</button>
+                    <div class="popTitle">新羅免税店</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_shilla.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">新羅免税店</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">ポイント進呈および購入額別の割引謝恩券を追加進呈<br> ① 新羅免税店で$30以上お買い上げ時、当日使える8,000ポイントを進呈<br> ② $100/200/300/500以上お買い上げ時、それぞれ5,000ウォン/1万ウォン/2万ウォン/3万ウォンオフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://m.shilladfs.com/estore/kr/ko/shilladfscustomercenter/store?uiel=Mobile" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">新羅免税店のインフォデスクで直通列車の乗車券を提示</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国際空港第第1・第2旅客ターミナル</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">032-743-1700(新羅免税店インフォデスク)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_30.jpg" alt="" aria-describedby="cont_01_02_02_30"></div>
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_37.jpg" alt=""></div><!-- //20251222 추가 -->
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popEland" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEland');">閉じる</button>
+                    <div class="popTitle">イーランドクルーズ</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_elandCruise.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">イーランドクルーズ</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">一般運航 10%</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="http://www.elandcruise.com/" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">切符売り場で直通列車の乗車券を提示(乗車日から7日以内)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">ソウル特別市永登浦区汝矣東路290</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">02-6291-6900(イーランドクルーズ)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_31.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_32.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popWifi" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popWifi');">閉じる</button>
+                    <div class="popTitle">WiFi弁当(Dosirak)</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_wifi.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">WiFi弁当(Dosirak)</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">WiFi弁当 10%オフ、<br> 長距離フライト国 1日無料、<br> 海外ローミング通話 120分無料提供</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://ap.wifidosirak.com/?arexout" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">空港鉄道の専用予約ページにアクセス</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">仁川国際空港第1旅客ターミナル1階7番出口前<br> 仁川国際空港第2旅客ターミナル1階1番出口前<br> ソウル特別市西大門区統一路135 忠正ビル6階</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">1566-9070(WiFi弁当お客様センター)、<br> info@widemobile.com</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_33.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_34.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popSkRent" class="modPopup md"> 
+    <div class="popupDim">Dim領域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSkRent');">閉じる</button>
+                    <div class="popTitle">skレンタカー</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_skRent.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">skレンタカー</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">特典</dt>
+                                        <dd class="listDesc">済州 最大85%オフ、本土 最大60%オフ</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://rent.skdirect.co.kr/short-rent/?dcnm=AREX" class="btn blue link" target="_blank" title="新しいウィンドウで開く">ジャンプ</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>ご利用方法、位置、お問い合わせ先を含む表</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">ご利用方法</th>
+                                            <td class="left">空港鉄道の顧客専用予約ページにアクセス</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">位置</th>
+                                            <td class="left">(済州支店) 済州市龍潭二洞730-10 その他本土支店はホームページ参照</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">お問い合わせ先</th>
+                                            <td class="left">1599-9111</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_35.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_36.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

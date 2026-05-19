@@ -1,0 +1,140 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "체험학습 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "체험학슴 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+<script>inputFileUpload()</script>
+
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">체험학습 인원변경</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                         <div class="comBasicText">
+                            <p class="bText">
+                                인원을 추가하거나 취소할 수 있습니다.
+                            </p>
+                        </div>
+                        <div class="comTicket">
+                            <ul class="passengersList">
+                                <li class="item">
+                                    <div class="alignL">
+                                        <span>참가학생<i>(기존인원 20명)</i></span>
+                                    </div>
+                                    <div class="alignR">
+                                        <div class="pubIncDec">
+                                            <button class="btnNum minus" disabled>-1</button>
+                                            <span class="textNum">0<span class="blind">명</span></span>
+                                            <button class="btnNum plus">+1</button>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <div class="alignL">
+                                        <span>인솔자<i>(기존인원 3명)</i></span>
+                                    </div>
+                                    <div class="alignR">
+                                        <div class="pubIncDec">
+                                            <button class="btnNum minus" disabled>-1</button>
+                                            <span class="textNum">0<span class="blind">명</span></span>
+                                            <button class="btnNum plus">+1</button>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 열차 티켓 전용 정보박스 -->
+                        <div class="comTicketBox type02">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">추가되는 경우 결제 후 인원 변경이 완료됩니다. (모든 연령 동일 8,000원)</li>
+                                    <li class="item">취소되는 경우 결제 카드로 취소 인원 비용이 환불 처리됩니다. (카드사에 따라 환불 소요기간은 상이합니다.)</li>
+                                    <li class="item">참가학생이 변경되는 경우 참석자명단 제출서류를 변경해 주세요.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                        <div class="comTicket">
+                            <div class="ticketChk">
+                                <p class="ticketMsg lg">총 <span class="colorBlue">3</span>명 추가(취소) 신청 하시겠습니까?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">취소</button>
+                                <button type="button" class="btn blue">인원변경</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

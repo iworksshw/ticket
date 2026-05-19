@@ -1,0 +1,150 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "VOC",
+                    menu01: "Customer Center",
+                    menu02: "VOC",
+                    url: "../../",
+                }) %>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comBoardView">
+                                <div class="boardArea">
+                                    <div class="boardTop">
+                                        <!-- <div class="boardType">Type Area</div> -->
+                                        <h2 class="boardTitle">Lost a black hat</h2>
+                                        <ul class="boardState">
+                                            <li class="item info">申请日期 : 2025.08.20</li>
+                                            <li class="item info">浏览量 : 199</li>
+                                        </ul>
+                                    </div>
+                                    <div class="boardBody">
+                                        <div class="boardCont">
+                                            I lost a black vivienne Westwood hat today. I took the 6/17 12:45 express from Seoul 
+                                            station to Incheon international airport.<br>
+                                            The picture of the hat is attached below, please if you found it I’ll 
+                                            authorize a friend in Korea to help me pick it up, thank you.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 파일 다운로드 -->
+                            <div class="comFileList type02">
+                                <ul class="fileGroup">
+                                    <li class="file download">
+                                        <dl>
+                                            <dt>附件</dt>
+                                            <dd>
+                                                <a href="#" class="fileName">img1.png</a>
+                                                <a href="#" class="fileName">img1.png</a>
+                                            </dd>
+                                        </dl>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="comReply">
+                                <div class="repTit">
+                                    <p class="tit">答复</p>
+                                    <p class="date">2025.08.20</p>
+                                </div>
+
+                                <div class="repCont">
+                                    Hello, customer.<br>
+                                    Your a black vivienne Westwood hat has been found and is being kept at Incheon Airport Terminal 
+                                    2 Station. (Reception No:V0006180K0618 0006)<br>
+                                    Please bring your identification and visit the Incheon Airport Terminal 2 Station Information Center 
+                                    by June 24th to retrieve it.<br>
+                                    (After June 25th, it will be transferred to the Geomam Station Lost and Found Center, so you can visit Geomam Station.)
+                                    <br><br>
+                                    안녕하십니까, 고객님.<br>
+                                    고객님의 비비안 웨스트우드 검정 모자는 습득되어 인천공항2터미널역에서 보관 중입니다. (접수번호 : V0006180K0618 0006)<br>
+                                    6월 24일까지 인천공항2터미널역 안내센터로 신분증을 지참하셔서 직접 방문하시면 찾으실 수 있습니다.<br>
+                                    (6월 25일 검암역 유실물 센터로 이관)
+                                </div>
+                            </div>
+
+                             <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <button type="button" class="btn dkLine list">列表</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comSurvey">
+                                <p class="title">客户心声回复满意度</p>
+                                <div class="rate">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="rdo101" type="radio" class="iptRdo" name="rdo101"><label for="rdo101" class="iptLbl">非常满意</label></div>
+                                        <div class="frmChoBox"><input id="rdo102" type="radio" class="iptRdo" name="rdo101"><label for="rdo102" class="iptLbl">满意</label></div>
+                                        <div class="frmChoBox"><input id="rdo103" type="radio" class="iptRdo" name="rdo101"><label for="rdo103" class="iptLbl">一般</label></div>
+                                        <div class="frmChoBox"><input id="rdo104" type="radio" class="iptRdo" name="rdo101"><label for="rdo104" class="iptLbl">不满意</label></div>
+                                        <div class="frmChoBox"><input id="rdo105" type="radio" class="iptRdo" name="rdo101"><label for="rdo105" class="iptLbl">非常不满意</label></div>
+                                    </div>
+                                </div>
+                                <div class="typeWrite">
+                                    <textarea name="" id="" placeholder="请填写满意或不满意的原因（200字以内）。"></textarea>
+                                    <button type="button">提交</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+                
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

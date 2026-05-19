@@ -1,0 +1,452 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName" title="탭메뉴">乗車券</button></li>
+                                <li class="tabItem"><button type="button" class="tabName on" title="선택 된 탭메뉴">商品</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                            
+                                        <div class="comTicketH3">
+                                            <h3>
+                                                照会開始日から3ヶ月以内の購入履歴が照会できます。
+                                            </h3>
+                                        </div>
+
+                                        <div class="cptMeeting">
+                                            <div class="meetingWrap">
+                                                <div class="meetingDate">
+                                                    <div class="tit">照会日</div>
+                                                    <div class="fnGroupWrap">
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="startpicker-input" type="text" aria-label="Date">
+                                                                <div id="startpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                        <div aria-hidden="true" class="deco">~</div>
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="endpicker-input" type="text" aria-label="Date">
+                                                                <div id="endpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                    </div>
+                                                    <button type="button" class="btn dkBlue">照会</button>
+                                                    <script>
+                                                        datePickerTo("startpicker-input", "startpicker-container", "endpicker-input", "endpicker-container");
+                                                        datePickerTo("startpicker-input02", "startpicker-container02", "endpicker-input02", "endpicker-container02");
+                                                    </script>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">乗車日 2025-10-06</label>
+                                                                <span class="date">(購入日 : 2025-10-01)</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station">
+                                                                <span class="name">仁川国際空港第1ターミナル</span>
+                                                                <span class="time">05:23</span>
+                                                            </div>
+                                                            <div class="station">
+                                                                <span class="name">ソウル駅</span>
+                                                                <span class="time">06:07</span>
+                                                            </div>
+                                                            <div class="statusGroup">
+                                                                <span class="status goods">商品</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">詳細を見る</span><span class="simple">概要を見る</span></button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info nextLine">
+                                                                <dt class="tit">注文番号</dt>
+                                                                <dd class="desc">AREX_S_20251016145743_2500102646</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+                                                    
+                                                    
+                                                    <!-- 상품 -->
+                                                    <div class="ticketGoodsList">
+                                                        <ul class="goodsList">
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">決済完了</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">決済キャンセル</button>
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">受領完了</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">返品申込み</button>
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">返品完了</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">返品不可</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow cancel">返品申込み</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">返品申込み履歴</button>
+                                                                </div>
+                                                            </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">乗車日 2025-10-06</label>
+                                                                <span class="date">(購入日 : 2025-10-01)</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station">
+                                                                <span class="name">仁川国際空港第1ターミナル</span>
+                                                                <span class="time">05:23</span>
+                                                            </div>
+                                                            <div class="station">
+                                                                <span class="name">ソウル駅</span>
+                                                                <span class="time">06:07</span>
+                                                            </div>
+                                                            <div class="statusGroup">
+                                                                <span class="status goods">商品</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">詳細を見る</span><span class="simple">概要を見る</span></button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info nextLine">
+                                                                <dt class="tit">注文番号</dt>
+                                                                <dd class="desc">AREX_S_20251016145743_2500102646</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+                                                    
+                                                    
+                                                    <!-- 상품 -->
+                                                    <div class="ticketGoodsList">
+                                                        <ul class="goodsList">
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">決済完了</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">決済キャンセル</button>
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow complete">受領完了</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">返品申込み</button>
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">返品完了</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow">返品不可</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn blue sm">領収書</button>
+                                                                </div>
+                                                            </li>
+                                                            <li class="item">
+                                                                <div class="itemBox">
+                                                                    <div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt="Tマネーカード (5,000₩チャージ済み)  이미지"></div>
+                                                                    <div class="goodsTit">
+                                                                        <div class="eyebrow cancel">返品申込み</div> <!-- addClass - complete:결제완료,수령완료, cancel:결제취소,반품신청, class없음 : 반품완료,반품불가 -->
+                                                                        <div class="tit">Tマネーカード (5,000₩チャージ済み)  / <span class="colorBlue">オプション1, オプション2</span></div>
+                                                                    </div>
+                                                                    <div class="goodInfo">
+                                                                        <dl class="info">
+                                                                            <dt class="tit">価格</dt>
+                                                                            <dd class="desc">25,000₩</dd>
+                                                                        </dl>
+                                                                        <dl class="info">
+                                                                            <dt class="tit">数量</dt>
+                                                                            <dd class="desc">1枚</dd>
+                                                                        </dl>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="btnBox">
+                                                                    <button type="button" class="btn gLine sm">返品申込み履歴</button>
+                                                                </div>
+                                                            </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+
+                                        <!-- 열차 티켓 전용 정보박스 -->
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>ご利用案内</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">照会開始日から3ヶ月以内の購入履歴が照会できます。</li>
+                                                    <li class="item"><span class="colorRed">列車が出発すると商品キャンセルはできません。 </span></li>
+                                                    <li class="item">列車に乗車できなかった場合、またはその他の理由で商品を受領できなかった場合、商品は営業日2～5日以内に自動的にキャンセルされます。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

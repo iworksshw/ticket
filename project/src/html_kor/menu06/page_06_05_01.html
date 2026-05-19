@@ -1,0 +1,195 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "자전거 휴대승차 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "자전거 휴대승차 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 자전거 휴대승차 예약내역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comMypage">
+                                <div class="frmGroup">
+                                    <div class="frmChoBox">
+                                        <input id="chk001" type="checkbox" class="iptChk" name="chk001">
+                                        <label for="chk001" class="iptLbl">전체선택</label>
+                                    </div>
+                                </div>
+                                <div class="mypageWrap">
+                                    <div class="mypageArea">
+                                        <div class="contBox">
+                                            <div class="top">
+                                                <!-- 체크박스 -->
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox">
+                                                        <input id="chk002" type="checkbox" class="iptChk" name="chk002">
+                                                        <label for="chk002" class="iptLbl">
+                                                            <!-- 20251217 수정 -->
+                                                            <span class="dateBox">
+                                                                <span class="dateTxt">체험일</span>
+                                                                <span class="date">2025-11-01(수)</span>
+                                                            </span>
+                                                            <!--// 20251217 수정 -->
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <!--// 체크박스 -->
+                                            </div>
+                                            <div class="middle">
+                                                <div class="stationBox">
+                                                    <div class="station">
+                                                        <span class="name">인천공항 1터미널</span>
+                                                        <span class="loca">(승차역)</span>
+                                                    </div>
+                                                    <div class="station">
+                                                        <span class="name">서울역</span>
+                                                        <span class="loca">(하차역)</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="base">
+                                                <p class="formerTxt">구분 <span class="latterTxt">인천공항행(하행)</span></p>
+                                                <p class="formerTxt">승차시간대 <span class="latterTxt">17시</span></p>
+                                                <p class="formerTxt">자전거수 <span class="latterTxt">3</span></p>
+                                                <p class="formerTxt">예약자명 <span class="latterTxt">홍길동</span></p>
+                                                <p class="formerTxt">예약일 <span class="latterTxt">2025-10-25</span></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mypageArea">
+                                        <div class="contBox">
+                                            <div class="top">
+                                                <!-- 체크박스 -->
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox">
+                                                        <input id="chk003" type="checkbox" class="iptChk" name="chk003">
+                                                        <label for="chk003" class="iptLbl">
+                                                            <!-- 20251217 수정 -->
+                                                            <span class="dateBox">
+                                                                <span class="dateTxt">체험일</span>
+                                                                <span class="date">2025-11-01(수)</span>
+                                                            </span>
+                                                            <!--// 20251217 수정 -->
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <!--// 체크박스 -->
+                                            </div>
+                                            <div class="middle">
+                                                <div class="stationBox">
+                                                    <div class="station">
+                                                        <span class="name">인천공항 1터미널</span>
+                                                        <span class="loca">(승차역)</span>
+                                                    </div>
+                                                    <div class="station">
+                                                        <span class="name">서울역</span>
+                                                        <span class="loca">(하차역)</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="base">
+                                                <p class="formerTxt">구분 <span class="latterTxt">서울역행(상행)</span></p>
+                                                <p class="formerTxt">승차시간대 <span class="latterTxt">17시</span></p>
+                                                <p class="formerTxt">자전거수 <span class="latterTxt">3</span></p>
+                                                <p class="formerTxt">예약자명 <span class="latterTxt">홍길동</span></p>
+                                                <p class="formerTxt">예약일 <span class="latterTxt">2025-10-25</span></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn dkLine">예약취소</button><!-- 20251223 수정 -->
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 페이징 -->
+                            <div class="comPaging forPc"> <!--for pc verstion-->
+                                <a class="start" href="javascript:void(0)">첫페이지로 이동</a>
+                                <a class="prev" href="javascript:void(0)">이전 페이지로 이동</a>
+                                <ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                    <li><a href="javascript:void(0)">6</a></li>
+                                    <li><a href="javascript:void(0)">7</a></li>
+                                    <li><a href="javascript:void(0)">8</a></li>
+                                    <li><a href="javascript:void(0)">9</a></li>
+                                    <li><a href="javascript:void(0)">10</a></li>
+                                </ul>
+                                <a class="next" href="javascript:void(0)">다음 페이지로 이동</a>
+                                <a class="end" href="javascript:void(0)">마지막 페이지로 이동</a>
+                            </div>
+                            <div class="comPaging forMo"> <!--for mobile verstion-->
+                                <a class="start" href="javascript:void(0)">첫페이지로 이동</a>
+                                <a class="prev" href="javascript:void(0)">이전 페이지로 이동</a>
+                                <ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                </ul>
+                                <a class="next" href="javascript:void(0)">다음 페이지로 이동</a>
+                                <a class="end" href="javascript:void(0)">마지막 페이지로 이동</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 자전거 휴대승차 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

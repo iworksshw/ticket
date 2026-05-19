@@ -1,0 +1,62 @@
+@import 'comSubInfo';   //서브상단 정보상자
+@import 'comTitH2';     //H2타이틀
+@import 'comTitH3';     //H3타이틀
+@import 'comTitH4';     //H4타이틀
+@import 'comBasicText';  //일반 텍스트
+@import 'comImgWrap';   //이미지
+@import 'comBoardList';	//게시판 리스트
+@import 'comBoardView';	//게시판 상세
+@import 'comBoardWrite';//게시판 쓰기
+@import 'comBoardCard'; //게시판 리스트(카드형)
+@import 'comComment';	//댓글
+@import 'comGroupTop';  //그룹 상단
+@import 'comBtnGroup';  //버튼 그룹
+@import 'comFileList';  //버튼 그룹
+@import 'comDatePicker';//Date Pciker
+@import 'comDropdown';  //드롭다운
+@import 'comDropdown2'; // 드롭다운2 (푸터)
+@import 'comTopFloating';//탑 + 플로팅메뉴
+@import 'comTop';        // 탑버튼
+@import 'comBreadCrumb'; //브레드크럼
+@import 'comSubTitle';   //서브 타이틀
+@import 'comDataTable';  //테이블
+@import 'comPaging';     //페이징
+@import 'comNextPrev';  //이전글/다음글
+@import 'comNoList';    //리스트없음
+@import 'comInfoBox';   //정보상자
+@import 'comGrayBox';   //회색 정보상자
+@import 'comSubBtm';    //서브 하단
+@import 'comQna';       //질문과 답변
+@import 'comAgreement'; //로그인 약관영역
+@import 'comStepInfo';  //STEP1~5
+@import 'comLog';       // 폼
+@import 'comComplete';  //로그인 완료페이지
+@import 'comMeeting';   //회의실 예약하기
+@import 'comResvPros';  //체험학습 예약 프로세스
+@import 'comCalendar';  //체험예약 달력
+@import 'comApplicant'; //신청서 폼 테이블
+@import 'comFileList';  //첨부파일
+@import 'comGallery';   //갤러리/갤러리 팝업
+@import 'comReply';   //답변
+@import 'comSurvey';  //만족도 평가
+@import 'comLocaTab';  //역정보 탭
+@import 'comSchedule';  //시간표
+@import 'comRealTime';  // 실시간 운행 정보
+@import 'comTicket';    //승차권 예약
+@import 'comStaSelect'; //열차역 선택 팝업
+@import 'comCalendarMin'; //열차시간선택 달력 팝업
+@import 'comMemberSelect'; //승차권 예약방식 선택
+@import 'comSeat';      // 좌석변경
+@import 'comDiscount'; //할인선택 팝업
+@import 'comCardInfomation'; //제휴카드 정보 입력
+@import 'comResvPolicy'; //수수료 정책 팝업
+@import 'comAgreePop'; //수수료 정책 팝업
+@import 'comTicketView'; //승차권 보기 및 인쇄 페이지
+@import 'comReceipt'; //영수증 조회
+@import 'comReturn'; //상품 반품신청
+@import 'comMypage'; //마이페이지
+@import 'comRequestList'; //마이페이지 문의 내역 목록
+@import 'comPartner';  //제휴서비스
+@import 'comPay';     //승차권 예약변경/반환
+@import 'comCharge'; //취소수수료 팝업
+@import 'comCoupon'; //나의 쿠폰함

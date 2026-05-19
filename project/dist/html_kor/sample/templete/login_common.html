@@ -1,0 +1,354 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="author" content="">
+	<meta property="og:title" content="K">
+	<meta property="og:description" content="">
+	<meta property="og:image" content="/images/favicon/favicon.ico">
+	<meta property="og:url" content="https://">
+	
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>공항철도</title>
+
+	<link rel="preload" as="style" href="/common/css/swiper.css">
+	<link rel="preload" as="style" href="/common/css/style.css">
+
+	<link rel="stylesheet" href="/common/css/tui-date-picker.css">
+	<link rel="stylesheet" href="/common/css/tui-time-picker.css">	
+	<link rel="stylesheet" href="/common/css/swiper.css">
+	<link rel="stylesheet" href="/common/css/style.css">
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/common/js/swiper.js"></script>
+	<script src="/common/js/common.js"></script>
+	<script src="/common/js/tui-date-picker.js"></script>
+	<script src="/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+<div class="wrap">
+
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                
+<style>
+    .tplMenu {width: 1200px; position: fixed; left: 50%; bottom: 0; z-index: 10000; transform: translateX(-50%);}
+    .tplMenu .menuList {display: flex; flex-wrap: wrap; gap: 1px;}
+    .tplMenu .menuList .item {min-width: 100px; height: 24px; background: #333;}
+    .tplMenu .menuList .item a {width: 100%; height: 100%; padding: 0 5px; font-size: 14px; color: #fff; line-height: 24px; text-align: center; display: block;}
+</style>
+<div class="tplMenu">
+    <ul class="menuList">
+        <li class="item"><a href="./sub_top.html">서브 탑</a></li>
+        <li class="item"><a href="./text_list.html">타이틀, 텍스트, 리스트</a></li>
+        <li class="item"><a href="./divide_cont.html">분할콘텐츠</a></li>
+        <li class="item"><a href="./img.html">이미지</a></li>
+        <li class="item"><a href="./sub_info.html">각종 정보박스</a></li>
+        <li class="item"><a href="./table.html">테이블</a></li>
+        <li class="item"><a href="./board_list.html">일반 게시판 리스트</a></li>
+        <li class="item"><a href="./board_nolist.html">일반 게시판 리스트 없음</a></li>
+        <li class="item"><a href="./board_view.html">일반 게시판 상세</a></li>
+        <li class="item"><a href="./board_card.html">카드형 게시판 리스트</a></li>
+        <li class="item"><a href="./qna.html">QnA, 아코디언</a></li>
+        <li class="item"><a href="./tabmenu.html">탭메뉴, 탭라인메뉴</a></li>
+        <li class="item"><a href="./step.html">STEP</a></li>
+        <li class="item"><a href="./join.html">통합 로그인/회원가입</a></li>
+        <li class="item"><a href="./logForm.html">로그인 폼</a></li>
+        <li class="item"><a href="./applicant.html">신청 폼</a></li>
+        <li class="item"><a href="./login_common.html">약관동의</a></li>
+        <li class="item"><a href="./login_complete.html">완료페이지</a></li>
+        <li class="item"><a href="./calendar.html">예약절차/달력</a></li>
+        <li class="item"><a href="./meeting.html">회의실 예약</a></li>
+        <li class="item"><a href="./ticket.html">승차권예약</a></li>
+        <li class="item"><a href="./ticket2.html">승차권</a></li>
+        <li class="item"><a href="./icon.html">ICON</a></li>
+        <li class="item"><a href="./mypage.html">마이페이지</a></li>
+        <li class="item"><a href="./coupon.html">나의쿠폰함</a></li>
+        <li class="item"><a href="./email.html">이메일템플릿</a></li>
+        <!-- 
+        <li class="item"><a href="./text_law.html">텍스트 : 법령</a></li>
+        <li class="item"><a href="./text_num_guide.html">텍스트 : 이미지+숫자+설명</a></li>
+        <li class="item"><a href="./tab.html">탭(1차)</a></li>
+        <li class="item"><a href="./tab02.html">탭(2차)</a></li>
+        <li class="item"><a href="./table_basic.html">컨텐츠 테이블</a></li>
+        <li class="item"><a href="./table_data.html">데이터 테이블1</a></li>
+        <li class="item"><a href="./table_data2.html">데이터 테이블2</a></li>
+        <li class="item"><a href="./table_form.html">폼 테이블</a></li>
+        <li class="item"><a href="./album_list.html">앨범 게시판 리스트</a></li>
+        <li class="item"><a href="./gallery_list.html">앨범/갤러리 체인지 리스트</a></li>
+        <li class="item"><a href="./nolist.html">리스트 없음</a></li>
+        <li class="item"><a href="./board_view.html">게시판 상세</a></li>
+        <li class="item"><a href="./board_write.html">게시판 글쓰기</a></li>
+        <li class="item"><a href="./board_top.html">각종 상단 모음</a></li>
+        <li class="item"><a href="./btn_bottom.html">하단 버튼 그룹</a></li>
+        <li class="item"><a href="./complete.html">완료페이지</a></li>
+        <li class="item"><a href="./person_list.html">선수 리스트</a></li>
+        <li class="item"><a href="./person_view.html">선수 상세</a></li>
+        <li class="item"><a href="./person_compare.html">선수 비교</a></li>
+        <li class="item"><a href="./person_other.html">선수 기타</a></li>
+        <li class="item"><a href="./popup_large.html">팝업 Large</a></li>
+        <li class="item"><a href="./popup_medium.html">팝업 medium</a></li>
+        <li class="item"><a href="./join.html">로그인/회원가입</a></li>
+        <li class="item"><a href="./other01.html">기타 01</a></li>
+        <li class="item"><a href="./other02.html">기타 02</a></li>
+        <li class="item"><a href="./../../menu02/page_02_01.html" target="_blank">기타 03(달력-링크)</a></li>
+         -->
+    </ul>
+</div>
+
+<!--2025.09.15 로그인 공통영역-->
+<div class="comAgreement">
+    <div class="agAll">
+        <div class="frmGroup">
+            <div class="frmChoBox">
+                <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                <label for="agreeAll" class="iptLbl">전체동의</label>
+            </div>
+        </div>
+    </div>
+    <div class="frmInner">
+        <ul>
+            <li>
+                <div class="frmGroup">
+                    <div class="frmChoBox">
+                        <input id="chk01" type="checkbox" class="iptChk tiny">
+                        <label for="chk01" class="iptLbl">
+                            <span>[필수]</span> 홈페이지 이용약관 동의
+                        </label>
+                    </div>
+                </div>
+                <div class="showDesc">
+                    <button type="button" class="btn btnText ico" onclick="openPopup('sample01');">내용보기</button>
+                </div>
+            </li>
+            <li>
+                <div class="frmGroup">
+                    <div class="frmChoBox">
+                        <input id="chk02" type="checkbox" class="iptChk tiny">
+                        <label for="chk02" class="iptLbl">
+                            <span>[필수]</span> 개인정보 수집/이용 동의
+                        </label>
+                    </div>
+                </div>
+                <div class="showDesc">
+                    <button type="button" class="btn btnText ico" onclick="openPopup('sample01');">내용보기</button>
+                </div>
+            </li>
+            <li>
+                <div class="frmGroup">
+                    <div class="frmChoBox">
+                        <input id="chk03" type="checkbox" class="iptChk tiny">
+                        <label for="chk03" class="iptLbl">
+                            <span>[선택]</span> 메일수신에 동의 (다양한 공항철도 정보 제공)
+                        </label>
+                    </div>
+                </div>
+                <div class="showDesc">
+                    <button type="button" class="btn btnText ico" onclick="openPopup('sample01');">내용보기</button>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+<p class="pubRefer sm">
+    전체 동의에는 필수 및 선택 정보수집에 대한 동의가 포함되어 있으며, 개별적인 동의 선택도 가능합니다. 선택항목에 대한 동의를 거부하시더라도 필수 서비스 이용은 가능합니다.
+</p>
+
+<!-- 2025.09.15 팝업-->
+ <div id="sample01" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">홈페이지 이용약관</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        <a href="#">Contents Link</a>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area<br>
+                        Popup Contents Area
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+
+                     <!-- 팝업 하단 영역 -->
+                    <!-- <div class="popBtm division">
+                        <div class="align">
+                            <button type="button" class="btn blue">Blusdf</button>
+                            <button type="button" class="btn red">Red</button>
+                            <button type="button" class="btn purple">Purple</button>
+                            <button type="button" class="btn dark">Dark</button>
+                            <button type="button" class="btn blue" disabled>Disabled</button>
+                        </div>
+                        <div class="align">
+                            <button type="button" class="btn gLine">Gray Line</button>
+                            <button type="button" class="btn blLine">Blue lLine</button>
+                            <button type="button" class="btn dkLine">Dark Line</button>
+                            <button type="button" class="btn dkLine" disabled>Disabled</button>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="comAgreement">
+    <div class="agreeInner">
+        <div class="checkArea">
+            <div class="frmGroup">
+                <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">개인정보 수집 및 이용 동의</label></div>
+            </div>
+        </div>
+        <div class="descArea">
+            <div class="descBox">
+                공항철도는 체험학습 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.​<br>
+                개인정보의 수집 및 이용 목적​<br>
+                공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하지 않습니다.​<br>
+                - 체험학습 진행​<br>
+                수집하는 개인 정보의 항목​<br>
+                - 필수: 인솔자 정보(성명, 전화번호, 이메일 주소), 참석자 정보(성명, 성별)​<br>
+                개인정보 보유 기간​<br>
+                - 체험학습 종료 시까지​<br>
+                귀하는 위와 같은 개인정보 수집·이용에 동의하지 않으실 수 있습니다. 단, 수집되는 개인정보는 체험학습 진행을 위한 필수정보로 미동의 시 체험학습을 신청하실 수 없습니다.​
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="comAgreement">
+    <div class="agAll">
+        <div class="frmGroup">
+            <div class="frmChoBox">
+                <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                <label for="agreeAll" class="iptLbl">전체동의</label>
+            </div>
+        </div>
+    </div>
+    
+    <div class="chkAllInner">
+        <div class="agreeInner">
+            <div class="checkArea">
+                <div class="frmGroup">
+                    <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">개인정보 수집 및 이용 동의</label></div>
+                </div>
+            </div>
+            <div class="descArea">
+                <div class="descBox">
+                    공항철도는 체험학습 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.​<br>
+                    개인정보의 수집 및 이용 목적​<br>
+                    공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하지 않습니다.​<br>
+                    - 체험학습 진행​<br>
+                    수집하는 개인 정보의 항목​<br>
+                    - 필수: 인솔자 정보(성명, 전화번호, 이메일 주소), 참석자 정보(성명, 성별)​<br>
+                    개인정보 보유 기간​<br>
+                    - 체험학습 종료 시까지​<br>
+                    귀하는 위와 같은 개인정보 수집·이용에 동의하지 않으실 수 있습니다. 단, 수집되는 개인정보는 체험학습 진행을 위한 필수정보로 미동의 시 체험학습을 신청하실 수 없습니다.​
+                </div>
+            </div>
+        </div>
+        
+        <div class="agreeInner">
+            <div class="checkArea">
+                <div class="frmGroup">
+                    <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">개인정보 수집 및 이용 동의</label></div>
+                </div>
+            </div>
+            <div class="descArea">
+                <div class="descBox">
+                    공항철도는 체험학습 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.​<br>
+                    개인정보의 수집 및 이용 목적​<br>
+                    공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하지 않습니다.​<br>
+                    - 체험학습 진행​<br>
+                    수집하는 개인 정보의 항목​<br>
+                    - 필수: 인솔자 정보(성명, 전화번호, 이메일 주소), 참석자 정보(성명, 성별)​<br>
+                    개인정보 보유 기간​<br>
+                    - 체험학습 종료 시까지​<br>
+                    귀하는 위와 같은 개인정보 수집·이용에 동의하지 않으실 수 있습니다. 단, 수집되는 개인정보는 체험학습 진행을 위한 필수정보로 미동의 시 체험학습을 신청하실 수 없습니다.​
+                </div>
+            </div>
+        </div>
+
+        <div class="agreeInner">
+            <div class="checkArea">
+                <div class="frmGroup">
+                    <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">개인정보 수집 및 이용 동의</label></div>
+                </div>
+            </div>
+            <div class="descArea">
+                <div class="descBox">
+                    공항철도는 체험학습 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.​<br>
+                    개인정보의 수집 및 이용 목적​<br>
+                    공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하지 않습니다.​<br>
+                    - 체험학습 진행​<br>
+                    수집하는 개인 정보의 항목​<br>
+                    - 필수: 인솔자 정보(성명, 전화번호, 이메일 주소), 참석자 정보(성명, 성별)​<br>
+                    개인정보 보유 기간​<br>
+                    - 체험학습 종료 시까지​<br>
+                    귀하는 위와 같은 개인정보 수집·이용에 동의하지 않으실 수 있습니다. 단, 수집되는 개인정보는 체험학습 진행을 위한 필수정보로 미동의 시 체험학습을 신청하실 수 없습니다.​
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Bottom -->
+
+</div>
+</body>
+</html> 

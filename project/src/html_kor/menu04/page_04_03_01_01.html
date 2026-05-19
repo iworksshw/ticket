@@ -1,0 +1,222 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용안내",
+                    menu01: "고객서비스",
+                    menu02: "회의실",
+                    menu03: "이용안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+
+                    <!--// 회의실 이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup gall"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">AREX B1-1</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comGallery">
+                            <div class="gallPop swiper-container">
+                                <ul class="swiper-wrapper popImgList">
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_001.jpg" alt="회의실 AREX B1-1의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-1</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_002.jpg" alt="회의실 AREX B1-1의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-1</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_003.jpg" alt="회의실 AREX B1-1의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-1</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_004.jpg" alt="회의실 AREX B1-2의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-2</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_005.jpg" alt="회의실 AREX B1-2의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-2</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_006.jpg" alt="회의실 AREX B1-2의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-2</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_007.jpg" alt="회의실 AREX B1-3의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-3</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_008.jpg" alt="회의실 AREX B1-3의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-3</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_008.jpg" alt="회의실 AREX B1-3의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B1-3</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_010.jpg" alt="회의실 AREX B2-4의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-4</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_011.jpg" alt="회의실 AREX B2-4의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-4</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_012.jpg" alt="회의실 AREX B2-4의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-4</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_013.jpg" alt="회의실 AREX B2-5,6의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-5,6</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_014.jpg" alt="회의실 AREX B2-5,6의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-5,6</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_015.jpg" alt="회의실 AREX B2-5,6의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-5,6</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_016.jpg" alt="회의실 AREX B2-7의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-7</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_017.jpg" alt="회의실 AREX B2-7의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-7</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_018.jpg" alt="회의실 AREX B2-7의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B2-7</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_019.jpg" alt="회의실 AREX B3-8의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-8</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_020.jpg" alt="회의실 AREX B3-8의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-8</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_021.jpg" alt="회의실 AREX B3-8의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-8</em> 삼성 전자칠판(85인치), 빔프로젝터</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_022.jpg" alt="회의실 AREX B3-9의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-9</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_023.jpg" alt="회의실 AREX B3-9의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-9</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_024.jpg" alt="회의실 AREX B3-9의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-9</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_025.jpg" alt="회의실 AREX B3-10의 우측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-10</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_026.jpg" alt="회의실 AREX B3-10의 정면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-10</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                    <li class="swiper-slide popImgItem" tabindex="0">
+                                        <div class="imgBox"><img src="/common/images/contents/cont_04_03_01_027.jpg" alt="회의실 AREX B3-10의 좌측면 모습"></div>
+                                        <p class="imgTxt"><em>AREX B3-10</em> 삼성 전자칠판(75인치), 빔프로젝터​</p>
+                                    </li>
+                                </ul>
+                                <div class="swiperDirt">
+                                    <div class="prev">이전</div>
+                                    <div class="next">다음</div>
+                                </div><div class="swiper-pagination"></div>
+                            </div>
+                        </div>  
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+//팝업열기 샘플
+openGallery('sample01',0);
+</script>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

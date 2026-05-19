@@ -1,0 +1,187 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "나의 쿠폰함",
+                    menu01: "마이페이지",
+                    menu02: "나의 쿠폰함",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 나의 쿠폰함 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="modTab">
+                                <div class="tabSwiper">
+                                    <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                        <li class="tabItem"><button type="button" class="tabName on" title="선택 된 탭메뉴">保有クーポン</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                        <li class="tabItem"><button type="button" class="tabName" title="탭메뉴">使用/満了履歴</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <div class="tabCont on"> <!-- addClass - on : 컨텐츠 노출 -->
+                                        <div class="comCoupon">
+                                            <!-- 25.11.19 수정 -->
+                                            <div class="comBtnGroup">
+                                                <div class="alignR moR">
+                                                    <div class="btnBox oneOne">
+                                                        <button type="button" class="btn dkLine lg">クーポン登録</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!--// 25.11.19 수정 -->
+                                            <!-- 보유쿠폰 -->
+                                            <div class="couponBox">
+                                                <div class="imgWrap">
+                                                    <span class="img" aria-hidden="true"></span>
+                                                    <span class="blind">쿠폰 arex</span>
+                                                </div>
+                                                <div class="txt">
+                                                    <p class="tit">2025年都心空港ターミナル優秀利用客リワード<i class="new">NEW</i></p> <!-- 20260108 선물, new 위치 변경 -->
+                                                    <p class="discount">10,000ウォン</p>
+                                                    <div class="date">
+                                                        <p class="dateTxt">
+                                                            有効期限 <span class="dateNum">~ 2026-11-01まで</span>
+                                                        </p>                                            
+                                                    </div>
+                                                </div>
+                                                <!-- 20251117 수정 -->
+                                                <button type="button" class="present">
+                                                    <span class="imgCoupon"></span><!-- imgCoupon => 쿠폰 아이콘 이미지 / imgExpiration => 쿠폰 사용,만료 이미지 -->
+                                                    <span class="blueTxt">クーポンプレゼント</span><!-- blueTxt => 블루 컬러 텍스트 / grayTxt => 회색 컬러 테스트 -->
+                                                </button>
+                                                <!-- //20251117 수정 -->
+                                            </div>
+                                            <div class="couponBox">
+                                                <div class="imgWrap">
+                                                    <span class="img" aria-hidden="true"></span>
+                                                    <span class="blind">쿠폰 arex</span>
+                                                </div>
+                                                <div class="txt">
+                                                    <p class="tit">2025年都心空港ターミナル優秀利用客リワード<i class="gift">ギフト</i></p> <!-- 20260108 선물, new 위치 변경 -->
+                                                    <p class="discount">10,000ウォン</p>
+                                                    <div class="date">
+                                                        <p class="dateTxt">
+                                                            有効期限 <span class="dateNum">~ 2025-11-01まで</span>
+                                                        </p>    
+                                                        <!-- 20260108 수정 -->
+                                                        <p class="dateTxt">
+                                                            送信者 <span class="dateNum">email_id@domain.co.kr / 2026-11-01まで</span>
+                                                        </p>    
+                                                        <!-- <p class="dateTxt">
+                                                            受信日 <span class="dateNum">~ 2026-11-01まで</span>
+                                                        </p>    -->
+                                                        <!-- //20260108 수정 -->                                         
+                                                    </div>
+                                                </div>
+                                                <!-- 20251117 수정 -->
+                                                <button type="button" class="present" disabled>
+                                                    <span class="imgGift"></span><!-- imgCoupon => 쿠폰 아이콘 이미지 / imgExpiration => 쿠폰 사용,만료 이미지 / imgGift => 받은 선물 이미지 -->
+                                                    <span class="darkTxt">受け取ったプレゼント</span><!-- blueTxt => 블루 컬러 텍스트 / grayTxt => 회색 컬러 테스트 / darkTxt => 받은 선물 -->
+                                                </button>
+                                                <!-- //20251117 수정 -->
+                                            </div>
+                                        </div>
+                                        <!-- 페이징 -->
+                                        <div class="comPaging forPc"> <!--for pc verstion-->
+                                            <a class="start" href="javascript:void(0)">첫페이지로 이동</a>
+                                            <a class="prev" href="javascript:void(0)">이전 페이지로 이동</a>
+                                            <ul class="numList">
+                                                <li><a href="javascript:void(0)">1</a></li>
+                                                <li class="on"><a href="javascript:void(0)">2</a></li>
+                                                <li><a href="javascript:void(0)">3</a></li>
+                                                <li><a href="javascript:void(0)">4</a></li>
+                                                <li><a href="javascript:void(0)">5</a></li>
+                                                <li><a href="javascript:void(0)">6</a></li>
+                                                <li><a href="javascript:void(0)">7</a></li>
+                                                <li><a href="javascript:void(0)">8</a></li>
+                                                <li><a href="javascript:void(0)">9</a></li>
+                                                <li><a href="javascript:void(0)">10</a></li>
+                                            </ul>
+                                            <a class="next" href="javascript:void(0)">다음 페이지로 이동</a>
+                                            <a class="end" href="javascript:void(0)">마지막 페이지로 이동</a>
+                                        </div>
+                                        <div class="comPaging forMo"> <!--for mobile verstion-->
+                                            <a class="start" href="javascript:void(0)">첫페이지로 이동</a>
+                                            <a class="prev" href="javascript:void(0)">이전 페이지로 이동</a>
+                                            <ul class="numList">
+                                                <li><a href="javascript:void(0)">1</a></li>
+                                                <li class="on"><a href="javascript:void(0)">2</a></li>
+                                                <li><a href="javascript:void(0)">3</a></li>
+                                                <li><a href="javascript:void(0)">4</a></li>
+                                                <li><a href="javascript:void(0)">5</a></li>
+                                            </ul>
+                                            <a class="next" href="javascript:void(0)">다음 페이지로 이동</a>
+                                            <a class="end" href="javascript:void(0)">마지막 페이지로 이동</a>
+                                        </div>           
+                                    </div>
+                                    <div class="tabCont">
+                                        사용/만료내역
+                                    </div>
+                                </div>
+                            </div>      
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>ご利用案内</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item">保有中のクーポンは、空港鉄道直通列車の乗車券を予約する際にご利用いただけます。</li>
+                                        <li class="item">クーポンを使用した注文をキャンセル/払い戻しした場合、クーポンは返還され、有効期間内に再利用できます。</li>
+                                        <li class="item">クーポンの有効期限は、乗車券の乗車日を基準に適用されます。</li>
+                                        <li class="item">お手持ちのクーポン番号は<割引クーポン登録>から登録してご利用いただけます。</li>
+                                        <li class="item">プレゼントで受け取ったクーポンは「クーポンプレゼント」できません。</li> <!-- 20251117 추가 -->
+                                    </ul>
+                                </div>
+                            </div>                                                     
+                        </div>
+                    </div>
+                    <!--// 나의 쿠폰함 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

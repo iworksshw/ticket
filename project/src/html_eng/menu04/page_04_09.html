@@ -1,0 +1,146 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "Airport Railroad",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <div class="layoutContainer" id="container">
+
+            <div class="layoutSubCont">
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "City Airport Terminal Rewards",
+                    menu01: "Customer Service",
+                    menu02: "City Airport Terminal Rewards",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 20260211 수정 -->
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    City Airport Terminal Reward Program is a benefit for customers who purchase Express Train tickets through AREX website and use Seoul Station City Airport Terminal. Eligible customers will receive a reward(free Express Train ticket).
+                                </div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>Reward Information</h2>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>1. Benefit</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    One free Express Train ticket upon meeting requirements (Limit: once per year).
+                                </p>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>Requirements</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Purchase Express Train ticket via AREX website and use Seoul Station City Airport Terminal.<br>(Applicable only to integrated members who have agreed to third-party marketing information.)</li>
+                                    <li class="listItem">Customers who use Seoul Station City Airport Terminal 3 or more times within one year from the date of their first use.</li>
+                                </ul>
+                            </div>
+                            <span class="pubRefer bold">※ (Example) If your first use is on Jan 23th, 2026, the period is 2026.1.23.~2027.1.22.</span>
+
+                            
+                            <div class="comTitH3">
+                                <h3>2. Program Period</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    One year starting from the date of the first use of Seoul Station City Airport Terminal.
+                                </p>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>3. Reward Issuance</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    The reward is automatically issued the day after the requirements are met.
+                                </p>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>4. How to Check</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    Check 『My AREX – My Coupons』
+                                </p>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>Program operation flow</h2>
+                            </div>
+                            <div class="comStepInfo">
+                                <ul class="stepList">
+                                    <li class="stepItem icon001"><i class="eyebrow">STEP 1</i> <em class="tit">Register as a reservation and<br> ticketing system member</em></li>
+                                    <li class="stepItem icon010"><i class="eyebrow">STEP 2</i> <em class="tit">Purchase an Express Train<br>Ticket</em></li>
+                                    <li class="stepItem icon011"><i class="eyebrow">STEP 3</i> <em class="tit">Use the Seoul Station City Airport Terminal<br></em></li>
+                                    <li class="stepItem icon012"><i class="eyebrow">STEP 4</i> <em class="tit">Automatic issuance of a free Express Train <br>ticket upon meeting usage requirements.</em></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>5. How to Accumulate Rewards</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Usage counts are tracked and rewards are automatically accumulated when you scan your Express Train ticket at City Airport Terminal entrance gate.</li>
+                                </ul>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>6. Important Notes</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Usage counts remain valid even if the ticket departure time is changed after using City Airport Terminal.</li>
+                                    <li class="listItem">If you re-enter City Terminal on the same day, it will only count as one visit (Accumulation limit: once per day).</li>
+                                    <li class="listItem">Rewards are provided only once per year. and it will start accumulating again after the current one-year period expires.</li>
+                                </ul>
+                            </div>
+                            <span class="pubRefer bold">※ (Example) If you use City Terminal on Jan 23, 2026 at first time, and meet requirements on Nov 23, and receive the reward on Nov 24, you can start earning points for the next reward from Jan 22, 2027.</span>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">View My Usage History</button>
+                                        <button type="button" class="btn blue lg">My Coupon Box</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- //20260211 수정 -->
+
+                        </div>
+                    </div>
+
+                </div>
+                        
+            </div>
+        </div>
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

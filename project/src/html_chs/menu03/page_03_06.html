@@ -1,0 +1,219 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "实时列车信息",
+                    menu01: "普通列车",
+                    menu02: "实时列车信息",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">提供机场铁路全线<em>列车的实时到站及运行信息，</em>助您实现准确、便捷的出行。</div>
+                            </div>
+
+                            <div class="comRealTime">
+                                <div class="trainTrack">
+                                    <div class="tracker">
+                                        <div class="topCont">
+                                            <ul>
+                                                <li class="express">直达列车</li>
+                                                <li class="standard">普通列车</li>
+                                            </ul>
+                                        </div>
+                                        <div class="bottomCont">
+                                            <ul>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="인천공항2터미널">직통열차 정차</span> --> <span class="std down" title="仁川国际机场第二航站楼">普通列车停靠站</span> <!-- 상행 --> <!-- <span class="ex up" title="인천공항2터미널">직통열차 정차</span> --> <!-- <span class="ex up ing" title="인천공항2터미널 - 인천공항1터미널 구간">직통열차 운행중</span> --> <span class="std up" title="仁川国际机场第二航站楼">普通列车停靠站</span> <!-- <span class="std up ing" title="인천공항2터미널 - 인천공항1터미널 구간">일반열차 운행중</span> --><p class="stnNm">仁川国际机场第二航站楼</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="인천공항1터미널">직통열차 정차</span> --> <span class="ex down ing" title="机场货物办公楼 &ndash; 仁川国际机场第一航站楼区间" >直达列车运行中</span> <!-- <span class="std down" title="인천공항1터미널">일반열차 정차</span> --> <!-- <span class="std down ing" title="공항화물청사 - 인천공항1터미널">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="인천공항1터미널">직통열차 정차</span> --> <!-- <span class="ex up ing" title="인천공항1터미널 - 공항화물청사 구간">직통열차 운행중</span> --> <!-- <span class="std up" title="인천공항1터미널">일반열차 정차</span> --> <span class="std up ing" title="仁川国际机场第一航站楼 - 机场货物办公楼区间">普通列车运行中</span><p class="stnNm">仁川国际机场第一航站楼</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="공항화물청사">직통열차 정차</span> --> <!-- <span class="ex down ing" title="운서 - 공항화물청사 구간">직통열차 운행중</span> --> <span class="std down" title="机场货物办公楼">普通列车停靠站</span> <!-- <span class="std down ing" title="운서 - 공항화물청사 구간">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="공항화물청사">직통열차 정차</span> --> <!-- <span class="ex up ing" title="공항화물청사 - 운서 구간">직통열차 운행중</span> --> <span class="std up" title="机场货物办公楼">普通列车停靠站</span> <span class="std up ing" title="机场货物办公楼 - 云西区间">普通列车运行中</span><p class="stnNm">机场货物办公楼</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="운서">직통열차 정차</span> --> <!-- <span class="ex down ing" title=""영종 - 운서 구간>직통열차 운행중</span> --> <!-- <span class="std down" title="운서">일반열차 정차</span> --> <!-- <span class="std down ing" title="영종 - 운서 구간">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="운서">직통열차 정차</span> --> <!-- <span class="ex up ing" title="운서 - 영종 구간">직통열차 운행중</span> --> <!-- <span class="std up" title="운서">일반열차 정차</span> --> <!-- <span class="std up ing" title="운서 - 영종 구간">일반열차 운행중</span> --><p class="stnNm">云西</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="영종">직통열차 정차</span> --> <span class="ex down ing" title="青罗国际城 &ndash; 永宗区间">直达列车运行中</span> <!-- <span class="std down" title="영종">일반열차 정차</span> --> <!-- <span class="std down ing" title="청라국제도시 - 영종 구간">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="영종">직통열차 정차</span> --> <!-- <span class="ex up ing" title="영종 - 청라국제도시">직통열차 운행중</span> --> <!-- <span class="std up" title="영종">일반열차 정차</span> --> <!-- <span class="std up ing" title="영종 - 청라국제도시 구간">일반열차 운행중</span> --><p class="stnNm">永宗</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <span class="std down ing" title="">普通列车运行中</span> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <!-- <span class="ex up ing" title="">직통열차 운행중</span> --> <span class="std up" title="">普通列车停靠站</span> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">青罗国际城</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <span class="std down ing" title="">普通列车运行中</span> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <span class="ex up ing" title="">直达列车运行中</span> <span class="std up" title="">普通列车停靠站</span> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">黔岩</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <!-- <span class="std down ing" title="">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <!-- <span class="ex up ing" title="">직통열차 운행중</span> --> <!-- <span class="std up" title="">일반열차 정차</span> --> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">桂阳</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <span class="ex down ing" title="">直达列车运行中</span> <!-- <span class="std down" title="">일반열차 정차</span> --> <!-- <span class="std down ing" title="">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <!-- <span class="ex up ing" title="">직통열차 운행중</span> --> <!-- <span class="std up" title="">일반열차 정차</span> --> <span class="std up ing" title="">普通列车运行中</span><p class="stnNm">金浦机场</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <!-- <span class="std down ing" title="">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <span class="ex up ing" title="">直达列车运行中</span> <!-- <span class="std up" title="">일반열차 정차</span> --> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">麻谷渡口</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <!-- <span class="std down ing" title="">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <!-- <span class="ex up ing" title="">직통열차 운행중</span> --> <!-- <span class="std up" title="">일반열차 정차</span> --> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">数码媒体城</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <span class="std down ing" title="">普通列车运行中</span> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <span class="ex up ing" title="">直达列车运行中</span> <!-- <span class="std up" title="">일반열차 정차</span> --> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">弘益大学</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <!-- <span class="ex down" title="">직통열차 정차</span> --> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <!-- <span class="std down ing" title="">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <!-- <span class="ex up ing" title="">직통열차 운행중</span> --> <!-- <span class="std up" title="">일반열차 정차</span> --> <!-- <span class="std up ing" title="">일반열차 운행중</span> --><p class="stnNm">孔德</p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn"><!-- 하행 --> <span class="ex down" title="">直达列车停靠站</span> <!-- <span class="ex down ing" title="">직통열차 운행중</span> --> <!-- <span class="std down" title="">일반열차 정차</span> --> <!-- <span class="std down ing" title="">일반열차 운행중</span> --> <!-- 상행 --> <!-- <span class="ex up" title="">직통열차 정차</span> --> <span class="std up" title="">普通列车停靠站</span><p class="stnNm">首尔</p>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="trainInfo">
+                                    <div class="topCont">
+
+                                        <div class="frmGroup">
+                                            <select name="" id="" title="选择车站" class="iptSlt frmHalf">
+                                                <option value="">孔德站</option>
+                                                <option value="">首尔站</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="stnSchedInfo">
+                                            <ul>
+                                                <li><span class="type">上行</span> <span class="first">首班车时间 05:37</span> <span class="final">末班车时间 00:34</span></li>
+                                                <li><span class="type">下行</span> <span class="first">首班车时间 05:37</span> <span class="final">末班车时间 00:34</span></li>
+                                            </ul>
+                                        </div>
+                                        <div class="infoText">列车到站信息可能因交通状况而有所差异。</div>
+                                    </div>
+                                    <div class="bottomCont">
+                                        <div class="goingUp">
+                                            <p class="tit">首尔站方向</p>
+                                            <div class="upInner">
+                                                <ul>
+                                                    <li class="express"><span class="trainType">直达</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计12分钟后到达</span> <span class="depInfo">10:08 出发 (从仁川国际机场第二航站楼出发)</span></p><span class="remainCnt">前1站</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计15分钟后到达</span> <span class="depInfo">10:10 出发 (仁川国际机场第二航站楼出发)</span></p><span class="remainCnt">前1站</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计27分钟后到达</span> <span class="depInfo">10:22 出发 (仁川国际机场第二航站楼出发)</span></p><span class="remainCnt">出发前</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计39分钟后到达</span> <span class="depInfo">10:34 出发 (仁川国际机场第二航站楼出发)</span></p><span class="remainCnt">出发前</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计48分钟后到达</span> <span class="depInfo">10:43 出发 (仁川国际机场第二航站楼出发)</span></p><span class="remainCnt">出发前</span></div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="goingDown">
+                                            <p class="tit">仁川国际机场第二航站楼方向</p>
+                                            <div class="downInner">
+                                                <ul>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计5分钟后到达</span> <span class="depInfo">10:00 出发 (首尔站出发)</span></p><span class="remainCnt">前2站</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计19分钟后到达</span> <span class="depInfo">10:14 出发 (首尔站出发)</span></p><span class="remainCnt">前4站</span></div>
+                                                    </li>
+                                                    <li class="express"><span class="trainType">直达</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计21分钟后到达</span> <span class="depInfo">10:17 出发 (首尔站出发)</span></p><span class="remainCnt">前6站</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计28分钟后到达</span> <span class="depInfo">10:23 出发 (首尔站出发)</span></p><span class="remainCnt">前6站</span></div>
+                                                    </li>
+                                                    <li class="standard"><span class="trainType">普通</span><div class="trainLocation">
+                                                            <p class="detail"><span class="eta">预计50分钟后到达</span> <span class="depInfo">10:35 出发 (首尔站出发)</span></p><span class="remainCnt">前6站</span></div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>负责部门</dt>
+                                <dd>
+                                    <ul>
+                                        <li>营业企划处</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                 
+            </div>
+            
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

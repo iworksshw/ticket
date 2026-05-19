@@ -1,0 +1,108 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "Airport Railroad",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+
+    <div class="layoutArea">
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <div class="layoutContainer" id="container">
+            <div class="layoutSubCont">
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "Partner Hotels",
+                    menu01: "Express Train",
+                    menu02: "Partner Hotels",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>Partner Hotel Shuttle Bus Timetable</h2>
+                            </div>
+                            <div class="comDataTable xl">
+                                <table class="basic">
+                                    <caption></caption>
+                                    <colgroup>
+                                        <col style="width:20%;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Destination/Departure Time</th>
+                                            <th>10:00</th>
+                                            <th>11:00</th>
+                                            <th>12:00</th>
+                                            <th>13:00</th>
+                                            <th>14:00</th>
+                                            <th>15:00</th>
+                                            <th>16:00</th>
+                                            <th>17:00</th>
+                                            <th>18:00</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Fraser Place Namdaemun Seoul</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>20</td>
+                                            <td>00, 40</td>
+                                            <td>20</td>
+                                            <td>00, 40</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>  
+                                    </tbody>
+                                </table>                                                
+                            </div><span class="pubRefer dark">※ Based on departure from Seoul Station</span> <span class="pubRefer dark">※ Departure times may change depending on traffic conditions</span> <span class="pubRefer dark">※ Shuttle bus boarding location: AREX Seoul Station, 1F</span><div class="comTitH2">
+                                <h2>Partner Hotel Shuttle Bus Boarding Location (AREX Seoul Station, 1F)</h2>
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup">
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_01.jpg" alt=""><p class="imgTxt">B2 → 1F</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_02.jpg" alt=""><p class="imgTxt">1F (right side)</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_03.jpg" alt=""><p class="imgTxt">Shuttle bus stop entrance</p>
+                                    </div>
+                                    <div class="imgArea"><img src="/common/images/contents/cont_02_06_04.jpg" alt=""><p class="imgTxt">Shuttle bus boarding area</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

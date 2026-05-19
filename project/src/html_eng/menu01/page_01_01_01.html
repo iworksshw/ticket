@@ -1,0 +1,116 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTicket">
+                                <!-- 열차 검색 -->
+                                <div class="ticketSearch">
+                                    <ul class="srhList">
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh001">Departure Station</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="어디서 출발하세요?" id="srh001" value="Incheon Int'l Airport Terminal 1"></dd>
+                                            </dl>
+                                            <button class="btnChange">change</button>
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh002">Arrival Station</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="어디로 갈까요?" id="srh002" value="Seoul Station"></dd>
+                                            </dl>
+                                        </li>
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh003">Train Time</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="언제 떠나실 건가요?" id="srh003" value="August 27, 2025 00:00"></dd>
+                                            </dl>
+                                        </li>
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh004">Passenger(s)</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="몇명에서 가시나요?" id="srh004" value="2 Adults, 1 Child"></dd>
+                                            </dl>
+                                            <button class="btnSearch">Search Trains</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- 열차 티켓 전용 정보박스 -->
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>Usage Information</h4></div>
+                                    <div class="boxTitle">Ticket Reservation</div>
+                                    <ul class="boxList">
+                                        <li class="item">Ticket reservations can be made up to <em>20 minutes</em> before departure, and payment must be completed within 20 minutes of making a reservation. (Reservations can be made up to 60 days in advance.)</li>
+                                        <li class="item">You can reserve seats for up to 12 people including adults and children.</li>
+                                        <li class="item">If you are travelling with more than one infant or require a seat for an infant, you must purchase a child ticket.</li>
+                                    </ul>
+                                    <div class="boxTitle">Train Boarding</div>
+                                    <ul class="boxList">
+                                        <li class="item">You can enter the gate 30 minutes before the express train departs and must arrive at the platform 3 minutes before departure.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

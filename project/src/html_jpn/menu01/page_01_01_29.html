@@ -1,0 +1,188 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "비회원 승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>入力したメール(<em>id@domain.com</em>)に認証番号を送信しました。<br>
+                                    メールを確認し、送信された<em>「認証番号」</em> を入力してください。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                認証番号
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    認証番号
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd error">
+                                                        <input type="text" class="iptText" placeholder="数字6桁を入力してください。" title="인증번호 입력">
+                                                        <span class="errMsg line">入力した認証番号が一致しません。メールに含まれている認証番号を確認してください。</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                乗車券確認番号
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    乗車券確認番号
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" placeholder="6桁の数字" title="승차권 확인번호 입력"><!-- 20251128 수정 -->
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>                                        
+                                        <tr>
+                                            <th>
+                                                再入力
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    再入力
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd error">
+                                                        <input type="text" class="iptText" placeholder="もう一度入力してください。" title="재입력">
+                                                        <span class="errMsg line">入力した確認番号が一致しません。</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>   
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div class="comAgreement">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[必須]</em> 個人情報の収集及び利用に同意します</label></div>
+                                        </div>
+                                    </div>
+                                    <!-- 251106 수정 -->
+                                    <div class="descArea">
+                                        <div class="descBox">
+                                            [個人情報の収集及び利用目的]<br>
+
+                                            1. サービス提供のための契約の履行<br>
+                                            乗車券の予約及び発券、会員管理、告知事項の伝達、コンテンツ提供、金融取引本人認証及び金融サービス<br><br>
+
+                                            [個人情報収集項目]<br>
+
+                                            1. 乗車券予約時 - メール (ID) 、乗車券確認番号<br>
+
+                                            2. 自動的に生成される個人情報 - サービス利用記録、アクセスログ、クッキー、アクセスIP情報、決済記録<br><br>
+
+                                            [個人情報の保存及び利用期]<br>
+
+                                            1. 利用者が提供した個人情報は5年間A’REXが保存・利用します。<br>
+
+                                            2. 空A’REXの個人情報の保存期間及び破棄手順はA’REX個人情報処理方針に従います。<br>
+
+                                            3. 電子商取引等における消費者保護に関する法律等関係法令の規定により保存すべき記録は一定期間保存した後、破棄します。<br>
+
+                                            - 契約または規約撤回等に関する記録 (保存期間： : 年) ：電子商取引等における消費者保護に関する法律<br>
+
+                                            - 代金決済及び財貨等の供給に関する記録 (保存期間 : 5年)  : 電子商取引等における消費者保護に関する法律<br>
+
+                                            - 消費者の不満または紛争処理に関する記録 (保存期間 : 3年)  : 電子商取引等における消費者保護に関する法律<br>
+
+                                            - ホームページ訪問に関する記録 (保存期間 : 3ヶ月)  : 通信秘密保護法<br>
+
+                                            4. 前項の規定にもかかわらず、商法や電子商取引等における消費者保護に関する法律等関係法令の規定により保存の必要性がある場合、
+                                            または料金の精算や訴訟等の法的紛争に備えるため個人情報の継続的な保存の必要性があり、保存目的、期間、保存する個人情報項目を明示して告知した場合等は、利用者の個人情報を保存することができます。<br><br>
+
+                                            ▶個人情報の収集及び利用への同意拒否<br>
+
+                                            個人情報の収集及び利用同意は拒否することができます。その場合、乗車券予約サービスの利用は制限される可能性があります。
+                                        </div>
+                                    </div>
+                                    <!--// 251106 수정 -->
+                                </div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">確認</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- 승차권 예약 -->
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

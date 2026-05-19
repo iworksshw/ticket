@@ -1,0 +1,223 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "제휴사",
+                    menu01: "직통열차",
+                    menu02: "提携先",
+                    url: "../../",
+                }) %>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 제휴카드 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <!-- <div class="comSubInfo">
+                                <div class="infoText">
+                                    ​<em>공항철도 온라인 예매사이트</em>에서 <em>제휴카드</em>를 이용하는 고객에게 <em>직통열차 편도 무료 승차권</em>을 제공합니다.
+                                </div>
+                            </div> -->
+                            <!-- <div class="comTitH2">
+                                <h2>제휴카드 서비스</h2>
+                            </div> -->
+                            <div class="comTitH4">
+                                <h4>旅行社</h4>
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup card">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_001.png" alt="코네스트 로고">
+                                        <p class="imgTxt">KONEST</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_002.png" alt="한유망 로고">
+                                        <p class="imgTxt">Hanyouwang</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_003.png" alt="KKDAY 로고">
+                                        <p class="imgTxt">KKDAY</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_004.png" alt="서울패스 로고">
+                                        <p class="imgTxt">Seoul Pass</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_005.png" alt="한차오 로고">
+                                        <p class="imgTxt">韓巣</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_006.png" alt="KLOOK 로고">
+                                        <p class="imgTxt">KLOOK</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_007.png" alt="노랑풍선 로고">
+                                        <p class="imgTxt">YELLOW BALLOON CITY BUS</p>
+                                    </div>  
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_008.png" alt="하나투어 로고">
+                                        <p class="imgTxt">HANA TOUR</p>
+                                    </div>  
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_009.png" alt="Creatrip 로고">
+                                        <p class="imgTxt">Creatrip</p>
+                                    </div>                                     
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH4">
+                                <h4>航空会社</h4>
+                                <!-- <div class="alignR">
+                                    <a href="#" class="btn gLine">서울역 도심공항터미널 이용안내</a>
+                                </div> -->
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup card">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_010.png" alt="아시아나항공 로고">
+                                        <p class="imgTxt">アシアナ航空</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_011.png" alt="제주항공 로고">
+                                        <p class="imgTxt">チェジュ航空</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_012.png" alt="티웨이항공 로고">
+                                        <p class="imgTxt">ティーウェイ航空</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_013.png" alt="에어서울 로고">
+                                        <p class="imgTxt">エアソウル</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_014.png" alt="이스타항공 로고">
+                                        <p class="imgTxt">イースター航空</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_015.png" alt="대한항공 로고">
+                                        <p class="imgTxt">大韓航空</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_016.png" alt="진에어항공 로고">
+                                        <p class="imgTxt">ジンエアー</p>
+                                    </div>  
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_017.png" alt="에어부산 로고">
+                                        <p class="imgTxt">エアプサン</p>
+                                    </div>                                  
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH4">
+                                <h4>金融</h4>
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup card">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_018.png" alt="VISA 로고">
+                                        <p class="imgTxt">VISA</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_019.png" alt="마스터카드 로고">
+                                        <p class="imgTxt">Master card</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_020.png" alt="아멕스 로고">
+                                        <p class="imgTxt">AMEX</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_022.png" alt="KB국민카드 로고">
+                                        <p class="imgTxt">KB Kookmin Card</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_023.png" alt="하나카드 로고">
+                                        <p class="imgTxt">Hana card</p>
+                                    </div>                                   
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH4">
+                                <h4>海外鉄道</h4>
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup card">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_024.png" alt="게이세이전철 로고">
+                                        <p class="imgTxt">日本京成電鉄株式会社</p>
+                                    </div>                                     
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH4">
+                                <h4>その他</h4>
+                            </div>
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup card">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_027.png" alt="한국관광공사 로고">
+                                        <p class="imgTxt">韓国観光公社</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_028.png" alt="경기관광공사 로고">
+                                        <p class="imgTxt">GyeongGi-Do</p>
+                                    </div>   
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_08_029.png" alt="신라 면세점 로고">
+                                        <p class="imgTxt">新羅免税店</p>
+                                    </div>                                    
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <!--// 제휴카드 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

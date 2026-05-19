@@ -1,0 +1,1998 @@
+html,body {
+    width:100%; height:100%;
+
+    @include media ('pcs') {
+        height:auto;
+    }
+}
+
+.wrap {
+    width:100%; height:100%;
+}
+.main {
+    width:100%; height:100%;
+
+    .layoutArea {
+        width:100%; height:100%; max-width:1920px; margin:0 auto;
+    }
+    .layoutTop {
+        position:fixed; top:0; left:0; width:100%; z-index:999;
+        
+        .gnbArea {
+            padding:32px 100px;
+
+            @include media (1520px) {
+                padding:32px 40px;
+            }
+
+            @include media ('tablet') {
+                padding:32px 40px;
+            }
+
+            @include media ('tablet') {
+                padding:12px 16px;
+            }
+        }
+
+        &.scr {
+            background:#fff; box-shadow:4px 4px 10px rgba(0,0,0,0.3);
+        }
+    }
+
+    .layoutFooter {
+        margin:0 !important;
+        > .cptFooter {
+            padding: 20px 0 0 0;
+
+            .footArea {
+                padding: 0; flex-flow: column; gap:16px;
+
+                .copyArea {
+                    width:100%;
+
+                    .quickGroup {
+                        > ul {
+                            @include media ('tablet') {
+                                justify-content: flex-start; gap: 0 12px;
+                            }
+                            li {
+                                font-size:rem(16px);
+
+                                @include media (480px) {
+                                    &:nth-of-type(3) {
+                                        &::after {
+                                            display:none;
+                                        }
+                                    }
+                                }
+
+                                @include media (325px) {
+                                    &:nth-of-type(2) {
+                                        &::after {
+                                            display:none;
+                                        }
+                                    }
+                                    &:nth-of-type(3) {
+                                        &::after {
+                                            display:block;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .copyGroup {
+                        margin-top:12px;
+
+                        .infoArea {
+                            > ul {
+
+                                gap:0 12px;
+
+                                li {
+                                    font-size:rem(14px);
+
+                                    &.fax {
+                                        padding-right:12px; 
+
+                                        &::after {
+                                            display:block;
+                                        }
+                                    }
+
+                                    @include media (1833px) {
+                                        &.name {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (1700px) {
+                                        &.name {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.fax {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (1560px) {
+                                        &.tel {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+
+                                        &.fax {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+                                    }
+                                    @include media (1520px) {
+                                        &.tel {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.fax {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (1438px) {
+                                        &.tel {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+
+                                        &.fax {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (1296px) {
+                                        &.tel {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.add {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media ('pcs') {
+                                        &.add {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (930px) {
+                                        &.name {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (741px) {
+                                        &.name {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.fax {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (621px) {
+                                        &.fax {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.tel {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (480px) {
+                                        &.tel {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.add {
+                                            width:100%;
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+
+                                        &.name {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+
+                                    @include media (393px) {
+                                        &.name {
+                                            &::after {
+                                                display:block;
+                                            }
+                                        }
+
+                                        &.fax {
+                                            &::after {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+                                    
+                                }
+
+                                @include media ('tablet') {
+                                    justify-content: flex-start;
+                                }
+                            }
+                        }
+                    }
+
+                    .copyBox {
+                        margin-top:4px;
+
+                        p {
+                            font-size:rem(12px);
+
+                            @include media ('tablet') {
+                                text-align: left;
+                            }
+                        }
+                    }
+                }
+
+                .markArea {
+                    width:100%;
+                    > ul {
+                        @include media ('tablet') {
+                            
+                        }
+                        li {
+                            &:first-of-type {width:38px; height:38px; font-size:0;}/*temporary red color use*/
+                            &:last-of-type {width:64px; height:38px; font-size:0;}/*temporary red color use*/
+                            img {width:100%;}
+                            @include media ('mobile') {
+                                &:first-of-type {width:44px; height:44px; font-size:0;}/*temporary red color use*/
+                                &:last-of-type {width:67px; height:44px; font-size:0;}/*temporary red color use*/
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.cptMain {
+    position:relative; width:100%; height:100%; overflow:hidden;
+    @include media ('pcs') {
+        overflow:auto;
+    }
+    .mainInner {
+        position:relative; width:100%; height:100%; display:flex; flex-flow: row nowrap; align-items: flex-start; justify-content: flex-start;
+
+        @include media ('pcs') {
+            display:block;
+        }
+
+        .leftBox {
+            width:760px; height:100%; overflow-y: auto; padding: 0 100px 40px; //padding: 138px 100px 60px; 
+            transform: scaleX(-1);
+            &.tabExpress {
+                background:url(/common/images/main/main_bg01.jpg) 0 0 no-repeat, url(/common/images/main/main_bg_line01.png) 0 0 repeat-y;
+                @include media('pcs') {
+                    background-size:cover;
+                }
+                //background-size:cover;
+                .leftInner {
+                    transform: scaleX(-1);
+                    .trainTab {
+                        width: calc(100% + 200px); margin-left: -100px; padding: 138px 100px 0;
+                        background: url(/common/images/main/main_bg01.jpg) 0 top no-repeat;
+                    }
+                }
+                &::-webkit-scrollbar {
+                    width: 6px;
+                    background: rgb(255, 215, 156);
+                }
+                &::-webkit-scrollbar-thumb {
+                    background: rgba(0, 0, 0, 0.1);
+                    border-radius: 8px;
+                }
+            } 
+
+            &.tabStandard {
+                background:url(/common/images/main/main_bg02.jpg) 0 0 no-repeat, url(/common/images/main/main_bg_line02.png) 0 0 repeat-y;
+                @include media('pcs') {
+                    background-size:cover;
+                }
+                //background-size:cover;
+                .leftInner {
+                    .trainTab {
+                        width: calc(100% + 200px); margin-left: -100px; padding: 138px 100px 0;
+                        background: url(/common/images/main/main_bg02.jpg) 0 top no-repeat;
+                    }
+                }
+                &::-webkit-scrollbar {
+                    width: 6px;
+                    background: rgb(158, 216, 255);
+                }
+                &::-webkit-scrollbar-thumb {
+                    background: rgba(0, 0, 0, 0.1);
+                    border-radius: 8px;
+                }
+            }
+            .leftInner {
+                width:100%; position:relative; transform: scaleX(-1);
+
+                .trainTab {
+                    width:100%; margin-bottom:28px; transform: scaleX(-1);
+                    padding-top: 138px; background-size: auto; position: sticky; left: 0; top: 0; z-index: 10; //20251216 라인 추가
+
+                    @include media ('mobile') {
+                        margin-bottom:24px;
+                    }
+
+                    > ul {
+                        display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; border-bottom:1px solid var(--border-color-G400); transform: scaleX(-1);
+
+                        > li {
+                            width:50%;
+                            > a {
+                                position:relative; display:block; width:100%; padding-bottom:18px; font-size:rem(20px); font-weight:500; color:var(--text-color-G700); line-height:1; text-align:center;
+
+                                &.active {
+                                    color:var(--text-color-G900);
+
+                                    &::after {
+                                        content:''; position:absolute; bottom:-1px; width:100%; left:0; height:3px; background:var(--text-color-G900);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .tabCont {
+                    height: 630px; position:relative;
+                    p.title {
+                        font-size:rem(32px); font-weight:300; line-height:150%; color:var(--text-color-G900); margin-bottom:16px;
+
+                        > b {
+                            font-weight:600;
+                        }
+
+                        @include media ('mobile') {
+                            font-size:rem(22px);
+                        }
+                    }
+                    
+                    > div {
+                        width: 100%; position:absolute; top:0; left:0;
+
+                        @include media ('pcs') {
+                            position:relative;
+                        }
+                    }
+
+                    
+                    .iptStation {
+                        width: 100%; color: var(--text-color-G900, #111); font-size: 22px; font-style: normal; font-weight: 500; line-height: normal; border: 0;
+                        option {
+                            font-size: rem(18px);
+                        }
+                    }
+
+                    .expressTrain {
+                        
+                        .reserveBox {
+                            display:flex; flex-flow: column; gap:12px;
+                            .iptArea {
+                                position:relative; background:#fff;  padding:24px 28px; border-radius:12px;
+
+                                @include media ('mobile') {
+                                    padding: 16px 20px;
+                                }
+
+                                label {
+                                    display:block; width:100%; font-size:rem(16px); font-weight:600; line-height:1; color:#E32D00; margin-bottom:8px;
+                                    @include media ('mobile') {
+                                        font-size:rem(14px);
+                                    }
+                                }
+
+                                input[type='text'] {
+                                    display:block; width:100%; font-size:rem(22px); font-weight:500;border:0; padding:0; line-height:1;
+
+                                    &::-webkit-input-placeholder {color:var(--color-placeholder);}
+
+                                    @include media ('mobile') {
+                                        font-size:rem(18px);
+                                    }
+                                }
+
+                                &.flexType {
+                                    display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; padding:0;
+                                    @include media ('mobile') {
+                                        flex-flow:column; align-items: flex-start;
+                                    }
+                                    > div {
+                                        width:50%; padding:24px 28px;
+
+                                        @include media ('mobile') {
+                                            width:100%; padding: 16px 20px;
+                                        }
+
+                                        &.right {
+                                            position:relative;
+                                            @include media ('mobile') {
+                                                border-top:1px solid var(--border-color-G300);
+                                            }
+
+                                            > .stnChange {
+                                                position:absolute; top:50%; left:-20px; transform:translateY(-50%); width:40px; height:40px; background:var(--bg-color-G200) url(/common/images/main/main_stn_select.svg)50% 50% no-repeat; border-radius:50%; background-size:18px 18px;
+                                                .blind {
+                                                    left: 0; top: -5000px;
+                                                }
+                                                @include media ('mobile') {
+                                                    left:auto; top:-21px; right: 20px; transform:rotate(90deg);  border:4px solid #fff;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            .btnArea {
+                                width:100%; 
+
+                                > button {
+                                    width:100%; padding: 24px 0; text-align:center; font-size:rem(22px); font-weight:700; line-height:120%; color:#fff; background:var(--color-secondary-dark-blue-800); border-radius:12px; box-shadow: 0 10px 16px 0 rgba(0, 0, 0, 0.20);
+                                    
+                                    @include media ('mobile') {
+                                        font-size:rem(18px); padding:20px 0;
+                                    }
+
+                                    &:disabled {
+                                        background:var(--bg-color-G300); color:var(--text-color-G500);
+                                    }
+                                }
+                            }
+                        }
+
+                        .expressOpt {
+                            width:100%; position:relative; margin-top:29px;
+
+                            ul {
+                                display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap:16px;
+
+                                > li {
+                                    width:calc(50% - 8px);
+
+                                    @include media ('mobile') {
+                                        height:160px;
+                                    }
+
+                                    > a {
+                                        display:block; position:relative; padding: 24px 28px; width:100%; height:100%; border-radius:16px;
+
+                                        > p {
+                                            font-size:rem(20px); line-height:1; font-weight:700;
+                                            @include media ('mobile') {
+                                                font-size:rem(16px);
+                                            }
+                                            > span {
+                                                display:block; margin-top:8px; font-size:rem(16px); font-weight:400; line-height:1; color:var(--text-color-G500);
+                                                @include media ('mobile') {
+                                                    font-size:rem(14px);
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    &:first-of-type {
+                                        > a {
+                                            background:#fff url(/common/images/main/main_exp_01.png)top 14px right 15px no-repeat;
+                                            @include media ('mobile') {
+                                                background:#fff url(/common/images/main/main_exp_01.png)bottom 10px right 20px no-repeat;
+                                            }
+                                        }
+                                    }
+
+                                    &:last-of-type {
+                                        > a {
+                                            background:var(--color-secondary-orange-500) url(/common/images/main/main_qr.png)top 14px right 15px no-repeat; color:#fff;
+
+                                            @include media ('mobile') {
+                                                background:var(--color-secondary-orange-500) url(/common/images/main/main_qr.png)bottom 10px right 20px no-repeat;
+                                            }
+
+                                            span {color:#fff; font-weight:400;}
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .standardTrain {
+                        display:none;
+                        .reserveBox {
+                            display:flex; flex-flow: column; gap:12px;
+                            .iptArea {
+                                position:relative; background:#fff;  padding:24px 28px; border-radius:12px;
+                                
+                                @include media ('mobile') {
+                                    padding: 16px 20px;
+                                }
+
+                                label {
+                                    display:block; width:100%; font-size:rem(16px); font-weight:600; line-height:1; color:var(--color-primary-blue-500); margin-bottom:8px;
+
+                                    @include media ('mobile') {
+                                        font-size:rem(14px);
+                                    }
+                                }
+
+                                input[type='text'] {
+                                    display:block; width:100%; font-size:rem(22px); font-weight:500;border:0; padding:0; line-height:1;
+
+                                    &::-webkit-input-placeholder {color:var(--color-placeholder);}
+
+                                    @include media ('mobile') {
+                                        font-size:rem(18px);
+                                    }
+                                }
+
+                                &.flexType {
+                                    display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; padding:0;
+                                    @include media ('mobile') {
+                                        flex-flow:column; align-items: flex-start;
+                                    }
+
+                                    > div {
+                                        width:50%; padding:24px 28px;
+
+                                        @include media ('mobile') {
+                                            width:100%; padding: 16px 20px;
+                                        }
+
+                                        &.right {
+                                            position:relative;
+
+                                            @include media ('mobile') {
+                                                border-top:1px solid var(--border-color-G300);
+                                            }
+
+                                            > .stnChange {
+                                                position:absolute; top:50%; left:-20px; transform:translateY(-50%); width:40px; height:40px; background:var(--bg-color-G200) url(/common/images/main/main_stn_select.svg)50% 50% no-repeat; border-radius:50%; background-size:18px 18px;
+                                                .blind {
+                                                    left: 0; top: -5000px;
+                                                }
+                                                @include media ('mobile') {
+                                                    left:auto; top:-21px; right: 20px; transform:rotate(90deg);  border:4px solid #fff;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            .btnArea {
+                                width:100%; 
+
+                                > button {
+                                    width:100%; padding: 24px 0; text-align:center; font-size:rem(22px); font-weight:700; line-height:120%; color:#fff; background:var(--color-secondary-dark-blue-800); border-radius:12px; box-shadow: 0 10px 16px 0 rgba(0, 0, 0, 0.20);
+
+                                    @include media ('mobile') {
+                                        font-size:rem(18px); padding:20px 0;
+                                    }
+                                }
+                            }
+                        }
+
+                        .reserveInfo {
+                            position:relative; width:100%; margin-top:26px; margin-bottom:12px; display: flex; justify-content: space-between;
+
+                            @include media ('mobile') {
+                                margin-top:20px; margin-bottom:8px;
+                            }
+
+                            > button, .reserveInfoStart {
+                                width:max-content; height: 20px;  font-size:rem(18px); font-weight:500; line-height:1; display: flex; align-items: center;
+                                @include media ('mobile') {
+                                    font-size:rem(16px);
+                                }
+                                // .time {
+                                //     position:relative;
+
+                                //     .hour {
+                                //         //display:inline-block; position:relative; padding-right:4px;
+                                //         position:relative;
+
+                                //         &::after {
+                                //             content:':'; margin-left: 3px; //position:absolute; top:50%; right:-2px; font-size:rem(18px); transform:translateY(-50%);
+
+                                //             @include media ('mobile') {
+                                //                 font-size:rem(16px);
+                                //             }
+                                //         }
+                                //     }
+                                // }
+                                .time {max-width: max-content; height: 20px; margin-right: 4px; display: flex; align-items: end;}
+                                .sltHour, .sltMinute {
+                                    width: max-content; height: 20px; padding-left: 4px; padding-right: 20px; color: var(--text-color-G900, #111); font-size: rem(18px); font-style: normal; font-weight: 500; line-height: normal; border: 0; background: transparent;
+                                    background: url(/common/images/main/main_stnd_info01.svg) center right no-repeat;
+                                    @include media('mobile') {
+                                        font-size: rem(16px);
+                                    }
+                                }
+                            }
+                            .reserveInfoNav {
+                                display: flex;
+                                .btnPrev {
+                                    padding-left: 20px; font-size: rem(16px); color: var(--text-color-G600, #565B64); font-weight: 400; background: url(/common/images/common/ic_20_reserve_lt.svg) left center no-repeat;
+                                    @include media('mobile') {
+                                        font-size: rem(14px);
+                                    }
+                                }
+                                .btnNext {
+                                    padding-left: 20px; padding-right: 20px; font-size: rem(16px); color: var(--text-color-G600, #565B64); font-weight: 400; background: url(/common/images/common/ic_20_reserve_rt.svg) right center no-repeat; position: relative;
+                                    &::before {
+                                        content: ""; width: 1px; height: 10px; background: var(--text-color-G500, #808892); display: block; position: absolute; left: 10px; top: 6px;
+                                    }
+                                    @include media('mobile') {
+                                        font-size: rem(14px);
+                                    }
+                                }
+                            }
+                        }
+
+                        .trainInformation {
+                            width:100%; position:relative; background:#fff; padding: 16px 28px 20px; border-radius:16px;
+                            @include media ('mobile') {
+                                padding:16px 20px 24px;
+                            }
+                            .basic {
+                                width:100%; position:relative; padding-bottom:12px; border-bottom:1px solid var(--border-color-G300); margin-bottom:16px;
+                                display:flex; flex-flow: row nowrap; align-items: flex-end; justify-content: flex-start; gap:12px;
+
+                                @include media ('mobile') {
+                                    padding-bottom:16px;
+                                }
+
+                                > p {
+                                    padding-left:12px; font-size:rem(18px); color:var(--text-color-G900); font-weight:400; line-height:1; display: flex; align-items: flex-end;
+                                    
+                                    &:first-of-type {
+                                        padding-left:0;
+                                        span {
+                                            display:inline-block; font-weight:600; font-size:rem(28px); line-height:1;
+
+                                            @include media ('mobile') {
+                                                font-size:rem(24px);
+                                            }
+                                        }
+                                    }
+
+                                    &:not(:first-of-type) {
+                                        position:relative; margin-bottom:4px;
+                                        @include media ('mobile') {
+                                            font-size:rem(16px);
+                                        }
+
+                                        &::before {
+                                            content:''; position:absolute; top:50%; left:0; width:1px; height:12px; background:var(--border-color-G400); transform:translateY(-50%);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .detail {
+                                width:100%; position:relative; 
+                                > ul {
+                                    width:100%; display:flex; flex-flow: column; align-items: flex-start; justify-content: flex-start; gap:27px;
+
+                                    > li {
+                                        display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; line-height:1;
+                                        @include media ('mobile') {
+                                            flex-flow:row wrap;
+                                        }
+
+                                        > span {
+                                            display:inline-block; line-height:1;
+
+                                            &.stnMark {
+                                                position:relative; padding: 4px 8px; text-align:center; color:#fff; font-size:rem(16px); font-weight:700; margin-right:16px; border-radius:30px;
+
+                                                @include media ('mobile') {
+                                                    font-size:rem(14px);
+                                                }
+                                            }
+                                            &.time {
+                                                margin-right: 8px; color: var(--text-color-G600, #565B64); font-size: rem(16px); font-style: normal; font-weight: 400; line-height: normal;
+                                                @include media ('mobile') {
+                                                    font-size:rem(15px);
+                                                }
+                                            }
+
+                                            &.arex {
+                                                background:#589AC8;
+                                            }
+
+                                            &.stnNm {
+                                                font-size:rem(20px); font-weight:600;
+                                            }
+                                        }
+
+                                        > p {
+                                            padding-top:4px; margin-left:8px; display: flex;
+
+                                            @include media ('mobile') {
+                                                width:100%; margin-left:0; padding-left:21%; margin-top:4px;
+                                            }
+
+                                            .time {
+                                                position:relative; display: flex;
+
+                                                .hour {
+                                                    display:inline-block; position:relative; padding-right:7px;
+
+                                                    &::after {
+                                                        content:':'; position:absolute; top:50%; right:1px; font-size:rem(18px); transform:translateY(-50%);
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        &:first-of-type {
+                                            > span {
+                                                &.stnMark {
+                                                    &::after {
+                                                        content:''; position:absolute; left:50%; transform:translateX(-50%); bottom:-17px; width:8px; height:9px; background:url(/common/images/main/main_stnd_detail01.svg)50% 50% no-repeat;
+                                                        @include media ('mobile') {
+                                                            bottom:-19px; width:10px; height:11px;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            .discount {
+                                width: 100%; margin-top: 12px; padding: 4px 12px; color: var(--text-color-G600, #565B64); font-size: rem(16px); font-style: normal; font-weight: 400; line-height: 160%; border-radius: 8px; background: var(--bg-color-G200, #F3F6FB);
+                                @include media ('mobile') {
+                                    font-size: rem(14px);
+                                }
+                            }
+                        }
+
+                        .standardOpt {
+                            width:100%; position:relative; margin-top:29px;
+
+                            ul {
+                                display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap:16px;
+
+                                > li {
+                                    width:calc(50% - 8px);
+
+                                    @include media ('mobile') {
+                                        height:160px;
+                                    }
+
+                                    > a {
+                                        display:block; position:relative; padding: 24px 28px; width:100%; height:100%; border-radius:16px;
+
+                                        > p {
+                                            font-size:rem(20px); line-height:1; font-weight:700;
+                                            @include media ('mobile') {
+                                                font-size:rem(16px);
+                                            }
+
+                                            > span {
+                                                display:block; margin-top:8px; font-size:rem(16px); font-weight:400; line-height:1; color:var(--text-color-G500);
+                                                @include media ('mobile') {
+                                                    font-size:rem(14px);
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    &:first-of-type {
+                                        > a {
+                                            background:#fff url(/common/images/main/main_stnd_01.png)top 14px right 15px no-repeat;
+
+                                            @include media ('mobile') {
+                                                background:#fff url(/common/images/main/main_stnd_01.png)bottom 10px right 20px no-repeat;
+                                            }
+                                        }
+                                    }
+
+                                    &:last-of-type {
+                                        > a {
+                                            background:var(--color-primary-blue-500) url(/common/images/main/main_train.png)top 14px right 15px no-repeat;; color:#fff;
+
+                                            @include media ('mobile') {
+                                                background:var(--color-primary-blue-500) url(/common/images/main/main_train.png)bottom 10px right 20px no-repeat;
+                                            }
+
+                                            span {color:#fff; font-weight:400;}
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            
+
+            @include media (1520px) {
+                padding:0 40px 60px; //padding:138px 40px 60px;
+                &.tabExpress {
+                    .leftInner {
+                        .trainTab {
+                            width: calc(100% + 80px); margin-left: -40px; padding: 138px 40px 0;
+                            background: url(/common/images/main/main_bg01.jpg) 0 top no-repeat;
+                        }
+                    }
+                } 
+
+                &.tabStandard {
+                    .leftInner {
+                        .trainTab {
+                            width: calc(100% + 80px); margin-left: -40px; padding: 138px 40px 0;
+                            padding-top: 138px; background: url(/common/images/main/main_bg02.jpg) 0 top no-repeat;
+                        }
+                    }
+                }
+            }
+            @include media ('pcs') {
+                width:100%; padding: 0 20px 60px; //padding: 156px 20px 60px;
+                .leftInner {
+                    .trainTab {
+                         background: none;
+                    }
+                    .tabCont {
+                        height: auto;
+                    }
+                }
+                &.tabExpress {
+                    .leftInner {
+                        .trainTab {
+                            width: 100%; margin-left: 0; padding: 156px 0 0; background: none;
+                        }
+                    }
+                } 
+
+                &.tabStandard {
+                    .leftInner {
+                        .trainTab {
+                            width: 100%; margin-left: 0; padding: 156px 0 0; background: none;
+                        }
+                    }
+                }
+            }
+            @include media ('tablet') {
+                padding: 0 16px 32px; 
+                .leftInner {
+                    .trainTab {
+                        padding-top: 72px;
+                    }
+                }
+                &.tabExpress {
+                    .leftInner {
+                        .trainTab {
+                            padding-top: 72px;
+                        }
+                    }
+                } 
+
+                &.tabStandard {
+                    .leftInner {
+                        .trainTab {
+                            padding-top: 72px;
+                        }
+                    }
+                }
+            }
+        }
+
+        > .rightBox {
+            position:relative; width:calc(100% - 760px); height:100%; padding: 0 100px 60px; background:#fff;
+
+            &::before {
+                content:''; position:sticky; top:0; right:-100px; width:100%; height:138px; background: linear-gradient(to bottom, rgba(255,255,255,1) 80%,rgba(255,255,255,0) 100% ); z-index:997; display:block;
+            }
+
+            @include media (1800px) {
+                overflow-y:scroll;
+            }
+
+            @include media (1520px) {
+                padding:0 40px 60px;
+
+                &::before {
+                    right:-40px;
+                }
+            }
+            
+            @include media ('pcs') {
+                width:100%; height:fit-content; overflow-y:hidden; margin-top:20px;
+
+                &::before {
+                    display:none;
+                }
+            }
+
+            @include media ('tablet') {
+                padding:0 20px 60px;
+
+                &::before {
+                    right:-20px;
+                }
+            }
+
+            @include media ('mobile') {
+                padding: 0 16px 40px;
+            }
+
+            .rightInner {
+                .contentsFrame {
+                    display:flex; flex-flow: row nowrap; align-items: flex-start; justify-content: flex-start; gap:32px; margin-bottom:32px;
+                    @include media (1730px) {
+                        display:block; width:100%;
+                    }
+                    @include media ('mobile') {
+                        margin-bottom:16px;
+                    }
+                    .linkArea {
+                        width:calc(100% - 496px);
+                        @include media (1730px) {
+                            width:100%;
+                        }
+                        @include media ('mobile') {
+                            margin-bottom:32px;
+                        }
+
+                        .quickLink {
+                            width:100%; position:relative;
+
+                            ul {
+                                display:none; flex-flow: row wrap; align-items: center; justify-content: flex-start; gap:12px 12px;
+                                position:absolute; top:0; left:0;
+
+                                @include media (1730px) {
+                                    width:100%;
+                                }
+                                @include media ('pcs') {
+                                    position:relative;
+                                }
+
+                                &.on {
+                                    display:flex;
+                                }
+
+                                @include media (1730px) {
+                                    flex-flow: row wrap; gap:8px;
+                                }
+
+                                > li {
+                                    width:calc(50% - 6px); border-radius:16px;
+
+                                    @include media (1730px) {
+                                        width:calc(50% - 6px);
+                                    }
+
+                                    @include media ('mobile') {
+                                        width:100%;
+                                    }
+
+                                    > a {
+                                            display:block; width:100%; height:100%;  padding: 20px 24px; border-radius:16px; min-height:106px; display:flex; align-items: center; font-size:rem(18px);
+
+                                            @include media (1840px) {
+                                                justify-content: center; text-align:center;
+                                            }
+                                            @include media (1730px) {
+                                                justify-content: flex-start; text-align:left;
+                                            }
+                                            @include media ('mobile') {
+                                                font-weight:600; font-size:rem(16px); padding: 12px 20px; min-height:68px;
+                                                > br {
+                                                    display:none;
+                                                }
+                                            }
+                                        }
+                                }
+
+                                &.express {
+                                    li {
+                                        &:first-of-type {
+                                            background: #fff6f2 url(/common/images/main/main_link_01.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #fff6f2;
+                                            }
+                                            @include media (1730px) {
+                                                background: #fff6f2 url(/common/images/main/main_link_01.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px;
+                                            }
+                                        }
+                                        &:nth-of-type(2) {
+                                            background: #fff6f2 url(/common/images/main/main_link_02.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #fff6f2;
+                                            }
+                                            @include media (1730px) {
+                                                background: #fff6f2 url(/common/images/main/main_link_02.png)center right 24px no-repeat;
+                                            }
+
+                                            @include media ('mobile') {
+                                                background-size:34px 34px;
+                                            }
+                                        }
+                                        &:nth-of-type(3) {
+                                            background: #fff6f2 url(/common/images/main/main_link_06.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #fff6f2;
+                                            }
+                                            @include media (1730px) {
+                                                background: #fff6f2 url(/common/images/main/main_link_06.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px;
+                                            }
+                                        }
+                                        &:last-of-type {
+                                            background: #fff6f2 url(/common/images/main/main_link_04.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #fff6f2;
+                                            }
+                                            @include media (1730px) {
+                                                background: #fff6f2 url(/common/images/main/main_link_04.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                &.standard {
+                                    li {
+                                        &:first-of-type {
+                                            background: #EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #EEF7FF;
+                                            }
+                                            @include media (1730px) {
+                                                background: #EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px; order: 2;
+                                            }
+                                        }
+                                        &:nth-of-type(2) {
+                                            background: #EEF7FF url(/common/images/main/main_link_04.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #EEF7FF;
+                                            }
+                                            @include media (1730px) {
+                                                background: #EEF7FF url(/common/images/main/main_link_04.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px; order: 0;
+                                            }
+                                        }
+                                        &:nth-of-type(3) {
+                                            background: #EEF7FF url(/common/images/main/main_link_05.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #EEF7FF;
+                                            }
+                                            @include media (1730px) {
+                                                background: #EEF7FF url(/common/images/main/main_link_05.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px; order: 1;
+                                            }
+                                        }
+                                        &:nth-of-type(4) {
+                                            background: #EEF7FF url(/common/images/main/main_link_03.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #EEF7FF;
+                                            }
+                                            @include media (1730px) {
+                                                background: #EEF7FF url(/common/images/main/main_link_03.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px; order: 3;
+                                            }
+                                        }
+                                        &:last-of-type {
+                                            background: #EEF7FF url(/common/images/main/main_link_09.png)center right 24px no-repeat;
+                                            @include media (1840px) {
+                                                background: #EEF7FF;
+                                            }
+                                            @include media (1730px) {
+                                                background: #EEF7FF url(/common/images/main/main_link_09.png)center right 24px no-repeat;
+                                            }
+                                            @include media ('mobile') {
+                                                background-size:34px 34px; order: 4;
+                                            }
+                                        }
+
+                                        &.forMo {
+                                            display:none;
+                                            @include media ('mobile') {
+                                                display:block;;
+                                            }
+                                        }
+
+                                        &.forPc {
+                                            @include media ('mobile') {
+                                                display:none;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        .notice {
+                            margin-top:256px;
+                            p.title {
+                                display:flex; flex-flow: row nowrap; align-items: center; justify-content: space-between; margin-bottom:8px;
+
+                                @include media ('mobile') {
+                                    margin-bottom:0;
+                                }
+
+                                > span {
+                                    font-size:rem(22px); color:var(--text-color-G900); line-height:150%; font-weight:600;
+                                }
+
+                                > a {
+                                    display:block; width:20px; height:20px; background:url(/common/images/main/main_notice_more.svg)50% 50% no-repeat;
+                                }
+                            }
+
+                            .list {
+                                ul {
+                                    display:flex; flex-flow:column; gap:0;
+
+                                    > li {
+                                        > a {
+                                            padding: 12px 4px; border-bottom:1px solid var(--border-color-G300); height:53px;
+                                            width:100%; display:flex; flex-flow: row nowrap; align-items: center; justify-content: space-between;
+
+                                            @include media ('mobile') {
+                                                flex-flow:column; height:auto; align-items: flex-start; gap:4px;
+                                            }
+                                            span {
+                                                display:block; line-height:160%;
+                                                &:first-of-type {
+                                                    font-size:rem(18px); width:calc(100% - 105px); overflow: hidden; text-overflow:ellipsis; white-space:nowrap;
+                                                    @include media (1800px) {
+                                                        width:100%;
+                                                    }
+
+                                                    @include media ('mobile') {
+                                                        font-size:rem(16px);
+                                                    }
+                                                }
+
+                                                &:last-of-type {
+                                                    font-size:rem(16px); color:var(--text-color-G500); line-height:160%; width: max-content; text-align: right;
+                                                    @include media (1800px) {
+                                                        display:none; 
+                                                    }
+
+                                                    @include media (1730px) {
+                                                        display:block; width: 130px;
+                                                    }
+
+                                                    @include media ('mobile') {
+                                                        font-size:rem(15px); width: 100%; text-align: left;
+                                                    }
+                                                }
+                                            }
+
+                                        }
+                                    }
+                                }
+                            }
+
+                            @include media (1730px) {
+                                margin-bottom:40px;
+                                margin-top:0px;
+                                padding-top:252px;
+                            }
+
+                            @include media ('pcs') {
+                                margin-top:32px;
+                                padding-top:0;
+                            }
+
+                            @include media ('mobile') {
+                                margin-bottom:0;
+                                margin-top:28px;
+                            }
+                        }
+                    }
+                    .bannerArea {
+                        width:464px; height:456px;
+                        @include media (1730px) {
+                            width:100%; height:auto;
+                        }
+                        .banInner {
+                            .optionArea {
+                                position:absolute; top:24px; right:24px; z-index:99; display:flex; flex-flow: row nowrap; align-items: center ; justify-content: flex-start; gap:6px;
+
+                                > .swiper-pagination {
+                                    position:relative; display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start; gap:6px;
+
+                                    > span {
+                                        display:inline-block; width:17px; height:17px; background:var(--color-secondary-dark-blue-800); opacity:0.3;
+
+                                        &:focus-visible {
+                                            outline: 3px solid #000;
+                                        }                                        
+
+                                        &.swiper-pagination-bullet-active {
+                                            background:var(--color-secondary-dark-blue-800); opacity:1;
+
+                                            &:focus-visible {
+                                                outline: 3px solid #000;
+                                            }                                            
+                                        }
+                                    }
+                                }
+
+                                > .control {
+                                    button {
+                                        display:none;
+
+                                        &.on {
+                                            display:block;
+                                        }
+                                        &:first-of-type {
+                                            width:20px; height:20px; background:url(/common/images/main/main_slide_play.svg)50% 50% no-repeat;
+                                        }
+
+                                        &:last-of-type {
+                                            width:20px; height:20px; background:url(/common/images/main/main_slide_pause.svg)50% 50% no-repeat;
+                                        }
+                                    }
+                                }
+                            }
+                            
+                            .swiper-slide {
+                                > a {
+                                    display:block; width:100%; height:100%; position:relative; border-radius:16px; overflow:hidden;
+
+                                    img {
+                                        width:100%; max-width:100%; display:block;                                      
+                                    }
+
+                                    &:focus-visible {
+                                        &::after{content: ""; z-index: 10; display: block; position: absolute; left: 0; top: 0; width: 100%; height: 100%; box-shadow: inset 0 0 0 2px #000;}
+                                        
+                                    }
+                                }
+
+                                .swiper-slide-active {
+                                    &:focus-visible {
+                                        box-shadow: inset 0 0 0 2px #000;
+                                    }                                    
+                                }
+                            }
+                            // .swiper-slide:not(.swiper-slide-active) a,
+                            // .swiper-slide:not(.swiper-slide-active) button {
+                            //     visibility: hidden;
+                            // }
+                        }
+
+                        @include media (1730px) {
+                            width:100%;
+                        }
+                    }
+                }
+
+                .optionFrame {
+                    margin-bottom:28px;
+                    > ul {
+                        display:flex; flex-flow: row nowrap; align-items: center; justify-content: flex-start;
+
+                        @include media (1520px) {
+                            flex-flow:row wrap; gap:8px;
+                        }
+
+                        @include media ('pcs') {
+                            flex-flow:row nowrap; gap:0;
+                        }
+
+                        @include media ('mobile') {
+                            flex-flow:column; border-radius:16px; overflow:hidden; padding: 0 20px; background:var(--bg-color-G200); 
+                        }
+
+                        > li {
+                            width:100%; background:var(--bg-color-G200); 
+
+                            > a {
+                                display:flex; width:100%; height:100%; text-align: center; align-items: center; justify-content: center; padding:16px 0; position:relative; gap:8px; min-height:59px; font-weight:500;
+
+                                > .icon {display:block; height:25px;}
+
+                                &::after {
+                                    content:''; position:absolute; top:50%; right:0; widtH:1px; height:27px; background:var(--border-color-G300); transform:translateY(-50%);
+                                }
+
+                                @include media (1520px) {
+                                    &::after {
+                                        display:none;
+                                    }
+                                }
+
+                                @include media ('mobile') {
+                                    text-align:left; justify-content: flex-start; font-weight:600;
+                                }
+                            }
+                            &:first-of-type {
+                                border-radius:12px 0 0 12px;
+                            }
+                            &:last-of-type {
+                                border-radius: 0 12px 12px 0;
+                                > a {
+                                    &::after {
+                                        display:none;
+                                    }
+                                }
+                            }
+
+                            @include media (1520px) {
+                                width:calc(50% - 4px); border-radius:12px !important;
+                            }
+
+                            @include media ('pcs') {
+                                width:100%; border-radius:0 !important;
+                                &:first-of-type {
+                                    border-radius:12px 0 0 12px !important;;
+                                }
+                                &:last-of-type {
+                                    border-radius: 0 12px 12px 0 !important;;
+                                }
+                            }
+
+                            @include media ('mobile') {
+                                width:100%; border-radius:0 !important; border-bottom:1px solid var(--border-color-G300);
+                                &:first-of-type {
+                                    border-radius:0 !important;;
+                                }
+                                &:last-of-type {
+                                    border-radius: 0 !important;;
+                                    border-bottom:0;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .mainInner {
+        &:has(.leftBox .express.active) {
+            .rightBox .rightInner .optionFrame ul li {
+                background: #fff6f2;
+            }
+        }
+        &:has(.leftBox .standard.active) {
+            .rightBox .rightInner .optionFrame ul li {
+                background: #EEF7FF;
+            }
+        }
+    }
+
+}
+
+/*다국어 영어버전*/
+
+.eng {
+    .cptMain {
+        .mainInner {
+            .leftBox {
+                .leftInner {
+                    .tabCont {
+                        p.title {
+                            font-size:rem(20px);
+
+                            @include media ('mobile') {
+                                font-size:rem(18px);
+                            }
+                        }
+
+                        .expressTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .expressOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        .standardTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .standardOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            > .rightBox {
+                .rightInner {
+                    .contentsFrame {
+                        .linkArea {
+                            .quickLink {
+                                ul {
+                                    > li {
+                                        > a {
+                                            font-size:rem(16px); padding: 0 24px;
+                                        }
+                                    }
+
+                                    &.express {
+                                        li {
+                                            &:nth-of-type(2) {
+                                                background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#fff6f2;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    &.standard {
+                                        li {
+                                            &:first-of-type {
+                                                background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+
+                                            &:nth-of-type(4) {
+                                                background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.jpn {
+    .cptMain {
+        .mainInner {
+            .leftBox {
+                .leftInner {
+                    .tabCont {
+                        p.title {
+                            font-size:rem(20px);
+
+                            @include media ('mobile') {
+                                font-size:rem(18px);
+                            }
+                        }
+
+                        .expressTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .expressOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        .standardTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .standardOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            > .rightBox {
+                .rightInner {
+                    .contentsFrame {
+                        .linkArea {
+                            .quickLink {
+                                ul {
+                                    > li {
+                                        > a {
+                                            font-size:rem(16px); padding: 0 24px;
+                                        }
+                                    }
+
+                                    &.express {
+                                        li {
+                                            &:nth-of-type(2) {
+                                                background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#fff6f2 
+                                                }
+                                                @include media (1730px) {
+                                                    background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    &.standard {
+                                        li {
+                                            &:first-of-type {
+                                                background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF 
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+
+                                            &:nth-of-type(4) {
+                                                background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF 
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.chs {
+    .cptMain {
+        .mainInner {
+            .leftBox {
+                .leftInner {
+                    .tabCont {
+                        p.title {
+                            font-size:rem(20px);
+
+                            @include media ('mobile') {
+                                font-size:rem(18px);
+                            }
+                        }
+
+                        .expressTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .expressOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        .standardTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .standardOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            > .rightBox {
+                .rightInner {
+                    .contentsFrame {
+                        .linkArea {
+                            .quickLink {
+                                ul {
+                                    > li {
+                                        > a {
+                                            font-size:rem(16px); padding: 0 24px;
+                                        }
+                                    }
+
+                                    &.express {
+                                        li {
+                                            &:nth-of-type(2) {
+                                                background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#fff6f2;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    &.standard {
+                                        li {
+                                            &:first-of-type {
+                                                background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+
+                                            &:nth-of-type(4) {
+                                                background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.cht {
+    .cptMain {
+        .mainInner {
+            .leftBox {
+                .leftInner {
+                    .tabCont {
+                        p.title {
+                            font-size:rem(20px);
+
+                            @include media ('mobile') {
+                                font-size:rem(18px);
+                            }
+                        }
+
+                        .expressTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .expressOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        .standardTrain {
+                            .reserveBox {
+                                .iptArea {
+
+                                    input[type='text'] {
+                                        &::-webkit-input-placeholder {
+                                            font-size:rem(17px);
+                                        }
+
+                                        @include media ('mobile') {
+                                            font-size:rem(15px);
+                                        }
+                                    }
+                                }
+                            }
+
+                            .standardOpt {
+                                ul {
+                                    > li {
+                                        > a {
+                                            padding:37px 28px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            > .rightBox {
+                .rightInner {
+                    .contentsFrame {
+                        .linkArea {
+                            .quickLink {
+                                ul {
+                                    > li {
+                                        > a {
+                                            font-size:rem(16px); padding: 0 24px;
+                                        }
+                                    }
+
+                                    &.express {
+                                        li {
+                                            &:nth-of-type(2) {
+                                                background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#fff6f2;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#fff6f2 url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    &.standard {
+                                        li {
+                                            &:first-of-type {
+                                                background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_12.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+
+                                            &:nth-of-type(4) {
+                                                background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                @include media (1840px) {
+                                                    background:#EEF7FF;
+                                                }
+                                                @include media (1730px) {
+                                                    background:#EEF7FF url(/common/images/main/main_link_11.png)center right 24px no-repeat;
+                                                }
+                                                @include media ('mobile') {
+                                                    background-size:34px 34px;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

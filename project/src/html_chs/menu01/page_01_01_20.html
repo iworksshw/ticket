@@ -1,0 +1,339 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptDivide">
+                        <div class="divideArea">
+                            
+                            <div class="divideL">
+                                
+                                
+                                <div class="divideGroup">
+                                    <div class="comTicketH3">
+                                        <h3>预订信息</h3>
+                                    </div>
+
+                                    <div class="comTicket">
+                                        <div class="ticketInfo"> 
+                                            <div class="infoTop">
+                                                <div class="infoL">
+                                                    <ul class="infoName">
+                                                        <li class="item"><span>乘车日期</span><span class="em">2025-10-05</span></li> 
+                                                        <li class="item"><span>列车号</span><span class="em">A1026</span></li>
+                                                    </ul>
+                                                    <div class="stationBox">
+                                                        <div class="station"><span class="name">仁川国际机场第一航站楼</span> <span class="time">05:23</span></div>
+                                                        <div class="station"><span class="name">首尔站</span> <span class="time">(06:07)</span></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="infoCont on">
+                                                <ul class="infoList">
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">乘车人数</dt>
+                                                            <dd class="desc">成人 3名, 儿童 2名</dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">列车座位号</dt>
+                                                            <dd class="desc">5号车厢（5D、6A、6B、6C、6D）</dd>
+                                                        </dl>
+                                                        
+                                                    </li>
+                                                    
+                                                    
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc">充值5,000韩元交通卡 <br class="onlyM">/ <span class="colorBlue">选项1、选项2</span> （1件） <br>充值10,000韩元交通卡 <br class="onlyM">/ <span class="colorBlue">选项1、选项2</span> （1件）</dd>
+                                                        </dl>
+                                                    </li>
+                                                    
+
+                                                    
+                                                </ul>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="comTicketH3">
+                                        <h3>支付方法</h3>
+                                    </div>
+                                    <div class="comTicket">
+                                        <div class="payOption">
+                                            <ul>
+                                                <li>
+                                                    <div class="radCov">
+                                                        <div class="inner">
+                                                            <input type="radio" name="pay" id="pay01" checked>
+                                                            <label for="pay01">信用卡</label>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="radCov">
+                                                        <div class="inner">
+                                                            <input type="radio" name="pay" id="pay02">
+                                                            <label for="pay02">快捷支付</label>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="payInfoBox">
+                                            <div class="cont01">
+                                                <div class="cardList">
+                                                    <div class="slideOption">
+                                                        <button type="button" class="prev">上一步</button>
+                                                        <button type="button" class="next">下一步</button>
+                                                    </div>
+                                                    <div class="swiper-container cardSlide">
+                                                        <ul class="swiper-wrapper">
+                                                            <li class="swiper-slide">
+                                                                <input type="radio" name="card" id="card01">
+                                                                <label for="card01">
+                                                                    <span class="cardInfo"> 
+                                                                        <span>卡名</span>
+                                                                        <span>1234-****-****-5678</span>
+                                                                    </span>
+                                                                </label>
+                                                            </li>
+                                                            <li class="swiper-slide">
+                                                                <input type="radio" name="card" id="card02">
+                                                                <label for="card02">
+                                                                    <span class="cardInfo"> 
+                                                                        <span>卡名</span>
+                                                                        <span>1234-****-****-5678</span>
+                                                                    </span>
+                                                                </label>
+                                                            </li>
+                                                            <li class="swiper-slide">
+                                                                <input type="radio" name="card" id="card03">
+                                                                <label for="card03">
+                                                                    <span class="cardInfo"> 
+                                                                        <span>卡名</span>
+                                                                        <span>1234-****-****-5678</span>
+                                                                    </span>
+                                                                </label>
+                                                            </li>
+                                                            <li class="swiper-slide directType">
+                                                                <input type="radio" name="card" id="direct">
+                                                                <label for="direct">
+                                                                    <div class="direct"><span>手动输入</span></div>
+                                                                </label>
+                                                            </li>
+                                                        </ul>
+                                                    </div>  
+                                                </div>
+
+                                                <div class="comApplicant type02">
+                                                    <table class="basic">
+                                                        <caption>表格：卡分类、卡号、 有效期、卡密码、卡种类、验证码</caption>
+                                                        <colgroup>
+                                                            <col style="width:200px;">
+                                                            <col style="width:auto;">
+                                                        </colgroup>
+                                                        <tbody>
+                                                            <tr>
+                                                                <th class="left">卡分类</th>
+                                                                <td class="left">
+                                                                    <div class="moLabel">卡分类</div>
+                                                                    <div class="frmGroup">
+                                                                        <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001"><label for="rdo001" class="iptLbl">韩国发行卡</label></div>
+                                                                        <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo002" class="iptLbl">海外发行卡</label></div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <th class="left">卡号</th>
+                                                                <td class="left">
+                                                                    <div class="moLabel">卡号</div>
+                                                                    <div class="frmGroup gap04">
+                                                                        <div class="frmBox">
+                                                                            <input type="text" class="iptText" title="卡号前四位" disabled value="1234">
+                                                                        </div><span>-</span><div class="frmBox">
+                                                                            <input type="text" class="iptText" title="卡号第二组四位">
+                                                                        </div><span>-</span><div class="frmBox">
+                                                                            <input type="text" class="iptText" title="卡号第三组四位">
+                                                                        </div><span>-</span><div class="frmBox">
+                                                                            <input type="text" class="iptText" title="卡号最后四位">
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr>
+                                                                <th class="left">有效期</th>
+                                                                <td class="left">
+                                                                    <div class="moLabel">有效期</div>
+                                                                    <div class="frmGroup">
+                                                                        <div class="frmBox frmTini">
+                                                                            <input type="text" class="iptText" title="手机号后四位"><span>月</span></div>
+                                                                        <div class="frmBox frmTini">
+                                                                            <input type="text" class="iptText" title="手机号后四位"><span>年</span></div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>                                                
+                                                </div>
+
+                                                <div class="comAgreement">
+                                                    <div class="agreeInner">
+                                                        <div class="checkArea">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[必选]</em>同意收集及使用个人信息</label></div>
+                                                            </div>
+                                                            <div class="showDesc">
+                                                                <button type="button" class="btn btnText ico" onclick="openPopup('sample01');">查看内容</button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="cont02">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            
+                            <div class="divideR">
+                                <div class="divideGroup">
+                                    <div class="comTicketH3">
+                                        <h3>支付信息</h3>
+                                    </div>
+                                    
+                                    <div class="comTicket sticky">
+                                        <div class="ticketPriceInfo">
+                                            <dl class="info">
+                                                <dt class="tit">票价</dt>
+                                                <dd class="desc">65,000韩元</dd>
+                                            </dl>
+                                            <dl class="info">
+                                                <dt class="tit">优惠</dt>
+                                                <dd class="desc"><span class="colorBlue">-14,500韩元</span></dd>
+                                            </dl>
+                                            <dl class="info">
+                                                <dt class="tit">商品</dt>
+                                                <dd class="desc">2,000韩元</dd>
+                                            </dl>
+                                            <dl class="info total">
+                                                <dt class="tit">应付总金额</dt>
+                                                <dd class="desc">75,500韩元</dd>
+                                            </dl>
+                                            <div class="comBtnGroup">
+                                                <div class="alignC">
+                                                    <div class="btnBox cta">
+                                                        <button type="button" class="btn dkLine lg">取消</button> 
+                                                        <button type="button" class="btn blue lg">立即支付</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+<script>cardList();</script>
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">[必选] 同意收集及使用个人信息</div>
+                    <div class="popCont">
+                        
+                        <div class="comTitH4">
+                            <h4>[个人信息收集及使用目的] </h4>
+                        </div>
+                        <div class="agText">使用车票预订发售服务</div>
+                        <div class="comTitH4">
+                            <h4>[个人信息收集项目]</h4>
+                        </div>
+                        <div class="agText">卡号、 有效期、卡密码、卡种类、验证码</div>
+                        <div class="comTitH4">
+                            <h4>[个人信息的保存及使用期限]</h4>
+                        </div>
+                        <div class="agText">-关于合同或撤销申购等的记录（保存期限：5年）: 《电子商务消费者保护法》<br> -关于款项支付及商品等供应的记录（保存期限：5年）：《电子商务消费者保护法》<br> -关于消费者投诉或纠纷处理的记录（保存期限：3年）：《电子商务消费者保护法》</div>
+                        <div class="comTitH4">
+                            <h4>拒绝同意收集及使用个人信息</h4>
+                        </div>
+                        <div class="agText">您可以拒绝同意收集及使用个人信息。但在此情况下，您可能无法使用车票预订服务。</div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

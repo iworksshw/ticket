@@ -1,0 +1,255 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "장바구니",
+                    menu01: "마이페이지",
+                    menu02: "장바구니",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 장바구니 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTicketH3">
+                                <h3>승차권 예약내역을 선택하고 ‘결제’ 버튼을 클릭하세요.</h3>
+                            </div>
+                            <div class="comTicket">
+                                <div class="ticketInfo list">
+                                    <div class="infoTop">
+                                        <div class="infoL">
+                                            <div class="infoRadio">
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox"><input id="rdo001" type="radio" class="iptChk" name="rdo001"><label for="rdo001" class="iptLbl">승차일 2025-10-06</label></div>
+                                                </div>
+                                            </div>
+                                            <div class="stationBox">
+                                                <div class="station">
+                                                    <span class="name">인천공항 1터미널</span>
+                                                    <span class="time">(05:23)</span>
+                                                </div>
+                                                <div class="station">
+                                                    <span class="name">서울역</span>
+                                                    <span class="time">(06:07)</span>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <div class="infoR">
+                                            <button type="button" class="btn gLine"><span class="more">상세보기</span><span class="simple">간략보기</span></button>
+                                        </div>
+                                    </div>
+                                    <div class="infoCont">
+                                        <ul class="infoList">
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit">열차번호</dt>
+                                                    <dd class="desc">A1026</dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">탑승인원</dt>
+                                                    <dd class="desc">어른 3명, 어린이 2명</dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">열차좌석</dt>
+                                                    <dd class="desc">5호차 (5D, 6A, 6B, 6C, 6D)
+                                                        <br>4호차 (8D, 9A)</dd>
+                                                </dl>
+                                            </li>
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit">상품</dt>
+                                                    <dd class="desc">5,000원 충전된 교통카드 <br class="onlyM">/ <span class="colorBlue">옵션1, 옵션2</span> (1개)
+                                                        <br>10,000원 충전된 교통카드 <br class="onlyM">/ <span class="colorBlue">옵션1, 옵션2</span> (1개)</dd>
+                                                </dl>
+                                            </li>
+                                        </ul>
+
+                                        <!-- 승차권+상품=총결제금액 -->
+                                        <div class="priceList type02">
+                                            <dl class="info">
+                                                <dt class="tit">승차권</dt>
+                                                <dd class="desc">
+                                                    <span class="bold">50,500원</span> 
+                                                    <span class="won">(₩50,500)</span>
+                                                </dd>
+                                            </dl>
+                                            <dl class="info">
+                                                <dt class="tit">상품</dt>
+                                                <dd class="desc">
+                                                    <span class="bold">20,000원</span> 
+                                                    <span class="won">(₩20,000)</span>
+                                                </dd>
+                                            </dl>
+                                            <dl class="info total">
+                                                <dt class="tit">총 결제 금액</dt>
+                                                <dd class="desc">
+                                                    <span class="bold colorBlue">75,500원</span> 
+                                                    <span class="won">(₩75,500)</span>
+                                                </dd>
+                                            </dl>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="ticketInfo list">
+                                    <div class="infoTop">
+                                        <div class="infoL">
+                                            <div class="infoRadio">
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox"><input id="rdo002" type="radio" class="iptChk" name="rdo001"><label for="rdo002" class="iptLbl">승차일 2025-10-06</label></div>
+                                                </div>
+                                            </div>
+                                            <div class="stationBox">
+                                                <div class="station">
+                                                    <span class="name">인천공항 1터미널</span>
+                                                    <span class="time">(05:23)</span>
+                                                </div>
+                                                <div class="station">
+                                                    <span class="name">서울역</span>
+                                                    <span class="time">(06:07)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="infoR">
+                                            <button type="button" class="btn gLine"><span class="more">상세보기</span><span class="simple">간략보기</span></button>
+                                        </div>
+                                    </div>
+                                    <div class="infoCont">
+                                        <ul class="infoList">
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit">열차번호</dt>
+                                                    <dd class="desc">A1026</dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">탑승인원</dt>
+                                                    <dd class="desc">어른 3명, 어린이 2명</dd>
+                                                </dl>
+                                                <dl class="info">
+                                                    <dt class="tit">열차좌석</dt>
+                                                    <dd class="desc">5호차 (5D, 6A, 6B, 6C, 6D)
+                                                        <br>4호차 (8D, 9A)</dd>
+                                                </dl>
+                                            </li>
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit">상품</dt>
+                                                    <dd class="desc">5,000원 충전된 교통카드 <br class="onlyM">/ <span class="colorBlue">옵션1, 옵션2</span> (1개)
+                                                        <br>10,000원 충전된 교통카드 <br class="onlyM">/ <span class="colorBlue">옵션1, 옵션2</span> (1개)</dd>
+                                                </dl>
+                                            </li>
+                                        </ul>
+
+                                        <!-- 승차권+상품=총결제금액 -->
+                                        <div class="priceList type02">
+                                            <dl class="info">
+                                                <dt class="tit">승차권</dt>
+                                                <dd class="desc">
+                                                    <span class="bold">50,500원</span> 
+                                                    <span class="won">(₩50,500)</span>
+                                                </dd>
+                                            </dl>
+                                            <dl class="info">
+                                                <dt class="tit">상품</dt>
+                                                <dd class="desc">
+                                                    <span class="bold">20,000원</span> 
+                                                    <span class="won">(₩20,000)</span>
+                                                </dd>
+                                            </dl>
+                                            <dl class="info total">
+                                                <dt class="tit">총 결제 금액</dt>
+                                                <dd class="desc">
+                                                    <span class="bold colorBlue">75,500원</span> 
+                                                    <span class="won">(₩75,500)</span>
+                                                </dd>
+                                            </dl>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="totalPriceBtm">
+                                    <dl class="info">
+                                        <dt class="tit">총 결제 금액</dt>
+                                        <dd class="desc">
+                                            <span class="bold colorBlue">0원</span> 
+                                            <!-- <span class="won">(-₩1,000)</span> -->
+                                        </dd>
+                                    </dl>
+                                </div>
+                                
+                            </div>
+                            
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">삭제</button>
+                                        <button type="button" class="btn dkLine lg">결제</button> <!-- 20251119 수정 -->
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 열차 티켓 전용 정보박스 -->
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>이용안내</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>장바구니에 담긴 예약내역은 20분 안에 결제</em>하셔야 예약이 완료되며, 제한시간 경과 시 자동 삭제됩니다.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <!--// 장바구니 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+<script>inputFileUpload()</script>
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

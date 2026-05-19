@@ -1,0 +1,164 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "회의실 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 예약내역 -->
+
+                    <!--// 체험학습 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">취소수수료</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comCharge">
+                            <p class="title">
+                                회의실 AREX B2-4
+                            </p>
+
+                            <div class="dateCalcu">
+                                <ul>
+                                    <li>
+                                        <div class="inner">
+                                            <span>이용일</span>
+                                            <div class="frmGroup">
+                                                <!-- 20251217 수정 -->
+                                                <div class="frmBox">
+                                                    <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                        <input type="text" class="iptText" value="2025-09-25" title="이용일" id="startpicker-input">                                         
+                                                        <div id="startpicker-container" style="margin-left: -1px; z-index: 9999; position: fixed !important;"></div> <!-- 20251222 수정 -->
+                                                    </div>
+                                                </div>
+                                                <!--// 20251217 수정 -->
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="inner">
+                                            <span>취소일</span>
+                                            <!-- 20251217 수정 -->
+                                            <div class="frmGroup">
+                                                <div class="frmBox">
+                                                    <div class="tui-datepicker-input tui-datetime-input tui-has-focus frmMd">
+                                                        <input id="endpicker-input" type="text" aria-label="Date">
+                                                        <div id="endpicker-container" style="margin-left: -1px; z-index: 9999; position: fixed !important;"></div> <!-- 20251222 수정 -->
+                                                    </div>   
+                                                </div> 
+                                            </div>
+                                            <!--// 20251217 수정 -->                                        
+                                        </div>
+                                        <button type="button" class="btn gLine">계산하기</button>
+                                        <!-- 20251217 수정 -->
+                                        <script>
+                                            datePickerTo("startpicker-input", "startpicker-container", "endpicker-input", "endpicker-container");
+                                        </script>   
+                                        <!--// 20251217 수정 -->                                     
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="comDataTable">
+                                <table>
+                                    <caption>취소수수료_결제금액, 취소수수료, 환불금액에 관한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:160px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th class="left"><em>결제금액</em></th>
+                                            <td class="left">￦ 80,000 원</td>
+                                        </tr>
+                                        <tr class="border">
+                                            <th class="left"><em>취소수수료</em></th>
+                                            <td class="left">￦ 0 원</td>
+                                        </tr>
+                                        <tr class="border">
+                                            <th class="left"><em>환불금액</em></th>
+                                            <td class="left"><em>￦ 80,000 원</em></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+
+                                <span class="pubCaption gray">당일 예약건에 한해서 이용일시 이전에는 100% 환불 됩니다.</span>
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta oneOne">
+                                <button type="button" class="btn dkLine">닫기</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

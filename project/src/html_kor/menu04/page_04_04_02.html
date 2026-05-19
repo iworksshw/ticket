@@ -1,0 +1,237 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "자전거 휴대승차 예약하기",
+                    menu01: "고객서비스",
+                    menu02: "자전거 휴대승차",
+                    menu03: "자전거 휴대승차 예약하기",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    <em>예약은 주말 및 공휴일만 가능</em>합니다. <em>이용하실 시간대와 하행, 상행</em>을 선택 후 예약해 주세요. ​
+                                </div>
+                            </div>
+                            <div class="comTitH2">
+                                <h2>자전거 휴대승차 예약 현황</h2>                               
+                                <div class="fnGroupWrap">
+                                    <div class="frmGroup">                                   
+                                        <div class="tui-datepicker-input tui-datetime-input tui-has-focus frmMd">
+                                            <input type="text" id="datepicker-input02" title="조회일자"> <!-- 20251217 수정 -->
+                                            <div id="datepicker-container02" style="margin-top: -1px;"></div>
+                                        </div>
+                                    </div>
+                                    <script>
+                                        // input text datepicker
+                                        datePicker("datepicker-input02","datepicker-container02");
+                                    </script>
+                                </div>
+                            </div>
+                            <div class="tableHeader">
+                                <p class="date">2025-08-23 (토)</p>
+                                <p class="count">예약 완료 수<span class="deco">/</span><span class="use">총 이용 수</span></p>
+                            </div>
+                            <div class="comDataTable">
+                                <table class="basic">
+                                    <caption>자전거 휴대승차 예약 현황 표_시간, 인천공항(하행), 서울역(상행)으로 구성</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>시간</th>
+                                            <th>인천공항(하행)</th>
+                                            <th>서울역(상행)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>05:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle on" title="선택됨"><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>06:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>07:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">5</span> <em>/ 40</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr>   
+                                        <tr>
+                                            <td>08:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>09:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">30</span> <em>/ 40</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>10:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                        </tr>                                  
+                                        <tr>
+                                            <td>11:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">7</span> <em>/ 40</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>12:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>13:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>14:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">11</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>15:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">21</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>16:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>17:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">9</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>18:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>19:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>20:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>21:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">3</span> <em>/ 24</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>22:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">20</span> <em>/ 24</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>23:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>24:00</td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 36</em></button></td>
+                                            <td class="tbBcy"><button type="button" class="btnBicycle" title=""><span class="colorBlue">0</span> <em>/ 40</em></button></td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>   
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn blue lg">자전거 휴대승차 예약</button>
+                                    </div>
+                                </div>
+                            </div>                         
+                        </div>
+                    </div>
+                    <!--//이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,45 @@
+@charset "UTF-8";
+/* --------------------- Noto Sans SC (간체) --------------------- */
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 100;
+	src: url("/common/webfont/NotoSansCJKsc-Thin.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 200;
+	src: url("/common/webfont/NotoSansCJKsc-Light.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 300;
+	src: url("/common/webfont/NotoSansCJKsc-DemiLight.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 400;
+	src: url("/common/webfont/NotoSansCJKsc-Regular.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 500;
+	src: url("/common/webfont/NotoSansCJKsc-Medium.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 600;
+	src: url("/common/webfont/NotoSansCJKsc-Bold.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans SC";
+	font-style: normal;
+	font-weight: 700;
+	src: url("/common/webfont/NotoSansCJKsc-Black.woff") format("woff");
+}
+/*# sourceMappingURL=../maps/font_sc.css.map */

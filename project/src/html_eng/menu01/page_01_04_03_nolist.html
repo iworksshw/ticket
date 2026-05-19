@@ -1,0 +1,133 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName" title="탭메뉴">Tickets</button></li>
+                                <li class="tabItem"><button type="button" class="tabName on" title="선택 된 탭메뉴">Products</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                <!-- 유효 승차권 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                            
+                                        <div class="comTicketH3">
+                                            <h3>
+                                                You can view your purchase history for the 3 months from the inquiry start date.
+                                            </h3>
+                                        </div>
+
+                                        <div class="cptMeeting">
+                                            <div class="meetingWrap">
+                                                <div class="meetingDate">
+                                                    <div class="tit">Inquiry Date</div>
+                                                    <div class="fnGroupWrap">
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="startpicker-input" type="text" aria-label="Date">
+                                                                <div id="startpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                        <div aria-hidden="true" class="deco">-</div>
+                                                        <div class="frmGroup">
+                                                            <div class="tui-datepicker-input tui-datetime-input tui-has-focus">
+                                                                <input id="endpicker-input" type="text" aria-label="Date">
+                                                                <div id="endpicker-container" style="margin-left: -1px;"></div>
+                                                            </div>
+                                                        </div>  
+                                                    </div>
+                                                    <button type="button" class="btn dkBlue">Search</button>
+                                                    <script>
+                                                        datePickerTo("startpicker-input", "startpicker-container", "endpicker-input", "endpicker-container");
+                                                        datePickerTo("startpicker-input02", "startpicker-container02", "endpicker-input02", "endpicker-container02");
+                                                    </script>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="comNoList ticket">
+                                            <p class="listText">You have no purchased products.</p>
+                                        </div>
+
+                                        <!-- 열차 티켓 전용 정보박스 -->
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>Usage Information</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">You can view your purchase history for the 3 months from the inquiry start date.</li>
+                                                    <li class="item"><span class="colorRed">You cannot cancel products after the train departs.</span></li>
+                                                    <li class="item">If you are unable to board the train or do not receive a product for other reasons, the product will be automatically cancelled within 2–5 business days.</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,218 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "顧客意見",
+                    menu01: "客服中心",
+                    menu02: "顧客意見",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem">營運目的：蒐集旅客於搭乘機場鐵路過程中所感受到的不便與改善建議，並積極運用於提升服務品質。</li>
+                                    <li class="descItem">顧客意見僅於平日(09:00～18:00)受理，週末及國定假日的意見處理可能略為延遲，敬請見諒。</li>
+                                    <li class="descItem">如內容屬商業廣告、誹謗或中傷他人、含不雅用語、重複張貼等不符合顧客意見營運目的，可能不另行通知即予以刪除。</li>
+                                    <li class="descItem">如需溫度調整或立即勸導處理，請改撥客服中心(1599-7788，服務時間06:30～23:00）。</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>VOC處理流程</h2>
+                            </div>
+
+                            <div class="comStepInfo">
+                                <ul class="stepList">
+                                    <li class="stepItem icon001"><i class="eyebrow">STEP 1</i> <em class="tit">提出VOC申請</em> <span class="desc">顧客</span></li>
+                                    <li class="stepItem icon002"><i class="eyebrow">STEP 2</i> <em class="tit">受理VOC</em> <span class="desc">主責單位</span></li>
+                                    <li class="stepItem icon003"><i class="eyebrow">STEP 3</i> <em class="tit">指派承辦單位</em> <span class="desc">主責單位</span></li>
+                                    <li class="stepItem icon004"><i class="eyebrow">STEP 4</i> <em class="tit">檢視與處理</em> <span class="desc">承辦單位</span></li>
+                                    <li class="stepItem icon005"><i class="eyebrow">STEP 5</i> <em class="tit">回覆處理結果</em> <span class="desc">主責單位<br>以電子郵件或留言進行回覆</span></li>
+                                </ul>
+                            </div>
+
+                            <div class="comGroupTop">
+                                <div class="alignR">
+                                    <ul class="opList">
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmBox">
+                                                    <select class="iptSlt" title="檢索分類">
+                                                        <option value="">全部</option>
+                                                        <option value="">標題</option>
+                                                        <option value="">內容</option>
+                                                        <option value="">標題+內容</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmSearch">
+                                                    <input type="text" class="iptText" placeholder="검색어를 입력해주세요." title="輸入關鍵字">
+                                                    <button class="btnSearch">搜尋</button>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="comBoardList">
+                                <table>
+                                    <caption>公告欄列表</caption>
+                                    <colgroup>
+                                        <col style="width:9%;">
+                                        <col style="width:auto;">
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">編號</th>
+                                            <th scope="col">標題</th>
+                                            <th scope="col">申請人</th>
+                                            <th scope="col">發布日期</th>
+                                            <th scope="col">處理狀態</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>   
+                                        <tr>
+                                            <th class="bdType"><span class="listType">3</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">冷氣好像沒有運作。</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="name">洪*東</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorOrange">已受理</span></td>               
+                                        </tr> 
+                                        <tr>
+                                            <th class="bdType"><span class="listType">2</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">列車太晚出發。</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="name">洪*東</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorBlue">處理中</span></td>           
+                                        </tr>
+                                        <tr>
+                                            <th class="bdType"><span class="listType">1</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">列車太晚出發。</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="name">洪*東</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorGray">處理完成</span></td>          
+                                        </tr> 
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            
+                            <div class="comPaging forPc"><a class="start" href="javascript:void(0)">前往第一頁</a> <a class="prev" href="javascript:void(0)">前往上一頁</a><ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                    <li><a href="javascript:void(0)">6</a></li>
+                                    <li><a href="javascript:void(0)">7</a></li>
+                                    <li><a href="javascript:void(0)">8</a></li>
+                                    <li><a href="javascript:void(0)">9</a></li>
+                                    <li><a href="javascript:void(0)">10</a></li>
+                                </ul><a class="next" href="javascript:void(0)">前往下一頁</a> <a class="end" href="javascript:void(0)">前往最後一頁</a></div>
+
+                            <div class="comPaging forMo"><a class="start" href="javascript:void(0)">前往第一頁</a> <a class="prev" href="javascript:void(0)">前往上一頁</a><ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                </ul><a class="next" href="javascript:void(0)">前往下一頁</a> <a class="end" href="javascript:void(0)">前往最後一頁</a></div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">填寫</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>負責單位</dt>
+                                <dd>
+                                    <ul>
+                                        <li>營業開發處</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

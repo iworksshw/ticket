@@ -1,0 +1,102 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "我的优惠券",
+                    menu01: "我的页面",
+                    menu02: "我的优惠券",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="modTab">
+                                <div class="tabSwiper">
+                                    <ul class="tabMenu half">
+                                        <li class="tabItem"><button type="button" class="tabName on" title="选中的标签菜单">持有优惠券</button></li> 
+                                        <li class="tabItem"><button type="button" class="tabName" title="标签菜单">使用/过期记录</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <div class="tabCont on"> 
+                                        <div class="comBtnGroup">
+                                            <div class="alignR moR">
+                                                <div class="btnBox oneOne">
+                                                    <button type="button" class="btn dkLine lg">登记持有优惠券</button>
+                                                </div>
+                                            </div>
+                                        </div>                                        
+                                        <div class="comNoList history">
+                                            <p class="listText">暂无可用优惠券。<br></p>
+                                        </div>                                       
+                                    </div>
+                                    <div class="tabCont">使用/过期记录</div>
+                                </div>
+                            </div>        
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>使用指南</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item">您持有的优惠券可在预订机场铁路直达列车车票时使用。</li>
+                                        <li class="item">如取消／退还使用优惠券的订单，导致优惠券使用被撤销，优惠券将退还至您的账户，并在有效期内可重新使用。</li>
+                                        <li class="item">优惠券的有效期以车票的&ldquo;乘车日期&rdquo;为准。</li>
+                                        <li class="item">您可在&ldquo;登记持有优惠券&rdquo;中登记优惠券号码后使用。</li>
+                                        <li class="item">通过赠送方式获得的优惠券无法再次转赠。</li> 
+                                    </ul>
+                                </div>
+                            </div>                                                 
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

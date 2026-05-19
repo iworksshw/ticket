@@ -1,0 +1,2005 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>공항철도</title>
+
+	<link rel="preload" as="style" href="/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/common/css/style.css" />
+
+	<link rel="stylesheet" href="/common/css/font_tc.css" />
+	<link rel="stylesheet" href="/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/common/css/swiper.css" />
+	<link rel="stylesheet" href="/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/common/js/swiper.js"></script>
+	<script src="/common/js/common.js"></script>
+	<script src="/common/js/tui-date-picker.js"></script>
+	<script src="/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">跳至主內容</a></div>
+<div class="wrap cht"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            
+
+
+            <div class="cptGnb">
+                <div class="gnbArea">
+                    <div class="gnbGroup">
+                        <div class="logoBox">
+                            <div class="logo"><a href="./#"></a></div>
+                            <div class="logoSide"><a href="./#"></a></div>
+                        </div>   
+                        <div class="gnbBox">
+                            <div class="gnbTop">
+                                <div class="gnbTopArea">
+                                    <ul class="depth1Group">
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">登入</a></li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">註冊會員</a></li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name" target="_blank" title="在新視窗開啟">機場鐵路官方網站</a></li>
+                                        <li class="depth1List depth1Btn">
+                                            <button type="button" class="depth1Name" onclick="openPopup2('pop01', event)"><span class="global"></span> <span class="blind">語言與幣別切換</span> <span class="txt">KOR - KRW</span></button>
+                                        </li>     
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="gnbCont">                          
+                                <div class="menuArea">
+                                    <ul class="depth1Group">
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車票</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">車票</p>
+                                                        <p class="subTit">預訂車票，輕鬆又方便。</p>
+                                                    </div>
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預訂車票</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢車票</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票/換票</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用紀錄/查詢收據</a></li>
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                      
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">直達列車</p>
+                                                        <p class="subTit">往返市區與機場的最快速舒適方式。</p>
+                                                    </div>                                                    
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車介紹</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車票價資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車使用指南</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作飯店</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作信用卡</a></li>
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                                                 
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">普通列車</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">普通列車</p>
+                                                        <p class="subTit">從首都圈任何地方都能輕鬆抵達仁川國際機場。</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車介紹</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車票價資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車購票指南</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站服務設施</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站商店</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">即時列車資訊</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">Google街景</a></li>                                                        
+                                                    </ul>  
+                                                </div>  
+                                            </div>                               
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">顧客服務</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">顧客服務</p>
+                                                        <p class="subTit">為您準備的一切服務，立即開始使用。</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">體驗學習</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會議室</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">自行車攜帶指南</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">失物中心</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">簡易誤點證明</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">活動申請</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">廣告洽詢</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">SCAT Reward計畫</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">行銷合作申請</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">消費者導向經營</a></li>                                            
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                                                       
+                                        </li>
+                                        <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">客服中心</a><div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">客服中心</p>
+                                                        <p class="subTit">為提供更佳的服務，我們傾聽您的每一個意見。</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">公告</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">冷暖氣簡易申請</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">顧客意見</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">VOC</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">常見問題</a></li>                                          
+                                                    </ul>  
+                                                </div>  
+                                            </div>                     
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="quickArea">
+                                    <button class="srchBtn" type="button"><img src="/common/images/common/ic_26_srch.svg" alt=""> <span class="blind">選單搜尋 開啟</span></button>
+                                    <button class="cartBtn" type="button"><img src="/common/images/common/ic_26_cart.svg" alt=""> <span class="blind">購物車</span></button>
+                                    <button class="infoBtn" type="button"><img src="/common/images/common/ic_26_info.svg" alt=""> <span class="blind">個人資料</span></button>
+                                </div>
+                                <div class="srchArea">
+                                    <div class="srchBox">
+                                        <div class="srchCont" role="search">
+                                            <label for="srchBox" class="blind">選單搜尋</label>
+                                            <input id="srchBox" class="srchInput" placeholder="메뉴 검색">
+                                            <button class="srchBtn" type="button" aria-label="검색 실행"><img src="/common/images/common/ic_26_srchBtn_b.svg" alt=""></button>
+                                        </div>
+                                        <ul class="srchList">
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車介紹</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車票價資訊</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車購票指南</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車車站資訊</a></li>             
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車服務設施</a></li>     
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車即時資訊</a></li>                           
+                                        </ul>
+                                        <div class="srchClose">
+                                            <button type="button" class="srchCloseBtn"><img src="/common/images/common/ic_44_close_b.svg" alt=""> <span class="blind">選單搜尋 關閉</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sitemapArea">
+                                    <button class="openBtn" aria-expanded="false" type="button"><img src="/common/images/common/ic_26_hamburger.svg" alt="PC完整選單 開啟"></button>
+                                    <button class="moOpenBtn" aria-expanded="false" type="button"><img src="/common/images/common/ic_26_hamburger.svg" alt="手機完整選單 開啟"></button>
+                                    <div class="sitemap">
+                                        <div class="sitemapInner">
+                                            <div class="sitemapCont">
+                                                <div class="sitemapHead">
+                                                    <p class="tit">完整選單</p>
+                                                </div>
+                                                <nav aria-label="사이트맵 전체 메뉴">
+                                                    <div class="depth1Wrap">
+                                                        <ul class="depth1Group">
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">車票</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預訂車票</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢車票</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">有效車票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">合作服務</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票/換票</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">退票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">換票</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用紀錄/查詢收據</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">購買紀錄</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">商品購買紀錄</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                </ul> 
+                                                            </li>
+
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">直達列車</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車介紹</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">直達列車時刻表（平日）</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">直達列車時刻表（假日）</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車票價資訊</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車使用指南</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">購票指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">線上購票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">自動售票機購票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">車站動線指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">查詢車票/搭乘</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">補發車票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">更改車票・商品</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">退票</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">取消商品</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">商品退貨</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">開立收據</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">都心機場航廈使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">都心機場航廈使用流程</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">航空保安自主申報制度</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作飯店</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作信用卡</a></li>
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">普通列車</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車介紹</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車票價資訊</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">普通列車購票指南</a></li>
+                                                                    <li class="depth2List depth2ListInfo"><a href="javascript:void(0)" class="depth2Name">車站資訊</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">首爾站</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">孔德</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">弘益大學</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">數位媒體城</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">麻谷渡口</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">金浦機場</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">桂陽</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">黔岩</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">青羅國際城</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">永宗</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">雲西</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">機場貨物辦公樓</a></li>  
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">仁川機場第一航廈</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">仁川機場第二航廈</a></li>                                                         
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站服務設施</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">服務設施配置</a></li>  
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">無障礙設施現況</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">電動輪椅上車位置</a></li>                                                         
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站商店</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">即時列車資訊</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">Google街景</a></li>                                                        
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">顧客服務</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">體驗學習</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">課程</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">預約</a></li>
+                                                                        </ul>                                                                    
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會議室</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">查詢位置</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">預約</a></li>
+                                                                        </ul>                                                                         
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">自行車攜帶指南</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">使用指南</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">預約</a></li>
+                                                                        </ul>   
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">失物中心</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">簡易誤點證明</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">活動申請</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">廣告洽詢</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">SCAT Reward計畫</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">行銷合作申請</a></li>               
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">消費者導向經營</a><ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">顧客服務憲章</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">CCM概要</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">CCM認證現況</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">CCM主要活動</a></li>
+                                                                        </ul>   
+                                                                    </li>                                                         
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">客服中心</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">公告</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">冷暖氣簡易申請</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">顧客意見</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">VOC</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">常見問題（FAQ）</a></li>                                          
+                                                                </ul>                                                              
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">我的頁面</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">我的AREX</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">體驗學習預約紀錄</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會議室預約紀錄</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">攜帶自行車預約紀錄</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">我的優惠券</a></li>      
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">購物車</a></li>             
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">會員資訊</a></li>                                                               
+                                                                </ul>  
+                                                            </li>                                                        
+                                                        </ul>
+                                                    </div>
+                                                </nav>
+                                                <div class="sitemapFoot">
+                                                    <button class="closeBtn" type="button"><span class="blind">完整選單 關閉</span></button>
+                                                </div>
+                                            </div>                                       
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="moMenuArea">
+                                    <div class="moMenuBox">
+                                        <div class="topBox">
+                                            <button type="button" class="logOutBtn">登出</button>
+                                            <div class="topArea">
+                                                <button class="infoBtn" type="button"><img src="/common/images/common/ic_32_info_w.svg" alt=""> <span class="blind">個人資料</span></button>
+                                                <button class="globalBtn" type="button"><img src="/common/images/common/ic_32_global.svg" alt=""> <span class="blind">語言設定</span></button>
+                                                <button class="MoCloseBtn" type="button"><img src="/common/images/common/ic_32_moClose.svg" alt=""> <span class="blind">手機選單 關閉</span></button>
+                                            </div>
+                                        </div>
+                                        <div class="topMenu" role="menu">
+                                            <div class="topMenuArea">
+                                                <p class="list"><a href="javascript:void(0)"><img src="/common/images/common/ic_24_ticket_cir.svg" alt="">預訂車票</a></p>
+                                                <p class="list"><a href="javascript:void(0)"><img src="/common/images/common/ic_24_myticket_cir.svg" alt="">我的車票</a></p>
+                                            </div>
+                                        </div>
+                                        <div class="midBox">
+
+                                            <div class="srchBox">
+                                                <div class="srchCont" role="search">
+                                                    <label for="srchBox" class="blind">請搜尋選單。</label>
+                                                    <input id="srchBox" class="srchInput" placeholder="메뉴를 검색해보세요.">
+                                                    <button class="srchBtn" type="button" aria-label="검색 실행"><img src="/common/images/common/ic_26_srchBtn_b.svg" alt=""></button>
+                                                </div>
+                                                <ul class="srchList" style="display: none;">
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車介紹</a></li>
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車票價資訊</a></li>
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車購票指南</a></li>
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車車站資訊</a></li>             
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車服務設施</a></li>     
+                                                    <li class="item"><a href="javascript:void(0)"><span class="highlight">普通</span>列車即時資訊</a></li>                           
+                                                </ul>
+                                            </div><!-- <div class="srchBox" role="search">
+                                                <label for="srch" class="blind">메뉴 검색</label>
+                                                <input id="srch" class="srchInput" placeholder="메뉴를 검색해보세요.">
+                                                <button class="srchBtn" type="button" aria-label="검색 실행">
+                                                    <img src="/common/images/common/ic_26_srchBtn_b.svg" alt="">
+                                                </button>
+                                            </div> --><div class="naviBox" role="navigation">
+                                                <div class="naviArea">
+                                                    <button class="naviItem active" data-target="tickets" aria-pressed="true">車票</button>
+                                                    <button class="naviItem" data-target="express" aria-pressed="false">直達列車</button>
+                                                    <button class="naviItem" data-target="regular" aria-pressed="false">普通列車</button>
+                                                    <button class="naviItem" data-target="service" aria-pressed="false">顧客服務</button>
+                                                    <button class="naviItem" data-target="center" aria-pressed="false">客服中心</button>
+                                                    <button class="naviItem" data-target="mypage" aria-pressed="false">我的頁面</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="moMenuBody" role="menu">
+                                            <section id="tickets" class="section">
+                                                <p class="title">車票</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">預訂車票</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">查詢車票</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">有效車票</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">合作服務</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">退票/換票</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">換票</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">使用紀錄/查詢收據</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">購買紀錄</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">商品購買紀錄</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                </ul>
+                                            </section>
+                                            <section id="express" class="section">
+                                                <p class="title">直達列車</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車介紹</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車時刻表</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表（平日）</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">直達列車時刻表（假日）</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車票價資訊</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">直達列車使用指南</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">購票指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">線上購票</a></li>   
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">自動售票機購票</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">車站動線指南</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢車票/搭乘</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">補發車票</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">更改車票・商品</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">退票</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">取消商品</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">商品退貨</a></li>                
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">開立收據</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">都心機場航廈</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">都心機場航廈使用流程</a></li>  
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">航空保安自主申報制度</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">合作飯店</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">合作信用卡</a></li>
+                                                </ul>
+                                            </section>
+                                            <section id="regular" class="section">
+                                                <p class="title">普通列車</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">普通列車介紹</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">普通列車票價資訊</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">列車購票指南</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車站資訊</a><ul class="depth2Group depth2GroupInfo" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">首爾站</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">孔德</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">弘益大學</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">數位媒體城</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">麻谷渡口</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">金浦機場</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">桂陽</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">黔岩</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">青羅國際城</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">永宗</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">雲西</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">機場貨物辦公樓</a></li>  
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">仁川機場第一航廈</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">仁川機場第二航廈</a></li>                                         
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車站服務設施</a><ul class="depth2Group depth2GroupInfo" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">服務設施配置</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">無障礙設施現況</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">電動輪椅上車位置</a></li>                                    
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">車站商店</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">即時列車資訊</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">Google街景</a></li>
+                                                </ul>
+                                            </section>
+                                            <section id="service" class="section">
+                                                <p class="title">顧客服務</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">體驗學習</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">課程</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預約</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">會議室</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">查詢位置</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預約</a></li>                                          
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">自行車攜帶指南</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">使用指南</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">預約</a></li>                     
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">失物中心</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">簡易誤點證明</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">活動申請</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">廣告洽詢</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">SCAT Reward計畫</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">行銷合作申請</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">消費者導向經營</a><ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">顧客服務憲章</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">CCM概要</a></li>     
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">CCM認證現況</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">CCM主要活動</a></li>                     
+                                                        </ul>  
+                                                    </li>
+                                                </ul>
+                                            </section>
+                                            <section id="center" class="section">
+                                                <p class="title">客服中心</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">公告</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">冷暖氣簡易申請</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">顧客意見</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">VOC</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">常見問題（FAQ）</a></li>
+                                                </ul>
+                                            </section>
+                                            <section id="mypage" class="section">
+                                                <p class="title">我的頁面</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">我的AREX</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">體驗學習預約紀錄</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">會議室預約紀錄</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">攜帶自行車預約紀錄</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">我的優惠券</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">購物車</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">會員資訊</a></li>
+                                                </ul>
+                                            </section>
+                                        </div>                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                       
+                    </div>
+                </div>
+            </div>
+
+
+
+<!-- 팝업 열기 버튼 예시 -->
+<!-- <button onclick="openPopup2('sample01', event)">팝업 열기</button> -->
+<div id="pop01" class="modPopupS s">
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea">
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopCloseS" onclick="closePopup2('pop01');">關閉</button>
+                    <div class="popTitle">選擇語言與幣別</div>
+                    <div class="popCont">
+                        <div class="comLog">
+                            <div class="fnCont">
+                                <div class="fnGroup">
+                                    <div class="labelBox">
+                                        <label for="lang">語言</label>
+                                    </div>
+                                    <div class="frmGroup">
+                                        <select name="lang" id="lang" class="iptSlt lg">
+                                            <option value="" disabled selected>語言</option> 
+                                            <option value="">韓文</option>
+                                            <option value=""></option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="fnGroup">
+                                    <div class="labelBox">
+                                        <label for="money">幣別</label>
+                                    </div>                            
+                                    <div class="frmGroup">
+                                        <select name="money" id="money" class="iptSlt lg">
+                                            <option value="" disabled selected>KRW</option>
+                                            <option value="">KRW</option>
+                                            <option value=""></option>
+                                        </select>                                    
+                                    </div>
+                                </div>
+                            </div>                        
+                        </div>
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">取消</button>
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>              
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                
+
+<div class="cptSubTop">
+    <div class="subTopArea">
+        <div class="comBreadCrumb">
+            <div class="bcArea">
+                <ul class="bcList">
+                    <li class="bcItem"><a href="/main">首頁</a></li>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">직통열차</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">車票</a></li>
+                                    <li><a href="javascript:void(0)">直達列車</a></li>
+                                    <li><a href="javascript:void(0)">普通列車</a></li>
+                                    <li><a href="javascript:void(0)">顧客服務</a></li>
+                                    <li><a href="javascript:void(0)">客服中心</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li><li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">직통열차 이용안내</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">直達列車介紹</a></li>
+                                    <li><a href="javascript:void(0)">直達列車時刻表</a></li>
+                                    <li><a href="javascript:void(0)">直達列車票價資訊</a></li>
+                                    <li><a href="javascript:void(0)">直達列車購票指南</a></li>
+                                    <li><a href="javascript:void(0)">都心機場航廈</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li> </ul>
+            </div>
+        </div>
+
+        <div class="comSubTitle">
+            <div class="subTitleArea">
+                <h1>직통열차 이용안내</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 직통열차 이용안내 -->
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    此為使用指南頁面。請參考機場鐵路提供的相關資訊。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modTab">
+                        <div class="tabSwiper swiper-container toTab">
+                            <ul class="swiper-wrapper tabMenu tab12">
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="선택 된 탭메뉴">購票須知</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">線上購票</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">售票機購票</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">前往本處的路線</button></li> <!-- 20260128 수정 -->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">驗票／乘車</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">補票服務</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">車票・商品變更</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">退票服務</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">商品取消訂單</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">商品退貨</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">開立收據</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+                                <div class="comTitH2">
+                                    <h2>直通列車車票線上預訂</h2>
+                                </div>
+
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <div class="imgTit">直通列車車票線上預訂</div>
+                                            <img src="/common/images/contents/cont_cht_02_04_001.png" alt="PC 및 모바일 홈페이지에서 온라인 예매를 할 수 있다고 알려주는 이미지로 PC메인 화면을 보여주고 있다.">
+                                        </div>
+                                        <div class="imgArea">
+                                            <div class="imgTit">機場鐵路直通列車APP</div>
+                                            <img src="/common/images/contents/cont_02_04_002.png" alt="공항철도 직통열차 APP(App Store, Google Play)에서 온라인 예매를 할 수 있다고 알려주는 이미지로 APP화면들을 보여주고 있다.">
+                                        </div>                                       
+                                    </div>
+                                </div>
+
+                                <!-- 20260128 추가 -->                                
+                                <div class="comTitH2">
+                                    <h2>直通列車車票現場預訂</h2>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>自動售票機使用方式</h4>
+                                </div>
+                                <div class="comBasicText">
+                                    <ul class="bList">
+                                        <li class="listItem">首爾站：機場鐵路首爾站地下2層​</li>
+                                        <li class="listItem">仁川機場第一航廈站：仁川機場第一客運航廈地下1樓交通中心​</li>
+                                        <li class="listItem">仁川機場第二航廈站：仁川機場第二客運航廈地下1樓交通中心​</li>
+                                    </ul>
+                                </div>
+                                <!-- //20260128 추가 -->
+
+                                <!-- 20260128 삭제
+                                <div class="comTitH2">
+                                    <h2>直通列車車票現場預訂</h2>
+                                </div>
+
+                                <div class="comImgWrap col3">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_003.png" alt="서울역 지하 2층 고객안내센터(Infomation cener) 사진">
+                                            <p class="imgTxt">首爾車站地下二層</p>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_004.png" alt="인천공항 1터미널 교통센터 지하 1층 예매하는 곳에서 담당자와 이야기 나누고 있는 고객들">
+                                            <p class="imgTxt">仁川機場第一航廈交通中心地下1樓</p>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_005.png" alt="인천공항 2터미널 교통센터 지하 1층 예매하는 곳에서 담당자와 이야기를 나누고 있는 고객들">
+                                            <p class="imgTxt">仁川機場第二航廈交通中心地下1樓</p>
+                                        </div>                                       
+                                    </div>
+                                </div> -->
+
+                                <div class="comTitH2">
+                                    <h2>信用卡使用指南</h2>
+                                </div>
+                                <div class="comBasicText">
+                                    <p class="bText">為方便購買直通列車車票，可使用各類國內及海外發行的信用卡進行支付。</p>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>국내발행 신용카드</h4>
+                                </div>
+                                <div class="comImgWrap col4">
+                                    <div class="imgGroup card">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_006.png" alt="KB국민카드 로고">
+                                            <p class="imgTxt">KB Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_007.png" alt="롯데카드 로고">
+                                            <p class="imgTxt">LOTTE CARD</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_008.png" alt="삼성카드 로고">
+                                            <p class="imgTxt">SAMSUNG CARD</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_009.png" alt="하나카드 로고">
+                                            <p class="imgTxt">Hana Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_010.png" alt="현대카드 로고">
+                                            <p class="imgTxt">Hyundai Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_011.png" alt="비씨카드 로고">
+                                            <p class="imgTxt">BC Card</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_012.png" alt="신한카드 로고">
+                                            <p class="imgTxt">Shinhan Card</p>
+                                        </div>                                  
+                                    </div>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>海外發行的信用卡</h4>
+                                </div>
+                                <div class="comImgWrap col4">
+                                    <div class="imgGroup card">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_013.png" alt="비자카드 로고">
+                                            <p class="imgTxt">VISA</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_014.png" alt="마스터카드 로고">
+                                            <p class="imgTxt">Mastercard</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_015.png" alt="JCB카드 로고">
+                                            <p class="imgTxt">JCB</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_016.png" alt="다이너스클럽카드 로고">
+                                            <p class="imgTxt">Diners Club International</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_017.png" alt="아메리칸익스프레스카드 로고">
+                                            <p class="imgTxt">American Express</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_018.png" alt="유니온페이카드(은련카드) 로고">
+                                            <p class="imgTxt">UnionPay</p>
+                                        </div>                                  
+                                    </div>
+                                </div>
+                                
+                                <div class="comTitH4">
+                                    <h4>簡易支付（限線上使用）</h4>
+                                </div>
+                                <div class="comImgWrap col4">
+                                    <div class="imgGroup card">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_019.png" alt="KAKAO PAY 로고">
+                                            <p class="imgTxt">KAKAO PAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_020.png" alt="PAYCO 로고">
+                                            <p class="imgTxt">PAYCO</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_021.png" alt="ALIPAY 로고">
+                                            <p class="imgTxt">ALIPAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_022.png" alt="WECHAT PAY 로고">
+                                            <p class="imgTxt">WECHAT PAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_023.png" alt="KB PAY 로고">
+                                            <p class="imgTxt">KB PAY</p>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_024.png" alt="SAMSUNG PAY 로고">
+                                            <p class="imgTxt">SAMSUNG PAY</p>
+                                        </div>                                    
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="tabCont">
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_025.png" class="imgPC" alt="승차권 예약 페이지에서 출발역, 도착역, 날짜 선택칸에서 출발역을 클릭하고 있는 이미지">
+                                            <img src="/common/images/contents/cont_cht_02_04_025_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">01. 起始車站選擇</div>
+                                            <ul class="imgTxtList">
+                                                <li>列車查詢可透過主畫面或車票預約選單進行查詢。</li>
+                                                <li>出發車站可選擇首爾站、仁川機場第一航廈、仁川機場第二航廈其中一處。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_026.png" class="imgPC" alt="승차권 예약 방법 - 도착역 선택" aria-describedby="cont_cht_02_04_026"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_026" class="blind">
+                                                열차역 선택 팝업에서 상단에 서울역, 인천공항 1터미널, 인천공항 2터미널을 선택하는 칸을 클릭하고 있고, 그 아래에 "항공권에 표시된 터미널 정보를 확인하여 선택하시기 바랍니다." 라는 문구와 인천공항 1터미널 - 아시아나, 제주, 티웨이, 이스타 항공 등이 있음을 보여주는 리스트와 인천공항 2터미널 - 대한, 진, 에어, klm네덜란드 항공 등이 있음을 보여주는 리스트가 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_026_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">02. 選擇抵達車站</div>
+                                            <ul class="imgTxtList">
+                                                <li>若出發車站為首爾站，可選擇仁川機場第一航廈或仁川機場第二航廈。</li>
+                                                <li>若出發站為仁川機場第一航廈或第二航廈，抵達站將自動設定為首爾站。</li>
+                                                <li>若抵達站為仁川機場航廈，請確認機票標示之航空公司後選擇抵達站。</li>
+                                            </ul>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_027.png" class="imgPC" alt="승차권 예약 방법 - 출발일/시간 선택" aria-describedby="cont_cht_02_04_027"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_027" class="blind">
+                                                열차시간 선택 팝업에서 연도, 달, 출발일 날짜를 선택하여 클릭하고 있고, 그 아래에 시간선택 칸에서 04시, 05시, 06시, 07시, 08시, 09시 등 시간을 선택하는 칸이 있고, 하단부에 취소 및 확인 버튼이 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_027_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">03. 選擇出發日期/時間</div>
+                                            <ul class="imgTxtList">
+                                                <li>出發日期查詢範圍為今日（當前日期）起至最多兩個月內。</li>
+                                                <li>列車出發時間可查詢當前日期當前時間之後的時段。</li>
+                                                <li>系統將顯示該日期內可查詢的列車班次。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_028.png" class="imgPC" alt="승차권 예약 방법 - 예약인원수 선택" aria-describedby="cont_cht_02_04_028"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_028" class="blind">
+                                                탑승인원 선택 팝업에서 어른(13세 이상), 어린이(만6세~만12세) 각각 숫자를 정할수 있는 - 와 + 버튼이 있으며, 그 아래에 주의사항이 적혀 있습니다.
+                                                "1.예약인원은 어른, 어린이를 포함하여 총 12명까지 선택 가능합니다. 2.어린이는 탑승일 기준 만 6세 ~ 만 12세까지 입니다. 3.보호자 1인이 동반하는 유아가 1인을 초과하거나 좌석이 필요한 경우 어린이로 승차권을 구매하셔야 합니다. 4.휠체어 좌석은 현장구매만 가능합니다."
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_028_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">04. 選擇預約人數</div>
+                                            <ul class="imgTxtList">
+                                                <li>預約人數最多可選擇12人，包含成人與兒童。</li>
+                                                <li>兒童定義為搭乘當日年滿6歲至12歲者。</li>
+                                                <li>若由一名監護人陪同的幼兒超過1名，或需佔用座位時，須購買兒童票。</li>
+                                            </ul>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_029.png" class="imgPC" alt="승차권 예약 방법 - 열차조회 및 선택" aria-describedby="cont_cht_02_04_029"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_029" class="blind">
+                                                "여행정보를 확인하고, 열차를 선택해 주세요." 타이틀이 상단부에 보여지고 있고 그 아래에 열차번호, 출발역(시간) -> 소요시간 -> 도착역(시간), 예약버튼(매진임박을 알리는 뱃지)를 보여주는 컨텐츠가 리스트 형태로 보여지고 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_029_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">05. 列車查詢與選擇</div>
+                                            <ul class="imgTxtList">
+                                                <li>根據所選條件查詢列車資訊。</li>
+                                                <li>僅顯示該日期範圍內的列車班次。</li>
+                                                <li>當剩餘座位數低於30個時，將顯示「即將售罄」標章。</li>
+                                                <li>若無空位時，將顯示「售罄」標章。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_030.png" class="imgPC" alt="승차권 예약 방법 - 좌석 선택 및 변경" aria-describedby="cont_cht_02_04_030"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_030" class="blind">
+                                                좌석변경 팝업에서 1호차(좌석수) ~ 6호차(좌석수)를 선택 할 수 있는 탭 버튼이 있고, 그 아래에 1열 선택불가 칸 + 1d~13d, 2열 1c~13c, 통로(2열과 3열 사이), 3열 1b~13b, 4열 1a~13a + 선택불가 칸의 좌석이 있습니다. 숫자 1~7는 역방향이고 숫자 8~13는 순방향을 나타냅니다. 그리고 그 아래에 선택좌석과 선택한 좌석을 알려주는 정보가 보여지고 있고, 그 아래에 취소 및 확인 버튼이 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_030_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">06. 更換座位</div>
+                                            <ul class="imgTxtList">
+                                                <li>可選擇您想要的座位進行更換。</li>
+                                                <li>若需更換車廂，必須先解除所有座位預訂方能移動。</li>
+                                            </ul>
+                                        </div>    
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_031.png" class="imgPC" alt="승차권 예약 방법 - 할인 목록 선택" aria-describedby="cont_cht_02_04_031"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_031" class="blind">
+                                                할인선택 팝업에서 상단부에는 선택호차, 선택좌석이 있고 운임 가격 - 할인 가격 = 결제금액 가격이 보여지고 있습니다. 그 아래에는 테이블 형태의 할인 버튼과 설명이 보여지고 있습니다.
+                                                1.체크박스&어른(할인없음) - 설명없음
+                                                2.체크박스&어린이 - 탑승일 기준 만 6세 ~ 만 12세
+                                                3.체크박스&경로 - 신분증
+                                                4.체크박스&장애인 - 시·군·구청장 발행 복지카드&국가·지방자치단체가 발급한 장애인등록증/장애인증명서
+                                                5.체크박스&국가유공자 - 국가보훈처 발행 유공자증&국가보훈처 발행 5.18 민주유공자
+                                                6.체크박스&교환번호 - 교환번호 13자리 입력 칸과 인증버튼
+                                                7.체크박스&교환번호 - 교환번호 13자리와 취소버튼
+                                                8.체크박스&할인쿠폰(회원) - 쿠폰 종류를 선택하는 칸
+                                                9.체크박스&할인쿠폰 - 교환번호 8자리 입력 칸과 인증버튼
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_031_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">07. 折扣選擇</div>
+                                            <ul class="imgTxtList">
+                                                <li>若持有優惠券或禮券編號，或具備合作折扣卡，即可選擇折扣方案。</li>
+                                                <li>可選擇公共折扣（兒童、長者、身心障礙者、國家有功人士）。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_032.png" class="imgPC" alt="승차권 예약 방법 - 공항철도 추천 상품 선택" aria-describedby="cont_cht_02_04_032"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_032" class="blind">
+                                                추천상품 페이지에서 "라인프렌즈 한복 세트형 티머니카드" 이미지가 왼쪽에 있고, 오른쪽에는 5,000원 충전된 할인 교통카드, 원래 가격, 할인 된 가격, 기간할인을 알리는 텍스트와 함께 마감 날짜와 재고 개수를 보여주고 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_032_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">08. 機場鐵路推薦商品 </div>
+                                            <ul class="imgTxtList">
+                                                <li>推薦商品中將列出商品清單。</li>
+                                                <li>點擊欲購買的商品以查看商品詳細內容。</li>
+                                                <li>選擇商品的選項或數量。</li>
+                                                <li>點擊「加入購物車」按鈕將商品放入購物車。</li>
+                                            </ul>
+                                        </div>   
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_033.png" class="imgPC" alt="승차권 예약 방법 - 상품 선택" aria-describedby="cont_cht_02_04_033"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_033" class="blind">
+                                                운임 가격, 할인 가격이 상단부에 보여지고 있고, "상품" 타이틀과 함께 5,000원 충전된 교통카드&삭제 아이콘이 있고, 그 오른쪽으로 -와+버튼으로 수량 조절 버튼과 가격을 알려주는 텍스트가 있고 그 아래에 상품 총 가격이 보여지고 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_033_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">09. 商品加入購物車</div>
+                                            <ul class="imgTxtList">
+                                                <li>已加入的商品會顯示於乘車券清單底部。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_034.png" class="imgPC" alt="승차권 예약 방법 - 장바구니 확인" aria-describedby="cont_cht_02_04_034"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_034" class="blind">
+                                                "선택한 열차를 장바구니에 담았습니다. 장바구니로 이동 하시겠습니까? 20분 안에 결제하셔야 승차권 예약이 완료됩니다." 텍스트 아래에 열차추가선택 및 장바구니로 이동 버튼이 있는 팝업창입니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_034_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">10. 購物車</div>
+                                            <ul class="imgTxtList">
+                                                <li>將選定的列車加入購物車，即可一次結帳多個行程。</li>
+                                                <li>請於20分鐘內完成付款，方能完成車票預訂。</li>
+                                            </ul>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_035.png" class="imgPC" alt="승차권 예약 방법 - 결제 방법 선택" aria-describedby="cont_cht_02_04_035"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_035" class="blind">
+                                                "결제 방법" 타이틀 아래에 신용카드, 간편결제를 선택하는 체크박스가 있고, 그 아래에 본인 카드의 정보(카드별명, 카드번호)를 보여주는 칸과 직접입력 추가 칸이 있는 슬라이드 기능이 있는 컨텐츠가 있습니다. 그 아래에 카드구분 - 체크박스&국내 발급카드 또는 체크박스&해외 발급카드 선택하는 칸이 있고, 카드번호 - 0000-0000-0000-00000 를 보여주는 테이블이 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_035_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">11. 付款方式</div>
+                                            <ul class="imgTxtList">
+                                                <li>可使用信用卡或簡易支付方式付款。</li>
+                                                <li>註冊常用卡片後，即可快速便捷地完成付款。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_036.png" class="imgPC" alt="승차권 예약 방법 - 승차권 확인" aria-describedby="cont_cht_02_04_036"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_036" class="blind">
+                                                승차권 보기 팝업에서 상단부에 현재페이지/전체페이지를 알려주고 있습니다. 그 아래에 출발일 직통열차 승차권(express ticket), arex 로고가 있고, 그 아래에 출발역(시간)->도착역(시간)와 qr코드(인쇄완료)&관련 번호가 있고, 그 아래에 예약호차와 예약좌석이 보여지고 있습니다. 또한 그 아래에 어른, 열차번호, 방향이 나와있고 "열차 출발시각 3분 전 까지 승강장에 도착하셔야 합니다. (Arrive at the platform at least 3 minutes before departure time.)" 라는 텍스트가 있습니다. 가장 아래에는 5천원 충전된 교통카드/옵션1,옵션1(개수)를 알려주는 칸이 있고, 가장 아래에 닫기 및 인쇄 버튼이 있습니다.
+                                            </p>                                            
+                                            <img src="/common/images/contents/cont_cht_02_04_036_m.png" class="imgMO" alt="">
+                                            <div class="imgTit">12. 驗票流程</div>
+                                            <ul class="imgTxtList">
+                                                <li>已付款車票將生成QR碼。</li>
+                                                <li>請確認顯示QR碼的車票，於閘門掃描QR碼後即可通過並登車。</li>
+                                            </ul>
+                                        </div>                                    
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="tabCont">
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup g60">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_037.png" aria-describedby="cont_cht_02_04_037" alt="직통열차 언어선택(한글,영어,중문,일본어)"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_037" class="blind">
+                                                발매기 내 승차권 구매화면 중 언어 선택화면으로 한글,영어,중문,일본어로 되어있다. 
+                                                화면 내 타이틀은 직통열차이며 서울역에서 인천공항1터미널역까지는 43분 소요되고 인천공항2터미널역까지는 51분 소요되며 
+                                                인천공항1터미널역에서 인천공항2터미널역까지는 8분 소요됨을 나타내고 있다.
+                                            </p>
+                                            <!-- <img src="/common/images/contents/cont_cht_02_04_037_m.png" class="imgMO" aria-describedby="cont_cht_02_04_037_m" alt="">
+                                            <p id="cont_cht_02_04_037_m" class="blind">
+                                                발매기 내 승차권 구매화면 중 언어 선택화면으로 한글,영어,중문,일본어로 되어있다. 
+                                                화면 내 타이틀은 직통열차이며 서울역에서 인천공항1터미널역까지는 43분 소요되고 인천공항2터미널역까지는 51분 소요되며 
+                                                인천공항1터미널역에서 인천공항2터미널역까지는 8분 소요됨을 나타내고 있다.
+                                            </p> -->
+                                            <div class="imgTit">01. 語言選擇</div>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_038.png" aria-describedby="cont_cht_02_04_038" alt="도착역 선택"><!-- 20251217 수정 -->
+                                            <p id="cont_cht_02_04_038" class="blind">
+                                                도착역을 선택하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 도착역이 선택되어 있다. 
+                                                상단 타이틀(도착역 선택)옆에는 남은 시간(15:48)이 표시되어 있다. 
+                                                도착역은 인천공항1터미널(항공사 : 아시아나, 제주에어, 티웨이, 에어서울, EASTAR'JET, 더보기)과 인천공항2터미널(코리안에어, 에어프랑스, 진에어, KLM, DELTA, 더보기)중 고를 수 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "도착역을 선택하여 주십시오."라는 문구가 있다.
+                                            </p>
+                                            <!-- <img src="/common/images/contents/cont_cht_02_04_038_m.png" class="imgMO" aria-describedby="cont_cht_02_04_038_m" alt="">
+                                            <p id="cont_cht_02_04_038_m" class="blind">
+                                                도착역을 선택하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 도착역이 선택되어 있다. 
+                                                상단 타이틀(도착역 선택)옆에는 남은 시간(15:48)이 표시되어 있다. 
+                                                도착역은 인천공항1터미널(항공사 : 아시아나, 제주에어, 티웨이, 에어서울, EASTAR'JET, 더보기)과 인천공항2터미널(코리안에어, 에어프랑스, 진에어, KLM, DELTA, 더보기)중 고를 수 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "도착역을 선택하여 주십시오."라는 문구가 있다.
+                                            </p> -->
+                                            <div class="imgTit">02. 到達車站選擇</div>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_039.png" aria-describedby="cont_cht_02_04_039" alt="출발열차 선택"><!-- 20251217 수정 -->
+                                            <div id="cont_cht_02_04_039" class="blind">
+                                                <p>열차선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 열차선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다.
+                                                상단 타이틀(열차선택)옆에는 남은 시간(15:48)이 표시되어 있다.
+                                                메인에는 열차선택하는 테이블 화면이 있다. 버튼이 있으나 이미지이므로 조작되지 않는다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "출발열차를 선택하여 주십시오."라는 문구가 있다.
+                                                </p>
+                                                <table>
+                                                    <caption>출발시각, 도착시각, 잔여좌석, 열차번호, 지연 및 선택이 포함된 표</caption>
+                                                    <thead>
+                                                        <tr><td>출발시각</td><td>도착시각</td><td>잔여좌석</td><td>열차번호</td><td>지연</td><td>선택</td></tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr><td>16:10</td><td>16:53</td><td>247</td><td>A1031</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>16:50</td><td>17:34</td><td>247</td><td>A1033</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>17:30</td><td>18:13</td><td>247</td><td>A1035</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:10</td><td>18:53</td><td>247</td><td>A1037</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:50</td><td>19:33</td><td>247</td><td>A1039</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>19:30</td><td>20:13</td><td>247</td><td>A1041</td><td>-</td><td>선택</td></tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_cht_02_04_039_m.png" class="imgMO" aria-describedby="cont_cht_02_04_039_m" alt="">
+                                            <div id="cont_cht_02_04_039_m" class="blind">
+                                                <p>열차선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 열차선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다.
+                                                상단 타이틀(열차선택)옆에는 남은 시간(15:48)이 표시되어 있다.
+                                                메인에는 열차선택하는 테이블 화면이 있다. 버튼이 있으나 이미지이므로 조작되지 않는다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "출발열차를 선택하여 주십시오."라는 문구가 있다.
+                                                </p>
+                                                <table>
+                                                    <caption>출발시각, 도착시각, 잔여좌석, 열차번호, 지연 및 선택이 포함된 표</caption>
+                                                    <thead>
+                                                        <tr><td>출발시각</td><td>도착시각</td><td>잔여좌석</td><td>열차번호</td><td>지연</td><td>선택</td></tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr><td>16:10</td><td>16:53</td><td>247</td><td>A1031</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>16:50</td><td>17:34</td><td>247</td><td>A1033</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>17:30</td><td>18:13</td><td>247</td><td>A1035</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:10</td><td>18:53</td><td>247</td><td>A1037</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>18:50</td><td>19:33</td><td>247</td><td>A1039</td><td>-</td><td>선택</td></tr>
+                                                        <tr><td>19:30</td><td>20:13</td><td>247</td><td>A1041</td><td>-</td><td>선택</td></tr>
+                                                    </tbody>
+                                                </table>
+                                            </div> -->
+                                            <div class="imgTit">03. 列車選擇</div>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_040.png" aria-describedby="cont_cht_02_04_040" alt="인원(어른, 어린이) 선택"><!-- 20251217 수정 -->
+                                            <div id="cont_cht_02_04_040" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 인원선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 선택되어있다.
+                                                상단 타이틀(인원선택)옆에는 남은 시간(15:49)이 표시되어 있다.
+                                                어른(만 13세 이상)은 최대 8매, 어린이(만6세~12세)는 최대 4매까지 구매가능하다.
+                                                아래 문구에는 "어린이는 2010-10-05 이후부터 2017-10-04 이전 출생자입니다. 유아에게 좌석이 필요한 경우에는 어린이 표를 구매하십시오"라고 되어있다. 그아래 확인버튼이 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차인원을 선택한 후 확인버튼을 눌러주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_cht_02_04_040_m.png" class="imgMO" aria-describedby="cont_cht_02_04_040_m" alt="">
+                                            <div id="cont_cht_02_04_040_m" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 인원선택이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 선택되어있다.
+                                                상단 타이틀(인원선택)옆에는 남은 시간(15:49)이 표시되어 있다.
+                                                어른(만 13세 이상)은 최대 8매, 어린이(만6세~12세)는 최대 4매까지 구매가능하다.
+                                                아래 문구에는 "어린이는 2010-10-05 이후부터 2017-10-04 이전 출생자입니다. 유아에게 좌석이 필요한 경우에는 어린이 표를 구매하십시오"라고 되어있다. 그아래 확인버튼이 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차인원을 선택한 후 확인버튼을 눌러주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div> -->
+                                            <div class="imgTit">04. 人數選擇（成人、兒童）</div>
+                                        </div> 
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_041.png" aria-describedby="cont_cht_02_04_041" alt="결제(현금,카드) 선택"><!-- 20251217 수정 -->
+                                            <div id="cont_cht_02_04_041" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:52)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "현금이나 신용카드를 넣어주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_cht_02_04_041_m.png" class="imgMO" aria-describedby="cont_cht_02_04_041_m" alt="">
+                                            <div id="cont_cht_02_04_041_m" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:52)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "현금이나 신용카드를 넣어주십시오."라는 문구가 있다.
+                                                </p>
+                                            </div> -->
+                                            <div class="imgTit">05. 付款（現金、信用卡）</div>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_042.png" aria-describedby="cont_cht_02_04_042" alt="승차권 및 영수증 수령 확인"><!-- 20251217 수정 -->
+                                            <div id="cont_cht_02_04_042" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:53)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                영수증발행 버튼이 나타나있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차권을 반드시 가져가십시오."라는 문구가 있다.
+                                                </p>
+                                            </div>
+                                            <!-- <img src="/common/images/contents/cont_cht_02_04_042_m.png" class="imgMO" aria-describedby="cont_cht_02_04_042_m" alt="">
+                                            <div id="cont_cht_02_04_042_m" class="blind">
+                                                <p>인원선택을 하는 화면이며 도착역/열차선택/인원선택/죄석선택/구매방식/결제금액이라는 탭중에 결제금액이 선택되어 있다. 
+                                                도착역 탭에는 인천공항1터미널이 결정되어 있다. 열차선택 탭에는 16:10 - A1031 열차가 결정되어있다. 인원선택은 어른1명 좌석은 2-8D 구매방식은 일반승차권이 결정되어 있다.
+                                                상단 타이틀(결제)옆에는 남은 시간(15:53)이 표시되어 있다.
+                                                운임 11,000원, 합계금액 11,000원, 투입금액 0원, 거스름돈 0원이 표시되고 있다.
+                                                영수증발행 버튼이 나타나있다.
+                                                하단에 이전과 처음으로 갈수있는 버튼이 있다.
+                                                최하단에는 "승차권을 반드시 가져가십시오."라는 문구가 있다.
+                                                </p>
+                                            </div> -->
+                                            <div class="imgTit">06. 領取乘車票及收據</div>
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 역 이동 동선안내 -->
+                            <div class="tabCont">
+
+                                <!-- 20260128 추가 -->
+                                <div class="comImgWrap">
+                                    <div class="imgGroup">
+                                        <div class="imgArea noBdr">
+                                            <img src="/common/images/contents/cont_02_04_043.png" alt="인천공항 도착층에서 공항철도 찾아오시는 길">
+                                        </div>
+                                        <div class="imgArea noBdr">
+                                            <img src="/common/images/contents/cont_02_04_044.png" alt="서울역 KTX, 외부 출구에서 공항철도 직통열차 찾아오시는 길">
+                                        </div>
+                                        <div class="imgArea noBdr">
+                                            <img src="/common/images/contents/cont_02_04_045.png" alt="서울역 1,4호선, GTX에서 공항철도 직통열차 찾아오시는 길">
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- //20260128 추가 -->
+                                
+                                <!-- 20260128 위 내용으로 교체
+                                <div class="tabInTab freeW">
+                                    <div class="inTabSwiper swiper-container">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName on" title="선택 된 탭 내 탭메뉴">首爾</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">仁川機場第一航廈</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">仁川機場第二航廈</button></li>
+                                        </ul>
+                                    </div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on">
+                                            
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_043.png" aria-describedby="cont_cht_02_04_043" alt="서울역 승차객 b2 동선안내">
+                                                        <div id="cont_cht_02_04_043" class="blind">
+                                                            <p>서울역 승차객-B2<br>
+                                                                A.직통열차 승카게이트 진입 후 엘리베이터나 에스컬레이터를 이용하면 직통열차 승강장(지하7층, B7)으로 이동할 수 있습니다.<br>
+
+                                                                이미지 설명 : 상단좌측엔 직통열차 승차게이트를 지나면 좌측에 엘리베이터, 우측에 에스컬레이터가 있다. 상단 중앙엔 AREX인포메이션이 있으며 우측엔 출국심사장과 도심공항터미널 전용게이트(입구/출구)가 있다. 
+                                                                직통열차 승차게이트 옆과 도심공항터미널 전용게이트 열에는 직통열차 자동발매기가 있다. 좌측에 엘리베이터와 1층에서 지하2층으로 내려오는 에스컬레이터가 있으며 우측에는 지하 3층으로 내려가는 에스컬레이터가 있다.<br>
+
+                                                                설명 : 도심공항터미널(코리안에어, 아시아나 항공, 제주에어, 티웨이, EASTAR'JET, 진에어) 출구로 나와 직진하여 직통열차 자동발매기를 지나면 우측에 진통열차 승차게이트가 있으며, 
+                                                                게이트를 지나 좌측에 엘리베이터나 우측에 에스컬레이터를 타고 지하 7층까지 갈 수 있습니다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_044.png" aria-describedby="cont_cht_02_04_044" alt="서울역 하차객 b3 동선안내">
+                                                        <div id="cont_cht_02_04_044" class="blind">
+                                                            <p>서울역 하차객-B3<br>
+                                                                이미지 설명 : 중앙 좌에서 우측으로 선이 그어져 있고(지나갈 수 없음) 선의 중좌와 중우에 하차게이트가 있다. 선위를 기준으로 좌측에 엘리베이터(A)가 있고 위쪽에 에스컬레이터(A)가 있어 지하7층에서 지하3층으로 올라올 수 있다.
+                                                                선의 아래쪽으로 좌하에는 일반열차 자동발매기(B)가 있고 게이트 좌/우 두개 사이에도 자동발매기가 있다. 좌측 게이트아래, 좌하 자동발매기 우하쪽에 AREX인포메이션이 있다. 
+                                                                노란색 선으로 엘리베이터 및 에스컬레이터를 타고 직통열차 도착여객이 하차게이트를 통해 나가는 방향을 그리고 있다.<br>
+
+                                                                A. 지하 3층(B3) 도착 후 게이트로 나가서 지상2층으로 이동하시면 KTX를 이용할 수 있습니다.<br>
+                                                                B. 지하철 이용고객은 자동발매기에서 1회용 교통카드를 구매후 이용할 수 있습니다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_045.png" aria-describedby="cont_cht_02_04_045" alt="서울역 b7 승강장 동선안내">
+                                                        <div id="cont_cht_02_04_045" class="blind">
+                                                            <p>서울역 B7 승강장-B7<br>
+                                                                이미지 설명 : 직통열차 승강장이 좌우에 펼쳐저 있으며 우측상단에 우측이 인천공항1터미널 방향임을 나타내고 있다.
+                                                                승강장 중앙에는 엘리베이터가 2기가 있고 엘리베이터 좌우에 에스컬레이터가 있다. 승강장 하단에는 열차가 대기해 있으며 1호차(좌)~6(우)호차까지 있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_046.png" aria-describedby="cont_cht_02_04_046" alt="인천공항1터미널역 승차객 b1 동선안내">
+                                                        <div id="cont_cht_02_04_046" class="blind">
+                                                            <p>인천공항1터미널역 승차객-B1<br>
+                                                                이미지 설명 : 교통센터를 표현하고 있다.
+                                                                교통센터의 좌상에는 일반열차(동편) 승차게이트와 인포메이션이 있고, 우상에는 직통열차(서편) 승차가이트가 있다. 직통열차 승차게이트 내부에 엘리베이터와 지하4층으로 가는 에스컬레이터가 있다. 
+                                                                직통열차 승차게이트 옆에는 직통열차 자동발매기가 있다.
+                                                                중앙에는 CGV가 있고 중앙 하단에는 입구가 있는데 공항터미널로 출국장3F, 입국장1F표시가 되어있다. 노란색 화살표 선으로 중앙 하단에 입구에서부터 우측 상단 직통열차 승차게이트까지 가는 길을 표시하고 있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_047.png" aria-describedby="cont_cht_02_04_047" alt="인천공항1터미널역 승차객 b4 승강장 동선안내">
+                                                        <div id="cont_cht_02_04_047" class="blind">
+                                                            <p>인천공항 1터미널역 B4승강장-B4<br>
+                                                                이미지 설명 : 열차승강장을 나타내는 이미지. 중앙에 좌에서 우로 열차 승강장이 있다. 승강장 좌측으로는 서울역방향이며 우측으로는 인천공항2터미널 방향이다.
+                                                                승강장의 좌측은 일반열차 승강장이며 중앙(A)에는 엘리베이터와 에스컬레이터가 있으며 우측에는 직통열차 승강장이 있다.
+                                                                승강장 아래 중앙에는 좌측부터 우측까지 1~6호차가 그려져 있다. 중앙(A)부분 바로 아래는 3호차가 있고 1~2호차는 일반열차 승강장쪽으로 넘어가 있다.<br>
+                                                                A. 1,2호차 타승객은 3호차를 통해 승차하신 후 이동할 수 있습니다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_048.png" aria-describedby="cont_cht_02_04_048" alt="인천공항2터미널역 승차객 b1 동선안내">
+                                                        <div id="cont_cht_02_04_048" class="blind">
+                                                            <p>인천공항2터미널역 승차객-B1<br>
+                                                                교통센터를 나타낸 이미지
+                                                                이미지설명 : 이미지 상단에는 서울버스, 우측끝에는 경기버스, 좌측끝에는 지방버스를 나타내고 있다.
+                                                                교통센터 좌상단은 일반열차영역으로 승차게이트가 2개 잇고 우상단도 일반열차영역으로 승차게이트가 2개 있다. 
+                                                                중앙에는 AREA인포메이션이 존재한다.
+                                                                좌하단에는 직통열차영역이며 영역 상단에 승차게이트가 있다. 영역 우상단에 엘리베이터가 하단에 에스컬레이터가 있고 영역 밖 우측에 직통열차 자동발매기가 있다.
+                                                                우하단에도 직통열차영역이며 영역 상단에 승차게이트가 있다. 영역 좌상단에 엘리베이터가 하단에 에스컬레이터가 있고 영역 밖 좌측에 직통열차 자동발매기가 있다.
+                                                                중앙 하단에는 공항터미널과 출국장(3F) 및 입국장(1F)표시가 있다. 노란색 화살표로 중앙하단에서 좌우하단 직통열차의 승차게이트까지 그려져 있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="imgArea noBdr">
+                                                        <img src="/common/images/contents/cont_cht_02_04_049.png" aria-describedby="cont_cht_02_04_049" alt="인천공항2터미널역 승차객 b3 동선안내">
+                                                        <div id="cont_cht_02_04_049" class="blind">
+                                                            <p>인천공항2터미널역 B3 승강장-B3<br>
+                                                                이미지 설명 : 열차승강장을 나타내는 이미지. 하단에서 좌에서 우로 열차 승강장이 있다. 승강장 좌측으로는 서울역 방향으로 표시되어있다. 
+                                                                승강장 좌우측에 에스컬레이터가 있으며 그것보다 조금 중앙쪽 좌우로 엘리베이터가 있다.
+                                                                승강장 위쪽 중앙에 직통열차가 좌측1호차부터 우측 6호차까지 배치되어있다.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div> -->
+                            </div>
+                            
+                            <!-- 승차권확인/열차탑승 -->
+                            <div class="tabCont">
+
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_050.png" alt="직통열차승차권, 출발역(시간)->도착역(시간), qr코드(관련번호)와 어른, 호차가 기재 된 티켓 일러스트">
+                                            <!-- <img src="/common/images/contents/cont_02_04_050_m.png" class="imgMO" alt=""> -->
+                                            <div class="imgTit">01. 車票發行</div>
+                                            <ul class="imgTxtList">
+                                                <li>於電腦版官網列印HomeTicket</li>
+                                                <li>於行動版官網確認QR行動車票</li>
+                                                <li>透過iOS/Android應用程式「驗票」功能確認QR碼行動車票</li>
+                                                <li>於車站現場購票（自動售票機）</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_051.png" alt="qr코드 스캔하는 곳을 보여주는 게이트의 qr스캐너 일러스트">
+                                            <!-- <img src="/common/images/contents/cont_02_04_051_m.png" class="imgMO" alt=""> -->
+                                            <div class="imgTit">02. QR碼掃描</div>
+                                            <ul class="imgTxtList">
+                                                <li>將QR碼對準該站閘門的QR掃描器進行掃描。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_02_04_052.png" alt="게이트 스캐너 사이를 지나가고 있는 사람 일러스트(직통열차 방향)">
+                                            <!-- <img src="/common/images/contents/cont_02_04_052_m.png" class="imgMO" alt=""> -->
+                                            <div class="imgTit">03. 通關閘門</div>
+                                            <ul class="imgTxtList">
+                                                <li>當閘門開啟時即可通行。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+                            <!-- 승차권 재발행 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_053.png" class="imgPC" alt="승차권 재발행을 하는 화면에서 승차일을 선택함으로 여정을 선택할 수 있습니다.">
+                                            <img src="/common/images/contents/cont_cht_02_04_053_m.png" class="imgMO" alt="승차권 재발행을 하는 화면에서 승차일을 선택함으로 여정을 선택할 수 있습니다.">
+                                            <div class="imgTit">01. 行程選擇</div>
+                                            <ul class="imgTxtList">
+                                                <li>請選擇欲重新開立的行程單。</li>
+                                                <li>僅能單獨選擇一個行程單。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_054.png" class="imgPC" alt="승차권 정보 하단에 재발행 버튼이 있습니다. 해당 재발행 버튼을 클릭합니다.">
+                                            <img src="/common/images/contents/cont_cht_02_04_054_m.png" class="imgMO" alt="승차권 정보 하단에 재발행 버튼이 있습니다. 해당 재발행 버튼을 클릭합니다.">
+                                            <div class="imgTit">02. 選擇抵達車站</div>
+                                            <ul class="imgTxtList">
+                                                <li>點擊行程清單底部的「重新發行」按鈕。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_055.png" class="imgPC" alt="레이어 팝업이 화면에 출력되며 내부 QR코드가 새로 생성되어 있습니다. 팝업 하단의 인쇄 버튼을 클릭합니다.">
+                                            <img src="/common/images/contents/cont_cht_02_04_055_m.png" class="imgMO" alt="레이어 팝업이 화면에 출력되며 내부 QR코드가 새로 생성되어 있습니다.">
+                                            <div class="imgTit">03. 家庭票券列印</div>
+                                            <ul class="imgTxtList">
+                                                <li>重新發行時將生成新的QR碼。</li>
+                                                <li>請務必列印顯示新生成QR碼的電子票券，方可通過閘門。</li>
+                                            </ul>
+                                            <p class="imgTxtB"><span class="colorRed">* 重新發行前的電子票券將無法使用。</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+                            <!-- 승차권-상품 변경 -->
+                            <div class="tabCont">
+                                
+                                <div class="tabInTab freeW">
+                                    <div class="inTabSwiper swiper-container">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName on" title="선택 된 탭 내 탭메뉴">折扣變更</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">列車變更</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">座位變更</button></li>
+                                            <li class="inTabItem swiper-slide"><button type="button" class="inTabName" title="탭내 탭메뉴">商品變更</button></li>
+                                        </ul>
+                                    </div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on">
+
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_056.png" class="imgPC" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 할인변경을 선택합니다.">
+                                                        <img src="/common/images/contents/cont_cht_02_04_056_m.png" class="imgMO" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 할인변경을 선택합니다.">
+                                                        <div class="imgTit">01. 選擇「折扣變更」</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>選擇所需車票行程的「折扣變更」。</li>
+                                                            <li>可按行程單位選擇。</li>
+                                                            <li>點擊「折扣變更」按鈕後，將顯示「折扣選擇」彈出視窗。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_057.png" class="imgPC" alt="할인변경 팝업이 생성되며 상단에 호차와 좌석을 선택하고 할인종류를 입력합니다. 할인종류에는 어른(할인없음), 어린이, 경로, 장애인, 국가유공자, 교환번호 등이 있습니다. 팝업 하단에는 확인 버튼이 있습니다.">
+                                                        <img src="/common/images/contents/cont_cht_02_04_057_m.png" class="imgMO" alt="할인변경 팝업이 생성되며 상단에 호차와 좌석을 선택하고 할인종류를 입력합니다. 할인종류에는 어른(할인없음), 어린이, 경로, 장애인, 국가유공자, 교환번호 등이 있습니다. 팝업 하단에는 확인 버튼이 있습니다.">
+                                                        <div class="imgTit">02. 座位別折扣適用方式</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>請選擇欲變更之座位以適用折扣優惠。</li>
+                                                            <li>已輸入之折扣無法變更為其他類別之折扣。</li>
+                                                            <li>依變更之折扣類別，您可能需辦理退款或支付差額。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_058.png" class="imgPC" alt="할인이 적용된 화면이 출력되며 여정에는 열차번호, 탑승인원, 열차좌석, 상품, 운임, 할인 및 상품 등에 대한 정보와 하단에 종합적인 승차권, 상품, 변경 수수료 및 총 결제금액이 출력되고, 위 예약정보를 결재 진행 할지에 대한 여부와 해외통화 결제 혹은 원화결제를 선택 할 수 있다. 하단에 취소 및 확인 버튼이 있다.">
+                                                        <img src="/common/images/contents/cont_cht_02_04_058_m.png" class="imgMO" alt="할인이 적용된 화면이 출력되며 여정에는 열차번호, 탑승인원, 열차좌석, 상품, 운임, 할인 및 상품 등에 대한 정보와 하단에 종합적인 승차권, 상품, 변경 수수료 및 총 결제금액이 출력되고, 위 예약정보를 결재 진행 할지에 대한 여부와 해외통화 결제 혹은 원화결제를 선택 할 수 있다. 하단에 취소 및 확인 버튼이 있다.">
+                                                        <div class="imgTit">03. 退款與變更手續費支付</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>若票價已適用折扣，退款金額將按折扣後票價計算。</li>
+                                                            <li>車票最可變更3次，第2次起變更將產生手續費。</li>
+                                                            <li>(變更手續費僅適用於列車出發當日進行第2次以上變更之情況)</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_059.png" class="imgPC" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 열차변경을 선택합니다.">
+                                                        <img src="/common/images/contents/cont_cht_02_04_059_m.png" class="imgMO" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 열차변경을 선택합니다.">
+                                                        <div class="imgTit">01. 選擇「列車變更」</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>選擇所需車票行程的「列車變更」。</li>
+                                                            <li>可按行程單位進行選擇。</li>
+                                                            <li>點擊「列車變更」按鈕後，將跳轉至「列車查詢」頁面。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_060.png" class="imgPC" aria-describedby="cont_cht_02_04_060" alt="열차조회 및 예약 선택 화면">
+                                                        <div id="cont_cht_02_04_060" class="blind">
+                                                            <p>출발역, 도착역, 날짜, 인원으로 입력되고 검색 버튼에 의해 조회된 열차들이 나열된다. 열차는 번호와 출발역과 출발시간, 도착역과 도착시간 그리고 소요시간이 표현되며 열차정보마다 우측에 예약 버튼이 있다
+                                                                매진이 임박한 경우 예약 버튼에 매진입박이라는 메시지가 노출된다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_060_m.png" class="imgMO" aria-describedby="cont_cht_02_04_060_m" alt="열차조회 및 예약 선택 화면">
+                                                        <div id="cont_cht_02_04_060_m" class="blind">
+                                                            <p>출발역, 도착역, 날짜, 인원으로 입력되고 검색 버튼에 의해 조회된 열차들이 나열된다. 열차는 번호와 출발역과 출발시간, 도착역과 도착시간 그리고 소요시간이 표현되며 열차정보마다 우측에 예약 버튼이 있다
+                                                                매진이 임박한 경우 예약 버튼에 매진입박이라는 메시지가 노출된다.</p>
+                                                        </div>
+                                                        <div class="imgTit">02. 查詢列車並選擇「預約」</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>輸入所需條件後，選擇查詢到的列車。</li>
+                                                            <li>「乘車人數」無法變更。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_061.png" class="imgPC" aria-describedby="cont_cht_02_04_061" alt="‘열차변경’ 내용확인 화면">
+                                                        <div id="cont_cht_02_04_061" class="blind">
+                                                            <p>변경 이전과 변경 이후 여정의 정보들이 화면에 출력되는데 승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 확인 할 수 있다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_061_m.png" class="imgMO" aria-describedby="cont_cht_02_04_061_m" alt="‘열차변경’ 내용확인 화면">
+                                                        <div id="cont_cht_02_04_061_m" class="blind">
+                                                            <p>변경 이전과 변경 이후 여정의 정보들이 화면에 출력되는데 승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 확인 할 수 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">03. 確認「列車變更」內容</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>確認列車變更前後的詳細內容。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_062.png" class="imgPC" aria-describedby="cont_cht_02_04_062" alt="‘변경수수료’ 결제 화면">
+                                                        <div id="cont_cht_02_04_062" class="blind">
+                                                            <p>승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 보고 하단에 승차권 비용, 상품 비용, 변경 수수료 및 총 결제 금액을 확인 할 수 있다.
+                                                                하단에는 위 예약정보를 결제진행 하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_062_m.png" class="imgMO" aria-describedby="cont_cht_02_04_062_m" alt="‘변경수수료’ 결제 화면">
+                                                        <div id="cont_cht_02_04_062_m" class="blind">
+                                                            <p>승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 보고 하단에 승차권 비용, 상품 비용, 변경 수수료 및 총 결제 금액을 확인 할 수 있다.
+                                                                하단에는 위 예약정보를 결제진행 하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">04. ‘變更手續費’ 支付</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>若列車變更時產生手續費，系統將跳轉至支付頁面，完成手續費支付後列車方可變更。</li>
+                                                            <li>車票最多可變更3次，第2次起變更將產生手續費。</li>
+                                                            <li>(變更手續費僅適用於列車出發當日進行第2次以上變更之情況)</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_063.png" class="imgPC" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 좌석변경을 선택합니다.">
+                                                        <img src="/common/images/contents/cont_cht_02_04_063_m.png" class="imgMO" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 좌석변경을 선택합니다.">
+                                                        <div class="imgTit">01. 選擇「變更座位」</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>選擇您所需車票行程中的「變更座位」選項。</li>
+                                                            <li>可按行程單位進行選擇。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_064.png" class="imgPC" aria-describedby="cont_cht_02_04_064" alt="‘좌석 선택 팝업 화면">
+                                                        <div id="cont_cht_02_04_064" class="blind">
+                                                            <p>좌석변경이라는 타이틀을 가진 팝업이 노출된다. 해당 열차가 가지고 있는 호차가 탭화면으로 노출되고 해당 호차를 선택하면 순방향, 역방향, 선택불가 범례와 함께 각 좌석이 열차의 좌석 모양 및 순서대로 보여진다.
+                                                            좌석은 한라인이 1A~1D 형태로 되어있으며 뒷자라는 2A~2D 형태로 이어진다. 하단에 선택좌석이 2/5석 선택 형태로 노출되며 우측에 내가 선택한 좌석(5A, 6B)이 보여진다. 최하단에는 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_064_m.png" class="imgMO" aria-describedby="cont_cht_02_04_064_m" alt="좌석 선택 팝업 화면">
+                                                        <div id="cont_cht_02_04_064_m" class="blind">
+                                                            <p>좌석변경이라는 타이틀을 가진 팝업이 노출된다. 해당 열차가 가지고 있는 호차가 탭화면으로 노출되고 해당 호차를 선택하면 순방향, 역방향, 선택불가 범례와 함께 각 좌석이 열차의 좌석 모양 및 순서대로 보여진다.
+                                                            좌석은 한라인이 1A~1D 형태로 되어있으며 뒷자라는 2A~2D 형태로 이어진다. 하단에 선택좌석이 2/5석 선택 형태로 노출되며 우측에 내가 선택한 좌석(5A, 6B)이 보여진다. 최하단에는 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">02. 座位選擇</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>輸入所需條件後，請選擇查詢結果中的列車。</li>
+                                                            <li>「乘車人數」無法變更。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_065.png" class="imgPC" aria-describedby="cont_cht_02_04_065" alt="‘좌석변경’ 내용확인 팝업 화면">
+                                                        <div id="cont_cht_02_04_065" class="blind">
+                                                            <p>승차권 변경 확인이라는 타이틀을 가진 팝업이 노출된다. 좌석변경에 대한 테이블에는 변경 전 호차와 좌석 그리고 변경 후 호차와 좌석에 대한 정보가 있고 하단에 확인버튼이 있다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_065_m.png" class="imgMO" aria-describedby="cont_cht_02_04_065_m" alt="‘좌석변경’ 내용확인 팝업 화면">
+                                                        <div id="cont_cht_02_04_065_m" class="blind">
+                                                            <p>승차권 변경 확인이라는 타이틀을 가진 팝업이 노출된다. 좌석변경에 대한 테이블에는 변경 전 호차와 좌석 그리고 변경 후 호차와 좌석에 대한 정보가 있고 하단에 확인버튼이 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">03. 確認「座位變更」內容</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>確認列車變更前後的詳細內容。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_066.png" class="imgPC" aria-describedby="cont_cht_02_04_066" alt="‘변경수수료’ 결제 화면">
+                                                        <div id="cont_cht_02_04_066" class="blind">
+                                                            <p>승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 보고 하단에 승차권 비용, 상품 비용, 변경 수수료 및 총 결제 금액을 확인 할 수 있다.
+                                                                하단에는 위 예약정보를 결제진행 하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_066_m.png" class="imgMO" aria-describedby="cont_cht_02_04_066_m" alt="‘변경수수료’ 결제 화면">
+                                                        <div id="cont_cht_02_04_066_m" class="blind">
+                                                            <p>승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 보고 하단에 승차권 비용, 상품 비용, 변경 수수료 및 총 결제 금액을 확인 할 수 있다.
+                                                                하단에는 위 예약정보를 결제진행 하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">04. ‘變更手續費’ 支付</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>若列車變更時產生手續費，系統將跳轉至支付頁面，完成手續費支付後列車方可變更。</li>
+                                                            <li>車票最多可變更3次，第2次起變更將產生手續費。</li>
+                                                            <li>(變更手續費僅適用於列車出發當日進行第2次以上變更之情況)</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="inTabCont">
+                                            
+                                            <div class="comImgWrap abBder col2">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_067.png" class="imgPC" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 상품변경을 선택합니다.">
+                                                        <img src="/common/images/contents/cont_cht_02_04_067_m.png" class="imgMO" alt="해당 페이지의 여정 정보 하단에 4개의 버튼이 있으며, 각각 좌로부터 열차변경, 좌석변경, 할인변경, 상품변경 버튼이 있으며 그 중 세번째 상품">
+                                                        <div class="imgTit">01. 選擇「商品變更」</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>選擇欲變更車票行程的「商品變更」選項。</li>
+                                                            <li>可按行程單位進行選擇。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_068.png" class="imgPC" aria-describedby="cont_cht_02_04_068" alt="상품수량 변경 화면">
+                                                        <div id="cont_cht_02_04_068" class="blind">
+                                                            <p>상품화면에서 내가 구입한 상품과 옵션등이 나열되며 각 상품들을 삭제하거나 수량들을 조절 할 수 있고 우측에 그에대한 가격이 보여지고 그 아래 내가 변경한 상품 전체의 금액이 있다.
+                                                               그 아래 추천상품 목록이 있고 각 상품은 상품이미지와 상품이름, 원래 가격, 할인된 가격, 기간할인 및 날짜가 노출되며 품절된 경우 그 정보도 노출된다. 
+                                                            </p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_068_m.png" class="imgMO" aria-describedby="cont_cht_02_04_068_m" alt="상품수량 변경 화면">
+                                                        <div id="cont_cht_02_04_068_m" class="blind">
+                                                            <p>상품화면에서 내가 구입한 상품과 옵션등이 나열되며 각 상품들을 삭제하거나 수량들을 조절 할 수 있고 우측에 그에대한 가격이 보여지고 그 아래 내가 변경한 상품 전체의 금액이 있다.
+                                                               그 아래 추천상품 목록이 있고 각 상품은 상품이미지와 상품이름, 원래 가격, 할인된 가격, 기간할인 및 날짜가 노출되며 품절된 경우 그 정보도 노출된다. </p>
+                                                        </div>
+                                                        <div class="imgTit">02. 商品數量變更</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>商品取消可選擇全數取消或調整數量。</li>
+                                                            <li>完成付款取消後，信用卡交易將立即撤銷，惟依發卡機構作業流程，可能需耗時2至3個工作天。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_069.png" class="imgPC" aria-describedby="cont_cht_02_04_069" alt="추가 상품 구매 화면">
+                                                        <div id="cont_cht_02_04_069" class="blind">
+                                                            <p>추천상품 목록을 통해 추가 상품을 구매 할 수 있고 각 상품은 상품이미지와 상품이름, 원래 가격, 할인된 가격, 기간할인 및 날짜가 노출되며 품절된 경우 그 정보도 노출된다. 해당 상품을 클릭하면 팝업을
+                                                                통해 해당 상품 정보를 볼 수 있으며 담기 버튼을 통해 상품을 담을 수 있다. 화면의 하단에는 취소 및 확인 버튼이 있다.
+                                                            </p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_069_m.png" class="imgMO" aria-describedby="cont_cht_02_04_069_m" alt="추가 상품 구매 화면">
+                                                        <div id="cont_cht_02_04_069_m" class="blind">
+                                                            <p>추천상품 목록을 통해 추가 상품을 구매 할 수 있고 각 상품은 상품이미지와 상품이름, 원래 가격, 할인된 가격, 기간할인 및 날짜가 노출되며 품절된 경우 그 정보도 노출된다. 해당 상품을 클릭하면 팝업을
+                                                                통해 해당 상품 정보를 볼 수 있으며 담기 버튼을 통해 상품을 담을 수 있다. 화면의 하단에는 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">03. 追加商品購買</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>點擊欲追加購買的商品，確認商品詳細內容。</li>
+                                                            <li>於商品詳情頁選擇商品選項或數量後，點擊「加入購物車」按鈕即可完成商品選購。</li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_cht_02_04_070.png" class="imgPC" aria-describedby="cont_cht_02_04_070" alt="환불 & 결제 화면">
+                                                        <div id="cont_cht_02_04_070" class="blind">
+                                                            <p>승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 보고 하단에 승차권 비용, 상품 비용, 변경 수수료 및 총 결제 금액을 확인 할 수 있다.
+                                                                하단에는 위 예약정보를 결제진행 하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <img src="/common/images/contents/cont_cht_02_04_070_m.png" class="imgMO" aria-describedby="cont_cht_02_04_070_m" alt="환불 & 결제 화면">
+                                                        <div id="cont_cht_02_04_070_m" class="blind">
+                                                            <p>승차일, 출발역(출발시간), 도착역(도착시간), 상품여부, 예약번호, 열차번호, 탑승인원, 열차좌석 및 상품등에 대한 정보를 보고 하단에 승차권 비용, 상품 비용, 변경 수수료 및 총 결제 금액을 확인 할 수 있다.
+                                                                하단에는 위 예약정보를 결제진행 하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                                        </div>
+                                                        <div class="imgTit">04. 退款與付款</div>
+                                                        <ul class="imgTxtList">
+                                                            <li>確認商品變更前與變更後的詳細內容。</li>
+                                                            <li>可依商品數量變動進行差額退款或追加付款。</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            
+                            <!-- 승차권 반환 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_071.png" class="imgPC" aria-describedby="cont_cht_02_04_071" alt="승차권 반환 화면">
+                                            <div id="cont_cht_02_04_071" class="blind">
+                                                <p>승차권 반환 화면에서 여정을 보면 출발역(출발시간), 도착역(도착시간), 및 상품여부와 좌석 정보가 있다. 좌석별로 선택가능하며 호차와 좌석, 할인정보, 운임, 할인, 결재금액이 나타나있다.
+                                                    구입한 상품이 있는경우 상품정보가 이미지, 결재여부, 상품명, 옵션, 가격 및 수량으로 보여지며 하단에 반환버튼이 있다.
+                                                </p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_071_m.png" class="imgMO" aria-describedby="cont_cht_02_04_071_m" alt="승차권 반환 화면">
+                                            <div id="cont_cht_02_04_071_m" class="blind">
+                                                <p>승차권 반환 화면에서 여정을 보면 출발역(출발시간), 도착역(도착시간), 및 상품여부와 좌석 정보가 있다. 좌석별로 선택가능하며 호차와 좌석, 할인정보, 운임, 할인, 결재금액이 나타나있다.
+                                                    구입한 상품이 있는경우 상품정보가 이미지, 결재여부, 상품명, 옵션, 가격 및 수량으로 보여지며 하단에 반환버튼이 있다.</p>
+                                            </div>
+                                            <div class="imgTit">01. 選擇乘車券後點擊「返還」</div>
+                                            <ul class="imgTxtList">
+                                                <li>選擇欲返還的乘車券。</li>
+                                                <li>單一行程內可選擇多張車票。</li>
+                                                <li>點擊行程清單底部的「退票」按鈕。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_072.png" class="imgPC" aria-describedby="cont_cht_02_04_072" alt="반환 내역 화면">
+                                            <div id="cont_cht_02_04_072" class="blind">
+                                                <p>반환 내역 확인 화면이 나타나며 여정을 보면 출발역(출발시간), 도착역(도착시간), 및 상품여부와 좌석 정보가 있다. 좌석별로 선택가능하며 호차와 좌석, 결재금액, 수수료 및 반환금액이 나타나있다.
+                                                    구입한 상품이 있는경우 상품정보가 이미지, 결재여부, 상품명, 옵션, 가격 및 수량으로 보여지며 하단에 결제 합계, 반환수수료 및 총 반환금액이 표시되어 있다. 더 하단에는 위 예약정보를 결제진행 
+                                                    하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_072_m.png" class="imgMO" aria-describedby="cont_cht_02_04_072_m" alt="반환 내역 화면">
+                                            <div id="cont_cht_02_04_072_m" class="blind">
+                                                <p>반환 내역 확인 화면이 나타나며 여정을 보면 출발역(출발시간), 도착역(도착시간), 및 상품여부와 좌석 정보가 있다. 좌석별로 선택가능하며 호차와 좌석, 결재금액, 수수료 및 반환금액이 나타나있다.
+                                                    구입한 상품이 있는경우 상품정보가 이미지, 결재여부, 상품명, 옵션, 가격 및 수량으로 보여지며 하단에 결제 합계, 반환수수료 및 총 반환금액이 표시되어 있다. 더 하단에는 위 예약정보를 결제진행 
+                                                    하시겠습니까?라는 문구와 함께 예약통화 결제 혹은 원화결제를 선택할 수 있으며 최하단에 취소 및 확인 버튼이 있다.</p>
+                                            </div>
+                                            <div class="imgTit">02. 確認退票明細</div>
+                                            <ul class="imgTxtList">
+                                                <li>請確認彈出視窗中顯示的待退票券內容。</li>
+                                                <li>如有手續費，請確認手續費金額。</li>
+                                                <li>若手續費金額高於購票時支付的金額，請前往手續費支付頁面完成手續費繳納。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                            <!-- 상품 결제취소 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_073.png" class="imgPC" aria-describedby="cont_cht_02_04_073" alt="이용내역/영수증-상품 화면">
+                                            <div id="cont_cht_02_04_073" class="blind">
+                                                <p>날짜 기간으로 조회를 해서 해당 기간에 구입한 상품을 확인 할 수 있다. 해당 상품은 검색된 여정의 상세보기를 통해 확인할 수 있다. 해당 상품은 
+                                                    이미지와 구입여부, 상품명, 옵션, 가격 및 수량정보가 있으며 우측에 결제취소 혹은 영수증 버튼이 있다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_073_m.png" class="imgMO" aria-describedby="cont_cht_02_04_073_m" alt="이용내역/영수증-상품 화면">
+                                            <div id="cont_cht_02_04_073_m" class="blind">
+                                                <p>날짜 기간으로 조회를 해서 해당 기간에 구입한 상품을 확인 할 수 있다. 해당 상품은 검색된 여정의 상세보기를 통해 확인할 수 있다. 해당 상품은 
+                                                    이미지와 구입여부, 상품명, 옵션, 가격 및 수량정보가 있으며 우측에 결제취소 혹은 영수증 버튼이 있다.</p>
+                                            </div>
+                                            <div class="imgTit">01. 乘車紀錄/收據查詢 – 前往「商品」頁面</div>
+                                            <ul class="imgTxtList">
+                                                <li>車票 > 乘車紀錄/收據查詢 > 前往商品頁面。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_074.png" class="imgPC" aria-describedby="cont_cht_02_04_074" alt="상품 결제취소 화면">
+                                            <div id="cont_cht_02_04_074" class="blind">
+                                                <p>이용내역에 나온 여정에는 승차일, 구매일, 출발역(출발시간), 도착역(도착시간), 상품구매여부 및 상세/간략보기 버튼이 있다. 또 주문번호와 구입한 상품정보가 노출되는데 각 상품의 이미지, 결제여부, 상품명, 옵션, 가격 및 수량이 있으며
+                                                    우측에 결제최소 및 영수증 버튼이 있다. 결제취소를 하기위해서는 해당 상품의 결제 취소버튼을 눌러야 한다.
+                                                </p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_074_m.png" class="imgMO" aria-describedby="cont_cht_02_04_074_m" alt="상품 결제취소 화면">
+                                            <div id="cont_cht_02_04_074_m" class="blind">
+                                                <p>이용내역에 나온 여정에는 승차일, 구매일, 출발역(출발시간), 도착역(도착시간), 상품구매여부 및 상세/간략보기 버튼이 있다. 또 주문번호와 구입한 상품정보가 노출되는데 각 상품의 이미지, 결제여부, 상품명, 옵션, 가격 및 수량이 있으며
+                                                    우측에 결제최소 및 영수증 버튼이 있다. 결제취소를 하기위해서는 해당 상품의 결제 취소버튼을 눌러야 한다.</p>
+                                            </div>
+                                            <div class="imgTit">02. 選擇商品「取消付款」</div>
+                                            <ul class="imgTxtList">
+                                                <li>點擊商品的「取消付款」按鈕。</li>
+                                                <li>列車發車前15分鐘內可取消付款。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_075.png" class="imgPC" aria-describedby="cont_cht_02_04_075" alt="상품 취소 및 수량 변경 화면">
+                                            <div id="cont_cht_02_04_075" class="blind">
+                                                <p>결제 취소 팝업에는 결제취소라는 타이틀이 있으며 열차가 출발하면 상품취소를 할 수 없습니다라는 텍스트가 노출된다. 상품정보 타이틀과 함께 상품명과 옵션 및 상품삭제 혹은 수량을 조절할 수 있으며 하단에 취소 및 확인 버튼이 있다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_075_m.png" class="imgMO" aria-describedby="cont_cht_02_04_075_m" alt="상품 취소 및 수량 변경 화면">
+                                            <div id="cont_cht_02_04_075_m" class="blind">
+                                                <p>결제 취소 팝업에는 결제취소라는 타이틀이 있으며 열차가 출발하면 상품취소를 할 수 없습니다라는 텍스트가 노출된다. 상품정보 타이틀과 함께 상품명과 옵션 및 상품삭제 혹은 수량을 조절할 수 있으며 하단에 취소 및 확인 버튼이 있다.</p>
+                                            </div>
+                                            <div class="imgTit">03. 商品取消及數量變更 </div>
+                                            <ul class="imgTxtList">
+                                                <li>商品取消可選擇全數取消或變更數量。</li>
+                                                <li>付款取消完成後，信用卡扣款將立即撤銷，惟依發卡機構作業流程，可能需時2至3個工作天。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                            <!-- 상품 반환 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_076.png" class="imgPC" aria-describedby="cont_cht_02_04_076" alt="이용내역/영수증-상품 화면">
+                                            <div id="cont_cht_02_04_076" class="blind">
+                                                <p>날짜 기간으로 조회를 해서 해당 기간에 구입한 상품을 확인 할 수 있다. 해당 상품은 검색된 여정의 상세보기를 통해 확인할 수 있다. 해당 상품은 
+                                                    이미지와 구입여부, 상품명, 옵션, 가격 및 수량정보가 있으며 우측에 반품신청 혹은 영수증 버튼이 있다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_076_m.png" class="imgMO" aria-describedby="cont_cht_02_04_076_m" alt="이용내역/영수증-상품 화면">
+                                            <div id="cont_cht_02_04_076_m" class="blind">
+                                                <p>날짜 기간으로 조회를 해서 해당 기간에 구입한 상품을 확인 할 수 있다. 해당 상품은 검색된 여정의 상세보기를 통해 확인할 수 있다. 해당 상품은 
+                                                    이미지와 구입여부, 상품명, 옵션, 가격 및 수량정보가 있으며 우측에 반품신청 혹은 영수증 버튼이 있다.</p>
+                                            </div>
+                                            <div class="imgTit">01. 乘車紀錄/收據查詢 – 前往「商品」頁面</div>
+                                            <ul class="imgTxtList">
+                                                <li>車票 > 乘車紀錄/收據查詢 > 前往商品頁面。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_077.png" class="imgPC" aria-describedby="cont_cht_02_04_077" alt="상품 반품신청 화면">
+                                            <div id="cont_cht_02_04_077" class="blind">
+                                                <p>이용내역에 나온 여정에는 승차일, 구매일, 출발역(출발시간), 도착역(도착시간), 상품구매여부 및 상세/간략보기 버튼이 있다. 또 주문번호와 구입한 상품정보가 노출되는데 각 상품의 이미지, 결제여부, 상품명, 옵션, 가격 및 수량이 있으며
+                                                    우측에 반품신청 및 영수증 버튼이 있다. 반품신청를 하기위해서는 해당 상품의 결제 반품신청버튼을 눌러야 한다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_077_m.png" class="imgMO" aria-describedby="cont_cht_02_04_077_m" alt="상품 반품신청 화면">
+                                            <div id="cont_cht_02_04_077_m" class="blind">
+                                                <p>이용내역에 나온 여정에는 승차일, 구매일, 출발역(출발시간), 도착역(도착시간), 상품구매여부 및 상세/간략보기 버튼이 있다. 또 주문번호와 구입한 상품정보가 노출되는데 각 상품의 이미지, 결제여부, 상품명, 옵션, 가격 및 수량이 있으며
+                                                    우측에 반품신청 및 영수증 버튼이 있다. 반품신청를 하기위해서는 해당 상품의 결제 반품신청버튼을 눌러야 한다.</p>
+                                            </div>
+                                            <div class="imgTit">02. 選擇商品「退貨申請」</div>
+                                            <ul class="imgTxtList">
+                                                <li>已收到的商品可點擊「退貨申請」辦理退貨。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_078.png" class="imgPC" aria-describedby="cont_cht_02_04_078" alt="반품사유 팝업 화면">
+                                            <div id="cont_cht_02_04_078" class="blind">
+                                                <p>상품 반품신청 타이틀이 있는 팝업에는 "사용흔적이 없는 상품만 교횐/반품이 가능합니다. 회수된 상품을 검수한 후 문제가 발견되면 고객님께 연락을 드립니다."라는 텍스트가 노출된다. 
+                                                    반품신청 상품 및 수량선택이라는 타이틀과 함께 상품명과 옵션 및 상품삭제 혹은 수량을 조절할 수 있으며  반품사유를 선택하게 되어있다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_078_m.png" class="imgMO" aria-describedby="cont_cht_02_04_078_m" alt="반품사유 팝업 화면">
+                                            <div id="cont_cht_02_04_078_m" class="blind">
+                                                <p>상품 반품신청 타이틀이 있는 팝업에는 "사용흔적이 없는 상품만 교횐/반품이 가능합니다. 회수된 상품을 검수한 후 문제가 발견되면 고객님께 연락을 드립니다."라는 텍스트가 노출된다. 
+                                                    반품신청 상품 및 수량선택이라는 타이틀과 함께 상품명과 옵션 및 상품삭제 혹은 수량을 조절할 수 있으며  반품사유를 선택하게 되어있다.</p>
+                                            </div>
+                                            <div class="imgTit">03. 退貨原因</div>
+                                            <ul class="imgTxtList">
+                                                <li>請填寫退貨原因，並選擇就近的退貨地點以提交退貨申請。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_079.png" class="imgPC" aria-describedby="cont_cht_02_04_079" alt="반품신청 완료 화면">
+                                            <div id="cont_cht_02_04_079" class="blind">
+                                                <p>상품 반품신청 타이틀이 있는 팝업에는 "상품 교횐/반품 신청이 접수되었습니다. 반품신청 완료 후 반품처로 상품을 직접 가지고 오시면 상품상태를 확인 후 반품처리 됩니다."라는 문구가 있으며,
+                                                    반품처에는 해당 지역과 판매처, 그리고 고객센터 전화번호가 안내되며 하단에 확인버튼이 있다.
+                                                </p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_079_m.png" class="imgMO" aria-describedby="cont_cht_02_04_079_m" alt="반품신청 완료 화면">
+                                            <div id="cont_cht_02_04_079_m" class="blind">
+                                                <p>상품 반품신청 타이틀이 있는 팝업에는 "상품 교횐/반품 신청이 접수되었습니다. 반품신청 완료 후 반품처로 상품을 직접 가지고 오시면 상품상태를 확인 후 반품처리 됩니다."라는 문구가 있으며,
+                                                    반품처에는 해당 지역과 판매처, 그리고 고객센터 전화번호가 안내되며 하단에 확인버튼이 있다.</p>
+                                            </div>
+                                            <div class="imgTit">04. 退貨申請完成</div>
+                                            <ul class="imgTxtList">
+                                                <li>完成退貨申請後，請將商品親自送至退貨地點，經確認商品狀態後將為您辦理退貨程序。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                            <!-- 영수증 발행 -->
+                            <div class="tabCont">
+                                
+                                <div class="comImgWrap abBder col2">
+                                    <div class="imgGroup">
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_080.png" class="imgPC" aria-describedby="cont_cht_02_04_080" alt="이용내역/영수증-조회 화면">
+                                            <div id="cont_cht_02_04_080" class="blind">
+                                                <p>날짜 기간으로 조회를 해서 해당 기간에 여정을 확인 할 수 있다. 해당 여정은 승차일, 구매일, 출발역(출발시간), 도착역(도착시간) 및 상세보기/간략보기 버튼이 있으며
+                                                    상세보기를 클릭하면 아래로 해당 호차를 선택할 수 있고 호자별로 호차, 좌석, 운임, 할인 및 결제를 확인 할 수 있다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_080_m.png" class="imgMO" aria-describedby="cont_cht_02_04_080_m" alt="이용내역/영수증-조회 화면">
+                                            <div id="cont_cht_02_04_080_m" class="blind">
+                                                <p>날짜 기간으로 조회를 해서 해당 기간에 여정을 확인 할 수 있다. 해당 여정은 승차일, 구매일, 출발역(출발시간), 도착역(도착시간) 및 상세보기/간략보기 버튼이 있으며
+                                                    상세보기를 클릭하면 아래로 해당 호차를 선택할 수 있고 호자별로 호차, 좌석, 운임, 할인 및 결제를 확인 할 수 있다.</p>
+                                            </div>
+                                            <div class="imgTit">01. 前往使用紀錄/收據查詢頁面</div>
+                                            <ul class="imgTxtList">
+                                                <li>請輸入您欲查詢收據的購買日期。</li>
+                                                <li>可查詢自查詢起始日起算最多三個月內的預約紀錄。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_081.png" class="imgPC" aria-describedby="cont_cht_02_04_081" alt="승차권 선택 화면">
+                                            <div id="cont_cht_02_04_081" class="blind">
+                                                <p>확인한 여정은 승차일, 구매일, 출발역(출발시간), 도착역(도착시간) 및 상세보기/간략보기 버튼이 있으며
+                                                    상세보기를 클릭하면 아래로 해당 호차를 선택할 수 있고 호자별로 호차, 좌석, 운임, 할인 및 결제를 확인 할 수 있고, 
+                                                    상품도 이미지, 결제여부, 상품명, 옵션, 가격 및 수량과 함께 확인 할 수 있다. 영수증을 발행하기 위해 각 호차 및 상품을 선택한다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_081_m.png" class="imgMO" aria-describedby="cont_cht_02_04_081_m" alt="승차권 선택 화면">
+                                            <div id="cont_cht_02_04_081_m" class="blind">
+                                                <p>확인한 여정은 승차일, 구매일, 출발역(출발시간), 도착역(도착시간) 및 상세보기/간략보기 버튼이 있으며
+                                                    상세보기를 클릭하면 아래로 해당 호차를 선택할 수 있고 호자별로 호차, 좌석, 운임, 할인 및 결제를 확인 할 수 있고, 
+                                                    상품도 이미지, 결제여부, 상품명, 옵션, 가격 및 수량과 함께 확인 할 수 있다. 영수증을 발행하기 위해 각 호차 및 상품을 선택한다.</p>
+                                            </div>
+                                            <div class="imgTit">02. 選擇乘車票</div>
+                                            <ul class="imgTxtList">
+                                                <li>請選擇需要開立收據的乘車票。</li>
+                                                <li>選擇乘車票時，系統將為所選乘車票開立收據。</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_082.png" class="imgPC" aria-describedby="cont_cht_02_04_082" alt="영수증 선택 안내 화면">
+                                            <div id="cont_cht_02_04_082" class="blind">
+                                                <p>확인한 여정은 승차일, 구매일, 출발역(출발시간), 도착역(도착시간) 및 상세보기/간략보기 버튼이 있으며
+                                                    상세보기를 클릭하면 아래로 해당 호차를 선택할 수 있고 호자별로 호차, 좌석, 운임, 할인 및 결제를 확인 할 수 있고, 
+                                                    상품도 이미지, 결제여부, 상품명, 옵션, 가격 및 수량과 함께 확인 할 수 있다. 
+                                                    영수증을 발행하기 위해 각 호차 및 상품을 선택한 후, 하단 항목을 선택하고 아래 영수증 확인 버튼을 누르세요라는 텍스트 아래 개별영수증 혹은 통합 영수증 버튼을 클릭한다.</p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_082_m.png" class="imgMO" aria-describedby="cont_cht_02_04_082_m" alt="영수증 선택 안내 화면">
+                                            <div id="cont_cht_02_04_082_m" class="blind">
+                                                <p>확인한 여정은 승차일, 구매일, 출발역(출발시간), 도착역(도착시간) 및 상세보기/간략보기 버튼이 있으며
+                                                    상세보기를 클릭하면 아래로 해당 호차를 선택할 수 있고 호자별로 호차, 좌석, 운임, 할인 및 결제를 확인 할 수 있고, 
+                                                    상품도 이미지, 결제여부, 상품명, 옵션, 가격 및 수량과 함께 확인 할 수 있다. 
+                                                    영수증을 발행하기 위해 각 호차 및 상품을 선택한 후, 하단 항목을 선택하고 아래 영수증 확인 버튼을 누르세요라는 텍스트 아래 개별영수증 혹은 통합 영수증 버튼을 클릭한다.</p>
+                                            </div>
+                                            <div class="imgTit">03. 個別收據、整合收據按鈕</div>
+                                            <ul class="imgTxtList">
+                                                <li>點擊行程清單底部的「個別收據」或「整合收據」按鈕。</li>
+                                                <li>個別收據：將選取之乘車券分別列印為獨立收據</li>
+                                                <li>整合收據：將選取之乘車券合併列印為單一收據</li>
+                                            </ul>
+                                        </div>
+                                        <div class="imgArea">
+                                            <img src="/common/images/contents/cont_cht_02_04_083.png" class="imgPC" aria-describedby="cont_cht_02_04_083" alt="영수증 조회 팝업 화면">
+                                            <div id="cont_cht_02_04_083" class="blind">
+                                                <p>영수증 조회 팝업에는 영수증(상태)이라는 타이틀과 열차번호, 출발역(출발시간), 도착역(도착시간) 및 좌석 수를 확인 할 수 있다.
+                                                    세부적으로는 승인번호, 승인일시, 결제종류, 카드사, 카드번호, 할부개월, 결제, 수수료, 반환금액 등을 확인 할 수 있다.
+                                                </p>
+                                            </div>
+                                            <img src="/common/images/contents/cont_cht_02_04_083_m.png" class="imgMO" aria-describedby="cont_cht_02_04_083_m" alt="영수증 조회 팝업 화면">
+                                            <div id="cont_02_04_083_m" class="blind">
+                                                <p>영수증 조회 팝업에는 영수증(상태)이라는 타이틀과 열차번호, 출발역(출발시간), 도착역(도착시간) 및 좌석 수를 확인 할 수 있다.
+                                                    세부적으로는 승인번호, 승인일시, 결제종류, 카드사, 카드번호, 할부개월, 결제, 수수료, 반환금액 등을 확인 할 수 있다.</p>
+                                            </div>
+                                            <div class="imgTit">04. 收據查詢與列印</div>
+                                            <ul class="imgTxtList">
+                                                <li>確認所選行程或車票的內容。</li>
+                                                <li>點擊「列印」按鈕即可開立收據。</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 직통열차 이용안내 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            
+
+<div class="cptFooter">
+    <div class="footArea">
+        <div class="copyArea">
+            <div class="quickGroup">
+                <ul>
+                    <li class="hglt"><a href="javascript:void(0)">機場地鐵</a></li>
+                    <li><a href="javascript:void(0)">旅客運送條款</a></li>
+                    <li><a href="javascript:void(0)">網站使用條款</a></li>
+                    <li><a href="javascript:void(0)">隱私權保護政策</a></li>
+                </ul>
+            </div>
+            <div class="copyGroup">
+                <div class="infoArea">
+                    <ul>
+                        <li class="add">（22694）仁川廣域市西區黔岩路46（黔岩洞）機場鐵路股份有限公司</li>
+                        <li class="tel">電話 <span>1599-7788</span></li>
+                        <li class="fax">傳真 <span>032-745-8899</span></li>
+                        <li class="name">代表人：朴大壽</li>
+                        <li class="lcn">事業者登錄號碼：101-81-68490</li>
+                    </ul>
+                </div>
+                <div class="copyBox">
+                    <p>Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+        <div class="markArea">
+            <ul>
+                <li>e-privacy</li>
+                <li>web acc</li>
+            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+
+</div>
+</body>
+</html>

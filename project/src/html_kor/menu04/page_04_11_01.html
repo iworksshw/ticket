@@ -1,0 +1,73 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "고객서비스현장",
+                    menu01: "고객서비스",
+                    menu02: "소비자중심경영",
+                    menu03: "고객서비스현장",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 고객서비스현장 -->
+                    <div class="cptCustomer">
+                        <div class="customerImg">
+                            <!-- 20251128 수정 -->
+                            <img src="/common/images/contents/cont_04_11_01.jpg" alt="고객 서비스 헌장" aria-describedby="cont_04_11_01" class="imgPc"><!-- 20251217 수정 -->
+                            <img src="/common/images/contents/cont_04_11_02.jpg" alt="" aria-describedby="cont_04_11_01" class="imgMo">
+                            <!--// 20251128 수정 -->
+                            <p id="cont_04_11_01" class="blind">
+                                고객 서비스 헌장 "공항철도는 고객에게 가장 안전하고 편리한 철도 서비스를 제공하는 것을 최대의 사명이자 보람으로 여기며, 세계 1등 공항철도로 거듭나기 위해 최선을 다하겠습니다. 우리는 고객만족 추구를 최상의 보람과 긍지로 삼겠습니다. 우리는  고객 한 분 한 분을 소중히 여기며 정성을 다해 모시겠습니다. 우리는 모든 일을 고객의 입장에서 생각하고 실천하겠습니다. 우리는 고객의 의견을 소중히 듣고 즉시 개선해 나가겠습니다. 우리는 최상의 철도서비스를 제공하는 세계 1등 공항철도로 거듭나겠습니다." arex 공항철도주식회사
+                            </p>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

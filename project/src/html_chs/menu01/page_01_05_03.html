@@ -1,0 +1,90 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "非会员服务",
+                    menu01: "车票",
+                    menu02: "非会员服务",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comComplete">
+                                <div class="completeTxt">
+                                    <p class="desc">已向您填写的电子邮箱地址（<em>id@domain</em>）发送了验证码。<br>如需重置密码，请点击邮件中的［重置密码］按钮。</p>
+                                </div>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneTwo">
+                                        <button type="button" class="btn blue lg">确定</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>使用指南</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item">请确认您输入的邮箱地址是否正确，并检查垃圾邮件文件夹。</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

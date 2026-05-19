@@ -1,0 +1,245 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "회의실 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 예약내역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comMypage">
+                                <div class="mypageWrap">
+                                    <div class="mypageArea">
+                                        <div class="contBox">
+                                            <div class="top">
+                                                <div class="dateBox">
+                                                    <p class="dateTxt">체험일</p>
+                                                    <p class="date">2025-11-01(수)</p>
+                                                </div>
+                                            </div>
+                                            <div class="middle">
+                                                <div class="txt">회의실 AREX-B1-1 <span>16:00~18:00 (2시간)</span></div>
+                                            </div>
+                                            <div class="base">
+                                                <p class="formerTxt">위치 <span class="latterTxt">서울역 지하1층</span></p>
+                                                <p class="formerTxt">이용료 <span class="latterTxt">￦ 70,000 원</span></p>
+                                                <p class="formerTxt">신청일 <span class="latterTxt">2025-11-01</span></p>
+                                                <p class="formerTxt">예약번호 <span class="latterTxt">MB20250826009</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="stateBox">
+                                            <!-- class : cancel => 예약취소 / confirmWait => 승인대기 / payWait => 결제대기 / payComplete => 결제완료 -->
+                                            <p class="state payComplete">결제완료</p>
+                                        </div>
+                                    </div>                             
+                                </div>
+                            </div>
+                            
+                            <div class="comTicketH3">
+                                <h3>회의실 예약 정보</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>
+                                        회의실 예약정보_신청자명, 사업자명, 전화번호, 이메일, 사용인원, 내용, 이용료에 관한 표
+                                    </caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">신청자명</th>
+                                            <td class="left">홍길동</td>
+                                            <th class="left">사업자명</th>
+                                            <td class="left">무한상사</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">전화번호</th>
+                                            <td class="left">010-1234-1234</td>
+                                            <th class="left">이메일</th>
+                                            <td class="left">email@email.com</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">사용인원</th>
+                                            <td class="left" colspan="3">10명</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">내용</th>
+                                            <td class="left" colspan="3">미팅</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">이용료</th>
+                                            <td class="left bold" colspan="3">￦ 80,000원</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTicketH3">
+                                <h3>결제 정보</h3> <!-- 20251208 텍스트 수정 -->
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>
+                                        결제 정보_결제상태, 결제 거래번호, 결제방법, 결제완료금액에 관한 표
+                                    </caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">결제상태</th>
+                                            <td class="left">결제완료</td><!-- 20251217 수정 -->
+                                        </tr>
+                                        <tr>
+                                            <th class="left">결제 거래번호</th>
+                                            <td class="left"><!-- 20251217 수정 -->
+                                                <span>StdpayCARDkorailar0120250828101555609408</span>
+                                                <button type="button" class="btn gLine detBtn">상세내역 자세히 보기</button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">결제방법</th>
+                                            <td class="left">카드결제</td><!-- 20251217 수정 -->
+                                        </tr>
+                                        <tr>
+                                            <th class="left">결제완료금액</th>
+                                            <td class="left bold">￦ 80,000원</td><!-- 20251217 수정 -->
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <!-- 20251128 수정 -->
+                                    <div class="btnBox cta twoTwo">
+                                        <button type="button" class="btn gLine lg">견적서</button>
+                                        <button type="button" class="btn gLine lg">거래명세서</button>
+                                        <button type="button" class="btn gLine lg">취소 수수료</button>
+                                        <button type="button" class="btn gLine lg">결제취소</button>
+                                    </div>
+                                    <!--// 20251128 수정 -->
+                                </div>
+                            </div>
+
+                            <!-- 20251128 수정 -->
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="listWrap">
+                                        <ul class="boxList">
+                                            <li class="item">법인카드는 기명식(개인성명 명기)과 무기명식(회사명 명기)으로 구분됩니다.</li>
+                                            <li class="item">기명식 법인카드는 생년월일로 인증가능하며, 무기명식 법인카드는 사업자 등록번호로 인증이 가능합니다.</li>
+                                            <li class="item">안전한 온라인 결제를 처리하기 위한 위변조체크정보가 생성되었습니다.</li>
+                                            <li class="item">결제 진행 시 문제가 있을 경우 KG 이니시스 기술 지원 내용을 확인 바랍니다.</li>
+                                        </ul>   
+                                        <div class="infoBtn">
+                                            <a href="#" target="_blank" class="btn gLine">INIpay 마법사 바로가기</a>
+                                        </div>                                                                             
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="listWrap">
+                                        <ul class="boxList">
+                                            <li class="item">파이어폭스나 오페라를 사용하시면 다음을 다운받아 설치하세요.</li>
+                                        </ul>    
+                                        <div class="infoBtn">
+                                            <a href="#" target="_blank" class="btn gLine downIcon">INIpayWizard 다운받기</a>
+                                        </div>                                                                            
+                                    </div>
+                                </div>
+                            </div>                            
+                            <!--// 20251128 수정 -->
+                            
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <button type="button" class="btn dkLine list">목록</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comSubBtm">
+                                <div class="subBtmArea">
+                                    <dl class="manager">
+                                        <dt>담당부서</dt>
+                                        <dd>
+                                            <ul>
+                                                <li>서울역 회의실</li>
+                                            </ul>
+                                        </dd>
+                                    </dl>
+                                    <ul class="btmList">
+                                        <li class="phone">032-745-7404</li> <!-- 20251208 전화번호 수정 -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 체험학습 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

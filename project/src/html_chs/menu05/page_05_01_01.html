@@ -1,0 +1,242 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "公告事项",
+                    menu01: "客户服务",
+                    menu02: "公告事项",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comGroupTop">
+                                <div class="alignL">
+                                    <div class="unit"><span class="text">共<span class="total">999</span>条</span></div>
+                                </div>
+                                <div class="alignR">
+                                    <ul class="opList">
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmBox">
+                                                    <select class="iptSlt" title="搜索分类">
+                                                        <option value="">全部</option>
+                                                        <option value="">标题</option>
+                                                        <option value="">内容</option>
+                                                        <option value="">标题 + 内容</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmSearch">
+                                                    <input type="text" class="iptText" placeholder="검색어를 입력해주세요." title="输入搜索词">
+                                                    <button class="btnSearch">搜索</button>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="comBoardList">
+                                <table>
+                                    <caption>公告栏列表表格</caption>
+                                    <colgroup>
+                                        <col style="width:9%;">
+                                        <col style="width:auto;">
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">编号</th>
+                                            <th scope="col">标题</th>
+                                            <th scope="col">发布日期</th>
+                                            <th scope="col">点击数</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th class="bdType"><span class="listType">10</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)"><b>2025年机场铁路夏季铁路学校招生公告 釜山航空迁至仁川国际机场第二航站楼通知  2025年机场铁路夏季铁路学校招生公告 釜山航空迁至仁川国际机场第二航站楼通知</b></a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.09.02</td>
+                                            <td class="view">12334</td>             
+                                        </tr>
+                                        <tr>
+                                            <th class="bdType"><span class="listType">9</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">釜山航空迁至仁川国际机场第二航站楼通知</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.09.01</td>
+                                            <td class="view">12334</td>               
+                                        </tr>      
+                                        <tr>
+                                            <th class="bdType"><span class="listType">8</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">2025年机场铁路下半年新员工招聘公告</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.29</td>
+                                            <td class="view">12334</td>               
+                                        </tr>     
+                                        <tr>
+                                            <th class="bdType"><span class="listType">7</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">独立区间定期票停止使用通知</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.27</td>
+                                            <td class="view">12334</td>               
+                                        </tr>     
+                                        <tr>
+                                            <th class="bdType"><span class="listType">6</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">机场铁路票价调整公告</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.25</td>
+                                            <td class="view">12334</td>               
+                                        </tr>     
+                                        <tr>
+                                            <th class="bdType"><span class="listType">5</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">第21届总统选举临时公休日适用平日列车时刻表通知</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.24</td>
+                                            <td class="view">12334</td>               
+                                        </tr>     
+                                        <tr>
+                                            <th class="bdType"><span class="listType">4</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">[训练情况] 机场铁路部分区间列车停运通知</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.23</td>
+                                            <td class="view">12334</td>               
+                                        </tr>     
+                                        <tr>
+                                            <th class="bdType"><span class="listType">3</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">机场铁路实施2025年灾难应对安全韩国训练（5月21日(星期三)）</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view">1</td>               
+                                        </tr> 
+                                        <tr>
+                                            <th class="bdType"><span class="listType">2</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">机场铁路车站参观活动报名（4/23~30）</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view">12</td>               
+                                        </tr>
+                                        <tr>
+                                            <th class="bdType"><span class="listType">1</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title"><a href="javascript:void(0)">直达列车&ldquo;笑疏&rdquo;特别活动！</a></div>
+                                                </div>
+                                            </td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view">123</td>               
+                                        </tr> 
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            
+                            <div class="comPaging forPc"><a class="start" href="javascript:void(0)">跳转至第一页</a> <a class="prev" href="javascript:void(0)">上一页</a><ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                    <li><a href="javascript:void(0)">6</a></li>
+                                    <li><a href="javascript:void(0)">7</a></li>
+                                    <li><a href="javascript:void(0)">8</a></li>
+                                    <li><a href="javascript:void(0)">9</a></li>
+                                    <li><a href="javascript:void(0)">10</a></li>
+                                </ul><a class="next" href="javascript:void(0)">下一页</a> <a class="end" href="javascript:void(0)">跳转至最后一页</a></div>
+
+                            <div class="comPaging forMo"><a class="start" href="javascript:void(0)">跳转至第一页</a> <a class="prev" href="javascript:void(0)">上一页</a><ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                </ul><a class="next" href="javascript:void(0)">下一页</a> <a class="end" href="javascript:void(0)">跳转至最后一页</a></div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

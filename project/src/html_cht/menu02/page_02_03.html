@@ -1,0 +1,171 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "直達列車票價資訊​",
+                    menu01: "直達列車",
+                    menu02: "直達列車票價資訊",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>直達列車基準票價</h2>
+                            </div>
+
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">成人：13,000韓元 <span class="pubRefer">※ 原價：18,100韓元(首爾站～仁川機場一航廈)、18,700韓元(首爾站～仁川機場二航廈)</span></li>
+                                    <li class="listItem">兒童/敬老/身心障礙者/有功者：9,500韓元</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>直達列車優惠資訊</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>優惠種類、優惠票價、適用對象、備註相關表格</caption>
+                                    <colgroup>
+                                        <col style="width:25;">
+                                        <col style="width:25;">
+                                        <col style="width:25;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>優惠種類</th>
+                                            <th>優惠票價</th>
+                                            <th>適用對象</th>
+                                            <th>備註</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- 20260212 수정 -->
+                                        <tr>
+                                            <td>兒童</td>
+                                            <td>9,500韓元</td>
+                                            <td>滿6歲以上未滿13歲</td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>合作優惠</td>
+                                            <td>依合作單位不同</td>
+                                            <td>透過合作單位優惠入口(網站、QR碼等)進入者</td>
+                                            <td>限線上</td>
+                                        </tr>
+                                        <!-- //20260212 수정 -->
+                                    </tbody>
+                                </table>
+                            </div><span class="pubCaption">優惠不得重複使用。</span><div class="comTitH2">
+                                <h2>直達列車優惠車票購買及使用流程</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>合作優惠</h3>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon002">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 1</em> 進入直達列車預約售票系統</dt>
+                                            <dd class="desc">透過合作單位(網站橫幅、QR碼等)進入直達列車預約售票系統</dd>
+                                        </dl>
+                                    </div>
+                                    <div class="infoBtn"><a href="javascript:void(0)" target="_blank" class="btn gLine">直達列車預訂</a></div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon003">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 2</em> 預訂直達列車車票</dt>
+                                            <dd class="desc">在預約售票系統註冊會員後預訂車票(自動套用優惠)。<span class="pubCaption">在預訂過程中離開該頁面時，可能無法套用優惠。</span><span class="pubCaption">若票價優惠未生效，請重新從合作單位入口重新進入。</span></dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon004">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>STEP 3</em> 搭乘直達列車</dt>
+                                            <dd class="desc">在直達列車閘口掃描車票QR碼後前往月台</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>負責單位</dt>
+                                <dd>
+                                    <ul>
+                                        <li>營運企劃處</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

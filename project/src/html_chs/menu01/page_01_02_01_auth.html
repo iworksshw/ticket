@@ -1,0 +1,87 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票确认",
+                    menu01: "车票",
+                    menu02: "车票确认",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>如需使用本服务，需进行车票查询<em>认证</em>。</h3>
+                            </div>
+
+                            
+                            <div class="comMemberSelect">
+                                <ul class="memberList">
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox member icon001">
+                                            <span class="memberTxt">会员车票查询</span>
+                                        </button>                                          
+                                    </li>
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox noMember icon002">
+                                            <span class="memberTxt">非会员车票查询</span>
+                                        </button>                                            
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

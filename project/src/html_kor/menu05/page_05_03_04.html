@@ -1,0 +1,355 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "고객의 소리",
+                    menu01: "고객센터",
+                    menu02: "고객의 소리",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 고객의소리 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem"><span class="required">*</span>이 표시는 필수 사항으로 반드시 입력하셔야 합니다.</li>
+                                    <li class="descItem"><em class="blue">정확한 답변 회신을 위해 실명, 연락처 등 정확한 개인정보를 입력해주세요.</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>고객의 소리 작성</h2>
+                                <p>
+                                    <span class="required">*</span>필수입력
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <caption>고객의 소리_작성자, 휴대폰번호, 제목, 카테고리, 이용구간, 승차시간, 이메일, 내용, 첨부파일을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width: 240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>작성자
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>작성자
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="작성자 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>휴대폰 번호
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>휴대폰 번호
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리" >
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리" >
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리" >
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제목
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제목
+                                                </div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="제목 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>카테고리
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>카테고리
+                                                </div>
+                                                <select class="iptSlt frmMd" title="카테고리 선택">
+                                                    <option value="">선택</option>
+                                                    <option value="">선택</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이용구간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이용구간
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select class="iptSlt tiny" title="이용구간 출발 선택">
+                                                        <option value="">선택</option>
+                                                        <option value="">선택</option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select class="iptSlt tiny" title="이용구간 도착 선택">
+                                                        <option value="">선택</option>
+                                                        <option value="">선택</option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>승차시간
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>승차시간
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <select class="iptSlt tiny" title="승차시간 출발 선택">
+                                                        <option value="">선택</option>
+                                                        <option value="">선택</option>
+                                                    </select>
+                                                    <div class="doubleArrow">
+                                                        <span class="blind">좌에서 우로 가는 두개의 화살표가 중첩된 이미지</span>
+                                                    </div>
+                                                    <select class="iptSlt tiny" title="하차시간 도착 선택">
+                                                        <option value="">선택</option>
+                                                        <option value="">선택</option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이메일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이메일
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>내용
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>내용
+                                                </div>
+                                                <textarea class="iptTextArea" placeholder="내용을 입력해 주세요." title="내용입력"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>첨부파일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>첨부파일
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">파일선택</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">첨부파일 추가</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">
+                                                        * 용량제한 5MB
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agAll">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                                            <label for="agreeAll" class="iptLbl">전체동의</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 251106 수정 -->
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">개인정보 수집 및 이용 목적에 동의 합니다.</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">
+                                            공항철도는 고객의 소리 운영을 위해 아래와 같이 개인정보를 수집하고 있습니다.<br><br>
+                                            
+                                            [개인정보의 수집 및 이용 목적]​<br>
+                                            공항철도는 수집한 개인정보를 다음의 목적을 위해서만 사용하며, 아래 목적 외에는 사용하 지 않습니다.<br>
+                                            - 민원처리​<br><br>
+                                            
+                                            [수집하는 개인 정보의 항목]​<br>
+                                            - 필수: 성명, 전화번호, 이메일 주소(본인 인증)<br><br>
+                                            
+                                            [개인정보 보유 기간]​<br>
+                                            - 1년<br><br>
+                                            
+                                            회사는 원칙적으로 개인정보 수집 및 이용목 적이 달성된 후에는 해당 정보를 내부규정에 따라 파기합니다. 단, 관계법령에 의하여 보 존할 필요가 있는 경우 회사는 관계법령이 정 한 일정한 기간 동안 회원정보를 보관합니다.<br>
+                                            - 계약 또는 청약철회 등에 관한 기록: 5년<br>
+                                            - 대금결제 및 재화 등의 공급에 관한 기록: 5년<br>
+                                            - 소비자의 불만 또는 분쟁처리에 관한 기록: 3년<br><br>
+                                            
+                                            귀하는 위와 같은 개인정보 수집·이용에 동 의하지 않으실 수 있습니다. 단, 수집되는 개 인정보는 고객의 소리 처리를 위해 반드시 필 요한 정보로 미동의 시 고객의 소리를 작성하 실 수 없습니다.<br>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">마케팅/홍보에 개인정보 이용을 동의합니다.</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">
+                                            [수집 목적]<br>
+                                            기타 새로운 서비스, 신상품이나 이벤트 정보 안내, 서비스 이용 통계 등 마케팅 및 광고 활용<br>
+                                            [수집 항목]<br>
+                                            이름, 이메일, 전화번호​<br>
+                                            [보유,이용기간]<br>
+                                            수집일로부터 1년<br>
+                                            * 동의를 거부할 권리가 있으며, 마케팅 동의 여부와 관계없이 고객의 소리 글 작성이 가능합니다. 다만, 상기 목적에 명시된 서비스를 받으실 수 없습니다.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk403" type="checkbox" class="iptChk sm"><label for="chk403" class="iptLbl">만 14세 이상임을 동의합니다.</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">
+                                            공항철도는 홈페이지 이용약관 제8조(서비스 이용)에 따라 만14세 미만에게 회원가입 및 글쓰기를 제한하고 있습니다.<br>
+                                            이 절차는 작성자 본인이 만14세 이상임에 동의하는 것으로, 미동의 시 고객의 소리를 작성하실 수 없습니다.
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--// 251106 수정 -->
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">취소</button>
+                                        <button type="button" class="btn blue lg">등록</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업개발처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

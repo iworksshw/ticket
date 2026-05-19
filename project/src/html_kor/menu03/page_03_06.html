@@ -1,0 +1,535 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "실시간 열차 정보",
+                    menu01: "일반열차",
+                    menu02: "실시간 열차 정보",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 일반열차 승차권구입 안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    공항철도 전 구간의 <em>실시간 열차 도착 및 운행 정보를 제공</em>하여 정확하고 편리한 이동을 지원합니다.
+                                </div>
+                            </div>
+
+                            <div class="comRealTime">
+                                <div class="trainTrack">
+                                    <div class="tracker">
+                                        <div class="topCont">
+                                            <ul>
+                                                <li class="express">직통열차</li>
+                                                <li class="standard">일반열차</li>
+                                            </ul>
+                                        </div>
+                                        <div class="bottomCont">
+                                            <ul>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="인천공항2터미널">직통열차 정차</span> -->
+                                                        <span class="std down" title="인천공항2터미널">일반열차 정차</span>
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="인천공항2터미널">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="인천공항2터미널 - 인천공항1터미널 구간">직통열차 운행중</span> -->
+                                                        <span class="std up" title="인천공항2터미널">일반열차 정차</span>
+                                                        <!-- <span class="std up ing" title="인천공항2터미널 - 인천공항1터미널 구간">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            인천공항2터미널
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="인천공항1터미널">직통열차 정차</span> -->
+                                                        <span class="ex down ing" title="공항화물청사 - 인천공항1터미널 구간" >직통열차 운행중</span>
+                                                        <!-- <span class="std down" title="인천공항1터미널">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="공항화물청사 - 인천공항1터미널">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="인천공항1터미널">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="인천공항1터미널 - 공항화물청사 구간">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="인천공항1터미널">일반열차 정차</span> -->
+                                                        <span class="std up ing" title="인천공항1터미널 - 공항화물청사 구간">일반열차 운행중</span>
+
+                                                        <p class="stnNm">
+                                                            인천공항1터미널
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="공항화물청사">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="운서 - 공항화물청사 구간">직통열차 운행중</span> -->
+                                                        <span class="std down" title="공항화물청사">일반열차 정차</span>
+                                                        <!-- <span class="std down ing" title="운서 - 공항화물청사 구간">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="공항화물청사">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="공항화물청사 - 운서 구간">직통열차 운행중</span> -->
+                                                        <span class="std up" title="공항화물청사">일반열차 정차</span>
+                                                        <span class="std up ing" title="공항화물청사 - 운서 구간">일반열차 운행중</span>
+
+                                                        <p class="stnNm">
+                                                            공항화물청사
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="운서">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title=""영종 - 운서 구간>직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="운서">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="영종 - 운서 구간">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="운서">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="운서 - 영종 구간">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="운서">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="운서 - 영종 구간">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            운서
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="영종">직통열차 정차</span> -->
+                                                        <span class="ex down ing" title="청라국제도시 - 영종 구간">직통열차 운행중</span>
+                                                        <!-- <span class="std down" title="영종">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="청라국제도시 - 영종 구간">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="영종">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="영종 - 청라국제도시">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="영종">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="영종 - 청라국제도시 구간">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            영종
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <span class="std down ing" title="">일반열차 운행중</span>
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="">직통열차 운행중</span> -->
+                                                        <span class="std up" title="">일반열차 정차</span>
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            청라국제도시
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <span class="std down ing" title="">일반열차 운행중</span>
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <span class="ex up ing" title="">직통열차 운행중</span>
+                                                        <span class="std up" title="">일반열차 정차</span>
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            검암
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            계양
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <span class="ex down ing" title="">직통열차 운행중</span>
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="">일반열차 정차</span> -->
+                                                        <span class="std up ing" title="">일반열차 운행중</span>
+
+                                                        <p class="stnNm">
+                                                            김포공항
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <span class="ex up ing" title="">직통열차 운행중</span>
+                                                        <!-- <span class="std up" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            마곡나루
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            디지털미디어시티
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <span class="std down ing" title="">일반열차 운행중</span>
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <span class="ex up ing" title="">직통열차 운행중</span>
+                                                        <!-- <span class="std up" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            홍대입구
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <!-- <span class="ex down" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <!-- <span class="ex up ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std up" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std up ing" title="">일반열차 운행중</span> -->
+
+                                                        <p class="stnNm">
+                                                            공덕
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="stn">
+                                                        <!-- 하행 -->
+                                                        <span class="ex down" title="">직통열차 정차</span>
+                                                        <!-- <span class="ex down ing" title="">직통열차 운행중</span> -->
+                                                        <!-- <span class="std down" title="">일반열차 정차</span> -->
+                                                        <!-- <span class="std down ing" title="">일반열차 운행중</span> -->
+                                                        <!-- 상행 -->
+                                                        <!-- <span class="ex up" title="">직통열차 정차</span> -->
+                                                        <span class="std up" title="">일반열차 정차</span>
+
+                                                        <p class="stnNm">
+                                                            서울
+                                                        </p>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="trainInfo">
+                                    <div class="topCont">
+
+                                        <div class="frmGroup">
+                                            <select title="역선택" class="iptSlt frmHalf">
+                                                <option value="">공덕역</option>
+                                                <option value="">서울역</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="stnSchedInfo">
+                                            <ul>
+                                                <li>
+                                                    <span class="type">상행</span>
+                                                    <span class="first">첫차시간 05:37</span>
+                                                    <span class="final">막차시간 00:34</span>
+                                                </li>
+                                                <li>
+                                                    <span class="type">하행</span>
+                                                    <span class="first">첫차시간 05:37</span>
+                                                    <span class="final">막차시간 00:34</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="infoText">
+                                            열차도착정보는 교통상황에 따라 다를 수 있습니다.
+                                        </div>
+                                    </div>
+                                    <div class="bottomCont">
+                                        <div class="goingUp">
+                                            <p class="tit">서울역 방면</p>
+                                            <div class="upInner">
+                                                <ul>
+                                                    <li class="express">
+                                                        <span class="trainType">직통</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">12분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:08 출발 (인천공항2터미널 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                1개역 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">15분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:10 출발 (인천공항2터미널 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                1개역 전
+                                                            </span>
+                                                    </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">27분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:22 출발 (인천공항2터미널 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                출발 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">39분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:34 출발 (인천공항2터미널 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                출발 전
+                                                            </span>
+                                                    </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">48분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:43 출발 (인천공항2터미널 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                출발 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="goingDown">
+                                            <p class="tit">인천공항2터미널 방면</p>
+                                            <div class="downInner">
+                                                <ul>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">5분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:00 출발 (서울역 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                2개역 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">19분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:14 출발 (서울역 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                4개역 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="express">
+                                                        <span class="trainType">직통</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">21분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:17 출발 (서울역 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                6개역 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">28분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:23 출발 (서울역 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                6개역 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="standard">
+                                                        <span class="trainType">일반</span>
+                                                        <div class="trainLocation">
+                                                            <p class="detail">
+                                                                <span class="eta">50분 후 도착 예정</span>
+                                                                <span class="depInfo">
+                                                                    10:35 출발 (서울역 출발)
+                                                                </span>
+                                                            </p>
+                                                            <span class="remainCnt">
+                                                                6개역 전
+                                                            </span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 일반열차 승차권구입 안내 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                 
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

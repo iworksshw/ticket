@@ -1,0 +1,31 @@
+/* --------------------------- 드롭다운2 (푸터) --------------------------- */
+.comDropdown2 {
+    display: flex; flex-direction: column; width: 200px; position: relative;
+
+    .btnDrop {
+        width: 100%; display: flex; align-items: center; justify-content: space-between; flex-direction: row; gap: 8px; border: 1px solid #ccc; border-radius: 3px; padding: 5px 15px; 
+
+        img {
+            width: 13px; transition: transform 0.3s ease; 
+        }
+
+        &.open {
+            img {
+                transform: rotate(180deg);
+            }
+        }
+    }
+
+    .dropMenu {
+        border: 1px solid #ccc; border-radius: 2px; width: 100%; box-sizing: border-box; background: #fff; position: absolute; left: 0; bottom: 35px; display: none;
+
+        > li {
+            padding: 10px;
+
+            &:not(:last-child) {
+            border-bottom: 1px solid #ccc;
+        }
+
+        }
+    }
+}

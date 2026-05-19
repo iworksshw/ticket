@@ -1,0 +1,81 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+                <div class="layoutContArea">
+                
+                    <div class="comTicketView"> 
+                        <div class="ticketCov swiper-container">
+                            <div class="ticketWrap swiper-wrapper">
+                                <div class="ticBox swiper-slide">
+                                    
+                                    <div class="ticPage">
+                                        <div class="ticHead"> 
+                                            <p class="dateInfo">出发日 (Date of Departure) <span>2025-12-12</span></p>
+                                            <p class="title">直达列车车票<br/> <span>(Express Ticket)</span></p>
+                                            <p class="logo"><img src="../../common/images/common/logo_160_arex.svg" alt=""></p>
+                                        </div>
+
+                                        <div class="ticBody">
+                                            <div class="infoTop">
+                                                <div class="trainInfo">
+                                                    <div class="moInfo"><span>2025-10-05</span> <span>A1026</span></div>
+                                                    <div class="depart"><span class="forMo"><span class="stn">首尔站</span> <span class="stnEng">Seoul Station</span></span> <span class="time">07:30</span></div>
+                                                    <div class="arrow"><span class="blind">箭头</span></div>
+                                                    <div class="destination"><span class="forMo"><span class="stn">仁川国际机场第一航站楼</span> <span class="stnEng">Incheon Int&apos;l Airport Terminal 1</span></span> <span class="time">08:14</span></div>
+                                                </div>
+                                                <div class="qrBox">
+                                                    <div class="qrArea"><img src="../../common/images/common/qrSample.png" alt=""><div class="printed"><span>打印完成</span></div>
+                                                    </div><span class="qrNum">910907-251027-00032-91</span></div>
+                                            </div>
+                                            <div class="infoBot">
+                                                <p class="carNSeat"><span class="hglt">2号车厢</span><span class="space slash">(Car)</span> <span class="hglt">8A</span><span class="space">(Seats)</span></p>
+                                                <p class="cate"><span class="ctSlash">成人 (Adult)</span> <span>顺向 (Forward)</span></p>
+                                                <p class="train"><span>列车号(Train No.)</span> <span class="carNum">A1010</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="ticPagination">
+                                            <div class="arrBox"><a href="javascript:void(0)" class="btnArrow prev"><span class="blind">上一张幻灯片</span></a><div class="swiper-pagination"></div><a href="javascript:void(0)" class="btnArrow next"><span class="blind">下一张幻灯片</span></a></div>
+                                        </div>
+                                        <div class="ticFoot">
+                                            <p class="text">请务必在列车出发前<span>3分钟</span> <br/>抵达站台。 <span class="eng">Arrive at the platform at least 3 minutes before departure time.</span></p>
+
+                                            <div class="TransCardList">
+                                                <ul>
+                                                    <li>充值5韩元交通卡/ <span><span>选项1</span>、<span>选项2</span></span> (1件)</li>
+                                                    <li>充值5韩元交通卡/ <span><span>选项1</span>、<span>选项2</span></span> (1件)</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="ticPrintInfo"><img src="/common/images/common/print_img.jfif" alt=""></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    ticketSlide(); 
+</script>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

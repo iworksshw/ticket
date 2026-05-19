@@ -1,0 +1,126 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订变更/取消",
+                    menu01: "车票",
+                    menu02: "车票预订变更/取消",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">确认车票改签</div>
+                    <div class="popCont">
+                        
+                        <div class="comTitH4">
+                            <h4>变更座位</h4>
+                        </div>
+                        <div class="comDataTable">
+                            <table class="basic">
+                                <caption>表格：车票座位变更前、变更后</caption>
+                                <colgroup>
+                                    <col style="width:auto;">
+                                    <col style="width:auto;">
+                                </colgroup>
+                                <thead>
+                                    <tr>
+                                        <th>变更前</th>
+                                        <th>变更后</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>2号车厢8A </td>
+                                        <td>2号车厢8A</td>
+                                    </tr>       
+                                    <tr>
+                                        <td>2号车厢8B </td>
+                                        <td>2号车厢8B</td>
+                                    </tr>      
+                                    <tr>
+                                        <td>2号车厢8C</td>
+                                        <td>2号车厢9C</td>
+                                    </tr>  
+                                    <tr>
+                                        <td>2号车厢8D</td>
+                                        <td>2号车厢9D</td>
+                                    </tr>                                                                                                                                                               
+                                </tbody>
+                            </table>                                                
+                        </div>
+                        
+                    </div>
+
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn blue">确定</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

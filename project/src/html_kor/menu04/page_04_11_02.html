@@ -1,0 +1,139 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "CCM 개요",
+                    menu01: "고객서비스",
+                    menu02: "소비자중심경영",
+                    menu03: "CCM 개요",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- CCM 개요 -->
+                    <div class="cptCustomer">
+                        <div class="comTitH3">
+                            <h3>소비자중심경영(CCM) 인증 이란?</h3>
+                        </div>
+                        <div class="comBasicText">
+                            <p class="bText">
+                                기업이 수행하는 모든 활동을 소비자 관점에서 소비자 중심으로 구성하고 관련 경영활동을 지속적으로 개선하고 있는지를 심사하여 인증하는 제도입니다.
+                            </p>
+                        </div>
+                        <div class="comImgWrap ccmImg">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_11_02_01.jpg" alt="소비자중심경영(ccm) 설명" aria-describedby="cont_04_11_02" class="pcImg"><!-- 20251217 수정 -->
+                                    <p id="cont_04_11_02" class="blind">
+                                        이 이미지는 공정거래위원회의 소비자중심경영(CCM)의 구조를 시각적으로 설명한 다이어그램입니다.
+                                        상단에는 ‘소비자중심(CCM)’ 로고와 ‘공정거래위원회’ 문구가 표시되어 있으며, 그 아래에는 ‘소비자의 소리(VOC)’가 핵심 출발점으로 제시되어 있습니다.
+                                        중앙에는 ‘LSP’가 중심에 있고, 이는 Leadership(리더십), System(시스템), Performance(성과)를 뜻합니다.
+                                        각 영역은 다음과 같은 세부 항목으로 구성됩니다 - 품질, 서비스, 제품기획, 구매, 생산, 물류, 홍보, 영업.
+                                        이 요소들이 결합되어 ‘소비자 효용 증대, 소비자 권익 증진’으로 이어짐을 나타냅니다.
+                                    </p>
+                                    <img src="/common/images/contents/cont_04_11_02_02.jpg" alt="" class="moImg">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH4">
+                            <h4>인증 및 운영기관</h4>
+                        </div>
+                        <div class="logoArea">
+                            <div class="logoList">
+                                <img src="/common/images/common/logo_kftc.svg" alt="공정거래위원회 로고">
+                                <p class="logoTxt"><a href="https://www.ftc.go.kr/www/index.do" target="_blank" title="새 창 열람">인증기관</a></p>
+                            </div>
+                            <div class="logoList">
+                                <img src="/common/images/common/logo_kca.svg" alt="한국소비자원 로고">
+                                <p class="logoTxt"><a href="kca.go.kr" target="_blank" title="새 창 열람">운영기관</a></p>
+                            </div>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem"><em>소비자분쟁해결 기준안내 접속주소</em>: https://www.kca.go.kr/odr/cm/in/rsltnCrtral.do <a href="https://www.kca.go.kr/odr/cm/in/rsltnCrtral.do" target="_blank" title="새 창 열림" class="goLink">바로가기</a></li><!-- 20251128 수정 -->
+                            </ul>
+                        </div>
+                        <div class="comTitH4">
+                            <h4>기대효과</h4>
+                        </div>
+                        <div class="effectArea">
+                            <ul>
+                                <li>
+                                    <ul class="effectBox">
+                                        <li><img src="/common/images/common/ic_120_box_017.png" alt=""></li>
+                                        <li>01</li>
+                                        <li>소비자</li>
+                                        <li>Consumer</li>
+                                        <li>상품 및 서비스의 선택기준이 되는 정보를 제공받고, 인증기업과 소비자문제 발생 시 ccm 운영체계에 따라 신속하고 합리적인 해결이 가능합니다.</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <ul class="effectBox">
+                                        <li><img src="/common/images/common/ic_120_box_018.png" alt=""></li>
+                                        <li>02</li>
+                                        <li>기업</li>
+                                        <li>company</li>
+                                        <li>CEO와 임직원의 소비자권익에 대한 인식을 제고하고, 상품과 서비스 수준을 소비자 관점으로 끊임없이 개선함으로써 대·내외 경쟁력을 강화할 수 있습니다.</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <ul class="effectBox">
+                                        <li><img src="/common/images/common/ic_120_box_019.png" alt=""></li>
+                                        <li>03</li>
+                                        <li>공공</li>
+                                        <li>Public</li>
+                                        <li>사후 분쟁해결 및 행정조치로 인한 사회적 비용을 정감하고, 소비자 중심의 선순환 시장을 조성함으로써 기업·소비자·간의 상생문화 확산에 기여합니다.</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

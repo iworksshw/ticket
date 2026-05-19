@@ -1,0 +1,222 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订变更/退票",
+                    menu01: "车票",
+                    menu02: "车票预订变更/退票",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="选中的标签菜单">退票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName on" title="标签菜单">车票改签</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>请选择下方要变更的商品后，点击&ldquo;确定&rdquo;按钮。</h3> 
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <ul class="infoName">
+                                                            <li class="item"><span>乘车日期</span><span class="em">2025-10-05</span></li>
+                                                        </ul>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川国际机场第一航站楼</span> <span class="time">(05:23)</span></div>
+                                                            <div class="station"><span class="name">首尔站</span> <span class="time">(06:07)</span></div>
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">预订号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">乘车人数</dt>
+                                                                <dd class="desc">成人 3名, 儿童 2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车座位号</dt>
+                                                                <dd class="desc">5号车厢（5D、6A、6B、6C、6D）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList type02">
+                                                        <dl class="info">
+                                                            <dt class="tit">车票</dt>
+                                                            <dd class="desc"><span class="bold">50,500韩元</span></dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc"><span class="bold">20,000韩元</span></dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">应付总金额</dt>
+                                                            <dd class="desc"><span class="bold colorBlue">75,500韩元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+
+                                        <div class="comTicketH3">
+                                            <h3>商品</h3>
+                                        </div>
+                                        <div class="comTicket">
+                                            
+                                            <div class="ticketGoods">
+                                                <ul class="goodsList">
+
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit"><span>充值5,000韩元交通卡 / </span> <span class="colorBlue">长文本选项 1、长文本选项 2</span><button type="button" class="btnDel">删除商品</button></dt>
+                                                            <dd class="desc">
+                                                                <div class="pubIncDec">
+                                                                    <button type="button" class="btnNum minus" disabled="">-1</button><span class="textNum">0<span class="blind">件</span></span><button type="button" class="btnNum plus">+1</button>
+                                                                </div>
+                                                                <div class="priceBox"><span class="price"><span class="bold">US $9.01</span> <span class="won">(₩10,000)</span></span></div>
+                                                            </dd>
+                                                        </dl>
+                                                    </li>
+                                                    <li class="item">
+                                                        <dl class="info">
+                                                            <dt class="tit"><span>充值10,000韩元交通卡/</span> <span class="colorBlue">选项1、选项2</span><button type="button" class="btnDel">删除商品</button></dt>
+                                                            <dd class="desc">
+                                                                <div class="pubIncDec">
+                                                                    <button type="button" class="btnNum minus">-1</button><span class="textNum">1<span class="blind">件</span></span><button type="button" class="btnNum plus">+1</button>
+                                                                </div>
+                                                                <div class="priceBox"><span class="price"><span class="bold">10,000韩元</span></span></div>
+                                                            </dd>
+                                                        </dl>
+                                                    </li>
+                                                </ul>
+                                                <div class="totalPrice">
+                                                    <dl class="info">
+                                                        <dt class="tit"><span>变更商品金额</span></dt>
+                                                        <dd class="desc"><span class="price"><span class="bold colorBlue">3,500韩元</span></span></dd>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="comTicketH3">
+                                            <h3>推荐商品</h3>
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketGoodsList">
+                                                <ul class="goodsList half">
+                                                    <li class="item"><a href="#"><div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                            <dl class="info">
+                                                                <dt class="name">充值5,000韩元交通卡</dt>
+                                                                
+                                                                <dd class="desc"><span class="oldPrice">13,000韩元</span> <span class="price">9,500韩元</span> <span class="other"><span class="sale">限时优惠</span> <span class="date">截至2023-12-30 </span> <span class="num">剩余 23件</span></span></dd>
+                                                                
+                                                            </dl></a></li>
+                                                    <li class="item"><a href="#"><div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                            <dl class="info">
+                                                                <dt class="name">充值5,000韩元交通卡</dt>
+                                                                
+                                                                <dd class="desc"><span class="price">13,000韩元</span></dd>
+                                                                
+                                                            </dl></a></li>
+                                                    <li class="item"><a href="#"><div class="imgBox"><img src="/common/images/temp/temp_01_01_001.jpg" alt=""></div>
+                                                            <dl class="info">
+                                                                <dt class="name">充值5,000韩元交通卡</dt>
+                                                                
+                                                                <dd class="desc"><span class="oldPrice">13,000韩元</span> <span class="price">9,000韩元 <span class="soldout">售罄</span></span> <span class="other"><span class="sale">限时优惠</span> <span class="date">截至2023-12-30 </span></span></dd>
+                                                                
+                                                            </dl></a></li>
+                                                    
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn dkLine lg">取消</button>
+                                                    <button type="button" class="btn blue lg">确定</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,86 @@
+/* ----------------------------------- 탭 ----------------------------------- */
+
+.modTabLine {
+    .tabMenu {
+        //border-bottom:1px solid var(--border-color-G300);
+        .tabItem {
+            .tabName {
+                //width:max-content; padding: 0 20px; font-size: rem(20px); color: var(--text-color-G900); font-weight: 400; border:none; line-height:64px;
+                &.on {
+                    //color: var(--color-primary-blue-900); border-bottom:none; background:none; position:relative; font-weight:700;
+                    // &::after {
+                    //     content:''; position:absolute; bottom:-1px; left:0; width:100%; height:2px; background:var(--color-primary-blue-900)
+                    // }
+                }
+            }
+        }
+    }
+}
+
+.modTabLine {
+    width: 100%; position: relative;
+    .tabSwiper {
+        width:100%; height: 65px; margin-bottom: 60px; overflow:hidden; background: #fff;
+        &::after {content:""; width: 100%; height: 1px; background: var(--border-color-G300); display: block; position: absolute; left: 0; top: 64px;}
+    }
+    &.sticky {
+        .tabSwiper {position: sticky; left: 0; top: 0;}
+    }
+    .tabMenu {
+        display: flex; width:100%; //gap:4px;
+        .tabItem {
+            width:max-content; flex-shrink: 1;
+            .tabName {
+                width:max-content; padding: 0 20px; font-size: rem(16px); color: var(--text-color-G900); font-weight: 400; border:none; line-height:64px;
+                @include media ('mobile') {
+                    font-size:rem(15px); line-height:52px;
+                }
+                &.on {
+                    color: var(--color-primary-blue-900); border-bottom:none; background:none; position:relative; font-weight:700;
+                    &::after {
+                        content:''; position:absolute; bottom:-1px; left:0; width:100%; height:2px; background:var(--color-primary-blue-900)
+                    }
+                }
+            }
+        }
+    }
+    .swiperDirt {
+        width: 100%; position: absolute; left: 0; top: 0; z-index: 10;
+        .dirtBox {
+            width: 64px; height: 57px; display: flex; align-items: center; position: absolute; transition: all 0.3s; opacity: 1;
+            &:has(.btnDirt.swiper-button-disabled){
+                opacity: 0.01; pointer-events: none; display: none;
+            }
+            .btnDirt {
+                width: 32px; height: 32px; font-size: 0; border-radius: 50%; border: 1px solid #CDD1D5; display: flex;
+            }
+            &.prev {
+                padding-left: 8px; left: 0; top: 0; background: var(--white, linear-gradient(270deg, var(--color-alpha-base25, rgba(255, 255, 255, 0.25)) 0%, var(--color-alpha-base100, #FFF) 30%));
+                .btnDirt {background: #fff url(/common/images/common/ic_20_tab_arr.svg) center no-repeat; transform: rotate(180deg);}
+            }
+            &.next {
+                padding-left: 24px; right: 0; top: 0; background: var(--white, linear-gradient(90deg, var(--color-alpha-base25, rgba(255, 255, 255, 0.25)) 0%, var(--color-alpha-base100, #FFF) 30%));
+                .btnDirt {background: #fff url(/common/images/common/ic_20_tab_arr.svg) center no-repeat;}
+            }
+        }
+    }
+    @include media ('mobile') {
+        .tabSwiper {
+            height: 53px;
+            &::after {top: 52px;}
+        }
+        .swiperDirt {
+            display: none;
+        }
+    }
+
+    .tabContianer {
+        width: 100%; /*margin-top: 10px; padding: 10px; border: 1px solid var(--border-color-G300); border-radius: 5px; background: #eee;*/
+        .tabCont {
+            width: 100%; display: none;
+            &.on {
+                display: block;
+            }
+        }
+    }
+}

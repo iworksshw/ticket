@@ -1,0 +1,36 @@
+/* 중국어 번체 */
+
+.cht * {font-family:'Roboto', 'Noto Sans TC', sans-serif;}
+
+/* 번체 기본 언어 떨어지는 방식 */
+.cht * {
+    word-break: normal;
+}
+
+/* 메인 */
+.cht .cptMain .mainInner > .rightBox .rightInner .optionFrame > ul > li > a {
+    min-height: 80px;
+}
+
+/* 마이페이지 > 대시보드 - 나의 신청정보 */
+.cht .cptMypage .boardingBox .boardingArea .myCont > div {
+    width: 100%;
+}
+
+/* 승차권 > 유효승차권 */
+.cht .comTicket .ticketInfo .infoTop .stationBox .statusGroup .status.print {
+    width: 100px;
+}
+
+/* 승차권 > 열차조회 및 조회 결과(후) */
+.cht .comTicket .ticketSelect .ticketGroup .ticketItem > div.stationInfo .allTime {
+    @include media ('mobile') {
+        right: -55px;
+    }
+}
+
+/* Footer 운영방침 */
+.cht .cptAgCover ~ .modTab .tabMenu .tabItem .tabName {height: 100%;}
+
+
+.cht .comCoupon .couponBox .txt .date .dateTxt {word-break: keep-all;}

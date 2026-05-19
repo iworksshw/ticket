@@ -1,0 +1,92 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "체험학습 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "체험학습 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 체험학습 예약내역 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comGrayBox">
+                                <dl class="boxGroup">
+                                    <dt class="boxTitle">
+                                        <em>체험학습 주의사항</em>
+                                    </dt>
+                                    <dd class="boxCont">
+                                        <div class="comBasicText">
+                                            <ul class="bList">
+                                                <li class="listItem">개별 체험학습의 경우 해당 프로그램 전체 신청 인원이 15인 이상인 경우 시행 가능하며, <em>15인 미만인 경우 취소</em>됩니다.​</li>
+                                                <li class="listItem">예약상태가 [결제대기]인 경우 결제가 가능하며, <em>체험일 10일 전까지 결제</em>를 완료해 주셔야 합니다.​</li>
+                                                <li class="listItem">체험 이용료는 체험학습을 위한 직통열차 승차권 운임으로 <em>모든 연령 동일하게 8,000원(편도)</em>입니다.</li>
+                                            </ul>
+                                        </div>
+                                    </dd>
+                                </dl>
+                            </div>
+                            <div class="comNoList history">
+                                <p class="listText">예약하신 정보가 없습니다.</p>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn blue lg">체험학습 예약하기</button>
+                                    </div>
+                                </div>
+                            </div>                            
+                        </div>
+                    </div>
+                    <!--// 체험학습 예약내역 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

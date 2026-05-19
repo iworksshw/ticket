@@ -1,0 +1,113 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회의실 위치안내",
+                    menu01: "고객서비스",
+                    menu02: "회의실",
+                    menu03: "회의실 위치안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 위치안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>위치안내</h2>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        <em>대중교통 이용 시</em> : 지상 2층, 지상 1층 15번 출구 안으로 들어오거나 지하 3층 게이트 밖으로 나와서 엘리베이터 또는 에스컬레이터를 이용하여 해당 회의실 층으로  이동
+                                    </li>
+                                    <li class="listItem">
+                                        <em>자동차 이용 시</em> : 서울시 용산구 청파로 378 서울역 15번 출구 하이파킹 서울역 2 공항철도 주차장
+                                    </li>
+                                </ul>
+                            </div>
+                            <span class="pubCaption">주차공간이 협소하오니 대중교통을 이용하시기 바랍니다.​</span>
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_04_03_02.jpg" alt="회의실 위치 안내도" aria-describedby="cont_04_03_02"><!-- 20251217 수정 -->
+                                        <p id="cont_04_03_02" class="blind">
+                                            이 이미지는 지상 2층부터 지하 3층까지의 구조를 입체적으로 보여줍니다.
+                                            전체 구조는 지하 승강장에서 출발해 도심공항터미널을 거쳐 지상 출구 15번 또는 ktx쪽으로 이어지는 흐름을 보여줍니다.
+                                            모든 층은 중앙의 엘리베이터가 관통하여 이동 약자를 위한 접근이 보장됩니다. 또한 에스컬레이터 및 계단으로 연결되어 있습니다.
+                                            지상 2층은 15번 출구가 엘레베이터로 연결되어 있으며 반대편에 ktx 탑승하는 곳이 있습니다. 지상 2층에서 지상 1층으로 에스컬레이터를 타고 내려오면 다른 에스컬레이터가 존재합니다. 지하중1층은 주차장 출입구와 주차장 b1출입구가 연결되는 중간 층으로, 비상구가 존재합니다. 지하 1층은 넓은 주차장 구역으로, arex 1,2,3 회의실이 존재합니다. 또한 비상구가 존재합니다. 지하 2층은 도심공항터미널 구역입니다. arex 4,5,6,7 회의실과 고객안내센터, 남녀화장실, 승차권 발매기(교통카드 충전)이 있습니다. 또한 이 층에는 비상구가 3군데 존재하며,
+                                            한켠에는 지하2층 주차장도 존재합니다. 지하 3층은 1호선, 4호선 갈아타는 곳과 연결됩니다. 또한 arex 8,9,10 회의실이 있습니다. 이 곳에는 승차권 발매기(교통카드 충전), 남녀화장실, 고객안내센터가 존재합니다.
+                                            또한 문의번호: 032-745-7404, 6217 번호가 있고 영업시간은 월~금 09:00~18:00, 주말 및 공휴일 제외, 점심시간은 12:30~13:30로 안내 문구가 있습니다.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 회의실 위치안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

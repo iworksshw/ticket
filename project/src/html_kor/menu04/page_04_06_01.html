@@ -1,0 +1,332 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "간편지연증명서 안내",
+                    menu01: "고객서비스",
+                    menu02: "간편지연증명서",
+                    menu03: "간편지연증명서 안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    <div class="comBasicText">
+                                        <ul class="bList">
+                                            <li class="listItem"><em>공항철도 구간</em>에서 발생한 열차지연정보로서 <em>5분 이상 열차 지연 시 게시</em>하고 있습니다.</li>
+                                            <li class="listItem"><em>“열차지연”</em>을 클릭하면 <em>간편지연증명서를 인쇄</em>할 수 있습니다.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comTitH2">
+                                <h2>열차지연현황</h2>                               
+                                <div class="fnGroupWrap">
+                                    <div class="frmGroup">                                   
+                                        <div class="tui-datepicker-input tui-datetime-input tui-has-focus frmMd">
+                                            <input type="text" id="datepicker-input02" aria-label="Date-Time">
+                                            <div id="datepicker-container02" style="margin-top: -1px;"></div>
+                                        </div>
+                                        <button type="button" class="btn dkLine">조회</button>
+                                    </div>
+                                    <script>
+                                        // input text datepicker
+                                        datePicker("datepicker-input02","datepicker-container02");
+                                    </script>
+                                </div>
+                            </div>
+
+                            <!-- pc에서만 보임 -->
+                            <div class="comDataTable tablePc">
+                                <table class="basic">
+                                    <caption>열차지연현황_ 시간대별 직통열차(상행선, 하행선), 일반열차(상행선, 하행선)의 열차 지연정보를 나타낸 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:13.333%;">
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th rowspan="2">구분</th>
+                                            <th colspan="2">직통열차</th>
+                                            <th colspan="2">일반열차</th>
+                                        </tr>
+                                        <tr>
+                                            <th>상행선(서울방면)</th>
+                                            <th>하행선(공항방면)</th>
+                                            <th>상행선(서울방면)</th>
+                                            <th>하행선(공항방면)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>첫차 ~ 09시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>09시 ~ 13시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td><button type="button" class="btn blue line" onclick="openPopup('sample01');" aria-label="간편 지연증명서 안내">열차지연</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>13시 ~ 19시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>19시 ~ 막차</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>                                                  
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            
+                            <div id="sample01" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+                                <div class="popupDim">딤영역</div>
+                                <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+                                    <div class="popupInMotion">
+                                        <div class="popupContainer">
+                                            <div class="popupContArea">
+                                                <button type="button" class="btnPopClose" onclick="closePopup('sample01');" aria-label="간편 지연증명서 팝업 닫기">닫기</button>
+                                                <div class="popTitle">간편지연증명서</div>
+                                                <!-- <div class="popCont popContCerti"> -->
+                                                <div class="popCont">
+                                                    <!-- 팝업 컨텐츠 영역 -->
+                                                    <div class="cptPopCerti">
+                                                        <div class="contHeader">
+                                                            <div class="logoBox">
+                                                                <!-- arex 로고 -->
+                                                                <div class="logo"><a href="./#"></a></div>
+                                                            </div>
+                                                            <div class="comBtnGroup">
+                                                                <div class="alignC">
+                                                                    <div class="btnBox cta oneOne">
+                                                                        <button type="button" class="btn blue">간편지연증명서 인쇄</button> <!-- 20250930 class : lg 삭제 -->
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="contBody">
+                                                            <div class="comTitH2">
+                                                                <h2>간편 지연증명서</h2>
+                                                            </div>
+                                                            <div class="cont">
+                                                                <div>
+                                                                    <p class="time">09시~13시</p>
+                                                                </div>
+                                                                <div>
+                                                                    <p class="txt">열차이용에 불편을 드려 대단히 죄송합니다.<br>
+                                                                        귀하께서 이용하신 <span>"공항방면 일반열차"</span>가 지연운행 되었음을 증명합니다.
+                                                                    </p>
+                                                                </div>
+                                                                <div>
+                                                                    <p class="date">2025.07.25<br>
+                                                                        공항철도 (주)
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="contFooter">
+                                                            <span class="pubRefer dark">※ 본 간편 지연증명서는 <em class="colorBlue">2025년 07월25일 09시부터 13시</em>까지 이 노선에서 운행하였던 열차가 5분 이상 지연되었음을 표시하는 것이며, 개별 열차의 지연을 증명하는 것은 아닙니다.</span>
+                                                            <span class="pubRefer dark">※ 본 간편 지연증명서의 내용을 무단으로 복제 및 변경하거나 개인 홈페이지, 블로그 등에 공개하는 것을 금지합니다.</span>
+                                                            <span class="pubRefer dark">※ 지연시간이 포함된 지연증명서 발급을 원하실 경우 하단버튼을 클릭해 주시기 바랍니다.  다만, 이는 담당자 확인 후 발행이 가능하여 시간이 다소 소요될 수 있는 점 양해 부탁드립니다.</span>
+                                                            <div class="comBtnGroup">
+                                                                <div class="alignC">
+                                                                    <div class="btnBox cta oneOne">
+                                                                        <button type="button" class="btn dkLine lg">지연증명서 신청</button>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- //팝업 컨텐츠 영역 -->
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 모바일에서만 보임 -->
+                            <div class="comDataTable tableMo1">
+                                <table class="basic">
+                                    <caption>열차지연현황_첫차부터 막차까지 시간대별 직통열차의 상행, 하행 운행 여부를 나타낸 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th rowspan="2">구분</th>
+                                            <th colspan="2">직통열차</th>
+                                        </tr>
+                                        <tr>
+                                            <th>상행선(서울방면)</th>
+                                            <th>하행선(공항방면)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>첫차 ~ 09시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>09시 ~ 13시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>13시 ~ 19시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>19시 ~ 막차</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>                                                  
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <!-- 모바일에서만 보임 -->
+                            <div class="comDataTable tableMo2">
+                                <table class="basic">
+                                    <caption>열차지연현황_첫차부터 막차까지 시간대별 일반열차의 상행, 하행 운행 여부를 나타낸 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th rowspan="2">구분</th>
+                                            <th colspan="2">일반열차</th>
+                                        </tr>
+                                        <tr>
+                                            <th>상행선(서울방면)</th>
+                                            <th>하행선(공항방면)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>첫차 ~ 09시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>09시 ~ 13시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>13시 ~ 19시</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>19시 ~ 막차</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                        </tr>                                                  
+                                    </tbody>
+                                </table>                                                
+                            </div>                            
+
+                        </div>
+                    </div>
+                    <!--// 회의실 이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,144 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "CCM 인증현황",
+                    menu01: "고객서비스",
+                    menu02: "소비자중심경영",
+                    menu03: "CCM 인증현황",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- CCM 인증현황 -->
+                    <div class="cptCustomer">
+                        <div class="comTitH2">
+                            <h2>CCM 인증 및 수상 현황</h2>
+                        </div>
+                        <div class="comInfoBox certiArea">
+                            <div class="boxArea comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem"><em class="colorBlue">'12.08.01</em> CCM 인증 도입신고</li>
+                                    <li class="listItem"><em class="colorBlue">‘12.10.04</em> CCM 도입 선포식</li>
+                                    <li class="listItem"><em class="colorBlue">‘12.12.20</em> ‘13년 CCM 인증 획득 추진 동향파악 효율적 인증추진에 대한 협의 우수업체 협력체계 구축</li>
+                                    <li class="listItem"><em class="colorBlue">‘13. 12월</em> CCM 신규인증 획득</li>
+                                    <li class="listItem"><em class="colorBlue">‘15. 12월</em> CCM 재인증(2차), '소비자의 날' 대통령 표창</li>
+                                    <li class="listItem"><em class="colorBlue">‘17. 12월</em> CCM 재인증(3차), 공정거래위원장 표창</li>
+                                    <li class="listItem"><em class="colorBlue">‘19. 12월</em> CCM 재인증(4차), '올해의 CCM' 공정거래위원장 표창</li>
+                                    <li class="listItem"><em class="colorBlue">‘21. 12월</em> CCM 재인증(5차)</li>
+                                    <li class="listItem"><em class="colorBlue">‘23. 12월</em> CCM 재인증(6차), '올해의 CCM' 국무총리 표창</li>
+                                </ul>
+                            </div>
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_04_11_03_09.jpg" alt="'도약 2015! 1등 공항철도 소비자중심경영(ccm 도입)도입 선포식' 현수막 앞에 몇십명의 성인 남성들이 화이팅 자세를 취하고 있는 이미지">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH3">
+                            <h3>소비자중심경영(CCM) 인증서(국문/영문)</h3>
+                        </div>
+                        <div class="comImgWrap">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_11_03_01.jpg" alt="소비자중심경영(ccm) 인증서(국문/영문)" class="pcImg" aria-describedby="cont_04_11_03_01"><!-- 20251217 수정 -->
+                                    <p id="cont_04_11_03_01" class="blind">
+                                        첫번째 인증서 이미지 - '제2023-2015호 소비자중심경영 기업 인증서 / 기업명: 공항철도(주), 대표자: 이후삼, 소재지: 인천광역시 서구, 사업자증록번호: 101-81-68490, 인증유효기간: 2024.1.1-2024.12.30 /
+                                        위 기업은 소비자중심의 경영체계를 구축하고 운영함으로써 소비자 지향적 경영문화 확산과 소비자 후생 중대에 기여하였기에 소비자중심경영 기업으로 인증합니다. /
+                                        2023년 12월 8일 공정거래위원회 위원장 직인',
+                                        두번째 인증서 이미지 - 'Certificate of Consumer-centered management /
+                                        company:airport RailRoad,
+                                        Business Registration No.:101-81-68493,
+                                        validity of certificate:2024. 01.01 ~ 2025.12.31 /
+                                        This is to certify that above company has contributed to spreading consummer-centered management climate and promoting consumer welfare by its consummer-centered management system establishment and operation. /
+                                        signature from Chariman Ki Joon Han, korea fair trade commission'
+                                    </p>
+                                    <img src="/common/images/contents/cont_04_11_03_02.jpg" alt="" class="moImg">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH3">
+                            <h3>올해의 CCM 공정거래위원장상</h3>
+                        </div>
+                        <div class="comImgWrap">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_11_03_03.jpg" alt="표창장 - 공항철도(주) 위 기업은 소비자 권익증진을 통하여 국가 사회 발전에 이바지한 공로가 크므로 이에 표창합니다.-공정거래위원회 위원장 조성욱 직인" class="pcImg">
+                                    <img src="/common/images/contents/cont_04_11_03_04.jpg" alt="" class="moImg">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH3">
+                            <h3>올해의 CCM 국무총리상</h3>
+                        </div>
+                        <div class="comImgWrap">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_11_03_05.jpg" alt="표창장-공항철도(주) 위는 소비자 권익증진을 통하여 국가 사회발전에 이바지한 공로가 크므로 이에 표창합니다.-2023년 12월 1일 국무총리 한덕수 직인, 이 증을 국무총리 표창부에서 기재합니다.행정안전부장관 이상민 직인" class="pcImg">
+                                    <img src="/common/images/contents/cont_04_11_03_06.jpg" alt="" class="moImg">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH3">
+                            <h3>프리미엄 인증 마크</h3>
+                        </div>
+                        <div class="comImgWrap">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_11_03_07.jpg" alt="첫번째 이미지-'소비자중심 2019 올해의 ccm 운송부문' 소비자중심경영|공정거래위원회, 두번째 이미지-'소비자중심 2023 올해의 ccm 최우수상' 소비자중심경영|공정거래위원회" class="pcImg">
+                                    <img src="/common/images/contents/cont_04_11_03_08.jpg" alt="" class="moImg">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

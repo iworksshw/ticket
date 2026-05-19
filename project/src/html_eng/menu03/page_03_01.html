@@ -1,0 +1,173 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "일반열차 소개",
+                    menu01: "일반열차",
+                    menu02: "일반열차 소개",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 일반열차 소개 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    The all-stop train is <em>conveniently connected to the Seoul Metropolitan Subway via eight consecutive transfer stations,</em><br>
+                                    providing <em>excellent accessibility between Incheon International Airport and downtown Seoul.</em>
+                                </div>
+                            </div>
+                                
+                            <!-- 20260114 추가 -->
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea noBdr">
+                                        <img src="/common/images/contents/cont_03_05_001_eng.jpg" alt="" aria-describedby="cont_03_05_001">
+                                        <div id="cont_03_05_001" class="blind">
+                                            <dl><dt>직통열차 노선</dt><dd>서울역 > 인천공항1터미널 > 인천공항2터미널</dd></dl>
+                                            <dl>
+                                                <dt>일반열차 노선</dt>
+                                                <dd>
+                                                    서울역 - 환승 : KTX, 1호선, 4호선, 경의선 >
+                                                    공덕 - 환승 : 5호선, 6호선, 경의중앙선 > 
+                                                    홍대입구 - 환승 : 2호선, 경의중앙선 >
+                                                    디지털미디어시티 - 환승 : 6호선, 경의중앙선 > 
+                                                    마곡나루 - 환승 : 9호선 >
+                                                    김포공항 - 환승 : 5호선, 9호선, 김포골드라인, 서해선 > 
+                                                    계양 - 환승 : 인천1호선 > 
+                                                    검암 - 환승 : 인천2호선 > 
+                                                    청라국제도시 > 영종 > 윤서 > 공항화물청사 > 인천공항1터미널 > 인천공항2터미널
+                                                </dd>
+                                            </dl>
+                                        </div>
+                                    </div>                                            
+                                </div>
+                            </div>
+                            <!-- //20260114 추가 -->
+
+                            <div class="comTitH2">
+                                <h2>All-Stop Train</h2>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>Journey Time</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Incheon Int’l Airport Terminal 1 - Seoul Station : <em>59 Minutes (Some trains may take an additional 2–6 minutes.)</em></li>
+                                    <li class="listItem">Incheon Int’l Airport Terminal 2 - Seoul Station : <em>66 Minutes (Some trains may take an additional 2–6 minutes.)</em></li>
+                                </ul>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>About the Train</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Composition: 6 cars per train</li>
+                                    <li class="listItem">Max. Speed: 110 km/h</li>
+                                    <li class="listItem">Max. Passengers: 918 (630 standing)</li>
+                                    <li class="listItem">Train operates automatically with just a single train-operator on board</li>
+                                </ul>
+                            </div>
+                            <div class="comTitH4">
+                                <h4>Ticket Purchase</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Single-Journey Card: Available from ticket vending machines at each station</li>
+                                    <li class="listItem">Prepaid Transportation Card: Available at transportation card retailers (e.g. convenience stores) and transportation card vending machines.
+                                        <span class="pubRefer">※ Prepaid transportation cards can be reloaded at ticket vending machines</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>Strength</h3>
+                            </div> 
+                            <div class="comImgWrap col4">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_03_01_001.jpg" alt="공항철도 철도위를 달리고 있는 열차 사진">
+                                        <p class="imgTxt">Fast Speed</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_03_01_002.jpg" alt="열차 안에서 창밖을 가리키며 웃고있는 모녀 사진">
+                                        <p class="imgTxt">Viewing</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_03_01_003.jpg" alt="환승하기 위해 역내를 오가는 사람들 사진">
+                                        <p class="imgTxt">Easy transfer</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_03_01_004.jpg" alt="꽃밭옆을 달리고 있는 열차 사진">
+                                        <p class="imgTxt">Sightseeing Train</p>
+                                    </div>
+                                </div>
+                            </div>                
+                        </div>
+                    </div>
+                    <!--// 일반열차 소개 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                        
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+         
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

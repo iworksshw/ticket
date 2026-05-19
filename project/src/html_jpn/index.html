@@ -1,0 +1,392 @@
+<!-- Header -->
+<%- include('_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../",
+    page: "main"
+}) %>
+
+                    <!-- 레이아웃 -->
+                    <div class="lytLayout main">
+                        <div class="layoutArea">
+                            <!-- 중단영역 -->
+                            <div class="cptMain">
+                                <!-- 상단영역 -->
+                                <div class="layoutTop">
+                                    <!-- Top -->
+                                    <%- include('_ejs/gnb.ejs', {
+                                        url: "../"
+                                    }) %>
+                                </div>
+                                <!-- //상단영역 -->
+                    
+                                <!--main 본문-->
+                                <div class="mainInner">
+                                    <div class="leftBox tabExpress">
+                                        <div class="leftInner">
+                                            <div class="trainTab">
+                                                <ul>
+                                                    <li><a href="javascript:void(0);" class="express active" title="선택 된 탭메뉴">直通列車​</a></li>
+                                                    <li><a href="javascript:void(0);" class="standard" title="탭메뉴">一般列車​</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="tabCont">
+                                                <div class="expressTrain on">
+                                                    <p class="title">
+                                                        <b>ウルから空港まで一気に！​</b><br/>
+                                                        最も速く快適にスタートしましょう。​
+                                                    </p>
+
+                                                    <div class="reserveBox">
+                                                        <div class="iptArea flexType">
+                                                            <div class="left">
+                                                                <label for="departure">出発駅</label>
+                                                                <input type="text" id="departure" placeholder="どこから出発しますか？​">
+                                                            </div>
+                                                            <div class="right">
+                                                                <label for="arrival">到着駅​</label>
+                                                                <input type="text" id="arrival" placeholder="どこへ行きますか？​">
+                                                                <button type="button" class="stnChange">
+                                                                    <span class="blind">좌우 변경 버튼</span>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                        
+                                                        <div class="iptArea">
+                                                            <label for="pax">人数​</label>
+                                                            <input type="text" id="pax" placeholder="何名ですか？​">
+                                                        </div>
+
+                                                        <div class="iptArea">
+                                                            <label for="date">日付</label>
+                                                            <input type="text" id="date" placeholder="いつ出発しますか？​">
+                                                        </div>
+
+                                                        <div class="btnArea">
+                                                            <button type="button">列車検索​</button>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="expressOpt">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        利用案内​
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        マイ乗車券​
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="standardTrain">
+                                                    <p class="title">
+                                                        <b>首都圏どこでも乗</b>り換え接続！​<br>
+                                                        空港と都心を便利に体験しましょう
+                                                    </p>
+
+                                                    <div class="reserveBox">
+                                                        <div class="iptArea flexType">
+                                                            <div class="left">
+                                                                <label for="s_station">出発駅</label>
+                                                                <!-- <input type="text" id="departure" placeholder="どこから出発しますか？​"> -->
+                                                                <select class="iptSlt" id="s_station" name="s_station">
+                                                                    <option value="110">仁川国際空港　２ターミナル</option>
+                                                                    <option value="100">仁川国際空港　1ターミナル</option>
+                                                                    <option value="090">空港貨物ターミナル</option>
+                                                                    <option value="080">雲西</option>
+                                                                    <option value="077">永宗</option>
+                                                                    <option value="075">青羅国際都市</option>
+                                                                    <option value="070">黔岩</option>
+                                                                    <option value="060">桂陽</option>
+                                                                    <option value="050">金浦空港</option>
+                                                                    <option value="049">麻谷ナル</option>
+                                                                    <option value="040">デジタルメディアシティ</option>
+                                                                    <option value="030">弘大入口</option>
+                                                                    <option value="020">孔徳</option>
+                                                                    <option value="010">ソウル駅</option>
+                                                                </select>
+                                                            </div>
+                                                            <div class="right">
+                                                                <label for="e_station">到着駅​</label>
+                                                                <!-- <input type="text" id="arrival" placeholder="どこへ行きますか？​"> -->
+                                                                <select class="iptSlt" id="e_station" name="e_station">
+                                                                    <option value="110">仁川国際空港　２ターミナル</option>
+                                                                    <option value="100">仁川国際空港　1ターミナル</option>
+                                                                    <option value="090">空港貨物ターミナル</option>
+                                                                    <option value="080">雲西</option>
+                                                                    <option value="077">永宗</option>
+                                                                    <option value="075">青羅国際都市</option>
+                                                                    <option value="070">黔岩</option>
+                                                                    <option value="060">桂陽</option>
+                                                                    <option value="050">金浦空港</option>
+                                                                    <option value="049">麻谷ナル</option>
+                                                                    <option value="040">デジタルメディアシティ</option>
+                                                                    <option value="030">弘大入口</option>
+                                                                    <option value="020">孔徳</option>
+                                                                    <option value="010">ソウル駅</option>
+                                                                </select>
+                                                                <button type="button" class="stnChange">
+                                                                    <span class="blind">좌우 변경 버튼</span>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="btnArea">
+                                                            <button type="button">列車検索​</button>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="reserveInfo">
+                                                        <div class="reserveInfoStart">
+                                                            <span class="time">出発 : </span>
+                                                            <select class="sltHour" title="시간 선택">
+                                                                <option value="13">13時</option>
+                                                                <option value="14">14時</option>
+                                                                <option value="15">15時</option>
+                                                                <option value="16">16時</option>
+                                                                <option value="17">17時</option>
+                                                                <option value="18">18時</option>
+                                                                <option value="19">19時</option>
+                                                                <option value="20">20時</option>
+                                                                <option value="21">21時</option>
+                                                                <option value="22">22時</option>
+                                                                <option value="23">23時</option>
+                                                            </select>
+                                                            <select class="sltMinute" title="분 선택">
+                                                                <option value="38">38分</option>
+                                                                <option value="50">50分</option>
+                                                                <option value="59">59分</option>
+                                                            </select>
+                                                        </div>
+                                    
+                                                        <!-- 20260219 추가 -->
+                                                        <div class="reserveInfoNav">
+                                                            <button class="btnPrev" type="button">前へ</button>
+                                                            <button class="btnNext" type="button">戻る</button>
+                                                        </div>
+                                                        <!-- //20260219 추가 -->
+                                                    </div>
+                                                    
+                                                    <!-- 20260219 수정 -->
+                                                    <div class="trainInformation">
+                                                        <div class="basic">
+                                                            <p>
+                                                                <span>67</span>分
+                                                            </p>
+                                                            <p>
+                                                                <span>13</span>駅
+                                                            </p>
+                                                            <p>
+                                                                始発 05:20, 最終 00:00
+                                                            </p>
+                                                        </div>
+
+                                                        <div class="detail">
+                                                            <ul>
+                                                                <li>
+                                                                    <span class="stnMark arex">空港​</span>
+                                                                    <span class="time">10:37</span>
+                                                                    <span class="stnNm">ソウル駅</span>
+                                                                    <!-- <p>
+                                                                        (始発
+                                                                        <span class="time">
+                                                                            <span class="hour">05</span>
+                                                                            <span class="minute">20</span>
+                                                                        </span>, 
+                                                                        最終 
+                                                                        <span class="time">
+                                                                            <span class="hour">00</span>
+                                                                            <span class="minute">00</span>
+                                                                        </span>)
+                                                                    </p> -->
+                                                                </li>
+                                                                <li>
+                                                                    <span class="stnMark arex">空港​</span>
+                                                                    <span class="time">11:44</span>
+                                                                    <span class="stnNm">仁川空港第2ターミナル​</span>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+
+                                                        <div class="discount">
+                                                            <span>一般 : KRW 5,350, 中高生 : KRW 3,800, 子供 : KRW 2,350</span>
+                                                        </div>
+                                                    </div>
+                                                    <!-- //20260219 수정 -->
+
+                                                    <div class="standardOpt">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        ご利用案内​
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="javascript:void(0);">
+                                                                    <p>
+                                                                        リアルタイム運行情報
+                                                                    </p>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="rightBox">
+                                        <div class="rightInner">
+                                            <div class="contentsFrame">
+                                                <div class="linkArea">
+                                                    <div class="quickLink">
+                                                        <!--직통열차 메뉴-->
+
+                                                        <!-- <ul class="express on">
+                                                            <li><a href="javscript:void(0);">都心空港ター<br>ミナル​</a></li>
+                                                            <li><a href="javscript:void(0);">体験学習​</a></li>
+                                                            <li><a href="javscript:void(0);">提携サービス​</a></li>
+                                                            <li><a href="javscript:void(0);">直通列車時刻表​</a></li>
+                                                        </ul> -->
+                                                        <ul class="express on">
+                                                            <li><a href="javscript:void(0);">都心空港ター<br>ミナル​</a></li> <!-- 20260126 수정 -->
+                                                            <li><a href="javscript:void(0);">直通列車の<br>運賃案内</a></li> <!-- 20260126 수정 -->
+                                                            <li><a href="javscript:void(0);">提携サービス</a></li>
+                                                            <li><a href="javscript:void(0);">直通列車時刻表</a></li>
+                                                        </ul>
+
+                                                        <!--일반열차 메뉴-->
+
+                                                        <ul class="standard">
+                                                            <li><a href="javscript:void(0);">自転車持ち込み<br>乗車​</a></li> <!-- 20260126 수정 -->
+                                                            <li class="forPc">
+                                                                <a href="javscript:void(0);">一般列車運賃案内</a>
+                                                            </li>
+                                                            <li class="forMo">
+                                                                <a href="javscript:void(0);">冷暖房簡単受付</a>
+                                                            </li>
+                                                            <li><a href="javscript:void(0);">一般列車の<br>乗車券購入案内</a></li> <!-- 20260126 수정 -->
+                                                            <li><a href="javscript:void(0);">駅利便施設​</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <div class="notice">
+                                                        <p class="title">
+                                                            <span>お知らせ​</span>
+                                                            <a href="javascript:void(0);">
+                                                                <span class="blind">더보기</span>
+                                                            </a>
+                                                        </p>
+                                                        <div class="list">
+                                                            <ul>
+                                                                <li>
+                                                                    <a href="javscript:void(0);">
+                                                                        <span class="ntTit">エアプサン仁川空港第2ターミナル移転のお知らせ​</span>
+                                                                        <span class="date">2025.07.28</span>
+                                                                    </a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="javscript:void(0);">
+                                                                        <span class="ntTit">空港鉄道列車内における飲食物の携帯制限 (持持持持持持持持)</span>
+                                                                        <span class="date">2025.07.28</span>
+                                                                    </a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="javscript:void(0);">
+                                                                        <span class="ntTit">都心空港ターミナル利用案内​</span>
+                                                                        <span class="date">2025.07.28</span>
+                                                                    </a>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="bannerArea">
+                                                    <div class="banCover">
+                                                        <div class="banInner swiper-container">
+                                                            <div class="optionArea">
+                                                                <div class="swiper-pagination"></div>
+                                                                <div class="control">
+                                                                    <button type="button" id="playBtn" title="재생"><span class="blind">play</span></button>
+                                                                    <button type="button" id="pauseBtn" class="on" title="일시정지"><span class="blind">pause</span></button>
+                                                                </div>
+                                                            </div>
+                                                            <ul class="swiper-wrapper">
+                                                                <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide01.jpg" alt=""></a></li>
+                                                                <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide02.jpg" alt=""></a></li>
+                                                                <li class="swiper-slide"><a href="javascript:void(0);"><img src="/common/images/main/main_slide03.jpg" alt=""></a></li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="optionFrame">
+                                                <ul>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_05.svg" alt=""></span><span class="txt">クイック遅延証明書​</span></a></li>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_02.svg" alt=""></span><span class="txt">お忘れ物センター​</span></a></li>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_03.svg" alt=""></span><span class="txt">よくある質問​</span></a></li>
+                                                    <li><a href="javscript:void(0)"><span class="icon"><img src="/common/images/main/main_opt_04.svg" alt=""></span><span class="txt">お問い合わせ​</span></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                        <!-- 하단영역 -->
+                                        <div class="layoutFooter">
+                                            <!-- Footer -->
+                                            <div class="cptFooter">
+                                                <div class="footArea">
+                                                    <div class="copyArea">
+                                                        <div class="quickGroup">
+                                                            <ul>
+                                                                <li class="hglt"><a href="javascript:void(0)">空港鉄道</a></li>
+                                                                <li><a href="javascript:void(0)">旅客運送約款</a></li>
+                                                                <li><a href="javascript:void(0)">ホームページ利用規約|</a></li>
+                                                                <li><a href="javascript:void(0)">個人情報処理方針​</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="copyGroup">
+                                                            <div class="infoArea">
+                                                                <ul>
+                                                                    <li class="add">〒22694　仁川広域市西区黔バウィ路46(黔岩洞)　空港鉄道(株)</li>
+                                                                    <li class="tel">Tel <span>1599-7788</span></li>
+                                                                    <li class="fax">Fax <span>032-745-8899</span></li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="copyBox">
+                                                                <p>Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="markArea">
+                                                        <ul>
+                                                            <li><img src="/common/images/common/eprivacy.svg" alt=""></li>
+                                                            <li><img src="/common/images/common/wa_mark.svg" alt=""></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- //하단영역 -->
+                                    </div>
+                                </div>
+                                <!--main 본문-->
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!--main 본문-->
+
+        </div>
+    </div>
+</div>

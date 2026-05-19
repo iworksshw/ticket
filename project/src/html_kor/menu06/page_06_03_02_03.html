@@ -1,0 +1,264 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "체험학습 예약내역",
+                    menu01: "마이페이지",
+                    menu02: "체험학슴 예약내역",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comMypage">
+                                <div class="mypageWrap">
+                                    <div class="mypageArea">
+                                        <div class="contBox">
+                                            <div class="top">
+                                                <p class="type group">단체</p><!-- class : group => 단체 / each => 개별 -->
+                                                <div class="dateBox">
+                                                    <p class="dateTxt">체험일</p>
+                                                    <p class="date">2025-11-01(수)</p>
+                                                </div>
+                                            </div>
+                                            <div class="middle">
+                                                <div class="txt">[코스1] 철도-항공 체험학습(서울역-인천공항 T1)</div>
+                                            </div>
+                                            <div class="base">
+                                                <p class="formerTxt">신청일: <span class="latterTxt">2025-11-01</span></p>
+                                                <p class="formerTxt">시간: <span class="latterTxt">10:50</span></p>
+                                                <p class="formerTxt">인원: <span class="latterTxt">20명</span></p>
+                                                <p class="formerTxt">인솔자수: <span class="latterTxt">3명</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="stateBox">
+                                            <!-- class : cancel => 예약취소 / confirmWait => 승인대기 / payWait => 결제대기 / payComplete => 결제완료 -->
+                                            <p class="state cancel">예약취소</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTicketH3">
+                                <h3>체험학습 예약 정보</h3>
+                            </div>
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>체험학습 예약 정보_단체명, 신청자명, 휴대폰번호, 추가 전화번호, 내용, 제출서류, 체험 이용료를 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>단체명</th>
+                                            <td>검암유치원</td>
+                                        </tr>
+                                        <tr>
+                                            <th>신청자명</th>
+                                            <td>홍길동</td>
+                                        </tr>
+                                        <tr>
+                                            <th>휴대폰 번호</th>
+                                            <td>010-1234-1234</td>
+                                        </tr>
+                                        <tr>
+                                            <th>추가 전화번호</th>
+                                            <td>010-1234-1234</td>
+                                        </tr>
+                                        <tr>
+                                            <th>내용</th>
+                                            <td>
+                                                유치원생 20명, 선생님 3명 참석
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>제출서류</th>
+                                            <td>
+                                                <div class="comFileList type03">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <a href="javascript:void(0)" class="textBox">참가자 양식 다운로드</a>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">파일변경</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>체험 이용료</th>
+                                            <td>
+                                                <span class="bold">편도 ￦ 184,000원</span>
+                                                <span class="bold">왕복 ￦ 368,000원</span>
+                                                <span class="infoText">※ 직통열차 승차권 운임 : 모든 연력 편도 8,000 원</span>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <!--20251103 예약취소시 버튼 영역 제거됨-->
+                            <!-- 
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">예약취소</button>
+                                        <button type="button" class="btn blue lg">
+                                            <span class="dest">인천공항행</span> 가는 열차 결제
+                                        </button>
+                                        <button type="button" class="btn blue lg">
+                                            <span class="dest">서울역행</span> 오는 열차 결제
+                                        </button>
+                                    </div>
+                                </div>
+                            </div> -->
+
+                            <!--20251103 예약취소시 보이는 영역-->
+                            <div class="comTicketBox type02">
+                                <div class="boxArea">
+                                    <p class="txt">
+                                        예약이 취소되었습니다.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="comTicketH3 mt80">
+                                <h3>체험학습 문의내역</h3>
+                                <p class="alignR">
+                                    <a href="javascript:void(0)"><span class="request">문의하기</span></a> <!-- 20251211 a태그 추가 -->
+                                </p>
+                            </div>
+
+                            <div class="comRequestList">
+                                <!--20251103 nolist case-->
+                                <!-- <ul class="noList">
+                                    <li>
+                                        <p>문의하신 내역이 없습니다.</p>
+                                    </li>
+                                </ul> -->
+                                
+                                <!--20251103 목록있음-->
+                                <ul class="hasList">
+                                    <li>
+                                        <button type="button" class="trig">
+                                            <span class="left"><!-- 20251217 수정 -->
+                                                <span class="stat ing">접수중</span>
+                                                <span class="tit">오는열차 승차권을 구매하고 싶어요.</span><!-- 20251217 수정 -->
+                                            </span>
+                                            <span class="right"><!-- 20251217 수정 -->
+                                                <span class="date">2025-10-16</span>
+                                                <span class="trigIco"><span class="blind">열기</span></span>
+                                            </span>
+                                        </button>
+                                        <div class="listCont">
+                                            <div class="inner">
+                                                <p class="detail">
+                                                    학생 2명이 감기에 걸려 참가가 힘든 상태입니다. 2명 취소요청 드립니다.
+                                                </p>
+                                                <div class="opt">
+                                                    <button type="button">삭제</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <button type="button" class="trig"><!-- 20251128 수정 -->
+                                            <span class="left"><!-- 20251217 수정 -->
+                                                <span class="stat comp">답변완료</span>
+                                                <span class="tit">체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트 체험학습 문의 타이틀 제목 길이 테스트</span><!-- 20251217 수정 -->
+                                            </span>
+                                            <span class="right"><!-- 20251217 수정 -->
+                                                <span class="date">2025-10-15</span>
+                                                <span class="trigIco"><span class="blind">열기</span></span>
+                                            </span>
+                                        </button>
+                                        <div class="listCont">
+                                            <div class="inner">
+                                                <p class="detail">
+                                                    학생 2명이 감기에 걸려 참가가 힘든 상태입니다. 2명 취소요청 드립니다.
+                                                </p>
+                                                <div class="opt">
+                                                    <button type="button">삭제</button>
+                                                </div>
+                                                <!-- 20251128 수정 -->
+                                                <div class="answerBox">                                            
+                                                    <div class="area">
+                                                        <span class="stat answer">답변</span>
+                                                        <div class="txt">
+                                                            <p class="tit">체험일 5일 전까지 인원변경 가능합니다. 체험학습 예약내역에서 인원변경 버튼을 선택 후 신청해 주시기 바랍니다. 인원 취소 시 해당 금액 만큼 환불 처리됩니다. (수수료 무료)</p>
+                                                            <p class="date">답변 등록일: <span>2025-10-16</span></p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!--// 20251128 수정 -->
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <button type="button" class="btn dkLine list">목록 </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+<script>inputFileUpload()</script>
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

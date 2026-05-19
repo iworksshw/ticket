@@ -1,0 +1,134 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "비회원 승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <!-- 열차 티켓 전용 타이틀 -->
+                            <div class="comTicketH3">
+                                <h3>For non-member ticket reservations, please register the following information.<br>
+                                    Please enter the <em>'confirmation number'</em> to retrieve your ticket reservation.</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                Ticket Confirmation Number
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Ticket Confirmation Number
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" placeholder="6-digit number" title="인증번호 입력">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>                                        
+                                        <tr>
+                                            <th>
+                                                Re-enter
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    Re-enter
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd error">
+                                                        <input type="text" class="iptText" placeholder="Please enter it again" title="재입력">
+                                                        <span class="errMsg line">The confirmation number you entered does not match.</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">Confirm</button>
+                                    </div>
+                                </div>
+                            </div>                            
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>Usage Information</h4></div>
+                                    <div class="boxTitle">[Ticket Confirmation Number] When do I need it?</div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>(Mobile App Only)</em> When transferring your reserved ticket to another person, please provide the ticket confirmation number along with the ticket transfer link (URL).</li>
+                                        <li class="item"><em>(At the Station)</em> When you lose your printed home ticket, you can reissue your ticket using your reservation number and ticket confirmation number. (Contact station staff; reservation number is sent via email)</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- 승차권 예약 -->
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

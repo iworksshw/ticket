@@ -1,0 +1,361 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "도심공항터미널 이용절차​",
+                    menu01: "직통열차",
+                    menu02: "도심공항터미널",
+                    menu03: "도심공항터미널 이용절차",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 도심공항터미널 이용절차 -->
+                    <div class="cptProcess">
+                        <div class="processArea">
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_05_001_eng.jpg" alt="" aria-describedby="cont_02_05_001">
+                                        <p id="cont_02_05_001" class="blind">
+                                            동쪽에 주차장과 에스컬레이터(하행, 상행)이 있고, 서쪽에 에스컬레이터(하행, 상행)이 있습니다. 주차장 위쪽으로는 엘레베이터와 남녀화장실이 있습니다. 주차장에서 에스컬레이터(상행)를 타고 올라오면 발매기로 이동할 수 있습니다. 1번 동선에는 발매기에서 발권 이 가능하고, 2번 동선으로는 발권 후 바로 체크인카운터로 갈 수 있습니다. 3번 동선으로 이후 출국심사로 갈 수 있고, 4번 동선으로 직통열차 타는 곳과 고객안내센터로 이동할 수 있습니다.
+                                        </p>
+                                    </div>
+                                </div>                              
+                            </div>
+                            <div class="comTitH2">
+                                <h2>利用手続きのご案内​</h2>
+                            </div> 
+                            <div class="stepBox">
+                                <div class="stepBoxArea">
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_ticket.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 1.</em> 直通列車の乗車券を購入</dt>
+                                                <dd class="desc">
+                                                    <ul class="descArea">
+                                                        <li class="item">上部「乗車券予約」メニューからオンライン事前予約</li> <!-- 20260128 수정-->
+                                                        <li class="item">ソウル駅地下2階の自動発券機で乗車券を購入</li>
+                                                        <li class="item">遅くとも30分後に出発する直通列車の乗車券を購入</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_002.jpg" alt="arex 홈페이지 예매페이지 이미지">
+                                                        <p class="imgTxt"><a href="https://www.airportrailroad.com" target="_blank" title="새 창 열림">www.airportrailroad.com​</a> に接続</p>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_003.jpg" alt="arex 발매기 이미지">
+                                                        <p class="imgTxt">ソウル駅 地下2階 自動券売機</p>
+                                                    </div>                                                
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_baggage.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 2.</em> 搭乗手続き</dt>
+                                                <dd class="desc">
+                                                    航空会社のカウンターで、座席指定や手荷物の預け入れ等の搭乗手続きを素早く便利にご利用いただけます。
+                                                    <ul class="descArea">
+                                                        <li class="item"><em>利用時間</em> : 05:20 ~ 19:00​ </li>
+                                                        <li class="item"><em>手続きの締切時間 </em> : 飛行機の出発3時間前(第1ターミナル)、3時間20分前(第2ターミナル)
+                                                            <span>(例) 仁川空港を17:00に出発するフライトの場合、　　第1客ターミナル出発時：当日05:20~14:00、　　第2旅客ターミナル出発時：当日05:20~13:40まで搭乗手続き可能</span>
+                                                        </li>
+                                                        <li class="item"><em>手荷物の預け入れ</em> : ソウル駅都心空港ターミナルで搭乗手続き及びセキュリティチェックを終えた手荷物は、仁川空港ではなく到着地の空港でお受け取りください。</li>
+                                                        <li class="item"><em>ご利用時の参考事項</em> : 預け入れ規格は、各航空会社が指定する規格内の手荷物とゴルフバッグ(150cm以下)です。<br>
+                                                        手荷物が保安検査場を通過して確認が終了するまで、しばらくその場でお待ちください。
+                                                        </li>
+                                                        <li class="item"><em>手荷物制限品</em> : <a href="https://www.airport.kr/ap_ja/1817/subview.do" target="_blank" title="새 창 열림" class="underline">手荷物制限品の詳細を見る</a></li> <!-- 20260128 수정-->
+                                                    </ul>
+                                                </dd>
+                                            </dl>                                            
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_004.jpg" alt="아시아나 체크인 카운터 수속 진행 이미지">
+                                                        <p class="imgTxt"></p>
+                                                    </div>                                             
+                                                </div>
+                                            </div>
+                                            <div class="comDataTable md">
+                                                <table class="basic">
+                                                    <caption>항공사 전화번호 표(항공사명, 대표연락처, 인천공항 연락처, 웹사이트로 구성)</caption>
+                                                    <colgroup>
+                                                        <col style="width:auto;">
+                                                        <col style="width:auto;">
+                                                        <col style="width:auto;">
+                                                        <col style="width:auto;">
+                                                    </colgroup>
+                                                    <thead>
+                                                        <tr>
+                                                            <th>航空会社名</th>
+                                                            <th>代表電話</th>
+                                                            <th>仁川空港の連絡先</th>
+                                                            <th>ウェブサイト</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <!-- thead 있을때 -->
+                                                        <tr>
+                                                            <td>大韓航空</td>
+                                                            <td>1588-2001</td>
+                                                            <td>1588-2001</td>
+                                                            <td><a href="http://kr.koreanair.com" target="_blank" title="새 창 열림">kr.koreanair.com</a></td>
+                                                        </tr>        
+                                                        <tr>
+                                                            <td>アシアナ航空</td>
+                                                            <td>1588-8000</td>
+                                                            <td>032-744–2000</td>
+                                                            <td><a href="http://www.flyasiana.com" target="_blank" title="새 창 열림">www.flyasiana.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>済州航空</td>
+                                                            <td>1599-1500</td>
+                                                            <td>070-7420–1701</td>
+                                                            <td><a href="http://www.jejuair.net" target="_blank" title="새 창 열림">www.jejuair.net</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>ティーウェイ航空</td>
+                                                            <td>1688-8686</td>
+                                                            <td>1688–8686</td>
+                                                            <td><a href="http://www.twayair.com" target="_blank" title="새 창 열림">www.twayair.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>エアソウル</td>
+                                                            <td>1800-8100</td>
+                                                            <td>032-744-6532</td>
+                                                            <td><a href="https://flyairseoul.com" target="_blank" title="새 창 열림">flyairseoul.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>エアプサン</td>
+                                                            <td>1566-3060</td>
+                                                            <td>032-743-3385</td>
+                                                            <td><a href="https://www.airbusan.com/" target="_blank" title="새 창 열림">www.airbusan.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>ジンエアー</td>
+                                                            <td>1600-6200</td>
+                                                            <td>032-743-1504</td>
+                                                            <td><a href="http://www.jinair.com" target="_blank" title="새 창 열림">kr.www.jinair.com</a></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>イースター航空</td>
+                                                            <td>1544-0080</td>
+                                                            <td>070-8660-8174</td>
+                                                            <td><a href="https://www.eastarjet.com" target="_blank" title="새 창 열림">www.eastarjet.com</a></td>
+                                                        </tr>                                                        
+                                                    </tbody>
+                                                </table>                                                
+                                            </div>         
+                                            <span class="pubCaption">航空会社の電話番号は変更になることがあります。詳細は航空会社のホームページでご確認ください。</span>                                                                      
+                                        </div>
+                                    </div>     
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_ticket02.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 3.</em> 出国審査</dt>
+                                                <dd class="desc">
+                                                    搭乗手続きの後、法務部の出入国管理事務所で素早く便利に出国審査を受けることができます。
+                                                    <ul class="descArea">
+                                                        <li class="item"><em>利用時間</em> : 05:30 ~ 19:00</li>
+                                                        <li class="item"><em>必要書類</em> : 搭乗券、パスポート</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_005.jpg" alt="출입국관리사무소 입구 이미지">
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_006.jpg" alt="직원과 상담하는 남녀 이미지">
+                                                    </div>                                                
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>       
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_subway.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 4.</em> 直通列車に乗車</dt>
+                                                <dd class="desc">
+                                                    <ul class="descArea">
+                                                        <li class="item">直通列車で仁川空港まで速く快適に移動することができます。</li>
+                                                        <li class="item">ソウル駅都心空港ターミナルのご利用と関係なく、直通列車はご利用いただけます。</li>
+                                                    </ul>
+                                                </dd>
+                                            </dl>
+                                            <div class="comTitH4">
+                                                <h4>直通列車の運行時間</h4>
+                                            </div>
+                                            <div class="comBasicText">
+                                                <ul class="bList">
+                                                    <li class="listItem"><em>直通列車の所要時間</em> : 43分 (ソウル駅 - 仁川空港第1ターミナル駅), 51分 (ソウル駅 - 仁川空港第2ターミナル駅)</li>
+                                                    <li class="listItem"><em>直通列車の運行間隔 /em> : 約40分</li>
+                                                </ul>
+                                            </div>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_007.jpg" alt="arex 열차 이미지">
+                                                    </div>                                          
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>    
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_escalator.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 5.</em> 仁川空港駅に到着・出国ロビーへ移動</dt>
+                                                <dd class="desc">
+                                                    STEP 5. 仁川空港駅に到着・出国ロビーへ移動仁川空港第1ターミナルの場合、電動カートを利用すると出国ロビーとつながっているエレベータまで素早く便利に移動できます。(無料)
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_008_jpn.jpg" alt="" aria-describedby="cont_02_05_009">
+                                                        <p id="cont_02_05_009" class="blind">
+                                                            인천공항역에서 여객터미널로 이동하는 경로 안내도입니다.
+                                                            열차 승강장(지하 1층)에서 에스컬레이터를 타고 나오면 전동카트 탑승장과 연결됩니다.
+                                                            전동카트를 타고 무빙워크를 지나 에스컬레이터를 타고 3층 출국장에 있는 여객터미널로 이동할 수 있습니다.
+                                                            여객터미널에서는 지하 1층, 1층 입국장, 2층, 3층 출국장으로 엘리베이터를 통해 이동 가능합니다.
+                                                        </p>
+                                                    </div>                                             
+                                                </div>
+                                            </div>                                        
+                                        </div>
+                                    </div>                
+                                    <div class="cont">
+                                        <div class="icBox"><img src="/common/images/common/ic_60_carrier.png" alt=""></div>
+                                        <div class="contBox">
+                                            <dl>
+                                                <dt class="tit"><em>STEP 6.</em> 出国ロビーの専用通路を移動</dt>
+                                                <dd class="desc">
+                                                    ソウル都心空港ターミナルで搭乗手続きと出国審査を済ませたお客様は、仁川空港3階の出国ロビーの専用出国通路を利用して素早く便利に出国できます。
+                                                </dd>
+                                            </dl>
+                                            <div class="comImgWrap col3">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_01_001.jpg" alt="인천공항 전용출국통로와 일반출국통로 이미지">
+                                                        <p class="imgTxt">仁川国際空港第1ターミナル専用出国通路</p>
+                                                    </div>
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_010.jpg" alt="인천공항 승무원,도심공항 1B 입구 이미지">
+                                                        <p class="imgTxt">仁川国際空港第2ターミナル専用出国通路</p>
+                                                    </div>                                                                                                                                                 
+                                                </div>
+                                            </div>    
+                                            <!-- 20260119 삭제 <div class="comImgWrap">
+                                                <div class="imgGroup">
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_011_jpn.jpg" alt="" aria-describedby="cont_02_05_011">
+                                                        <p id="cont_02_05_011" class="blind">
+                                                            인천공항1터미널 교통센터 B1층 안내도입니다.
+                                                            첫번째 줄에는 동쪽부터 서쪽 방향으로 A에서 F까지 입국장과 1번부터 14번까지 출입구가 있습니다. 여기서 B,C,D,E에는 안내데스크가 있습니다.
+                                                            건너편인 두번째줄에는 동쪽부터 서쪽 방향으로 지역이 구분되어 있는데, 비상용, 인천, 서울, 경기, 지방, 비상용 버스 구역으로 구분되어 있고 1B부터 14A까지 번호가 배정되어 있습니다. 여기서 서울 지역에 매표소가 4개 존재하며, 경기쪽에는 매표소가 2개 존재하고, 지방과 인천에 매표소가 각각 1개씩 있습니다.
+                                                            버스 전용 도로를 건너면, 세번째줄이 있습니다. 이 구역은 동쪽부터 서쪽 방향으로 단체버스, 호텔&승무원 버스, 장기주차장행 셔틀버스, 인터내셔널 택시, 택시, 단체버스, 단체버스, 장기주차장행 셔틀버스, 단체버스, 호텔&승무원 버스 구역이 있습니다. 건너편에는 택시 전용 도로가 있습니다.
+                                                            택시 전용도로 건너편인 네번째줄에는 중앙에 교통센터가 있으며, 동쪽에는 A,D(일반)로 구분되어 있고, 서쪽에는 H,C(직통/KTX)로 구분되어 있습니다.
+                                                        </p>
+                                                        <p class="imgTxt">仁川国際空港第1ターミナル出国ロビー</p>
+                                                    </div>        
+                                                </div>
+                                            </div>
+                                            <div class="comImgWrap">
+                                                <div class="imgGroup">     
+                                                    <div class="imgArea">
+                                                        <img src="/common/images/contents/cont_02_05_012_jpn.jpg" alt="" aria-describedby="cont_02_05_012">
+                                                        <p id="cont_02_05_012" class="blind">
+                                                            인천공항2터미널 교통센터 B1층 안내도입니다.
+                                                            1층에는 서쪽부터 동쪽 방향으로 1번부터 6번까지 출입구와 연결되며, 2,5번에는 안내데스크가 각각 1개씩 있습니다.
+                                                            또한 서쪽부터 동쪽 방향으로 단체버스, 인천버스, 항공사&호텔버스, 단체버스, 순환버스, 단체버스, 항공사&호텔버스, 인천버스, 단체버스 지역으로 구분되어 있습니다.
+                                                            이 구역에는 버스 전용 도로가 있으며, 길 건너편에는 서쪽부터 동쪽 방향으로 인터내셔널, 영종도, 인천, 경기, 서울, 모범, 대형, 콜벤 지역으로 구분되어 있습니다. 또한 이 건너편에 택시 전용 도로가 있습니다.
+                                                            지하 1층(교통센터)에는 중앙에 버스 대합실이 있으며, 직통, 일반, KTX 탑승장이 연결됩니다. 여기서 직통쪽에는 무인 발권기가 2대 존재합니다. 이를 기준으로 동쪽에는 동편주차장(단기) 1층과 경기버스 구역과 매표소가 있고, 서쪽에는 서편주차장(단기) 지하1층과 지방버스 구역과 매표소가 있고, 중앙에는 서울버스 구역이 있습니다. 또한 엘리베이터와 에스컬레이터로 1층 터미널과 연결됩니다.
+
+                                                        </p>
+                                                        <p class="imgTxt">仁川国際空港第2ターミナル出国ロビー</p>
+                                                    </div>      
+                                                </div>
+                                            </div>  -->
+                                        </div>
+                                    </div>                                                                                                                                                            
+                                </div>
+                            </div>
+
+                        </div>      
+                    </div>
+                    <!--// 도심공항터미널 이용절차 -->
+                            
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->              
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

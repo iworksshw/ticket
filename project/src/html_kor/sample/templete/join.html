@@ -1,0 +1,147 @@
+<!-- Header -->
+<%- include('../../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="#"></a></div>
+                <div class="langArea"></div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <strong class="eyebrow">공항철도 회원가입</strong>
+                            <h1 class="loginHeadline">로그인</h1>
+                            <p class="loginHeadText">공항철도 회원가입을 위해 <em>‘이용약관’</em>을 확인해주세요. <br>
+                                만 14세 미만 고객은 회원가입 서비스를 제공하지 않습니다.</p>
+                        </div>
+                        <div class="loginCont">
+                            <!-- 비회원데이터이전안내 영역 -->
+                            <div class="loginBox">
+                                <ul class="boxList">
+                                    <li class="boxItem">
+                                        <dl class="boxDl">
+                                            <dt class="boxDt">이메일 : </dt>
+                                            <box class="boxDd">id@domain.com</box>
+                                        </dl>
+                                    </li>
+                                    <li class="boxItem">
+                                        <dl class="boxDl">
+                                            <dt class="boxDt">데이터 : </dt>
+                                            <box class="boxDd">직통열차 승차권 비회원 예약내역</box>
+                                        </dl>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pubRefer sm">전환하지 않은 데이터는 기존과 동일한 <비회원 승차권조회> 방식으로 확인하실 수 있습니다.</div>
+                            
+                            <div class="loginBox">
+                                <p class="boxTxt">
+                                    고객님 이메일(<em>id@domain.com</em>)로 ‘인증번호’를 발송했습니다. <br>
+                                    비밀번호를 재설정하려면 이메일에 있는 <em>[비밀번호 재설정]</em> 버튼을 
+                                    클릭해 주세요.
+                                </p>
+                            </div>
+
+                            <div class="loginOther">
+                                <div class="helpMsg">수신된 이메일이 없나요? <button type="button" class="btnText">이메일 재전송</button></div>
+                                <p class="text">이메일 주소를 잘못 입력하지 않았는지 확인해 주시고, 스팸 폴더도 점검해주세요.</p>
+                            </div>
+                            
+                            <div class="loginIptGroup">
+                                <div class="frmGroup">
+                                    <div class="frmBox error">
+                                        <input type="text" class="iptText lg" title="아이디(이메일) 입력" placeholder="아이디(이메일)를 입력해주세요.">
+                                        <button class="btnReset">입력 지우기</button>
+                                        <span class="errMsg">아이디(이메일)를 입력해주세요.</span>
+                                    </div>
+                                </div>
+                                <div class="frmGroup">
+                                    <div class="frmBox error">
+                                        <input type="password" class="iptText lg" title="비밀번호 입력" placeholder="비밀번호를 입력해주세요.">
+                                        <button class="btnReset">입력 지우기</button>
+                                        <span class="errMsg">비밀번호를 입력해주세요.(영문, 숫자 조합 10~20자)</span>
+                                    </div>
+                                </div>
+                                <div class="frmGroup">
+                                    <div class="frmChoBox"><input id="chk001" type="checkbox" class="iptChk"><label for="chk001" class="iptLbl">아이디 저장</label></div>
+                                </div>
+                                <div class="loginBtn">
+                                    <button type="button" class="btn dkBlue lg" disabled>로그인</button>
+                                </div>
+                                <div class="loginBtmMenu">
+                                    <ul class="btmMenuList">
+                                        <li class="btmItem"><a href="#">간편회원가입</a></li>
+                                        <li class="btmItem"><a href="#">회원가입여부 확인</a></li>
+                                        <li class="btmItem"><a href="#">비밀번호 재설정</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkLine lg">비밀번호 재설정</button>
+                                <button type="button" class="btn dkBlue lg">로그인</button>
+                            </div>
+                            <div class="loginSns">
+                                <dl class="snsGroup">
+                                    <dt class="snsTitle">SNS 계정으로 로그인</dt>
+                                    <dd class="snsCont">
+                                        <ul class="snsList">
+                                            <li class="snsItem naver"><a href="#" class="link" target="_blank" title="새 창 이동">네이버</a></li>
+                                            <li class="snsItem google"><a href="#" class="link" target="_blank" title="새 창 이동">구글</a></li>
+                                            <li class="snsItem kakao"><a href="#" class="link" target="_blank" title="새 창 이동">카카오톡</a></li>
+                                            <li class="snsItem apple"><a href="#" class="link" target="_blank" title="새 창 이동">애플</a></li>
+                                        </ul>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 콤포넌트 템플릿 메뉴 -->
+                <%- include('./tp_menu.ejs', { }) %>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="memberFooter">
+            <!-- Footer -->
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="#" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="#">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="#">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+<%- include('../../_ejs/bottom.ejs', { }) %>

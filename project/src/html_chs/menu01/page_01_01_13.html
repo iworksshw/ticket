@@ -1,0 +1,395 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    
+                    <div id="sample01" class="modPopup xl on"> 
+                        <div class="popupDim">遮罩区域</div>
+                        <div class="popupArea"> 
+                            <div class="popupInMotion">
+                                <div class="popupContainer">
+                                    <div class="popupContArea">
+                                        <button type="button" class="btnPopClose" onclick="closePopup('sample01');" aria-label="좌석변경 팝업 닫기">关闭</button>
+                                        <div class="popTitle">更换座位</div>
+                                        <div class="popCont">
+                                            
+                                            <div class="modTab">
+                                                <div class="tabSwiper swiper-container toMob">
+                                                    <ul class="swiper-wrapper tabMenu tab5">
+                                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="已选中的标签菜单">1号车厢<span class="num">(17)</span></button></li> 
+                                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">2号车厢<span class="num">(9)</span></button></li>
+                                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">3号车厢<span class="num">(0)</span></button></li>
+                                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">4号车厢<span class="num">(32)</span></button></li>
+                                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">5号车厢<span class="num">(20)</span></button></li>
+                                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="标签菜单">6号车厢<span class="num">(17)</span></button></li>
+                                                    </ul>
+                                                </div>
+                                                <div class="tabContianer">
+                                                    <div class="tabCont on"> 
+                                                        <div class="comSeat">
+                                                            <div class="seatWrap">
+                                                                
+                                                                <div class="seatFilter">
+                                                                    <div class="filterBox">
+                                                                        <p><img src="/common/images/common/ic_50_seat_dft.svg" alt="" /></p>
+                                                                        <p class="txt">顺向</p>
+                                                                    </div>
+                                                                    <div class="filterBox">
+                                                                        <p><img src="/common/images/common/ic_50_seat_dft_re.svg" alt="" /></p>
+                                                                        <p class="txt">逆向</p>
+                                                                    </div>
+                                                                    <div class="filterBox">
+                                                                        <p><img src="/common/images/common/ic_50_seat_chk.svg" alt="" /></p>
+                                                                        <p class="txt">不可选择</p>
+                                                                    </div>
+                                                                </div>
+                                                                
+                                                                <div class="seatBox" aria-label="좌석 목록">
+                                                                    <div class="seatArea">
+                                                                        
+                                                                        <div class="seatRow">
+                                                                            <div class="defaultArea">
+                                                                                <div class="seat seatRe" aria-label="선택 불가능한 좌석"><span class="notSltSeat notSltSeatRe"></span></div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="1Dre" aria-label="1D 역방향 좌석" />
+                                                                                    <label for="1Dre"><span>1D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="2Dre" aria-label="2D 역방향 좌석" disabled />
+                                                                                    <label for="2Dre"><span>2D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="3Dre" aria-label="3D 역방향 좌석" disabled />
+                                                                                    <label for="3Dre"><span>3D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="4Dre" aria-label="4D 역방향 좌석" />
+                                                                                    <label for="4Dre"><span>4D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="5Dre" aria-label="5D 역방향 좌석" />
+                                                                                    <label for="5Dre"><span>5D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="6Dre" aria-label="6D 역방향 좌석" />
+                                                                                    <label for="6Dre"><span>6D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="7Dre" aria-label="7D 역방향 좌석" />
+                                                                                    <label for="7Dre"><span>7D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="8D" aria-label="8D 순방향 좌석" />
+                                                                                    <label for="8D"><span>8D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="9D" aria-label="9D 순방향 좌석" />
+                                                                                    <label for="9D"><span>9D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="10D" aria-label="10D 순방향 좌석" />
+                                                                                    <label for="10D"><span>10D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="11D" aria-label="11D 순방향 좌석" />
+                                                                                    <label for="11D"><span>11D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="12D" aria-label="12D 순방향 좌석" />
+                                                                                    <label for="12D"><span>12D</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="13D" aria-label="13D 순방향 좌석" />
+                                                                                    <label for="13D"><span>13D</span></label>
+                                                                                </div>                               
+                                                                                <div class="seat" aria-hidden="true"><span class="seatEmpty"></span></div>                                                              
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="seatRow">
+                                                                            <div class="defaultArea">
+                                                                                <div class="seat" aria-hidden="true"><span class="seatEmpty"></span></div>      
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="1Cre" aria-label="1C 역방향 좌석" />
+                                                                                    <label for="1Cre"><span>1C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="2Cre" aria-label="2C 역방향 좌석" />
+                                                                                    <label for="2Cre"><span>2C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="3Cre" aria-label="3C 역방향 좌석" />
+                                                                                    <label for="3Cre"><span>3C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="4Cre" aria-label="4C 역방향 좌석" />
+                                                                                    <label for="4Cre"><span>4C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="5Cre" aria-label="5C 역방향 좌석" />
+                                                                                    <label for="5Cre"><span>5C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="6Cre" aria-label="6C 역방향 좌석" />
+                                                                                    <label for="6Cre"><span>6C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="7Cre" aria-label="7C 역방향 좌석" />
+                                                                                    <label for="7Cre"><span>7C</span></label>
+                                                                                </div>
+                                                                                
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="8C" aria-label="8C 순방향 좌석" />
+                                                                                    <label for="8C"><span>8C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="9C" aria-label="9C 순방향 좌석" />
+                                                                                    <label for="9C"><span>9C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="10C" aria-label="10C 순방향 좌석" />
+                                                                                    <label for="10C"><span>10C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="11C" aria-label="11C 순방향 좌석" />
+                                                                                    <label for="11D"><span>11C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="12C" aria-label="12C 순방향 좌석" />
+                                                                                    <label for="12C"><span>12C</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="13C" aria-label="13C 순방향 좌석" />
+                                                                                    <label for="13C"><span>13C</span></label>
+                                                                                </div>
+                                                                                
+                                                                                <div class="seat" aria-hidden="true"><span class="seatEmpty"></span></div> 
+                                                                            </div>
+                                                                        </div>
+                                                                        
+                                                                        <div class="aisle"><span aria-hidden="true"></span></div>
+                                                                        
+                                                                        <div class="seatRow">
+                                                                            <div class="defaultArea">
+                                                                                
+                                                                                <div class="seat" aria-hidden="true"><span class="seatEmpty"></span></div>  
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="1Bre" aria-label="1B 역방향 좌석" />
+                                                                                    <label for="1Bre"><span>1B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="2Bre" aria-label="2B 역방향 좌석" />
+                                                                                    <label for="2Bre"><span>2B</span></label>
+                                                                                </div>  
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="3Bre" aria-label="3B 역방향 좌석" />
+                                                                                    <label for="3Bre"><span>3B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="4Bre" aria-label="4B 역방향 좌석" />
+                                                                                    <label for="4Bre"><span>4B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="5Bre" aria-label="5B 역방향 좌석" />
+                                                                                    <label for="5Bre"><span>5B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="6Bre" aria-label="6B 역방향 좌석" />
+                                                                                    <label for="6Bre"><span>6B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="7Bre" aria-label="7B 역방향 좌석" />
+                                                                                    <label for="7Bre"><span>7B</span></label>
+                                                                                </div>
+                                                                                
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="8B" aria-label="8B 순방향 좌석" />
+                                                                                    <label for="8B"><span>8B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="9B" aria-label="9B 순방향 좌석" />
+                                                                                    <label for="9B"><span>9B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="10B" aria-label="10B 순방향 좌석" />
+                                                                                    <label for="10B"><span>10B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="11B" aria-label="11B 순방향 좌석" />
+                                                                                    <label for="11B"><span>11B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="12B" aria-label="12B 순방향 좌석" />
+                                                                                    <label for="12B"><span>12B</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="13B" aria-label="13B 순방향 좌석" />
+                                                                                    <label for="13B"><span>13B</span></label>
+                                                                                </div>
+                                                                                
+                                                                                <div class="seat" aria-hidden="true"><span class="seatEmpty"></span></div>  
+                                                                            </div>
+                                                                        </div>
+                                                                        
+                                                                        <div class="seatRow">
+                                                                            <div class="defaultArea">
+                                                                                
+                                                                                
+                                                                                <div class="seat" aria-hidden="true"><span class="seatEmpty"></span></div>  
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="1Are" aria-label="1A 역방향 좌석" />
+                                                                                    <label for="1Are"><span>1A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="2Are" aria-label="2A 역방향 좌석" />
+                                                                                    <label for="2Are"><span>2A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="3Are" aria-label="3A 역방향 좌석" />
+                                                                                    <label for="3Are"><span>3A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="4Are" aria-label="4A 역방향 좌석" />
+                                                                                    <label for="4Are"><span>4A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="5Are" aria-label="5A 역방향 좌석" />
+                                                                                    <label for="5Are"><span>5A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="6Are" aria-label="6A 역방향 좌석" />
+                                                                                    <label for="6Are"><span>6A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatRe">
+                                                                                    <input type="checkbox" class="blind" id="7Are" aria-label="7A 역방향 좌석" />
+                                                                                    <label for="7Are"><span>7A</span></label>
+                                                                                </div>
+                                                                                
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="8A" aria-label="8A 순방향 좌석" />
+                                                                                    <label for="8A"><span>8A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="9A" aria-label="9A 순방향 좌석" />
+                                                                                    <label for="9A"><span>9A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="10A" aria-label="10A 순방향 좌석" />
+                                                                                    <label for="10A"><span>10A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="11A" aria-label="11A 순방향 좌석" />
+                                                                                    <label for="11A"><span>11A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="12A" aria-label="12A 순방향 좌석" />
+                                                                                    <label for="12A"><span>12A</span></label>
+                                                                                </div>
+                                                                                <div class="seat seatFo">
+                                                                                    <input type="checkbox" class="blind" id="13A" aria-label="13A 순방향 좌석" />
+                                                                                    <label for="13A"><span>13A</span></label>
+                                                                                </div>
+                                                                                
+                                                                                <div class="seat seatRe" aria-label="선택 불가능한 좌석"><span class="notSltSeat notSltSeatFo"></span></div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="tabCont">2号车厢</div>
+                                                    <div class="tabCont">3号车厢</div>
+                                                    <div class="tabCont">4号车厢</div>
+                                                    <div class="tabCont">5号车厢</div>
+                                                    <div class="tabCont">6号车厢</div>
+                                                </div>
+                                            </div>
+                                            
+                                             <div class="comSeat">
+                                                <div class="seatWrap">
+                                                    <div class="sltInfo">
+                                                        <div class="left">
+                                                            <p class="txtGray">已选座位</p>
+                                                            <p class="txtBlack"><span class="checked">2</span> <em class="txtBlack">/</em> <span class="default">5</span> <em class="txtBlack">席</em></p>
+                                                            <p class="txtBlack txtLast">选择</p>
+                                                        </div>
+                                                        <div class="right">
+                                                            <p class="seatChkd">5A</p>
+                                                            <p class="seatChkd">6B</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                             </div>
+                                            
+                                        </div>
+                                        <div class="popBtm division">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn dkLine">取消</button>
+                                                    <button type="button" class="btn blue">确定</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

@@ -1,0 +1,272 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">充值5,000韩元交通卡</div> 
+                    <div class="popCont">
+                        
+                        <div class="cptProduct">
+                            <div class="productArea">
+                                <div class="productBox">
+                                    
+                                    <div class="swiper-container productSlide">
+                                        <div class="arrowBox">
+                                            <button class="btnArrow prev"></button>
+                                            <button class="btnArrow next"></button>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                        <ul class="swiper-wrapper">
+                                            <li class="swiper-slide"><img src="/common/images/contents/cont_01_01_16_001.jpg" alt="" /></li>
+                                            <li class="swiper-slide"><img src="/common/images/contents/cont_01_01_16_001.jpg" alt="" /></li>
+                                            <li class="swiper-slide"><img src="/common/images/contents/cont_01_01_16_001.jpg" alt="" /></li>
+                                        </ul>
+                                    </div>  
+                                    <script>productSlide();</script>
+                                    <div class="productPay">
+                                        <p class="tit">充值5,000韩元交通卡</p>
+                                        <p class="subTit">10,000韩元</p>
+                                        
+                                        <div class="infoOption">
+                                            <div class="box">
+                                                <div class="txt">选项名称</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox">
+                                                        <select class="iptSlt" title="选项分类">
+                                                            <option value="">选择</option>
+                                                            <option value="">选择1</option>
+                                                            <option value="">选择2</option>
+                                                            <option value="">选择3</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="box">
+                                                <div class="txt">选项名称</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox">
+                                                        <select class="iptSlt" title="选项分类">
+                                                            <option value="">选择</option>
+                                                            <option value="">选择1</option>
+                                                            <option value="">选择2</option>
+                                                            <option value="">选择3</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <dl class="info">
+                                            <dt class="top"><span class="cardTxt">充值5,000韩元交通卡</span></dt>
+                                            <dd class="desc">
+                                                <div class="pubIncDec">
+                                                    <button type="button" class="btnNum minus" disabled="">-1</button><span class="textNum">0<span class="blind">件</span></span><button type="button" class="btnNum plus">+1</button>
+                                                </div>
+                                            </dd>
+                                        </dl>
+                                        
+                                        <dl class="info">
+                                            <dt class="top"><span class="cardTxt">充值5,000韩元交通卡/选项1/选项2<button type="button" class="deleteBtn">删除</button></span></dt>
+                                            <dd class="desc">
+                                                <div class="pubIncDec">
+                                                    <button type="button" class="btnNum minus" disabled="">-1</button><span class="textNum">0<span class="blind">件</span></span><button type="button" class="btnNum plus">+1</button>
+                                                </div>
+                                            </dd>
+                                            <dd class="subDesc">10,000韩元</dd>
+                                        </dl>
+                                        <div class="payTit">
+                                            <p class="txt">应付总金额</p>
+                                            <p class="money">10,000韩元</p>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                                <div class="boxArea">
+                                    <div class="detailBox">
+                                        <div class="modTab">
+                                            <div class="tabSwiper toMob">
+                                                <ul class="tabMenu tabMenu1 on">
+                                                    <li class="tabItem"><button type="button" class="tabName" title="已选中的标签菜单">商品详情</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="标签菜单">商品领取指南</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="标签菜单">退货/换货方法</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="editorBox">
+                                            <p class="boxTit">商品详情</p>
+                                            <ul class="editorList">
+                                                <li class="item">1.充值5,000韩元交通卡（共10,000韩元）</li>
+                                                <li class="item">2.购买后由列车乘务员送至座位。</li>
+                                                <li class="item">3.在首尔站可直接换乘1号线和4号线，无需额外步骤。</li>
+                                                <li class="item">※ 无交通卡乘客换乘步骤<br> <span class="space">① 在首尔站下车（出闸）</span> <span class="space">② 购买交通卡或单次票</span> <span class="space">③ 重新进入首尔站</span> <span class="space">④ 换乘 1 号线/4 号线</span></li>
+                                            </ul>
+                                            <div class="editorImg"><img src="/common/images/contents/cont_01_01_16_002.jpg" alt="" aria-describedby="cont_01_01_16_002" /></div>
+                                            <p class="boxTit">必填信息</p>
+                                            <div class="editorTable">
+                                                <table class="basic">
+                                                    <caption>表格：产品信息、其他</caption>
+                                                    <colgroup>
+                                                        <col style="width:18.9%">
+                                                        <col style="width:auto;">
+                                                    </colgroup>
+                                                    <tbody>
+                                                        
+                                                        <tr>
+                                                            <th>产品信息​</th>
+                                                            <td class="left">- 种类：交通卡 - 材质：PVC - 尺寸： 宽 5.3 × 长8.5（单位：cm） - 制造商： （株）T-money - 制造国：韩国 - 注意事项及品质保证标准：见产品背面及使用说明</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <th>其他</th>
+                                                            <td class="left">- 儿童/青少年优惠登记可在便利店（如首尔站地下3层等门店）办理。- 可通过官网下端链接查看本公告事项以外的相关使用条款。</td>
+                                                        </tr>                                            
+                                                    </tbody>
+                                                </table>                                                
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="guideBox">
+                                        <div class="modTab">
+                                            <div class="tabSwiper toMob">
+                                                <ul class="tabMenu tabMenu2">
+                                                    <li class="tabItem"><button type="button" class="tabName" title="选中的标签菜单">商品详情</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName on" title="标签菜单">商品领取指南</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="标签菜单">退货/换货方法</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="editorBox">
+                                            <div class="basicText">
+                                                <ul class="list">
+                                                    <li class="listItem">商品将由乘务员直接送至您预订车票对应的座位。</li>
+                                                    <li class="listItem">为确保顺利交付商品，请您在指定座位就座。</li>
+                                                    <li class="listItem">为核对商品购买内容，请向乘务员出示车票。</li>
+                                                    <li class="listItem">若无车票或收据，将无法领取商品，请务必随身携带。<br>（收据将发送至您在直达列车预订系统购买商品时填写的电子邮箱。）</li>
+                                                </ul>
+                                                <ul class="list">
+                                                    <li class="listTit">※ 未领取时</li>
+                                                    <li class="listItem">因处理投诉和事故等不可避免的原因，可能无法在车内提供商品。</li>
+                                                    <li class="listItem">如您未能领取商品，请您在下车后咨询乘务员。</li>
+                                                    <li class="listItem">对于未领取的商品，将自动为您办理退款。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="methodBox">
+                                        <div class="modTab">
+                                            <div class="tabSwiper toMob">
+                                                <ul class="tabMenu tabMenu3">
+                                                    <li class="tabItem"><button type="button" class="tabName" title="选中的标签菜单">商品详情</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName" title="标签菜单">商品领取指南</button></li>
+                                                    <li class="tabItem"><button type="button" class="tabName on" title="标签菜单">退货/换货方法</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="editorBox">
+                                            <div class="basicText">
+                                                <ul class="list">
+                                                    <li class="listItem">如在领取商品后，发现商品存在瑕疵或您个人改变主意，请立即向乘务员咨询。 </li>
+                                                    <li class="listItem">若您在直达列车下车后因个人改变主意而希望换货或退货，请于收货后7日内前往首尔站客服中心办理。
+（其他相关事项见使用条款第26条） 
+</li>
+                                                    <li class="listItem">如因未乘车等原因未能领取商品，将自动为您办理退款。</li>
+                                                    <li class="listItem">因退货导致的取消支付，可能需要2～3个工作日。
+</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn blue">加入购物车</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

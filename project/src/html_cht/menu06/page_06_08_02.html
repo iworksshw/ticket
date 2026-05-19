@@ -1,0 +1,354 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "會員資訊",
+                    menu01: "我的頁面",
+                    menu02: "會員資訊",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH2">
+                                <h2>您可以修改會員資訊。</h2>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>申請人資訊</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>ID(電子郵件地址)、密碼相關表格</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>ID(電子郵件地址)</th>
+                                            <td><span class="hglt">id@domain.com</span><button type="button" class="btn gLine detBtn">註銷會員</button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>密碼</th>
+                                            <td>
+                                                <button type="button" class="btn gLine">重設密碼</button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="marketingInfo">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk101" type="checkbox" class="iptChk">
+                                            <label for="chk101" class="iptLbl">同意接收電子郵件通知(提供多元機場鐵路相關資訊)<span>/同意日期：YYYY-MM-DD</span></label>
+                                        </div>
+                                        <div class="frmChoBox"><input id="chk102" type="checkbox" class="iptChk">
+                                            <label for="chk102" class="iptLbl">同意蒐集與使用個人資料的選填項目(國籍、出生年份、性別、電話號碼)<span>/同意日期：YYYY-MM-DD</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>會員選填資訊</h3>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>國籍、出生年份、性別、電話號碼相關表格</caption>
+                                    <colgroup>
+                                        <col width="240px" >
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>國籍</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select name="" id="" class="iptSlt frmMd" title="選擇洲別">
+                                                        <option value="">選擇洲別</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <select name="" id="" class="iptSlt frmMd" title="選擇國籍">
+                                                        <option value="">選擇國籍</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>出生年份</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select name="" id="" class="iptSlt frmMd" title="選擇出生年份">
+                                                        <option value="">選擇</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>性別</th>
+                                            <td>
+                                                <div class="frmGroup gap32">
+                                                    <div class="frmChoBox"><input id="rdo301" type="radio" class="iptRdo" name="rdo301"><label for="rdo301" class="iptLbl">男性</label></div>
+                                                    <div class="frmChoBox"><input id="rdo302" type="radio" class="iptRdo" name="rdo301"><label for="rdo302" class="iptLbl">女性</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>電話號碼</th>
+                                            <td>
+                                                <div class="frmGroup resFlex">
+                                                    <select name="" id="" class="iptSlt frmMd" title="選擇洲別">
+                                                        <option value="">選擇國碼</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" title="電話號碼輸入欄" class="iptText frmMd" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">儲存</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH3 withBtn">
+                                <h3>管理常用信用卡</h3>
+                                <button type="button" class="newCard">新增信用卡</button>
+                            </div>
+
+                            <div class="comDataTable type02">
+                                <table>
+                                    <caption>卡片名稱/卡號相關表格</caption>
+                                    <colgroup>
+                                        <col width="320px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>卡片名稱</th>
+                                            <th>卡號</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="noLtPad">My Card</td>
+                                            <td class="flexArrange noLtPad"><span>[國內卡]</span><p>0000-****-****-0000</p>
+                                                <button type="button" class="del"><span class="blind">刪除</span></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="noLtPad">公司卡</td>
+                                            <td class="flexArrange noLtPad"><span>[海外卡]</span><p>0000-****-****-0000</p>
+                                                <button type="button" class="del"><span class="blind">刪除</span></button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table><span class="pubRefer">※ 登錄常用信用卡可快速完成付款。</span></div>
+                            
+
+                            <div class="comTitH3">
+                                <h3>社群網站帳號登入設定</h3>
+                            </div>
+
+                            <div class="comMypage">
+                                <div class="loginSet">
+                                    <ul>
+                                        <li>
+                                            <div><span class="snsLogo01"><span class="blind">Google</span></span><p><span class="email">id****@gmail.com</span> <span class="loginDate">YYYY-MM-DD</span></p>
+                                            </div>
+                                            
+                                            <button type="button" class="snsCont disconnect">解除連動</button>
+                                        </li>
+                                        <li>
+                                            <div><span class="snsLogo02"><span class="blind">Naver</span></span><p><span class="email">id****@naver.com</span> <span class="loginDate">YYYY-MM-DD</span></p>
+                                            </div>
+                                            
+                                            <button type="button" class="snsCont disconnect">解除連動</button>
+                                        </li>
+                                        <li>
+                                            <div><span class="snsLogo03"><span class="blind">Kakao</span></span><p><span class="notConnect">尚未連動</span></p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">進行連動</button>
+                                        </li>
+                                        <li>
+                                            <div><span class="snsLogo04"><span class="blind">Apple</span></span><p><span class="notConnect">尚未連動</span></p>
+                                            </div>
+                                            <button type="button" class="snsCont connect">進行連動</button>
+                                        </li>
+                                    </ul><span class="pubRefer">設定社群網站帳號登入後，即可快速登入會員帳號。</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">新增常用信用卡</div>
+                    <div class="popCont">
+                        
+                        <div class="comTicketBox type03">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">信用卡資訊將透過加密方式安全管理，僅用於「常用信用卡管理」，不作其他用途。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="comApplicant type02">
+                            <table class="basic">
+                                <caption>卡片名稱/卡別/卡號/有效期限相關表格</caption>
+                                <colgroup>
+                                    <col style="width:200px;">
+                                    <col style="width:auto;">
+                                </colgroup>
+                                <tbody>
+                                    
+                                    <tr>
+                                        <th class="left">卡片名稱</th>
+                                        <td class="left">
+                                            <div class="frmGroup">
+                                                <input type="text" class="iptText" title="兌換序號" placeholder="교환번호 13자리를 입력해 주세요.">
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">卡別</th>
+                                        <td class="left">
+                                            <div class="frmGroup gap32">
+                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo001" class="iptLbl">國內發行卡</label></div>
+                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">海外發行卡</label></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">卡號</th>
+                                        <td class="left">
+                                            <div class="frmGroup gap04">
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="第一組4位數" disabled="" value="1234">
+                                                </div><span>-</span><div class="frmBox">
+                                                    <input type="text" class="iptText" title="第二組4位數">
+                                                </div><span>-</span><div class="frmBox">
+                                                    <input type="text" class="iptText" title="第三組4位數">
+                                                </div><span>-</span><div class="frmBox">
+                                                    <input type="text" class="iptText" title="第四組4位數">
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">有效期限</th>
+                                        <td class="left">
+                                            <div class="frmGroup">
+                                                <div class="frmBox frmTini">
+                                                    <input type="text" class="iptText" title="手機號碼後4位數">
+                                                </div><span class="mR32">月</span><div class="frmBox frmTini">
+                                                    <input type="text" class="iptText" title="手機號碼後4位數">
+                                                </div><span>年</span></div>
+                                        </td>
+                                    </tr>                           
+                                </tbody>
+                            </table>                                                
+                        </div>
+
+                        <div class="comAgreement">
+                            <div class="agreeInner">
+                                <div class="checkArea">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>【必須】</em>同意個人資料蒐集與使用</label></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="descArea">
+                                    <div class="descBox">【個人資料蒐集與使用目的】<br>使用車票預訂購票服務<br><br>【個人資料蒐集項目】<br>卡號、有效期限、卡片種類<br><br>【個人資料保存與使用期間】<br>至刪除常用信用卡為止<br>會員註銷後15日止<br><br>【拒絕同意個人資料的蒐集與使用】<br>您有權拒絕同意提供個人資料。但若拒絕提供，可能無法使用服務。</div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">關閉</button>
+                                <button type="button" class="btn blue">確認</button> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

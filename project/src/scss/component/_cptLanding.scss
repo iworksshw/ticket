@@ -1,0 +1,75 @@
+/* ------------------------- QR랜딩페이지 ------------------------- */
+.cptLanding {
+    .landVisual {
+        width: 100%; padding: 32px 135px 24px 20px; background: #FFA43B; position: relative; z-index: 1; 
+
+        &::after {
+            content:""; width: 115px; height: 130px; background: url(/common/images/landing/img_spi.png) center no-repeat; display: block; position: absolute; right: 20px; bottom: -11px;
+        }
+        h1 {
+            color: #09468C; font-size: rem(22px); font-style: normal; font-weight: 700; line-height: 140%; letter-spacing: -0.22px;
+        }
+    }
+    .landCont {
+        width: 100%; background: #FFA43B;
+        .landList {
+            width: 100%; padding: 16px; border-radius: 28px 28px 0 0; background: #FFF;
+            .landItem {
+                width: 100%; padding: 0 8px; border-top: 1px solid var(--color-gray-200, #F3F6FB);
+                &:first-child {border-top: 0;}
+                a {
+                    padding: 20px 36px 20px 64px; min-height: 88px; color: var(--text-color-G900, #111); font-size: rem(18px); font-style: normal; font-weight: 600; line-height: normal; display: flex; align-items: center; position: relative;
+                    &::before {
+                        content:""; width: 48px; height: 48px; border-radius: 13.714px; background: #E7F2FF; display: block; position: absolute; left: 0; top: 12px;
+                    }
+                    &::after {
+                        content:""; width: 24px; height: 24px; background: url(/common/images/landing/ic_right.png) center no-repeat; display: block; position: absolute; top: calc(50% - 12px); right: 0;
+                    }
+                }
+                &.icon01 a::before {background: url(/common/images/landing/icon_ticket.png) center no-repeat;}
+                &.icon02 a::before {background: url(/common/images/landing/icon_note.png) center no-repeat;}
+                &.icon03 a::before {background: url(/common/images/landing/icon_passport.png) center no-repeat;}
+                &.icon04 a::before {background: url(/common/images/landing/icon_train.png) center no-repeat;}
+                &.icon05 a::before {background: url(/common/images/landing/icon_card.png) center no-repeat;}
+            }
+        }
+    }
+    .landFoot {
+        width: 100%; padding: 20px; border-top: 1px solid var(--border-color-G300, #D6DBE1); background: #FFF;
+        .address {
+            color: var(--text-color-G600, #565B64); font-size: rem(15px); font-style: normal; font-weight: 400; line-height: 160%;
+        }
+        .line {
+            width: 100%; margin-top: 4px; display: flex;
+            dl {
+                padding-left: 16px; position: relative; display: flex;
+                &::before {
+                    content:""; width: 1px; height: 10px; background: var(--border-color-G400, #B9C1C9); position: absolute; left: 8px; top: 7px;
+                }
+                &:first-child {
+                    padding: 0;
+                    &::before {display: none;}
+                }
+                dt {
+                    color: var(--text-color-G600, #565B64); font-size: rem(15px);; font-style: normal; font-weight: 400; line-height: 160%;
+                }
+                dd {
+                    margin-left: 4px; color: #111; font-size: rem(15px); font-style: normal; font-weight: 500; line-height: 160%;
+                }
+            }
+            span {
+                padding-left: 16px; color: var(--text-color-G600, #565B64); font-size: rem(15px);; font-style: normal; font-weight: 400; line-height: 160%; position: relative;
+                &::before {
+                    content:""; width: 1px; height: 10px; background: var(--border-color-G400, #B9C1C9); position: absolute; left: 8px; top: 7px;
+                }
+                &:first-child {
+                    padding: 0;
+                    &::before {display: none;}
+                }
+            }
+        }
+        .copyright {
+            width: 100%; margin-top: 4px; color: var(--text-color-G500, #808892); font-size: rem(12px);; font-style: normal; font-weight: 400; line-height: 160%;
+        }
+    }
+}

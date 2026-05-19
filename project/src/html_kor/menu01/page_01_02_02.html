@@ -1,0 +1,1537 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 확인",
+                    menu01: "승차권",
+                    menu02: "승차권 확인",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 확인 -->
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half"><!--50:50 케이스 half 클래스 사용-->
+                                <li class="tabItem"><button type="button" class="tabName" title="선택 된 탭메뉴">유효승차권</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem"><button type="button" class="tabName on" title="탭메뉴">제휴서비스</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont"> <!-- addClass - on : 컨텐츠 노출 -->
+                                유효승차권
+                            </div>
+                            <div class="tabCont on">
+                                <div class="comTicketH3">
+                                    <h3>공항철도 직통열차 이용객을 대상으로 전용 제휴 할인 서비스를 제공합니다.</h3>
+                                </div>                                
+                                <div class="tabInTab">
+                                    <div class="inTabSwiper swiper-container swiper-container-initialized swiper-container-horizontal">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide swiper-slide-active" style="margin-right: 4px;"><button type="button" class="inTabName on" title="선택 된 탭 내 탭메뉴">전체</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                            <li class="inTabItem swiper-slide swiper-slide-next" style="margin-right: 4px;"><button type="button" class="inTabName" title="탭 내 탭메뉴">편의·문화</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="탭 내 탭메뉴">호텔·숙박</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="탭 내 탭메뉴">여행</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="탭 내 탭메뉴">쇼핑</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="탭 내 탭메뉴">호텔·셔틀버스</button></li>
+                                        </ul>
+                                    <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on"> <!-- addClass - on : 컨텐츠 노출 -->
+                                            <!-- 전체 -->
+                                            <div class="inTabServ type0 on">
+
+                                            </div>
+                                            <!-- 편의·문화 -->
+                                            <div class="inTabServ type1 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSky');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSky');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">카페 드 스카이</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">음료 가격의 10% 할인 (세트메뉴, 푸드, MD 상품 제외)</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_cafeSky.png" alt="카페 드 스카이 로고">
+                                                        </div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLounge');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLounge');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">더 라운지</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    1.인천국제공항라운지 43.3%할인 
+                                                                    2. 전세계공항라운지 38.8%할인<br>
+                                                                    3.공항다이닝 9.4%할인
+                                                                    4.공항커피 6.0%할인
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_lounge.png" alt="더 라운지 로고">
+                                                        </div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSeoul');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSeoul');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">서울스카이</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    입장권 20% 할인
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_seoulSky.png" alt="서울스카이 로고">
+                                                        </div>                                                        
+                                                    </div>                                                    
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteAqua');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteAqua');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">롯데월드 아쿠아리움</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    입장권 30% 할인
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_lotteAqua.png" alt="롯데월드 아쿠아리움 로고">
+                                                        </div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteWorld');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteWorld');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">롯데월드 어드벤처</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    파크이용권 30% 할인
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_lotteWorld.png" alt="롯데월드 어드벤처 로고">
+                                                        </div>                                                        
+                                                    </div>  
+                                                </div>
+                                            </div>
+                                            <!-- 호텔·숙박 -->
+                                            <div class="inTabServ type2 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popFp');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popFp');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">조선호텔앤리조트 포포인츠 서울역</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    공항철도 승차권 소지자 대상<br>
+                                                                    1. 객실 시즌 패키지 5% 할인 제공 
+                                                                    2. F&B 하이볼(일반 하이볼, 진저에일 하이볼 중 택1) 1잔 무료 제공
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_fp.png" alt="조선호텔앤리조트 포포인츠 서울역 로고">
+                                                        </div>                                                        
+                                                    </div>                                                    
+                                                </div>
+                                            </div>
+                                            <!-- 여행 -->
+                                            <div class="inTabServ type3 on">
+                                                <div class="comPartner">
+                                                    <div class="comPartner">
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popNol');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popNol');">                                                          
+                                                            <div class="boxTxt">
+                                                                <p class="tit">NOL 인터파크투어</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">1. 외숙소 8% 할인(최소 10만 원 이상 결제 필요, 최대 할인 금액 제한 없음)<br>
+                                                                        2. 해외 투어티켓 5% 할인(최소 구매 조건 없음, 최대 3만 원 할인)
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_nol.png" alt="nol 인터파크 투어 로고">
+                                                            </div>                                                              
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popClub');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popClub');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">올댓아너스클럽</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">
+                                                                        1. 올댓아너스클럽 공항의전 서비스 전 상품 10% 할인<br>
+                                                                        2. 프라우드 맘, 패밀리 케어 서비스 상품 50% 할인
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_club.png" alt="올댓아너스클럽 로고">
+                                                            </div>                                                            
+                                                        </div>   
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEsim');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEsim');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">이심이지</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">
+                                                                        이심이지 10% 할인
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_esim.png" alt="이심이지 로고">
+                                                            </div>                                                            
+                                                        </div>     
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popKt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popKt');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">KT</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">
+                                                                        로밍 에그 20% 할인
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_kt.png" alt="KT 로고">
+                                                            </div>
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEland');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEland');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">이랜드 크루즈</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">
+                                                                        일반운항 10%
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_elandCruise.png" alt="이랜드 크루즈 로고">
+                                                            </div>
+                                                        </div>  
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popWifi');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popWifi');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">와이파이도시락</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">
+                                                                        와이파이도시락 10% 할인,
+                                                                        장거리비행 국가 1일 무료,
+                                                                        해외로밍통화 120분 무료 제공
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_wifi.png" alt="와이파이도시락 로고">
+                                                            </div>                                                            
+                                                        </div>          
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSkRent');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSkRent');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">sk렌터카</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">혜택</dt>
+                                                                    <dd class="listDesc">
+                                                                        제주 최대 85%, 내륙 최대 60% 할인
+                                                                    </dd>
+                                                                </dl>
+                                                            </div>  
+                                                            <div class="boxImg">
+                                                                <img src="/common/images/common/logo_skRent.png" alt="sk렌터카 로고">
+                                                            </div>                                                                                                                      
+                                                        </div>                                                                                                            
+                                                    </div>                                                    
+                                                </div>                                                
+                                            </div>
+                                            <!-- 쇼핑 -->
+                                            <div class="inTabServ type4 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popShilla');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popShilla');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">신라면세점</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    포인트 증정 및 구매금액별 할인 사은권 추가 증정<br>
+                                                                    ① 신라면세점 $30이상 구매시 당일 사용 가능한 8,000포인트 증정<br>
+                                                                    ② $100/200/300/500 이상 구매시 각각 5천원/1만원/2만원/3만원 할인
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_shilla.png" alt="신라면세점 로고">
+                                                        </div>                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- 호텔·셔틀버스 -->
+                                            <div class="inTabServ type5 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popCourt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popCourt');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">코트야드 바이 메리어트 남대문 서울</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">서울역 ↔ 호텔간 무료 셔틀버스 서비스</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_court.png" alt="코트야드 바이 메리어트 남대문 서울 로고">
+                                                        </div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popPlace');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popPlace');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">프레이저 플레이스 남대문 서울</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">혜택</dt>
+                                                                <dd class="listDesc">
+                                                                    서울역 ↔ 호텔간 무료 셔틀버스 서비스
+                                                                </dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg">
+                                                            <img src="/common/images/common/logo_place.png" alt="프레이저 플레이스 남대문 서울 로고">
+                                                        </div>                                                        
+                                                    </div>                                                                                                      
+                                                </div>                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 승차권 확인 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- 01. nol 인터파크 투어 -->
+<div id="popNol" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popNol');">닫기</button>
+                    <div class="popTitle">NOL 인터파크투어</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_nol.png" alt="nol 인터파크 투어 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">NOL 인터파크투어</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">1. 외숙소 8% 할인(최소 10만 원 이상 결제 필요, 최대 할인 금액 제한 없음)<br>
+                                            2. 해외 투어티켓 5% 할인(최소 구매 조건 없음, 최대 3만 원 할인)
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://events.interpark.com/exhibition?exhibitionCode=251010002" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">프로모션 페이지 내 쿠폰 다운로드 및 상품 구매 시 쿠폰 적용</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">경기도 성남시 수정구 금토로 70 (금토동, 텐엑스타워)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">고객센터 번호 1588-3443</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1">
+                                <img src="/common/images/contents/cont_01_02_02_01.jpg" alt="달리는 기차 위에 'nol 인터파크만 드리는 단독 여행 혜택! nol인터파크에서만 드려요' 텍스트가 있는 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 02. 코트야드 바이 메리어트 남대문 서울 -->
+<div id="popCourt" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popCourt');">닫기</button>
+                    <div class="popTitle">코트야드 바이 메리어트 남대문 서울</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_court.png" alt="코트야드 바이 메리어트 남대문 서울 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">코트야드 바이 메리어트 남대문 서울</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">서울역 ↔ 호텔간 무료 셔틀버스 서비스</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://www.marriott.com/ko/hotels/selsn-courtyard-seoul-namdaemun/overview/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">서울역 지상1층 후면 주차장에서 셔틀버스 탑승<br>
+                                                - 출발시각:8:45 / 9:45 / 10:45 / 11:45 / 13:45 / 14:45 / 15:45 / 16:45
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">서울 중구 남대문로 9</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">02-2211-8000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_02.jpg" alt="뷔페 음식들 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_03.jpg" alt="룸 안의 침대와 창문 밖으로 남산타워가 보이는 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_04.jpg" alt="룸 안의 쇼파와 식탁, 침대 등이 있고 창문 밖으로 남산타워가 보이는 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_05.jpg" alt="코트야드 바이 메리어트 남대문 서울 건물 입구 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 03. 카페 드 스카이 -->
+<div id="popSky" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSky');">닫기</button>
+                    <div class="popTitle">카페 드 스카이</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_cafeSky.png" alt="카페 드 스카이 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">카페 드 스카이</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">음료 가격의 10% 할인 (세트메뉴, 푸드, MD 상품 제외)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <!-- <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="#" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div> -->
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">주문 시 당일 직통열차 승차권 제시</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">서울시 용산구 청파로 378, 공항철도 지하2층(동자동)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">02-569-5437(카페 드 스카이)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_06.jpg" alt="카페 드 스카이 입구 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_07.jpg" alt="카페 드 스카이 내부 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 04. 올댓아너스클럽 -->
+<div id="popClub" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popClub');">닫기</button>
+                    <div class="popTitle">올댓아너스클럽</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_club.png" alt="올댓아너스클럽 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">올댓아너스클럽</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            1. 올댓아너스클럽 공항의전 서비스 전 상품 10% 할인<br>
+                                            2. 프라우드 맘, 패밀리 케어 서비스 상품 50% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://allthathonorsclub.com/#page-5" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">올댓아너스클럽 고객센터 예약 시 직통열차 예약 고객임을 제시</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">서울시 강서구 마곡중앙 6로 11, 보타닉 파크 3차 719호</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">고객센터 1600-0595(평일 10시~5시)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_08.jpg" alt="차에서 내리는 손님을 맞이하는 직원들 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_09.jpg" alt="공항 내부에서 손님을 맞이하는 직원 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_10.jpg" alt="공항 프론트에서 손님을 맞이하는 직원들 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 05. 이심이지 -->
+<div id="popEsim" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEsim');">닫기</button>
+                    <div class="popTitle">이심이지</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_esim.png" alt="이심이지 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">이심이지</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            이심이지 10% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://esimeasy.co.kr/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">공항철도 전용 예약페이지 접속</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left"><a href="https://esimeasy.co.kr/" target="_blank" title="새 창 열림">https://esimeasy.co.kr/</a></td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">02-6949-3986</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_11.jpg" alt="easy-simple 쉽고 편한 해외 데이터 이심이지 텍스트와 여행하는 사람들 일러스트">
+                                <img src="/common/images/contents/cont_01_02_02_12.jpg" alt="우리가 바로 원조 로컬망 맛집! 대한민국, 태국, 베트남, 일본, 대만 국기가 지구 위에 있는 일러스트">
+                                <img src="/common/images/contents/cont_01_02_02_13.jpg" alt="마음이 통하여 준비한 이심이지의 무료통화 이심전심(이심 구매하면 전화도 주심)">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 06. 더 라운지 -->
+<div id="popLounge" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLounge');">닫기</button>
+                    <div class="popTitle">더 라운지</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_lounge.png" alt="더 라운지 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">더 라운지</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            1.인천국제공항라운지 43.3%할인<br>
+                                            2. 전세계공항라운지 38.8%할인<br>
+                                            3.공항다이닝 9.4%할인<br>
+                                            4.공항커피 6.0%할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://arex.theloungemembers.com/sale/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">공항철도 전용 예약페이지 접속</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                인천국제공항 내 면세구역 라운지 등<br>
+                                                (라운지 위치확인 : <a href="https://vvd.im/nearestlounge-ICN" target="_blank" title="새 창 열림">https://vvd.im/nearestlounge-ICN</a>)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">더라운지 고객센터 02-1811-7437</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_14.jpg" alt="더 라우지 내부 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_15.jpg" alt="지도 위에 더 라운지를 접속하고 있는 핸드폰 화면 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 07. KT -->
+<div id="popKt" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popKt');">닫기</button>
+                    <div class="popTitle">KT</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_kt.png" alt="KT 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">KT</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            로밍 에그 20% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://roaming.kt.com/ib/jpn/main.asp" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">공항철도 전용 예약페이지 접속 예약</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                인천공항1터미널 3층 H구역 카운터(06:00~14:00)<br>
+                                                인천공항1터미널 3층 F구역 카운터(06:00~22:00)<br>
+                                                인천공항2터미널 3층 D~E구역 카운터(06:00~22:00)
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">02-2190-0901</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1">
+                                <img src="/common/images/contents/cont_01_02_02_16.jpg" alt="arex X 로밍에그, 속도 빠른 로밍 에그 20% 할인! 역대급 품질! 전세계 주요국가에서 와이파이 팡팡!">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 08. 프레이저 플레이스 남대문 서울 -->
+<div id="popPlace" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popPlace');">닫기</button>
+                    <div class="popTitle">프레이저 플레이스 남대문 서울</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_place.png" alt="프레이저 플레이스 남대문 서울 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">프레이저 플레이스 남대문 서울</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            서울역 ↔ 호텔간 무료 셔틀버스 서비스
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://fpns.co.kr/jp/main" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                서울역 지상 1층 후면 주차장에서 셔틀버스 탑승<br>
+                                                - 출발시각 : 13:20 / 14:00 / 14:40 / 15:20 / 16:00 / 16:40
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                서울 중구 세종대로 58
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">0507-1417-0800</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_17.jpg" alt="프레이저 플레이스 남대문 서울 건물 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_18.jpg" alt="프레이저 플레이스 남대문 서울 내부 로비와 프론트 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_19.jpg" alt="호텔 룸 내부 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_20.jpg" alt="호텔 룸 내부  이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<!-- 09. 서울스카이 -->
+<div id="popSeoul" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSeoul');">닫기</button>
+                    <div class="popTitle">서울스카이</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_seoulSky.png" alt="서울스카이 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">서울스카이</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            입장권 20% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://seoulsky.lotteworld.com/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                매표소에서 직통열차 승차권 제시(탑승일 기준 7일 이내)
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                서울 송파구 올림픽로 300 117~123층
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">1661-2000(서울스카이)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_21.jpg" alt="서울 스카이 브릿지를 체험하고 있는 사람들과 관리자 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_22.jpg" alt="롯데월드타워 건물 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 10. 롯데월드 아쿠아리움 -->
+<div id="popLotteAqua" class="modPopup md"> <!-- class - on : 팝업오픈 --> 
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteAqua');">닫기</button>
+                    <div class="popTitle">롯데월드 아쿠아리움</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_lotteAqua.png" alt="롯데월드 아쿠아리움 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">롯데월드 아쿠아리움</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            입장권 30% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://aquarium.lotteworld.com/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                매표소에서 직통열차 승차권 제시(탑승일 기준 7일 이내)
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                서울 송파구 올림픽로 300 롯데월드몰 B1
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">1661-2000(롯데월드 어드벤처)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_23.jpg" alt="아쿠아리움의 물고기들을 구경하고 있는 가족 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_24.jpg" alt="아쿠아리움의 물고기들을 구경 할 수 있는 통로 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 11. 롯데월드 어드벤처 -->
+<div id="popLotteWorld" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteWorld');">닫기</button>
+                    <div class="popTitle">롯데월드 어드벤처</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_lotteWorld.png" alt="롯데월드 어드벤처 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">롯데월드 어드벤처</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            파크이용권 30% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://adventure.lotteworld.com/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                매표소에서 직통열차 승차권 제시(탑승일 기준 7일 이내)
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                서울 송파구 올림픽로 240
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">1661-2000(롯데월드 어드벤처)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_25.jpg" alt="롯데월드 어드벤처 외부 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_26.jpg" alt="롯데월드 에드벤처 내부에서 공연중인 로리, 로티를 포함한 여러 캐릭터들 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 12. 조선호텔앤리조트 포포인츠 서울역 -->
+<div id="popFp" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popFp');">닫기</button>
+                    <div class="popTitle">조선호텔앤리조트 포포인츠 서울역</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_fp.png" alt="조선호텔앤리조트 포포인츠 서울역 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">조선호텔앤리조트 포포인츠 서울역 </p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            공항철도 승차권 소지자 대상<br>
+                                            1. 객실 시즌 패키지 5% 할인 제공<br>
+                                            2. F&B 하이볼(일반 하이볼, 진저에일 하이볼 중 택1) 1잔 무료 제공
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://www.marriott.com/ko/hotels/selfp-four-points-josun-seoul-station/overview/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                (객실) 대표전화 / 프론트 예약<br>
+                                                (F&B) 더 이터리 문의<br>
+                                                * 예약 시점 승차권 소지 사전 고지 및 체크인시 승차권 실물 제시 필수<br>
+                                                * 승차권 탑승일 기준 7일 이내 승차권만 유효
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                서울 용산구 한강대로 366 포포인츠 바이 쉐라톤 조선 서울역
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">02-6070-7000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_27.jpg" alt="조선호텔앤리조트 포포인츠 서울역 건물 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_28.jpg" alt="조선호텔앤리조트 포포인츠 서울역 내부 레스토랑 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_29.jpg" alt="조선호텔앤리조트 포포인츠 서울역 내부 레스토랑 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 13. 신라면세점 -->
+<div id="popShilla" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popShilla');">닫기</button>
+                    <div class="popTitle">신라면세점</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_shilla.png" alt="신라면세점 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">신라면세점</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            포인트 증정 및 구매금액별 할인 사은권 추가 증정<br>
+                                            ① 신라면세점 $30이상 구매시 당일 사용 가능한 8,000포인트 증정<br>
+                                            ② $100/200/300/500 이상 구매시 각각 5천원/1만원/2만원/3만원 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://m.shilladfs.com/estore/kr/ko/shilladfscustomercenter/store?uiel=Mobile" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                신라면세점 안내데스크 방문 직통열차 승차권 제시
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                인천공항 제1·2여객터미널
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">032-743-1700(신라면세점 안내데스크)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1">
+                                <img src="/common/images/contents/cont_01_02_02_30.jpg" alt="직통열차 탑승객 신라면세점 특별 혜택" aria-describedby="cont_01_02_02_30"><!-- 20251217 수정 -->
+                                <p id="cont_01_02_02_30" class="blind">
+                                    "arex X the shilla duty free 직통열차 탑승객 신라면세점 특별 혜택" 왼쪽 이미지 - 신라면세점 안내데스크 방문 시, event 1 8,000 포인트 증정(1만원 상당) 인천공항 T2 전용, 주의사항: 지급 당일 $30 이상 구매시 사용 가능, event 2 구매금액별 할인 사은권 추가 증정 65,000원, 주의사항: 포인트와 동시 사용 가능한 할인 쿠폰 4종 증정 /  오른쪽 이미지 - 제2여객터미널 신라면세점 위치, 중앙 좌측에 gate 248이 있고 우측에 gate 252가 있습니다. gate 252 왼쪽에는 인도장이 있습니다. 이 게이트 사이에는 화장품과 향수등의 판매점이 있습니다. 그리고 건너편에 좌측에 1출국장, 우측에 2출국장이 있고, 그 우측에 신라면세점 안내데스크가 있습니다. 그리고 좌측과 우측 가장 끝에는 화장품과 향수 판매점이 존재합니다.
+                                </p>
+                            </div>
+                            <!-- 20251222 추가 -->
+                            <div class="partnerImg img1">
+                                <img src="/common/images/contents/cont_01_02_02_37.jpg" alt="직통열차 탑승객 신라면세점 특별 혜택" aria-describedby="cont_01_02_02_37">
+                                <p id="cont_01_02_02_37" class="blind">
+                                    "arex X the shilla duty free 직통열차 탑승객 신라면세점 특별 혜택" 왼쪽 이미지 - 신라면세점 안내데스크 방문 시, event 1 8,000 포인트 증정(1만원 상당) 인천공항 T2 전용, 주의사항: 지급 당일 $30 이상 구매시 사용 가능, event 2 구매금액별 할인 사은권 추가 증정 55,000원, 주의사항: 포인트와 동시 사용 가능한 할인 쿠폰 4종 증정 /  오른쪽 이미지 - 제2여객터미널 신라면세점 위치, 중앙 좌측에 gate 248이 있고 우측에 gate 252가 있습니다. gate 252 왼쪽에는 인도장이 있습니다. 이 게이트 사이에는 화장품과 향수, 주류, 패션, 선글라스 등의 판매점이 있습니다. 그리고 건너편에 좌측에 1출국장, 우측에 2출국장이 있고, 그 우측에 신라면세점 안내데스크가 있습니다. 그리고 좌측과 우측 가장 끝에는 화장품과 향수 판매점이 존재합니다.
+                                </p>
+                            </div>
+                            <!-- //20251222 추가 -->
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 14. 이랜드 크루즈 -->
+<div id="popEland" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEland');">닫기</button>
+                    <div class="popTitle">이랜드 크루즈</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_elandCruise.png" alt="이랜드 크루즈 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">이랜드 크루즈</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            일반운항 10%
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="http://www.elandcruise.com/" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                매표소에서 직통열차 승차권 제시(탑승일 기준 7일 이내)
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                               서울 영등포구 여의동로 290
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">02-6291-6900(이랜드 크루즈)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_31.jpg" alt="이랜드크루즈의 배들이 정착하고 있거나 운항중인 배들이 보이는 야경 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_32.jpg" alt="한강 다리 사이를 건너고 있는 이랜드 크루즈의 배 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 15. 와이파이도시락 -->
+<div id="popWifi" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popWifi');">닫기</button>
+                    <div class="popTitle">와이파이도시락</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_wifi.png" alt="와이파이도시락 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">와이파이도시락</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            와이파이도시락 10% 할인,<br>
+                                            장거리비행 국가 1일 무료,<br>
+                                            해외로밍통화 120분 무료 제공
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://ap.wifidosirak.com/?arexout" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                공항철도 전용 예약페이지 접속
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">
+                                                인천공항제1여객터미널 1층 7번 출구 앞<br>
+                                                인천공항제2여객터미널 1층 1번 출구 앞<br>
+                                                서울 서대문구 통일로 135 충정빌딩 6층
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">
+                                                1566-9070(와이파이도시락 고객센터),<br>
+                                                info@widemobile.com
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_33.jpg" alt="와이파이 도시락의 세트 구성 - 충전기, 본체, 커버 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_34.jpg" alt="와이파이 도시락 본체를 들고 있는 캐릭터 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 16. sk렌터카 -->
+<div id="popSkRent" class="modPopup md"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSkRent');">닫기</button>
+                    <div class="popTitle">sk렌터카</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg">
+                                    <img src="/common/images/common/logo_skRent.png" alt="sk렌터카 로고">
+                                </div>
+                                <div class="boxTxt">
+                                    <p class="tit">sk렌터카</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">혜택</dt>
+                                        <dd class="listDesc">
+                                            제주 최대 85%, 내륙 최대 60% 할인
+                                        </dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox">
+                                        <a href="https://rent.skdirect.co.kr/short-rent/?dcnm=AREX" class="btn blue link" target="_blank" title="새 창 열림">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>이용방법, 위치, 문의처를 포함한 표</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col>
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">이용방법</th>
+                                            <td class="left">
+                                                공항철도 고객 전용 예약페이지 접속
+                                            </td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">위치</th>
+                                            <td class="left">                                         
+                                                (제주지점) 제주시 용담이동 730-10, 이외 내륙 지점은 홈페이지 참고
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">문의처</th>
+                                            <td class="left">
+                                                1599-9111
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2">
+                                <img src="/common/images/contents/cont_01_02_02_35.jpg" alt="sk렌터카 외부 주차장에서 주차 되어 있는 차들 이미지">
+                                <img src="/common/images/contents/cont_01_02_02_36.jpg" alt="sk렌터카 외부 주차장에서 주차 되어 있는 차들 이미지">
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

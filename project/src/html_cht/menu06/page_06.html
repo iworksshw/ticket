@@ -1,0 +1,168 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "我的頁面",
+                    menu01: "我的頁面",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptMypage">
+                        <div class="boardingBox">
+                            
+                            <div class="boardingArea">
+                                <p class="tit ticketTit">即將搭乘的車票</p>
+                                <div class="swiper-container mypageSlide">
+                                    <ul class="swiper-wrapper">
+                                        <li class="swiper-slide">
+                                            <div class="comTicket">
+                                                <div class="ticketInfo view">
+                                                    <div class="infoTop">
+                                                        <div class="infoL">
+                                                            <ul class="infoName">
+                                                                <li class="item"><span>搭乘日期</span><span class="em">2025-10-05</span></li> 
+                                                                <li class="item"><span>列車編號</span><span class="em">A1026</span></li>
+                                                            </ul>
+                                                            <div class="stationBox">
+                                                                <div class="station"><span class="name">仁川機場第一航廈</span> <span class="time">(05:23)</span></div>
+                                                                <div class="station"><span class="name">首爾站</span> <span class="time">(06:07)</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoCont on">
+                                                        <ul class="infoList">
+                                                            <li class="item">
+                                                                <dl class="info">
+                                                                    <dt class="tit">搭乘人數</dt>
+                                                                    <dd class="desc">成人3名、兒童2名</dd>
+                                                                </dl>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="swiper-slide">2nd</li>
+                                        <li class="swiper-slide">3rd</li>
+                                    </ul>
+                                    <div class="arrowBox">
+                                        <button class="btnArrow prev"></button>
+                                        <button class="btnArrow next"></button>
+                                    </div>
+                                    <div class="swiper-pagination"></div>                                    
+                                </div>
+                                <script>mypageSlide();</script>
+                            </div>
+                            
+                            <div class="boardingArea">
+                                <p class="tit"><span>我的AREX使用資訊<em>(最近1年)</em></span></p>
+                                <div class="infoCont">
+                                    <div class="box">
+                                        <p class="txt">AREX直達列車使用紀錄</p>
+                                        <p class="count"><span class="num">59</span>次</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">都心機場航廈使用紀錄</p>
+                                        <p class="count"><span class="num">2</span>次</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">現有優惠券</p>
+                                        <p class="count"><span class="num">+999</span>張</p>
+                                    </div>        
+                                </div>
+                                <button type="button" class="coupon">領取新優惠券</button>                                  
+                            </div>
+                            <div class="boardingArea">
+                                <p class="tit">我的申請紀錄</p>
+                                <div class="myCont">
+                                    <!-- 20251222 수정 -->
+                                    <div class="box">
+                                        <p class="txt">顧客意見</p> 
+                                        <p class="count"><span class="blueTxt">5</span>件 / <span>10</span>件</p>
+                                    </div>    
+                                    <!--// 20251222 수정 -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="infoBox">
+                            <div class="infoArea">
+                                <p class="topTit"><span class="infoTxt">我的基本資料</span><button type="button" class="memberTxt">會員資訊</button></p>
+                                <div class="box">
+                                    <p class="subTit">ID(電子郵件地址)</p>
+                                    <p class="desc">idid1234@naver.com</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">社群帳號快速登入</p>
+                                    
+                                    <p class="desc"><span class="naver">Naver</span> <span class="google">Google</span> <span class="kakao">Kakao</span> <span class="apple">Apple</span></p> 
+                                    
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">國籍</p>
+                                    <p class="desc">韓國</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">預設語言 / 幣別</p>
+                                    <p class="desc">韓文 / 韓元</p>
+                                </div>                                                    
+                            </div>
+                            
+                            <div class="boxArea"><a href="#"><p class="topTit">首爾站都心機場航廈<br>回饋獎勵方案</p>
+                                    <p class="baseTit">將依都心機場航廈使用紀錄<br>提供回饋優惠券。</p></a></div>
+                            
+                        </div>                        
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

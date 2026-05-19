@@ -1,0 +1,10 @@
+/* --------------------------- 서브 탑 --------------------------- */
+.cptSubTop {
+    width: 100%; padding: 50px 0 60px;
+    .subtopArea {
+        width: 100%; display: flex; flex-wrap: wrap; justify-content: center;
+    }
+    @include media('mobile') {
+        padding: 32px 0 40px;
+    }
+}

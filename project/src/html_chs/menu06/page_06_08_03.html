@@ -1,0 +1,133 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "会员注销",
+                    menu01: "我的页面",
+                    menu02: "会员注销",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>在进行会员注销前，请先阅读以下注意事项。</h2>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">关于ID（电子邮箱地址）删除与恢复的通知</label></div> <!-- 20260114 수정 -->
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="descArea">
+                                        <div class="descBox">注销后，您的账户ID（电子邮箱地址）将立即被删除且无法恢复。请慎重选择。</div> <!-- 20260114 수정 -->
+                                    </div>
+                                    
+                                </div>
+                            
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">同意&ldquo;依据相关法律，预订记录在会员注销后将保存5年&rdquo;的说明</label></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="descArea">
+                                        <div class="descBox">依据《电子商务消费者保护法》第6条（交易记录的保存等），预订记录将在会员注销后保存5年。</div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            
+                            <div class="comTitH2">
+                                <h2>请在下方输入密码后，点击&ldquo;注销&rdquo;按钮。</h2>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table>
+                                    <caption>表格：国籍、出生年份、性别、电话号码</caption>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="auto">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>密码</th>
+                                            <td>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="密码输入栏">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">注销</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

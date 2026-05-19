@@ -1,0 +1,114 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>공항철도</title>
+
+	<link rel="preload" as="style" href="/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/common/css/style.css" />
+
+	<link rel="stylesheet" href="/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/common/css/swiper.css" />
+	<link rel="stylesheet" href="/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/common/js/swiper.js"></script>
+	<script src="/common/js/common.js"></script>
+	<script src="/common/js/tui-date-picker.js"></script>
+	<script src="/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+<div class="wrap eng"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+<!-- 레이아웃 -->
+<div class="lytIntro">
+    <div class="introTop">
+        <div class="introTopCont">
+            <div class="logo">A'REX Airport Railroad</div>
+            <div class="lang">
+                <button class="btnLang" title="현재 언어 및 클릭 시 언어 선택">ENGLISH</button>
+                <ul class="langList">
+                    <li class="langItem" title="언어 선택"><a href="#">ENGLISH</a></li>
+                    <li class="langItem" title="언어 선택"><a href="#">中國語(简体)</a></li>
+                    <li class="langItem" title="언어 선택"><a href="#">中國語(繁體)</a></li>
+                    <li class="langItem" title="언어 선택"><a href="#">日本語</a></li>
+                    <li class="langItem" title="언어 선택"><a href="#">한국어</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="introContainer">
+        <div class="cptIntro">
+            <h1 class="blind">공항철도 기업누리집 및 영업누리집 바로가기</h1>
+            <div class="introArea">
+                <div class="introL">
+                    <div class="arexGroup">
+                        <i class="eyebrow">About AREX</i>
+                        <h2 class="title">About AREX</h2>
+                        <p class="text">Company Introduction, Electronic Procurement, Filming Request</p>
+                        <a class="more" href="#">more</a>
+                    </div>
+                </div>
+                <div class="introR">
+                    <div class="arexGroup">
+                        <i class="eyebrow">AREX Service</i>
+                        <h2 class="title">AREX Service</h2>
+                        <p class="text">Express Train Reservations, Train Usage Information, Voice of Customer</p>
+                        <a class="more" href="#">more</a>
+                    </div>
+                    <div class="reservateGroup">
+                        <div class="stationLine">
+                            <div class="left">
+                                <label for="departure">Departure Station</label>
+                                <input type="text" id="departure" placeholder="Where are you Departing From?" readonly>
+                            </div>
+                            <div class="center">
+                                <button type="button" class="stnChange">
+                                    <span class="blind">출발역/도착역 좌우 변경 버튼</span>
+                                </button>
+                            </div>
+                            <div class="right">
+                                <label for="arrival">Arrival Station</label>
+                                <input type="text" id="arrival" placeholder="Where would you like to go?" readonly>
+                            </div>
+                        </div>
+                        <div class="infoLine">
+                            <div class="iptArea">
+                                <label for="pax">Passenger(s)</label>
+                                <input type="text" id="pax" placeholder="몇명이서 가시나요?" value="1 Adult, 0 Child">
+                            </div>
+                            <div class="iptArea">
+                                <label for="date">Train Time</label>
+                                <input type="text" id="date" placeholder="언제 떠나실 건가요?" value="January 7, 2026 at 17:00">
+                            </div>
+                            <button type="button" class="btnArea">Search Trains</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Bottom -->
+
+</div>
+</body>
+</html>

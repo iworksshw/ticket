@@ -1,0 +1,144 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권구입 안내",
+                    menu01: "일반열차",
+                    menu02: "승차권구입 안내",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 일반열차 승차권구입 안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon008">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>乗車券購入（チャージ）</em></dt>
+                                            <dd class="desc">
+                                                <ul class="descList">
+                                                    <li class="descItem">1回用交通カード・定期乗車券の購入​</li>
+                                                    <li class="descItem">IC系交通カードのチャージ：自動券売機またはお客様案内センター​​</li>
+                                                    <li class="descItem">IC系交通カードの購入：各駅のコンビニ​​</li>
+                                                </ul>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>一般列車の乗車券の種類</h2>
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>1回用交通カード</h3>
+                            </div>
+
+                            <div class="comImgWrap imgTxtBox2">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_03_03_001.jpg" alt="1회용 교통카드 이미지 : 지하철/전철 전용, 1회용, 1회용 교통카드 (Single journey ticket, 역사내 보증금 환급깅 카드를 넣으시면 보증금 500원을 도 ㄹ려드립니다. 문의사항-1644-0088)" class="noneBorder"><!-- 20251222 수정(클래스 추가) -->
+                                    </div>
+                                </div>
+                                <div class="rightBox">
+                                    <div class="comBasicText">
+                                        <ul class="bList">
+                                            <li class="listItem">空港鉄道と首都圏の都市鉄道区間を利用時に1枚で発券する乗車券。購入時にデポジット(500ウォン)を支払い、下車時に払戻機で払い戻しを受ける。</li>
+                                        </ul>
+                                    </div>
+                                </div>                                        
+                            </div>
+                            
+                            <div class="comTitH3">
+                                <h3>IC系交通カード</h3>
+                            </div>
+
+                            <div class="comImgWrap imgTxtBox2">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_03_03_002.jpg" alt="교통카드 이미지 : 수도권 버스, 지하철 전용, 대중교통안심카드" class="noneBorder"><!-- 20251222 수정(클래스 추가) -->
+                                    </div>
+                                </div>
+                                <div class="rightBox">
+                                    <div class="comBasicText">
+                                        <ul class="bList">
+                                            <li class="listItem">RF交通カードは無線周波数(Radio-Frequency)方式の非接触型カードであり、支払方式の違いによってプリペイドカード(前払いカード)と後払いカードに区分される。</li>
+                                            <li class="listItem">プリペイドカード：一定額を先払いして使用し、その額を使い切ると再度一定額をチャージして再使用できるカード。残額が基本運賃より少ない場合は再チャージして使用。</li>
+                                            <li class="listItem">後払いカード：従来のクレジットカードにRF機能を追加したカード。利用後、クレジットカードの支払日に運賃が引き落とされる。</li><!-- 20251208 수정 -->
+                                            <li class="listItem">優待用交通カードは、高齢者・障がい者・国家有功者に自治体や報勲支庁が発行した無賃用乗車券。</li>
+                                            <li class="listItem">青少年交通カードは、満13歳から18歳の青少年が使用するプリペイドカード。運賃が20%割り引かれる。</li>
+                                        </ul>
+                                    </div>
+                                </div>                                        
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--// 일반열차 승차권구입 안내 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                 
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

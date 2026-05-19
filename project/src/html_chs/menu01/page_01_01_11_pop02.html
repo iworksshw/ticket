@@ -1,0 +1,163 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">车票退票（退款）手续费政策</div>
+                    <div class="popCont">
+                        
+
+                        <div class="comResvPolicy">
+                            <div class="infoBox">
+                                <p>请务必确认手续费政策。</p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>出发前</h4>
+                            </div>
+
+                            <div class="comDataTable ">
+                                <table class="basic">
+                                    <caption>表格：分类、出发前日、出发当日</caption>
+                                    <colgroup>
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>分类</th>
+                                            <th>出发前日</th>
+                                            <th>出发当日</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>现场</td>
+                                            <td>免费</td>
+                                            <td>1,000韩元</td>
+                                        </tr>
+                                        <tr>
+                                            <td>线上</td>
+                                            <td>免费</td>
+                                            <td>1,000韩元</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            
+
+                            <div class="comTitH4">
+                                <h4>出发后</h4>
+                            </div>
+
+                            <div class="comDataTable ">
+                                <table class="basic">
+                                    <caption>表格：分类、出发前日、出发当日</caption>
+                                    <colgroup>
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>分类</th>
+                                            <th>出发后</th>
+                                            <th>到达后</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>现场</td>
+                                            <td>3,400韩元</td>
+                                            <td>不可</td>
+                                        </tr>
+                                        <tr>
+                                            <td>线上</td>
+                                            <td>不可</td>
+                                            <td>不可</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

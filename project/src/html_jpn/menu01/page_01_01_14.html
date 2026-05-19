@@ -1,0 +1,303 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "승차권 예약",
+                    menu01: "승차권",
+                    menu02: "승차권 예약",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">Close</button>
+                    <div class="popTitle">割引選択</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+
+                        <div class="comDiscount">
+
+                            <div class="ticketInfo">
+                                <div class="inner">
+                                    <div class="seatPlan">
+                                        <span class="carNum">3号車</span>
+                                        <span class="seatNum">5D</span>
+                                    </div>
+                                    <div class="price">
+                                        <div class="regular">
+                                            <span>運賃</span>
+                                            <p>13,000₩</p>
+                                        </div>
+                                        <div class="subtract">
+                                            <span class="blind">- Minus</span>
+                                        </div>
+                                        <div class="discount">
+                                            <span>割引</span>
+                                            <p>3,500₩</p>
+                                        </div>
+                                        <div class="equal">
+                                            <span class="blind">= equal</span>
+                                        </div>
+                                        <div class="finalPrice">
+                                            <span>決済金額</span>
+                                            <p>9,500₩</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>
+                                        어른(할인없음), 어린이, 경로, 장애인, 국가유공자, 교환번호, 할인쿠폰(회원), 할인쿠폰, 제휴카드로 구성된 표
+                                    </caption>
+                                    <colgroup>
+                                        <col style="width:200px;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc01" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc01" class="iptLbl lblBold">大人</label> <!-- 20260128 수정 -->
+                                                </div>
+                                            </th>
+                                            <td class="left">割引の重複適用はできません</td> <!-- 20260128 수정 -->
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc02" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc02" class="iptLbl lblBold">子供</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                乗車日現在、満6歳から満12歳
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc03" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc03" class="iptLbl lblBold">シニア</label> <!-- 20251216 번역수정 -->
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                身分証明書
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc04" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc04" class="iptLbl lblBold">障がい者</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                市・郡・区庁長発行の福祉カード<br/>国・地方自治体が発給した障がい者登録証/障がい者証明書
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc05" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc05" class="iptLbl lblBold">国家有功者</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                国家報勲処発給の功労者証<br/>国家報勲処発給の5.18民主功労者証
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc06" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc06" class="iptLbl lblBold">交換番号</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="교환번호" placeholder="交換番号13桁を入力">
+                                                    <button type="button" class="fncBtn">認証</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc07" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc07" class="iptLbl lblBold">交換番号</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="교환번호" placeholder="交換番号13桁を入力" value="1234567890123">
+                                                    <button type="button" class="fncBtn">キャンセル</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc08" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc08" class="iptLbl lblBold">割引クーポン</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <select title="쿠폰 선택" class="iptSlt">
+                                                        <option value="">クーポン選択</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                                <!--2025.10.28 직접 입력 선택시 표출 그 외 항상 숨김 처리-->
+                                                <div class="frmGroup" style="display:none;">
+                                                    <input type="text" class="iptText" title="교환번호" placeholder="クーポン番号8桁を入力">
+                                                    <button type="button" class="fncBtn">認証</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc09" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc09" class="iptLbl lblBold">割引クーポン</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="교환번호" placeholder="クーポン番号8桁を入力">
+                                                    <button type="button" class="fncBtn">認証</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc10" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc10" class="iptLbl lblBold">提携カード</label>
+                                                </div>
+                                                <button type="button" class="affList">カードリスト</button>
+                                            </th>
+                                            <td class="left">
+                                                <!-- <div class="moLabel flex">
+                                                    <div>
+                                                        <input id="dc10" type="radio" class="iptChk" name="discount">
+                                                        <label for="dc10" class="iptLbl lblBold">提携カード</label>
+                                                    </div>
+                                                    <button type="button" class="affList">カードリスト</button>
+                                                </div> -->
+                                                <div class="frmGroup">
+                                                    <button type="button" class="affCardInfo">提携カード情報入力</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc11" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc11" class="iptLbl lblBold">提携カード</label>
+                                                </div>
+                                                <button type="button" class="affList">カードリスト</button>
+                                            </th>
+                                            <td class="left">
+                                                <!-- <div class="moLabel flex">
+                                                    <div>
+                                                        <input id="dc11" type="radio" class="iptChk" name="discount">
+                                                        <label for="dc11" class="iptLbl lblBold">提携カード</label>
+                                                    </div>
+                                                    <button type="button" class="affList">カードリスト</button>
+                                                </div> -->
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="카드번호" placeholder="" value="000-****-****-0000 (MM/YY)">
+                                                    <button type="button" class="fncBtn">キャンセル</button>
+                                                </div>
+                                            </td>
+                                        </tr>                                       
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+
+                     <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <!-- <button type="button" class="btn dkLine">キャンセル</button> -->
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

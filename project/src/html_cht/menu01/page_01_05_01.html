@@ -1,0 +1,122 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "非會員服務",
+                    menu01: "車票",
+                    menu02: "非會員服務",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>完成<em>非會員驗證</em>後即可查看您所預訂的車票。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>電子郵件</th>
+                                            <td>
+                                                <div class="moLabel">電子郵件</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="輸入電子郵件" placeholder="이메일을 입력해주세요.">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>車票確認編號</th>
+                                            <td>
+                                                <div class="moLabel">車票確認編號</div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="輸入車票確認編號" placeholder="승차권 예약 시 등록한 확인번호 6자리를 입력해주세요.">
+                                                </div>
+                                            </td>                                            
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">查看非會員車票</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comMemberSelect">
+                                <ul class="mbMenu">
+                                    <li class="mbLink"><a href="#">重設非會員車票確認編號</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>使用指南</h4></div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>「車票確認編號」</em>是您以非會員身分預訂車票時，自行設定的<em>6位數數字</em>。</li>
+                                        <li class="item"><em>「車票確認編號」</em><em>遺失</em>時，請進行<em>重設</em>「車票確認編號」。</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

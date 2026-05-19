@@ -1,0 +1,1199 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "Airport Railroad",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+
+        <div class="layoutContainer" id="container">
+
+            <div class="layoutSubCont">
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "Ticket Confirmation",
+                    menu01: "Ticket",
+                    menu02: "Ticket Confirmation",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName" title="Selected Tab Menu">Valid Tickets</button></li>
+                                <li class="tabItem"><button type="button" class="tabName on" title="Tab Menu">Partner Services</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont">Valid Tickets</div>
+                            <div class="tabCont on">
+                                <div class="comTicketH3">
+                                    <h3>Exclusive partner discounts are available for AREX Express Train passengers.</h3>
+                                </div>                                
+                                <div class="tabInTab">
+                                    <div class="inTabSwiper swiper-container swiper-container-initialized swiper-container-horizontal">
+                                        <ul class="inTabMenu swiper-wrapper">
+                                            <li class="inTabItem swiper-slide swiper-slide-active" style="margin-right: 4px;"><button type="button" class="inTabName on" title="Sub-tabs within the selected tab">All</button></li>
+                                            <li class="inTabItem swiper-slide swiper-slide-next" style="margin-right: 4px;"><button type="button" class="inTabName" title="Sub-tab menu">Convenience·Culture</button></li><!-- 20260102 수정 -->
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="Sub-tab menu">Hotel·Accommodation</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="Sub-tab menu">Travel</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="Sub-tab menu">Shopping</button></li>
+                                            <li class="inTabItem swiper-slide" style="margin-right: 4px;"><button type="button" class="inTabName" title="Sub-tab menu">Hotel·Shuttle Bus</button></li>
+                                        </ul><span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+                                    <div class="inTabContianer">
+                                        <div class="inTabCont on">
+                                            <div class="inTabServ type0 on">
+
+                                            </div>
+                                            <div class="inTabServ type1 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSky');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSky');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Caf&eacute; de Sky</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">10% off beverages (excluding set menus, food items, and merchandise products)</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_cafeSky.png" alt=""></div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLounge');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLounge');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">The Lounge</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">1. 43.3% discount on Incheon Int&rsquo;l Airport lounges 2. 38.8% discount on airport lounges worldwide<br> 3. 9.4% discount on airport dining 
+4. 6.0% discount on airport coffee</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lounge.png" alt=""></div>                                                        
+                                                    </div>
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSeoul');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSeoul');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Seoul Sky</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">20% discount on admission tickets</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_seoulSky.png" alt=""></div>                                                        
+                                                    </div>                                                    
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteAqua');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteAqua');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Lotte World Aquarium</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">30% discount on admission tickets</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lotteAqua.png" alt=""></div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popLotteWorld');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popLotteWorld');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Lotte World Adventure</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">30% discount on park tickets</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_lotteWorld.png" alt=""></div>                                                        
+                                                    </div>  
+                                                </div>
+                                            </div><!-- 호텔·숙박 --><div class="inTabServ type2 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popFp');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popFp');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Four Points by Sheraton Josun Seoul Station</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">For Airport Railway ticket holders<br> 1. 5% discount on seasonal room packages 
+2. F&amp;B: One complimentary highball (Classic or Ginger Ale)</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_fp.png" alt=""></div>                                                        
+                                                    </div>                                                    
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type3 on">
+                                                <div class="comPartner">
+                                                    <div class="comPartner">
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popNol');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popNol');">                                                          
+                                                            <div class="boxTxt">
+                                                                <p class="tit">NOL Interpark Tour</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">1. 8% discount on overseas accommodation (Minimum spend: KRW 100,000; no maximum discount limit)<br> 2. 5% discount on overseas tour tickets (No minimum purchase; maximum discount: KRW 30,000)</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_nol.png" alt=""></div>                                                              
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popClub');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popClub');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">All That Honors Club</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">1. 10% discount on all airport concierge services <br> 2. 50% discount on Proud Mom and Family Care service packages</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_club.png" alt=""></div>                                                            
+                                                        </div>   
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEsim');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEsim');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">eSIM Easy</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">10% discount on eSIM Easy</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_esim.png" alt=""></div>                                                            
+                                                        </div>     
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popKt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popKt');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">KT</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">20% discount on Roaming Egg</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_kt.png" alt=""></div>
+                                                        </div>
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popEland');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popEland');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">Eland Cruise</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">10% discount on regular cruises</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_elandCruise.png" alt=""></div>
+                                                        </div>  
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popWifi');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popWifi');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">Wi-Fi Dosirak Roaming</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">10% discount on Wi-Fi roaming, 1 day free for long-haul destination countries, 120 minutes of free international roaming calls</dd>
+                                                                </dl>
+                                                            </div>
+                                                            <div class="boxImg"><img src="/common/images/common/logo_wifi.png" alt=""></div>                                                            
+                                                        </div>          
+                                                        <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popSkRent');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popSkRent');">
+                                                            <div class="boxTxt">
+                                                                <p class="tit">SK Rent-A-Car</p>
+                                                                <dl class="listBox">
+                                                                    <dt class="listTit">Benefits</dt>
+                                                                    <dd class="listDesc">Up to 85% discount in Jeju, up to 60% discount nationwide</dd>
+                                                                </dl>
+                                                            </div>  
+                                                            <div class="boxImg"><img src="/common/images/common/logo_skRent.png" alt=""></div>                                                                                                                      
+                                                        </div>                                                                                                            
+                                                    </div>                                                    
+                                                </div>                                                
+                                            </div>
+                                            <div class="inTabServ type4 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popShilla');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popShilla');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Shilla Duty Free</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">Bonus points and additional discount vouchers based on purchase amount<br> ① 8,000 points for same-day use on purchases of USD 30 or more<br> ② KRW 5,000/10,000/20,000/30,000 discount on purchases of USD 100/200/300/500 or more</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_shilla.png" alt=""></div>                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="inTabServ type5 on">
+                                                <div class="comPartner">
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popCourt');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popCourt');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Courtyard by Marriott Seoul Namdaemun</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">Free shuttle bus service between Seoul Station and the hotel</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_court.png" alt=""></div>                                                        
+                                                    </div>  
+                                                    <div class="partnerBox partnerList" role="button" tabindex="0" onclick="openPopup('popPlace');" onkeypress="if(event.key==='Enter' || event.key===' ') openPopup('popPlace');">
+                                                        <div class="boxTxt">
+                                                            <p class="tit">Fraser Place Namdaemun Seoul</p>
+                                                            <dl class="listBox">
+                                                                <dt class="listTit">Benefits</dt>
+                                                                <dd class="listDesc">Free shuttle bus service between Seoul Station and the hotel</dd>
+                                                            </dl>
+                                                        </div>
+                                                        <div class="boxImg"><img src="/common/images/common/logo_place.png" alt=""></div>                                                        
+                                                    </div>                                                                                                      
+                                                </div>                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+
+    </div>
+</div>
+
+<div id="popNol" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popNol');">Close</button>
+                    <div class="popTitle">NOL Interpark Tour</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_nol.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">NOL Interpark Tour</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">1. 8% discount on overseas accommodation (Minimum spend: KRW 100,000; no maximum discount limit)<br> 2. 5% discount on overseas tour tickets (No minimum purchase; maximum discount: KRW 30,000)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://events.interpark.com/exhibition?exhibitionCode=251010002" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Download the coupon from the promotion page and apply it at checkout when purchasing the product.</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">70 Geumto-ro, Sujeong-gu, Seongnam-si, Gyeonggi-do (Geumto-dong, Ten X Tower)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">Customer center number 1588-3443</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_01.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popCourt" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popCourt');">Close</button>
+                    <div class="popTitle">Courtyard by Marriott Seoul Namdaemun</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_court.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Courtyard by Marriott Seoul Namdaemun</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">Free shuttle bus service between Seoul Station and the hotel</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://www.marriott.com/ko/hotels/selsn-courtyard-seoul-namdaemun/overview/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Board the shuttle bus at the rear parking lot on ground level 1 of Seoul Station <br> - Departure times: 8:45/9:45/10:45/11:45/13:45/14:45/15:45/16:45</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">9 Namdaemun-ro, Jung-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">02-2211-8000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_02.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_03.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_04.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_05.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popSky" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSky');">Close</button>
+                    <div class="popTitle">Caf&eacute; de Sky</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_cafeSky.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Caf&eacute; de Sky</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">10% off beverages (excluding set menus, food items, and merchandise products)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Present your same-day AREX Express Train ticket when ordering</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">AREX B2, 378, Cheongpa-ro, Yongsan-gu, Seoul (Dongja-dong)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">02-569-5437 (Caf&eacute; de Sky)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_06.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_07.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popClub" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popClub');">Close</button>
+                    <div class="popTitle">All That Honors Club</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_club.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">All That Honors Club</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">1. 10% discount on all airport concierge services <br> 2. 50% discount on Proud Mom and Family Care service packages</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://allthathonorsclub.com/#page-5" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">When booking via the All That Honors Club Customer Center, inform them that you are an AREX Express Train customer</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">Room 719, Botanic Park Phase 3, 11 Magokjungang 6-ro, Gangseo-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">Customer Center 1600-0595 (Weekdays 10:00&ndash;17:00)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_08.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_09.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_10.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popEsim" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEsim');">Close</button>
+                    <div class="popTitle">eSIM Easy</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_esim.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">eSIM Easy</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">10% discount on eSIM Easy</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://esimeasy.co.kr/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Access the AREX exclusive reservation page</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left"><a href="https://esimeasy.co.kr/" target="_blank" title="Opens in a new window">https://esimeasy.co.kr/</a></td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">02-6949-3986</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_11.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_12.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_13.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLounge" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLounge');">Close</button>
+                    <div class="popTitle">The Lounge</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lounge.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">The Lounge</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">1. 43.3% discount on Incheon International Airport lounges <br> 2. 38.8% discount on airport lounges worldwide<br> 3. 9.4% discount on airport dining<br> 4. 6.0% discount on airport coffee</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://arex.theloungemembers.com/sale/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Access the AREX exclusive reservation page</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">Lounges inside the duty-free area at Incheon International Airport, etc.<br> (Check lounge locations: <a href="https://vvd.im/nearestlounge-ICN" target="_blank" title="Opens in a new window">https://vvd.im/nearestlounge-ICN</a>)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">The Lounge Customer Center 02-1811-7437</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_14.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_15.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><!-- 07. KT --><div id="popKt" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popKt');">Close</button>
+                    <div class="popTitle">KT</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_kt.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">KT</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">20% discount on Roaming Egg</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://roaming.kt.com/ib/jpn/main.asp" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Make a reservation via the AREX exclusive reservation page</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">Incheon Airport Terminal 1, 3F, Zone H Counter (06:00&ndash;14:00)<br> Incheon Airport Terminal 1, 3F, Zone F Counter (06:00&ndash;22:00)<br> Incheon Airport Terminal 2, 3F, Zone D&ndash;E Counter (06:00&ndash;22:00)</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">02-2190-0901</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_16.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popPlace" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popPlace');">Close</button>
+                    <div class="popTitle">Fraser Place Namdaemun Seoul</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_place.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Fraser Place Namdaemun Seoul</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">Free shuttle bus service between Seoul Station and the hotel</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://fpns.co.kr/jp/main" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Board the shuttle bus at the rear parking lot on ground level 1 of Seoul Station <br> - Departure times: 13:20/14:00/14:40/15:20/16:00/16:40</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">58 Sejong-daero, Jung-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">0507-1417-0800</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_17.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_18.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_19.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_20.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<div id="popSeoul" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSeoul');">Close</button>
+                    <div class="popTitle">Seoul Sky</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_seoulSky.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Seoul Sky</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">20% discount on admission tickets</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://seoulsky.lotteworld.com/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Present your AREX Express Train ticket at the ticket office (Valid within 7 days from the travel date)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">Floors 117&ndash;123, 300 Olympic-ro, Songpa-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">1661-2000 (Seoul Sky)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_21.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_22.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLotteAqua" class="modPopup md">  
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteAqua');">Close</button>
+                    <div class="popTitle">Lotte World Aquarium</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lotteAqua.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Lotte World Aquarium</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">30% discount on admission tickets</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://aquarium.lotteworld.com/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Present your AREX Express Train ticket at the ticket office (Valid within 7 days from the travel date)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">B1, Lotte World Mall, 300 Olympic-ro, Songpa-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">1661-2000 (Lotte World Adventure)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_23.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_24.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popLotteWorld" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popLotteWorld');">Close</button>
+                    <div class="popTitle">Lotte World Adventure</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_lotteWorld.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Lotte World Adventure</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">30% discount on park tickets</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://adventure.lotteworld.com/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Present your AREX Express Train ticket at the ticket office (Valid within 7 days from the travel date)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">240 Olympic-ro, Songpa-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">1661-2000 (Lotte World Adventure)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_25.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_26.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popFp" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popFp');">Close</button>
+                    <div class="popTitle">Four Points by Sheraton Josun Seoul Station</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_fp.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Four Points by Sheraton Josun Seoul Station </p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">For Airport Railway ticket holders<br> 1. 5% discount on seasonal room packages<br> 2. F&amp;B: One complimentary highball (Classic or Ginger Ale)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://www.marriott.com/ko/hotels/selfp-four-points-josun-seoul-station/overview/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">(Rooms) Book via the main reservation line or front desk<br> (F&amp;B) Contact The Eatery<br> * AREX ticket must be declared at the time of reservation and presented at check-in<br> * Only tickets valid within 7 days of travel are accepted</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">366 Hangang-daero, Yongsan-gu, Seoul, Four Points by Sheraton Josun Seoul Station</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">02-6070-7000</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_27.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_28.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_29.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popShilla" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popShilla');">Close</button>
+                    <div class="popTitle">Shilla Duty Free</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_shilla.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Shilla Duty Free</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">Bonus points and additional discount vouchers based on purchase amount<br> ① 8,000 points for same-day use on purchases of USD 30 or more<br> ② KRW 5,000/10,000/20,000/30,000 discount on purchases of USD 100/200/300/500 or more</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://m.shilladfs.com/estore/kr/ko/shilladfscustomercenter/store?uiel=Mobile" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Present your AREX Express Train ticket at the Shilla Duty Free information desk</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">Incheon Airport Terminal 1 &amp;·2</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">032-743-1700(Shilla Duty Free Information Desk)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_30.jpg" alt="" aria-describedby="cont_01_02_02_30"></div>
+                            <div class="partnerImg img1"><img src="/common/images/contents/cont_01_02_02_37.jpg" alt=""></div><!-- //20251222 추가 -->
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popEland" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popEland');">Close</button>
+                    <div class="popTitle">Eland Cruise</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_elandCruise.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Eland Cruise</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">10% discount on regular cruises</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="http://www.elandcruise.com/" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Present your AREX Express Train ticket at the ticket office (Valid within 7 days from the travel date)</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">290 Yeouidong-ro, Yeongdeungpo-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">02-6291-6900 (Eland Cruise)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_31.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_32.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popWifi" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popWifi');">Close</button>
+                    <div class="popTitle">Wi-Fi Dosirak Roaming</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_wifi.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">Wi-Fi Dosirak Roaming</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">10% discount on Wi-Fi roaming<br> 1 day free for long-haul destination countries<br> 120 minutes of free international roaming calls</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://ap.wifidosirak.com/?arexout" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Access the AREX exclusive reservation page</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">Incheon Airport Terminal 1: In front of Exit 7, 1F<br> Incheon Airport Terminal 2: In front of Exit 1, 1F<br> 6F, Chungjeong Building, 135 Tongil-ro, Seodaemun-gu, Seoul</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">1566-9070 (WiFi Dosirak Customer Center)<br> info@widemobile.com</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_33.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_34.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="popSkRent" class="modPopup md"> 
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('popSkRent');">Close</button>
+                    <div class="popTitle">SK Rent-A-Car</div>
+                    <div class="popCont">
+                        
+                        <div class="comPartner">
+                            <div class="partnerBox">
+                                <div class="boxImg"><img src="/common/images/common/logo_skRent.png" alt=""></div>
+                                <div class="boxTxt">
+                                    <p class="tit">SK Rent-A-Car</p>
+                                    <dl class="listBox">
+                                        <dt class="listTit">Benefits</dt>
+                                        <dd class="listDesc">Up to 85% discount in Jeju, up to 60% discount nationwide</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox"><a href="https://rent.skdirect.co.kr/short-rent/?dcnm=AREX" class="btn blue link" target="_blank" title="Opens in a new window">Go to site</a></div>
+                                </div>
+                            </div>
+                            <div class="comDataTable partnerTable">
+                                <table class="basic">
+                                    <caption>Table including usage method, location, and contact information</caption>
+                                    <colgroup>
+                                        <col style="width:31.4%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th class="left">How to Use</th>
+                                            <td class="left">Access the AREX customer-exclusive reservation page</td>
+                                        </tr>     
+                                        <tr>
+                                            <th class="left">Location</th>
+                                            <td class="left">(Jeju Branch) 730-10, Yongdam 2-dong, Jeju-si; for other inland branches, please refer to the website.</td>
+                                        </tr> 
+                                        <tr>
+                                            <th class="left">Contact information</th>
+                                            <td class="left">1599-9111</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div> 
+                            <div class="partnerImg img2"><img src="/common/images/contents/cont_01_02_02_35.jpg" alt=""> <img src="/common/images/contents/cont_01_02_02_36.jpg" alt=""></div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

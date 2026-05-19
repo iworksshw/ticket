@@ -1,0 +1,31 @@
+/* --------------------------- H4타이틀 --------------------------- */
+.comTitH4 {
+    width: 100%; margin-top: 32px;
+    &:first-child {margin-top: 0;}
+    h4 {
+        @extend .varTitle4; padding-left: 24px; position: relative;
+        &::before {content:""; width: 16px; height: 16px; background: url(/common/images/common/ic_16_tit_h4.svg) center no-repeat; display: block; position: absolute; left: 0; top: 8px;}
+    }
+     @include media('mobile') {
+        h4 {
+            padding-left: 22px;
+            &::before {top: 7px;}
+        }
+    }
+    &:has(.alignR) {
+        display: flex; align-items: center; justify-content: space-between;
+        .alignR {
+            span {
+                font-size:rem(16px); font-weight:500; line-height:160%; color:var(--text-color-G700); padding-left:28px;
+                @include media ('mobile') {
+                    font-size:rem(15px); font-weight:500;
+                }
+            }
+            .change {
+                font-size:rem(16px); font-weight:500; line-height:160%; color:var(--text-color-G700); padding-left:28px;
+                min-height: 24px; background: url(/common/images/common/ic_24_change.svg) left center no-repeat;
+            }
+        }
+    }
+    & + .comTicket {margin-top: 12px;}
+}

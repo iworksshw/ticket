@@ -1,0 +1,161 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">退票（退款）手續費政策</div>
+                    <div class="popCont">
+                        
+
+                        <div class="comResvPolicy">
+                            <div class="infoBox">
+                                <p>請務必確認手續費相關規定。</p>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>出發前</h4>
+                            </div>
+
+                            <div class="comDataTable ">
+                                <table class="basic">
+                                    <caption>類別、出發前一天、出發當日相關表格</caption>
+                                    <colgroup>
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>類別</th>
+                                            <th>出發前一天</th>
+                                            <th>出發當日</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>現場辦理</td>
+                                            <td>免費</td>
+                                            <td>1,000韓元</td>
+                                        </tr>
+                                        <tr>
+                                            <td>線上辦理</td>
+                                            <td>免費</td>
+                                            <td>1,000韓元</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            
+
+                            <div class="comTitH4">
+                                <h4>出發後</h4>
+                            </div>
+
+                            <div class="comDataTable ">
+                                <table class="basic">
+                                    <caption>類別、出發前一天、出發當日相關表格</caption>
+                                    <colgroup>
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>類別</th>
+                                            <th>出發後</th>
+                                            <th>抵達後</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>現場辦理</td>
+                                            <td>3,400韓元</td>
+                                            <td>不可辦理</td>
+                                        </tr>
+                                        <tr>
+                                            <td>線上辦理</td>
+                                            <td>不可辦理</td>
+                                            <td>不可辦理</td>
+                                        </tr>
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

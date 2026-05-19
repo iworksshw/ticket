@@ -1,0 +1,334 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "체험학습 이용안내",
+                    menu01: "고객서비스",
+                    menu02: "체험학습",
+                    menu03: "체험학습 이용안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon006">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>체험학습 특징</em></dt>
+                                            <dd class="desc">
+                                                <ul class="descList">
+                                                    <li class="descItem">철도와 공항 원스톱 체험! 안전교육 및 다양한 분야의 진로 탐색​</li>
+                                                    <li class="descItem">교육기부 대상 수상 및 우수기관, 진로체험기관 인증을 통해 검증된 프로그램​​​</li>
+                                                    <li class="descItem">전문화된 체험학습 전담 운영인력 보유</li><!-- 20251208 수정 -->
+                                                </ul>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>체험학습 프로그램</h2>
+                            </div>
+                            <span class="pubCaption gray">세부일정은 참고용이며, 당일 운영현황에 따라 변경될 수 있으며 협의를 통해 조정 가능합니다.</span>
+
+                            <div class="comBoardCard">
+                                <ul class="cardGroup">
+                                    <li class="cardItem">
+                                        <div class="cardBox">
+                                            <div class="cardTitle">[코스1] 철도-항공 체험학습(서울역-인천공항 T1)</div>
+                                            <dl class="cardInfo">
+                                                <dt>구분</dt><dd>단체</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>소요시간</dt><dd>약 4시간40분</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>대상</dt><dd>만 3세 이상</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>인원(학생기준)</dt><dd>15~40명</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>진행 요일</dt><dd>월~금요일</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>집결시각</dt><dd>8:50, 9:30, 10:10, 10:50</dd>
+                                            </dl>
+                                            <div class="btnBox">
+                                                <button type="button" class="btn gLine">상세보기</button>
+                                                <button type="button" class="btn blue">신청하기</button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="cardItem">
+                                        <div class="cardBox">
+                                            <div class="cardTitle">[코스2] 철도-항공 체험학습(서울역-인천공항 T2)</div>
+                                            <dl class="cardInfo">
+                                                <dt>구분</dt><dd>단체</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>소요시간</dt><dd>약 4시간</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>대상</dt><dd>만 3세 이상</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>인원(학생기준)</dt><dd>15~40명</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>진행 요일</dt><dd>월~금요일</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>집결시각</dt><dd>8:50, 9:30, 10:10, 10:50</dd>
+                                            </dl>
+                                            <div class="btnBox">
+                                                <button type="button" class="btn gLine">상세보기</button>
+                                                <button type="button" class="btn blue">신청하기</button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="cardItem">
+                                        <div class="cardBox">
+                                            <div class="cardTitle">[코스3] 문화역 서울284 연계 체험학습</div>
+                                            <dl class="cardInfo">
+                                                <dt>구분</dt><dd>단체</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>소요시간</dt><dd>약 5시간</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>대상</dt><dd>초등학생 이상</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>인원(학생기준)</dt><dd>15~40명</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>진행 요일</dt><dd>화~일요일</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>집결시각</dt><dd>10:10</dd>
+                                            </dl>
+                                            <div class="btnBox">
+                                                <button type="button" class="btn gLine">상세보기</button>
+                                                <button type="button" class="btn blue">신청하기</button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="cardItem">
+                                        <div class="cardBox">
+                                            <div class="cardTitle">[코스4] 항공기상청 연계 체험학습</div>
+                                            <dl class="cardInfo">
+                                                <dt>구분</dt><dd>단체</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>소요시간</dt><dd>약 6시간</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>대상</dt><dd>중학생</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>인원(학생기준)</dt><dd>15~20명</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>진행 요일</dt><dd>매월 2, 4주 수요일<br><em>*7~8월, 11~12월 제외</em></dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>집결시각</dt><dd>8:50, 9:30, 10:10, 10:50</dd>
+                                            </dl>
+                                            <div class="btnBox">
+                                                <button type="button" class="btn gLine">상세보기</button>
+                                                <button type="button" class="btn blue">신청하기</button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="cardItem">
+                                        <div class="cardBox">
+                                            <div class="cardTitle">[코스5] BMW 코리아 미래재단 주니어 캠퍼스 연계 체험학습</div>
+                                            <dl class="cardInfo">
+                                                <dt>구분</dt><dd>개별</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>소요시간</dt><dd>약 6시간 40분</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>대상</dt><dd>초등학생</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>인원(학생기준)</dt><dd>15~30명(보호자포함)<br><em>*개인 신청 15명 이상 시 진행가능​</em></dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>진행 요일</dt><dd>토, 일</dd>
+                                            </dl>
+                                            <dl class="cardInfo">
+                                                <dt>집결시각</dt><dd>9:30</dd>
+                                            </dl>
+                                            <div class="btnBox">
+                                                <button type="button" class="btn gLine">상세보기</button>
+                                                <button type="button" class="btn blue">신청하기</button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>신청절차</h2>
+                            </div>
+
+                            <div class="comStepInfo">
+                                <ul class="stepList">
+                                    <li class="stepItem icon001">
+                                        <i class="eyebrow">STEP 1</i>
+                                        <em class="tit">로그인</em>
+                                        <span class="desc">공항철도 홈페이지 로그인</span>
+                                    </li>
+                                    <li class="stepItem icon002">
+                                        <i class="eyebrow">STEP 2</i>
+                                        <em class="tit">체험학습 예약신청</em>
+                                        <span class="desc">2개월 전 ~ 체험 예정일<br>2주 전까지 예약 가능</span>
+                                    </li>
+                                    <li class="stepItem icon006">
+                                        <i class="eyebrow">STEP 3</i>
+                                        <em class="tit">신청접수</em>
+                                        <span class="desc">공항철도 담당자 확인</span>
+                                    </li>
+                                    <li class="stepItem icon007">
+                                        <i class="eyebrow">STEP 4</i>
+                                        <em class="tit">세부일정 발송</em>
+                                        <span class="desc">체험일 기준 10일 전 발송</span>
+                                    </li>
+                                    <li class="stepItem icon008">
+                                        <i class="eyebrow">STEP 5</i>
+                                        <em class="tit">참가학생 명단 발송</em>
+                                        <span class="desc">체험일 7일 전 까지</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>참가인원</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">단체 : 학생기준 15~40명</li>
+                                    <li class="listItem">개별 : 학생기준 1~14명 (개별 프로그램 총 신청인원이 15명 미만인 경우 프로그램 운행되지 않음)
+                                    </li>
+                                </ul>
+                            </div>
+                            <span class="pubRefer bold">※ 열차 한 칸을 단독 사용하는 프로그램으로 최소인원 미만 신청 불가</span>
+
+                            <div class="comTitH4">
+                                <h4>사전준비</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <div class="bText">
+                                    <p>참가학생 명단(한글 성명, 영문 성명, 성별)</p>
+                                </div>
+                            </div>
+                            <span class="pubRefer bold">※ 모의여권 및 항공권 사전 제작용으로 예약 시 참가자 목록 파일을 첨부해야만 출국심사 체험 진행 가능</span>
+
+                            <div class="comTitH4">
+                                <h4>비용</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">공항철도 이용구간 승차권 구입</li>
+                                    <li class="listItem">직통열차 승차권 운임 (서울역 → 인천공항1터미널역 또는 인천공항2터미널역) : 모든 연령 동일 8,000원 / 편도
+                                        <span class="pubRefer bold">※ 공항철도 운임정책 변경에 따라 열차 운임은 조정될 수 있습니다</span>
+                                    </li>
+                                    <li class="listItem">교통비, 식비, 여비 개별 준비</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>집결장소</h2>
+                            </div>
+                            <div class="comBasicText">
+                                <div class="bText">
+                                    <p>공항철도 서울역 지하 2층 직통열차 고객안내센터 맞은편</p>
+                                </div>
+                            </div>
+                            <span class="pubRefer bold">※ 서울역 도심공항터미널 체험 및 안전교육 시행을 위해 서울역 출발, 직통열차 편도 승차 필수​</span><!-- 20251226 수정 -->
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneOne">
+                                        <button type="button" class="btn dkLine lg downIcon">참가자 양식 다운로드​</button>
+                                        <button type="button" class="btn blue lg">체험학습 신청하기</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 회의실 이용안내 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업개발처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

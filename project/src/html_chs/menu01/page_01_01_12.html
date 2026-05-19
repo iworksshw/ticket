@@ -1,0 +1,97 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicket">
+                                <div class="refundAmount">
+                                    <p class="flex"><span>支付金额</span> <em>2,000韩元</em></p>
+                                </div>
+                            </div>
+                            
+                            
+                            <div class="comTicketH3">
+                                <h3>请选择机场铁路车票的支付方式。</h3>
+                            </div>
+
+                            
+                            <div class="comMemberSelect">
+                                <ul class="memberList">
+                                    <li class="mbItem">
+                                        <div class="mbBox icon003">
+                                            <input type="radio" id="rdo001" name="rdo001" checked>
+                                            <label for="rdo001"><span>用韩元（KRW）支付</span></label>
+                                        </div>
+                                    </li>
+                                    <li class="mbItem">
+                                        <div class="mbBox icon004">
+                                            <input type="radio" id="rdo002" name="rdo001">
+                                            <label for="rdo002"><span>用外币支付</span></label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

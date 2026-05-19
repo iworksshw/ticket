@@ -1,0 +1,194 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "회원정보",
+                    menu01: "마이페이지",
+                    menu02: "회원정보",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">딤영역</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">닫기</button>
+                    <div class="popTitle">通常利用カードの登録</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comTicketBox type03">
+                            <div class="boxArea">
+                                <ul class="boxList">
+                                    <li class="item">カード情報は暗号化により安全に管理され、<br>通常利用カードの管理以外の目的では使用されません。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="comApplicant type02">
+                            <table class="basic">
+                                <caption>
+                                    카드별명, 카드구분, 카드번호, 유효기간에 관한 표
+                                </caption>
+                                <colgroup>
+                                    <col style="width:200px;">
+                                    <col style="width:auto;">
+                                </colgroup>
+                                <tbody>
+                                    <!-- thead 있을때 -->
+                                    <tr>
+                                        <th class="left">ニックネーム*</th>
+                                        <td class="left">
+                                            <div class="frmGroup">
+                                                <input type="text" class="iptText" title="교환번호" placeholder="ニックネームを入力">
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">カード区分*</th>
+                                        <td class="left">
+                                            <div class="frmGroup gap32">
+                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked=""><label for="rdo001" class="iptLbl">国内発行カード</label></div>
+                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">海外発行カード</label></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">カード番号*</th>
+                                        <td class="left">
+                                            <div class="frmGroup gap04">
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 첫번째" disabled="" value="1234">
+                                                </div>
+                                                <span>-</span>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 두번째">
+                                                </div>
+                                                <span>-</span>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 세번째">
+                                                </div>
+                                                <span>-</span>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="카드번호 네번째">
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="left">有効期限*</th>
+                                        <td class="left">
+                                            <div class="frmGroup">
+                                                <div class="frmBox frmTini">
+                                                    <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                </div>
+                                                <span class="mR32">月</span>
+                                                <div class="frmBox frmTini">
+                                                    <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                </div>
+                                                <span>年</span>
+                                            </div>
+                                        </td>
+                                    </tr>                           
+                                </tbody>
+                            </table>                                                
+                        </div>
+
+                        <div class="comAgreement">
+                            <div class="agreeInner">
+                                <div class="checkArea">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl"><em>[任意]</em> 個人情報収集および利用に同意します。</label></div>
+                                    </div>
+                                </div>
+                                <!-- 25.11.19 수정 -->
+                                <div class="descArea">
+                                    <div class="descBox">
+[個人情報の収集および利用目的]<br>
+乗車券予約発売サービスの利用<br><br>
+
+[収集する個人情報項目]<br>
+カード番号、有効期限、カードの種類<br><br>
+
+[個人情報の保存および利用期間]<br>
+• 通常利用カードの削除時まで<br>
+• 会員退会後15日まで<br><br>
+
+▶個人情報の収集および利用への同意拒否<br>
+個人情報の収集及び利用に対する同意は拒否することができます。その場合、サービスの利用は制限される場合があります。<br>
+                                    </div>
+                                </div>
+                                <!--// 25.11.19 수정 -->
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">キャンセル</button>
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

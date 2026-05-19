@@ -1,0 +1,226 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTicket">
+                                
+                                <div class="ticketSearch">
+                                    <ul class="srhList">
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh001">出發站</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="어디서 출발하세요?" id="srh001" value="인천공항 1터미널"></dd>
+                                            </dl>
+                                            <button class="btnChange">出發站/抵達站對調</button>
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh002">抵達站</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="어디로 갈까요?" id="srh002" value="서울역"></dd>
+                                            </dl>
+                                        </li>
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh003">日期</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="언제 떠나실 건가요?" id="srh003" value="2025-10-23 00:00"></dd>
+                                            </dl>
+                                        </li>
+                                        <li class="srhItem">
+                                            <dl class="srhBox">
+                                                <dt class="tit"><label for="srh004">人數</label></dt>
+                                                <dd class="desc"><input type="text" placeholder="몇명에서 가시나요?" id="srh004" value="성인 2명, 어린이 1명"></dd>
+                                            </dl>
+
+                                            <button class="btnSearch">查詢列車</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>使用指南</h4></div>
+                                    <div class="boxTitle">預訂車票</div>
+                                    <ul class="boxList">
+                                        <li class="item">車票可於<em>出發前20分鐘完成預訂</em>，並須在<em>預訂後20分鐘內完成付款</em>。（可預訂60天內的班次）</li>
+                                        <li class="item">成人與兒童合計最多可預訂12人。</li>
+                                        <li class="item">若嬰幼兒超過1名，或需要佔用座位時，需購買兒童票。</li>
+                                    </ul>
+                                    <div class="boxTitle">搭乘</div>
+                                    <ul class="boxList">
+                                        <li class="item">直達列車自出發前30分鐘起可通過驗票閘門入場，並務必於<em>出發時刻3分鐘前</em>抵達直達列車月台。</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">關閉</button>
+                    <div class="popTitle">選擇車站</div>
+                    <div class="popCont">
+                        
+                        
+                        <div class="comStaSelect">
+                            <ul class="staGroup">
+                                <li class="staItem">
+                                    <input type="radio" id="rdo001" name="rdo001">
+                                    <label for="rdo001">首爾站</label>
+                                </li>
+                                <li class="staItem">
+                                    <input type="radio" id="rdo002" name="rdo001">
+                                    <label for="rdo002">仁川機場第一航廈</label>
+                                </li>
+                                <li class="staItem">
+                                    <input type="radio" id="rdo003" name="rdo001">
+                                    <label for="rdo003">仁川機場第二航廈</label>
+                                </li>
+                            </ul><span class="pubCaption">請依照機票上標示的航廈資訊進行選擇。</span><ul class="terminalList">
+                                <li class="tmlItem">
+                                    <div class="tmlTitle">仁川機場第一航廈</div>
+                                    <div class="tmlBox">
+                                        <div class="tmlScroll">
+                                            <ul class="airList">
+                                                <li class="airItem"><span>韓亞航空</span><div class="imgBox"><img src="/common/images/temp/test01.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>濟州航空</span><div class="imgBox"><img src="/common/images/temp/test02.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>德威航空</span><div class="imgBox"><img src="/common/images/temp/test03.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>易斯達航空</span><div class="imgBox"><img src="/common/images/temp/test04.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>韓亞航空</span><div class="imgBox"><img src="/common/images/temp/test05.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>濟州航空</span><div class="imgBox"><img src="/common/images/temp/test1.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>德威航空</span><div class="imgBox"><img src="/common/images/temp/test02.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>易斯達航空</span><div class="imgBox"><img src="/common/images/temp/test03.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>韓亞航空</span><div class="imgBox"><img src="/common/images/temp/test04.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>濟州航空</span><div class="imgBox"><img src="/common/images/temp/test05.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>德威航空</span><div class="imgBox"><img src="/common/images/temp/test1.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>易斯達航空</span><div class="imgBox"><img src="/common/images/temp/test2.png" alt=""></div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="tmlItem">
+                                    <div class="tmlTitle">仁川機場第二航廈</div>
+                                    <div class="tmlBox">
+                                        <div class="tmlScroll">
+                                            <ul class="airList">
+                                                <li class="airItem"><span>韓亞航空</span><div class="imgBox"><img src="/common/images/temp/test01.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>濟州航空</span><div class="imgBox"><img src="/common/images/temp/test02.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>德威航空</span><div class="imgBox"><img src="/common/images/temp/test03.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>易斯達航空</span><div class="imgBox"><img src="/common/images/temp/test04.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>韓亞航空</span><div class="imgBox"><img src="/common/images/temp/test05.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>濟州航空</span><div class="imgBox"><img src="/common/images/temp/test01.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>德威航空</span><div class="imgBox"><img src="/common/images/temp/test02.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>易斯達航空</span><div class="imgBox"><img src="/common/images/temp/test03.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>韓亞航空</span><div class="imgBox"><img src="/common/images/temp/test04.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>濟州航空</span><div class="imgBox"><img src="/common/images/temp/test05.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>德威航空</span><div class="imgBox"><img src="/common/images/temp/test01.png" alt=""></div>
+                                                </li>
+                                                <li class="airItem"><span>易斯達航空</span><div class="imgBox"><img src="/common/images/temp/test02.png" alt=""></div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>  
+
+                        
+                    </div>
+                    
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">取消</button>
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

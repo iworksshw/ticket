@@ -1,0 +1,92 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "預訂車票",
+                    menu01: "車票",
+                    menu02: "預訂車票",
+                    url: "../../",
+                }) %>
+                
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>請選擇機場鐵路車票預訂方式。</h3>
+                            </div>
+
+                            
+                            <div class="comMemberSelect">
+                                <ul class="memberList">
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox member icon001">
+                                            <span class="memberTxt">會員預約</span>
+                                        </button>                                        
+                                    </li>
+                                    <li class="mbItem">
+                                        <button type="button" class="mbBox noMember icon002">
+                                            <span class="memberTxt">非會員預約</span>
+                                        </button>                                        
+                                    </li>
+                                </ul>
+                                <div class="mbMsg">
+                                    <p>尚未加入機場鐵路會員嗎？<br>完成簡單的註冊流程，即可享有車票500韓元的優惠折扣。</p> 
+                                </div>
+                                <ul class="mbMenu">
+                                    
+                                    <li class="mbLink"><a href="#">註冊新會員</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

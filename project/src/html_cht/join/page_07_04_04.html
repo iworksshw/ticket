@@ -1,0 +1,111 @@
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+<div class="lytMember">
+    <div class="memberArea">
+
+        
+        <div class="memberTop">
+            
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/common/images/common/ic_142_logo.svg" alt="Arex Logo"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">韓文</button>
+                            <ul class="dropMenu">
+                                <li><a href="#">英文</a></li>
+                                <li><a href="#">中文</a></li>
+                                <li><a href="#">日文</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="closeBtn" type="button"><span class="blind">全部選單　關閉</span></button>
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="memberContainer" id="container">
+
+            
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop"><strong class="eyebrow">機場鐵路會員註冊</strong><h1 class="loginHeadline">輸入必填資料</h1>
+                            <p class="loginHeadText">請輸入驗證碼與必填資料以完成註冊。</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            
+                            <div class="comLog">
+                                <div class="fnTxtCont">
+                                    <p class="fnTxt">已將註冊會員所需的<em>「驗證碼」</em>發送至您的電子郵件地址<br>(<em>id@domain.com</em>)。<br>認證郵件的有效時間為自郵件收取日起<em>30分鐘內</em>。</p>
+                                </div>
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="authCodeRe">驗證碼</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="text" class="iptText lg" id="authCodeRe" placeholder="6位數驗證碼" name="authCodeRe">
+                                                <button class="btnReset">清除文字</button><span class="errMsg" id="passwordCfmError">驗證碼無效。</span></div>
+                                            <button type="button" class="btn dkLine lg">重新發送驗證碼</button>                                          
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="password">密碼</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="password" placeholder="請輸入密碼。" name="password">
+                                                <button class="btnReset">清除文字</button>
+                                            </div>
+                                        </div>
+                                        <div class="chkGroup">
+                                            <div class="chkItem chkBlue">10～20字</div> 
+                                            <div class="chkItem chkGray">英文字母</div>
+                                            <div class="chkItem chkGray">數字</div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passwordCfm">請再次輸入密碼</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passwordCfm" placeholder="請輸入密碼。" name="passwordCfm" aria-describedby="passwordCfmError">
+                                                <button class="btnReset">清除文字</button><span class="errMsg" id="passwordCfmError">密碼不一致</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg">會員註冊成功</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+
+        </div>
+        
+
+        
+
+    </div>
+</div>
+
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

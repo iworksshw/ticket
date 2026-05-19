@@ -1,0 +1,124 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "用记录/收据查询",
+                    menu01: "车票",
+                    menu02: "使用记录/收据查询",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">商品退货申请</div>
+                    <div class="popCont">
+                        
+                        <div class="comReturn">
+                            <div class="txtBox">
+                                <p class="tit">列车出发后将无法取消商品。</p>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">商品信息</p>
+                                <div class="comTicket">
+                                    <div class="ticketGoods">
+                                        <ul class="goodsList">
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit"><span>充值5,000韩元交通卡 / </span> <span class="colorBlue">长文本选项 1、长文本选项 2</span><button type="button" class="btnDel">删除商品</button></dt>
+                                                    <dd class="desc">
+                                                        <div class="pubIncDec">
+                                                            <button type="button" class="btnNum minus" disabled="">-1</button><span class="textNum">0<span class="blind">件</span></span><button type="button" class="btnNum plus">+1</button>
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </li>
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit"><span>充值10,000韩元交通卡/</span> <span class="colorBlue">选项1、选项2</span><button type="button" class="btnDel">删除商品</button></dt>
+                                                    <dd class="desc">
+                                                        <div class="pubIncDec">
+                                                            <button type="button" class="btnNum minus">-1</button><span class="textNum">1<span class="blind">件</span></span><button type="button" class="btnNum plus">+1</button>
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">取消</button>
+                                <button type="button" class="btn blue">确定</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

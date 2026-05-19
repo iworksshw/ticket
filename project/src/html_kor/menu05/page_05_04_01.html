@@ -1,0 +1,195 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "자주하는 질문",
+                    menu01: "고객센터",
+                    menu02: "자주하는 질문",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 자주하는 질문 -->
+                    <div class="modTab">
+                        <div class="tabSwiper swiper-container toMob">
+                            <ul class="swiper-wrapper tabMenu tab5"><!--5개 탭의 경우 tab5 클래스 사용--><!--그 외 3~4개는 각각 tab3, tab4를 사용한다-->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="선택 된 탭메뉴">전체</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">직통열차</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">일반열차</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">도심공항터미널</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">체험학습</button></li>
+                                <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">회의실</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on"> <!-- addClass - on : 컨텐츠 노출 -->
+                                
+                                <!-- QnA 콘텐츠 묶음 -->
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+
+                                        <!-- 20251217 태그들 변경, 속성 aria-expanded="false" 추가 -->
+                                        <div class="comQnaAcro">
+                                            <div class="qnaBox">
+                                                <button class="question" aria-expanded="false">(직통열차) 예매한 승차권을 취소하였는데 카드 환불을 언제 받을 수 있나요?</button>
+                                                <div class="answer">
+                                                    <div class="answerText">
+                                                        취소된 승차권의 환불 소요기간은 결제하신 카드사마다 상이합니다. 이에 정확한 확인을 위해 이용하신 카드사에 문의해 주실 것을 요청드립니다.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="qnaBox">
+                                                <button class="question" aria-expanded="false">(역사) 마곡나루역 영문명이 Magongnaru 인 이유는 무엇인가요?</button>
+                                                <div class="answer">
+                                                    <div class="answerText">
+                                                        공항철도 열차 출발시각은 출입문이 닫히는 시각이 아닌 열차가 정상적으로 출발할 수 있도록 사전 조치(열차 출입문 및 승강장안전문 취급,열차 진로 신호의 정상작동 여부 지적확인 등)를 모두 마치고 열차가 정상적으로 출발할 수 있는 시각을 의미하며, 상기조치에 약 10여초 정도 소요됨을 알려드립니다.(공항철도 시각표는 출발시각 기준임)
+                                                        <br><br>
+                                                        혼잡한 역사에서 고객안전을 위하여 여객 승하차를 위한 출입문 취급 시간이 다소 길어지는 경우 다소 늦게 출발하는 경우도 발생될 수 있으나 우리회사는 다음 도착 역사의 연쇄지연 방지를 위해 정시운행을 준수하고자 최선을 다하고 있습니다.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="qnaBox">
+                                                <button class="question" aria-expanded="false">(도심공항터미널) 인천공항 전용출국장 이용 조건은 어떻게 되나요?</button>
+                                                <div class="answer">
+                                                    <div class="answerText">
+                                                        <ul>
+                                                            <li>
+                                                                보안관련규정에 의해 정해진 사항 이외에도 항공보안을 해칠 수 있는 모든 상황이나 사실에 대하여 신고가 가능합니다.
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- 20260211 추가 (웹접근성 추가) -->
+                                            <div class="qnaBox">
+                                                <button class="question" aria-expanded="false">[도심공항터미널] 탑승수속 가능한 항공사는 어떻게 되나요?</button>
+                                                <div class="answer">
+                                                    <div class="answerText">
+                                                        <p>☞ 공항철도는 직통열차 이용객을 대상으로, 현재 출발 당일 8개 항공사 [아시아나항공, 제주항공, 티웨이, 에어서울, 에어부산, 대한항공, 진에어, 이스타]에 한하여 도심공항터미널에서 탑승수속 및 출국심사 서비스를 제공하고 있습니다.</p>
+                                                        <p>(전일 탑승수속 불가)</p>
+                                                        <p><br></p>
+                                                        <p>☞ 당일 인천공항 출발 국제선에 한하며, 원활한 도심공항터미널 이용을
+                                                        위하여 이용예정인 항공기의 서울역 도심공항터미널 탑승수속 가능 여부를 사전에 반드시 해당 항공사에 확인하여 이용해 주실 것을 요청드립니다.</p>
+                                                        <img src="/common/images/customer/20260124034336659_SPKXZW4Z.png" alt="인천공항 터미널별 서울역 도심공항터미널 이용 가능 항공사 안내 (상세 내용은 아래 표 참고)" style="vertical-align: baseline; border: 0px solid rgb(0, 0, 0); width: 100%; height: 100%;">
+                                                        <div class="blind">
+                                                            <table>
+                                                                <caption>서울역 도심공항터미널 이용 가능 항공사 안내-인천공항 제1터미널과 제2터미널별 이용 가능한 항공사 및 탑승수속 세부 내용</caption>
+                                                                <thead>
+                                                                    <tr>
+                                                                    <th scope="col">구분</th>
+                                                                    <th scope="col">항공사</th>
+                                                                    <th scope="col">내용</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <th scope="rowgroup" rowspan="3">인천공항 1터미널</th>
+                                                                        <th scope="row">제주항공 (JEJU air)</th>
+                                                                        <td>미주노선(괌/사이판 등)·중국노선을 제외한 모든 노선 탑승수속 가능</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="row">티웨이항공 (t'way)</th>
+                                                                        <td>
+                                                                            <ul>
+                                                                            <li>미주노선(괌/사이판 등)을 제외한 모든 노선 탑승수속 가능</li>
+                                                                            <li>티웨이 항공기로 운항하는 공동운항편 탑승수속 가능 (operated by TW)</li>
+                                                                            </ul>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="row">이스타항공 (EASTAR JET)</th>
+                                                                        <td>이스타 항공기로 운항하는 모든 노선 탑승수속 가능</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="rowgroup" rowspan="5">인천공항 2터미널</th>
+                                                                        <th scope="row">대한항공 (KOREAN AIR)</th>
+                                                                        <td>대한항공 항공기로 운항하는 공동운항편 탑승수속 가능 (operated by KE)</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="row">아시아나 항공 (ASIANA AIRLINES)</th>
+                                                                        <td>아시아나 항공기로 운항하는 공동운항편 탑승수속 가능 (operated by OZ)</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="row">진에어 (JINAIR)</th>
+                                                                        <td>
+                                                                            <ul>
+                                                                            <li>미주노선(괌/사이판 등)을 제외한 모든 노선 탑승수속 가능</li>
+                                                                            <li>진에어 항공기로 운항하는 공동운항편 탑승수속 가능 (operated by LJ)</li>
+                                                                            </ul>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="row">에어부산 (AIR BUSAN)</th>
+                                                                        <td>에어부산 항공기로 운항하는 공동운항편 탑승수속 가능 (operated by BX)</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <th scope="row">에어서울 (AIR SEOUL)</th>
+                                                                        <td>에어서울 항공기로 운항하는 공동운항편 탑승수속 가능 (operated by RS)</td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                </div>            
+                                            </div>
+                                            <!-- 20260211 추가 (웹접근성 추가) -->
+                                        </div>
+                                        <!-- //20251217 태그들 변경, 속성 aria-expanded="false" 추가 -->
+
+                                    </div>
+                                </div>
+                                <!-- //QnA 콘텐츠 묶음 -->
+
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 자주하는 질문 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

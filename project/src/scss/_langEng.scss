@@ -1,0 +1,228 @@
+/* 영어 */
+
+/* 메인 출발열차 */
+.eng .cptMain .mainInner .leftBox .leftInner .tabCont .standardTrain .trainInformation .detail > ul > li > span.stnMark {
+    @include media('mobile') {
+        width: 60px;
+    }
+}
+.eng .cptMain .mainInner .leftBox .leftInner .tabCont .standardTrain .trainInformation .detail > ul > li > p {
+    @include media('mobile') {
+        padding-left: 80px;
+    }
+}
+.eng .cptMain .mainInner .leftBox .leftInner .tabCont .standardTrain .trainInformation .detail > ul > li > span.stnNm {
+    @include media('mobile') {
+        width: calc(100% - 80px);
+    }
+}
+.eng .cptMain .mainInner > .rightBox .rightInner .optionFrame > ul > li > a {
+    min-height: 80px;
+}
+
+/* 브레드크럼 */
+.eng .comDropdownLocn .btnDrop {
+    @include media('mobile') {
+        max-width: 230px; display: block; @include line1();
+    }
+}
+
+/* 약관 */
+.eng .cptAgCover .formerLink ul li {
+    @include media('mobile') {
+        width: 100%;
+        a {
+            width: 100%;
+        }
+    }
+}
+
+.eng .comTicketH3 {
+    @include media('mobile') {
+        flex-wrap: wrap;
+    }
+}
+
+/* 버튼 리스트(목록 버튼) */
+.eng .btn.list {width: auto;}
+
+/* 마이페이지 > 대시보드 - 나의 신청정보 */
+.eng .cptMypage .boardingBox .boardingArea .myCont > div {
+    width: 100%;
+}
+
+/* 팝업 내 하단 CTA 버튼 */
+.eng .modPopup .popupArea .popupContainer .popupContArea .popBtm > div > div button {
+    line-height: 160%;
+}
+
+/* 승차권 > 좌선 변경 - 범례부분 */
+.eng .comSeat .seatWrap .seatFilter {
+    @include media('mobile') {
+        flex-wrap: wrap;
+    }
+}
+
+/* 승차권 > 좌선 변경 - 좌석 n명/총n명 */
+.eng .comSeat .seatWrap .sltInfo .left {
+    @include media('mobile') {
+        flex-wrap: wrap;
+    }
+}
+
+/* 승차권 > 할인선택 */
+.eng .comDiscount .ticketInfo .inner .seatPlan span.carNum {
+    width: max-content;
+}
+.eng .comDiscount .ticketInfo .inner .price div.regular {
+    width: auto;
+    @include media('mobile') {
+        width: 80px;
+        span {text-align: center; height: 45px; align-content: center;}
+        p {text-align: center;}
+    }
+}
+.eng .comDiscount .ticketInfo .inner .price div.discount {
+    @include media('mobile') {
+        span {text-align: center; height: 45px; align-content: center;}
+        p {text-align: center;}
+    }
+}
+.eng .comDiscount .ticketInfo .inner .price div.finalPrice {
+    width: auto;
+    @include media('mobile') {
+        width: 80px;
+        span {text-align: center; height: 45px; align-content: center;}
+        p {text-align: center;}
+    }
+}
+
+.eng .comCardInfomation .frmGroup .frmBox.frmTini {
+    width: auto;
+}
+
+.eng .comApplicant.type02 table tbody tr td .frmGroup .frmTini {
+    width: auto;
+}
+
+
+.eng .modPopup .comTicket .ticketInfo .infoTop {
+    .stationBox {
+        flex-wrap: wrap; gap: 8px;
+        .station {
+            width: 100%; padding-left: 18px; display: flex;
+            &::before {
+                content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--color-primary-blue-500, #107AF2); display: block; position: absolute; left: 0px; top: 10px; z-index: 2;
+            }
+            &:first-child {
+                padding-left: 18px; 
+                &::before {display: block;}
+                &::after {content:""; width: 2px; height: calc(100% + 8px); border-left: 2px dotted var(--border-color-G400, #B9C1C9); position: absolute; left: 2px; top: 14px; z-index: 1;}
+            }
+            .name {
+                margin-left: 12px; font-size: rem(18px); line-height: 160%; order: 1;
+            }
+            .time {
+                margin-left: 0px; font-size: rem(17px); order: 0;
+            }
+        }
+        .statusGroup {
+            margin-left: 0;
+            .status {
+                width: 74px; height: 26px; padding: 0 10px; font-size: rem(14px); border-radius: 13px;
+                &.goods {
+                    &::before {width: 18px; height: 18px; background: url(/common/images/common/ic_20_goods.svg) center / 18px no-repeat;}
+                }
+            }
+        }
+    }
+}
+
+
+/* 승차권 > 승차권 예약 - n분 */
+.eng .comTicket .ticketSelect .ticketGroup .ticketItem > div.stationInfo .allTime {
+    @include media('mobile') {
+        right: -57px
+    }
+}
+
+.eng .comTicket .ticketInfo .infoTop .stationBox .station {
+    @include media('tablet') {
+        min-width: auto;
+    }
+}
+
+/* 승차권 > 유효승차권 */
+.eng .comTicket .ticketInfo .infoTop .stationBox .statusGroup .status.goods {
+    width: auto;
+    &::before {display: none;}
+}
+.eng .comTicket .ticketInfo .infoTop .stationBox .statusGroup .status.print {
+    width: auto;
+}
+.eng .comTicket .ticketSearch .srhList .srhItem .srhBox .desc input {font-size: 16px;}
+
+/* 승차권 > 예약변경/반환 */
+.eng .comTicket .ticketGoodsList .goodsList .item a .info .desc .price {
+    @include media('mobile') {
+        flex-direction: column; align-items: flex-start;
+    }
+}
+.eng .comTicket .ticketGoodsList .goodsList .item a .info .desc .other {
+    @include media('mobile') {
+        margin-top: 8px;
+    }
+}
+
+/* 승차권 DCC */
+.eng .comTicket .ticketChk .frmGroup {
+    @include media('mobile') {
+        flex-wrap: wrap;
+    }
+}
+
+/* 승차권 > 이용내역/영수증조회 */
+.eng .comTicket .ticketGoods .goodsList .item .info .tit {
+    font-size: rem(15px);
+}
+
+.eng .comTicket .payInfoBox .comAgreement .checkArea {
+    @include media('mobile') {
+        flex-wrap: wrap;
+        .showDesc {
+            width: 100%; text-align: right;
+        }
+    }
+}
+
+/* 고객센터 > 공지사항 > 상세 */
+.eng .comNextPrev .npGroup .npTitle {
+    @include media('mobile') {
+        font-size: rem(15px); line-height: 13.6px;
+    }
+}
+
+/* 탭-직통열차 이용안내 전용 */
+.eng .modTab .tabMenu.tab12::after {
+    height: 92px;
+}
+.eng .modTab .tabMenu.tab12 .tabItem {
+    min-width: max-content;
+}
+.eng .modTab .tabMenu.tab12 .tabItem .tabName {
+    height: 92px;
+    @include media('mobile') {
+        height: auto;
+    }
+}
+
+/* 회원 정보 */
+.eng .comLog .frmGroup:has(.btn) {
+    @include media('mobile') {
+        flex-wrap: wrap;
+        .btn {width: 100%;}
+    }
+}
+
+/* Footer 운영방침 */
+.eng .cptAgCover ~ .modTab .tabMenu .tabItem .tabName {height: 100%;}

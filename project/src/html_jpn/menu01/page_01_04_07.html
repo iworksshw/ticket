@@ -1,0 +1,144 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+                    
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">Close</button>
+                    <div class="popTitle">商品返品申込み履歴</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comReturn">
+                            <div class="txtBox">
+                                <p class="tit">使用の形跡が見られない商品のみ交換/返品できます。</p>
+                                <p class="subTit">回収した商品を検収後、問題が発見された場合はお客様に連絡いたします。</p>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">返品申込み商品及び数量選択</p>
+                                <div class="comTicket">
+                                    <div class="ticketGoods">
+                                        <ul class="goodsList">
+
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit"><span>Tマネーカード (5,000₩チャージ済み)  / </span> <span class="colorBlue">オプション1, オプション2</span></dt>
+                                                    <dd class="desc">
+                                                        <div class="goodsNum">2枚</div>
+                                                    </dd>
+                                                </dl>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">返品理由</p>
+                                <div class="comTicket">
+                                    <div class="ticketDiscount">
+                                        <ul class="discountList">
+                                            <li class="discItem left">
+                                                <div class="returnRes">
+                                                    <p class="txt">その他の理由 : <span class="detailTxt">返品理由記載内容</span></p>
+                                                </div>
+                                            </li>                                                                                     
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">返品先</p>
+                                <div class="comTicket">
+                                    <div class="ticketDiscount">
+                                        <ul class="discountList">
+                                            <li class="discItem center">
+                                                <div class="returnList">
+                                                    <p class="loc">オフラインソウル</p>
+                                                    <p class="txt">ソウル駅オフライン販売所</p>
+                                                    <p class="tel">お客様センター : 02-0000-0000</p>
+                                                </div>
+                                            </li>                                                                                     
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">閉じる</button>
+                                <button type="button" class="btn blue">返品キャンセル</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

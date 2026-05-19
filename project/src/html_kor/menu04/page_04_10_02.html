@@ -1,0 +1,325 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "마케팅 제휴신청 안내",
+                    menu01: "고객서비스",
+                    menu02: "마케팅 제휴신청",
+                    menu03: "마케팅 제휴신청 안내",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2 tableType">
+                                <h2>마케팅 제휴신청서 작성</h2>
+                                <p>
+                                    <span class="required">*</span>필수입력
+                                </p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <caption>마케팅 제휴신청서_업체구분, 회사(기관)명, 제안자명, 휴대폰, 전화번호(직장), 이메일, 홈페이지주소, 제안제목, 제안내용, 제출서류를 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:240px;">
+                                        <col>
+                                    </colgroup>
+                                    <!--// 20251217 수정 -->
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>업체구분
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>업체구분
+                                                </div>
+                                                <div class="frmGroup">
+                                                    <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo" name="rdo001" checked><label for="rdo001" class="iptLbl">공공기관</label></div>
+                                                    <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo" name="rdo001"><label for="rdo002" class="iptLbl">기업</label></div>
+                                                    <div class="frmChoBox"><input id="rdo003" type="radio" class="iptRdo" name="rdo001"><label for="rdo003" class="iptLbl">개인</label></div>
+                                                    <div class="frmChoBox"><input id="rdo004" type="radio" class="iptRdo" name="rdo001"><label for="rdo004" class="iptLbl">기타</label></div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>회사(기관)명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>회사(기관)명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="회사(기관)명 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제안자명
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제안자명
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="제안자명 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>휴대폰
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>휴대폰
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 첫번째 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="휴대폰번호 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                전화번호(직장)
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    전화번호(직장)
+                                                </div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="전화번호(직장) 첫번째 두자리 또는 세자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="전화번호(직장) 두번째 세자리 또는 네자리">
+                                                    </div>
+                                                    <span>-</span>
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="전화번호(직장) 마지막 네자리">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>이메일
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>이메일
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="이메일주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>홈페이지 주소
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>홈페이지 주소
+                                                </div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="홈페이지주소 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제안 제목
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제안 제목
+                                                </div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="제안 제목 입력">
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제안내용
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제안내용
+                                                </div>
+                                                <textarea class="iptTextArea" placeholder="1.제안배경 2.세부 제안 내용 3.제휴 기대 효과" title="제안내용 입력"></textarea><!-- 20251217 수정 -->
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <span class="required">*</span>제안서 / 회사소개서
+                                            </th>
+                                            <td>
+                                                <div class="moLabel">
+                                                    <span class="required">*</span>제안서 / 회사소개서
+                                                </div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">삭제</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">파일선택</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">첨부파일 추가</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">
+                                                        * 용량제한 5MB
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div class="comAgreement type02">
+                                <div class="agAll">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                                            <label for="agreeAll" class="iptLbl">전체동의</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 251106 수정 -->
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">개인정보 수집 및 이용에 대한 안내 동의</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">
+                                            공항철도㈜는 제휴를 희망하는 기업 및 개인을 대상으로 아래와 같이 개인정보를 수집하고 있습니다.<br><br>
+                                            
+                                            1. 수집 개인정보 항목​<br>
+                                            [필수] 회사명, 제안자명, 전화번호(휴대폰번호), 메일주소​<br>
+                                            [선택] 홈페이지 주소​<br>
+                                            
+                                            2. 개인정보의 수집 및 이용목적​<br>
+                                            제휴신청에 따른 본인확인 및 원활한 의사소통 경로 확보​
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">유의사항 내용 확인  </label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">
+                                            공항철도(주)는 보내주신 제안을 검토한 후 제안자 메일로 회신드리겠습니다.<br>
+                                            제안자의 제휴 및 제안 내용은 이미 공항철도㈜가 내부적으로 진행중인 사업과 유사하거나, 제 3자로부터 먼저 제안이 들어온 내용이거나, 또는 검토 당시의 당사의 사업적 방향이나 제휴 조건이 맞지 않는 등의 여러 이유로 진행이 어려울 수 있습니다.<br>
+                                            따라서, 이 점 감안하시어 당사에 공개 가능한 정보만 기재하여 주시기 바라며, 당사는 제휴제안 거절에 대해 제안자에 대한 보상, 회신 등 어떠한 의무도 부담하지 않는다는 점 양해 부탁드립니다. 제휴제안서에는 제안자의 영업비밀이나 기밀사항, 보호가 필요하다고 생각하는 사업적 아이디어 등을 제외하고 기재하여 주시기 바랍니다. 아울러, 특허 및 디자인, 저작권 등 각종 지식재산권의 공개 내지 공유가 필요한 제휴 요청의 경우, 반드시 출원 등 제안자의 권리 보호를 위해 필요한 조치를 마치신 후에 당사로 제휴제안 요청을 하여 주시기 바랍니다. 등록하신 제휴 제안 내용 및 관련 자료는 제휴 검토 목적으로만 이용되며, 제휴 제안이 받아들여지지 않을 경우 즉시 파기됩니다.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--// 251106 수정 -->
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">등록</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업개발처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

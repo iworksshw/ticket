@@ -1,0 +1,433 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "일반열차 운임안내",
+                    menu01: "일반열차",
+                    menu02: "일반열차 운임안내",
+                    url: "../../",
+                }) %>
+
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+                <div class="layoutContArea">
+                    <!-- 일반열차 소개 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comTitH2">
+                                <h2>일반열차 운임체계</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>일반열차 운임체계_적용대상 및 비고를 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:30%;">
+                                        <col>
+                                    </colgroup>
+                                    <!-- 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>적용 대상</th>
+                                            <th>비고</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>어른</td>
+                                            <td class="left">
+                                                <em>어른운임(기준운임)= 기본임율 + 추가임율</em><br>
+                                                ① 수도권 구간(서울역 ~ 청라국제도시역)
+                                                <ul class="txtList">
+                                                    <li class="txtItem">기본임율 : 10km 까지 1,550원</li>
+                                                    <li class="txtItem">추가임율 : 10km~50km까지 5km마다 100원 / 50km 초과 시 8km 마다 100원</li>
+                                                </ul>
+                                                ② 독립운임 구간(청라국제도시역 ~ 인천공항1터미널역)
+                                                <ul class="txtList">
+                                                    <li class="txtItem">기본임율 : 10km 까지 1,200원</li>
+                                                    <li class="txtItem">추가임율 : 10Km 초과 1km 마다 130원</li>
+                                                </ul>
+                                                ③ 인천공항1터미널역 ~ 인천공항2터미널역
+                                                <ul class="txtList">
+                                                    <li class="txtItem">기본임율 : 10km 까지 1,200원</li>
+                                                    <li class="txtItem">추가임율 : 10Km 초과 1km 마다 108.02원</li>
+                                                </ul>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                어린이
+                                                <br>(만6세이상 만13세 미만)
+                                            </td>
+                                            <td class="left">
+                                                <em>전구간(서울역 ~ 인천공항2터미널역)</em>
+                                                <ul class="txtList">
+                                                    <li class="txtItem">기본임율 : 550원</li><!-- 20251208 수정 -->
+                                                    <li class="txtItem">추가임율 : 각 구간별 어른 추가운임 X 50% (50%할인)</li><!-- 20251208 수정 -->
+                                                </ul>
+                                            </td>
+                                        </tr> 
+                                        <tr>
+                                            <td>
+                                                65세 이상 노인
+                                                <br>장애인
+                                                <br>국가유공자
+                                                <br>독립유공자
+                                                <br>5.18 민주화 운동 부상자
+                                            </td>
+                                            <td class="left">
+                                                <em>무임 (해당 신분증 제시한 경우 또는 우대용 교통카드 사용시)</em>
+                                            </td>
+                                        </tr>  
+                                        <tr>
+                                            <td>
+                                                유아 (만6세 미만)
+                                            </td>
+                                            <td class="left">
+                                                <em>무임 (보호자 1명에 유아 3명 한함)</em>
+                                            </td>
+                                        </tr>  
+                                        <tr>
+                                            <td>
+                                                청소년
+                                                <br>(만13세 이상 만18세 이하)
+                                            </td>
+                                            <td class="left">
+                                                <em>전구간(서울역 ~ 인천공항2터미널역)</em>
+                                                <ul class="txtList">
+                                                    <li class="txtItem">기본운임 : 900원</li>
+                                                    <li class="txtItem">추가운임 : 각 구간별 어른 추가운임 X 80% (20%할인)</li>
+                                                </ul>
+                                            </td>
+                                        </tr>                                                      
+                                    </tbody>
+                                </table>                                                
+                            </div>
+
+                            <div class="comTitH2">
+                                <h2>역간 기준운임(어른, 선후불 교통카드 기준)</h2>
+                            </div>
+
+                            <div class="comDataTable xl">
+                                <table class="basic">
+                                    <caption>역간 기준운임(어른, 선후불 교통카드 기준)_역명, 서울, 공덕, 홍대입구, 디지털미디어시티, 마곡나루, 김포공항, 계양, 검암, 청라국제도시, 영종, 운서, 공항화물청사, 인천공항1터미널을 포함한 표</caption><!-- 20251217 수정 -->
+                                    <!-- 20251217 수정 -->
+                                    <colgroup>
+                                        <col style="width:15%;">
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                        <col>
+                                    </colgroup>
+                                    <!-- 20251217 수정 -->
+                                    <thead>
+                                        <tr>
+                                            <th>역명</th>
+                                            <th>서울</th>
+                                            <th>공덕</th>
+                                            <th>홍대<br>입구</th>
+                                            <th>디지털<br>미디어<br>시티</th>
+                                            <th>마곡<br>나루</th>
+                                            <th>김포<br>공항</th>
+                                            <th>계양</th>
+                                            <th>검암</th>
+                                            <th>청라<br>국제<br>도시</th>
+                                            <th>영종</th>
+                                            <th>운서</th>
+                                            <th>공항<br>화물<br>청사</th>
+                                            <th>인천<br>공항<br>1터미널</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>공덕</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>홍대입구</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>디지털미디어시티</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>마곡나루</td>
+                                            <td>1,750</td>
+                                            <td>1,650</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>김포공항</td>
+                                            <td>1,750</td>
+                                            <td>1,750</td>
+                                            <td>1,650</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>계양</td>
+                                            <td>1,950</td>
+                                            <td>1,850</td>
+                                            <td>1,850</td>
+                                            <td>1,750</td>
+                                            <td>1,550</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>   
+                                        <tr>
+                                            <td>검암</td>
+                                            <td>2,050</td>
+                                            <td>1,950</td>
+                                            <td>1,950</td>
+                                            <td>1,850</td>
+                                            <td>1,650</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>청라국제도시</td>
+                                            <td>2,150</td>
+                                            <td>2,050</td>
+                                            <td>2,050</td>
+                                            <td>1,950</td>
+                                            <td>1,750</td>
+                                            <td>1,750</td>
+                                            <td>1,650</td>
+                                            <td>1,550</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>영종</td>
+                                            <td>3,350</td>
+                                            <td>3,250</td>
+                                            <td>3,250</td>
+                                            <td>3,150</td>
+                                            <td>2,950</td>
+                                            <td>2,950</td>
+                                            <td>2,850</td>
+                                            <td>2,250</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr> 
+                                        <tr>
+                                            <td>운서</td>
+                                            <td>3,850</td>
+                                            <td>3,750</td>
+                                            <td>3,750</td>
+                                            <td>3,650</td>
+                                            <td>3,450</td>
+                                            <td>3,450</td>
+                                            <td>3,250</td>
+                                            <td>2,500</td>
+                                            <td>1,700</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>공항화물청사</td>
+                                            <td>4,450</td>
+                                            <td>4,350</td>
+                                            <td>4,350</td>
+                                            <td>4,250</td>
+                                            <td>4,050</td>
+                                            <td>4,050</td>
+                                            <td>3,650</td>
+                                            <td>2,900</td>
+                                            <td>2,300</td>
+                                            <td>1,200</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>  
+                                        <tr>
+                                            <td>인천공항1터미널</td>
+                                            <td>4,750</td>
+                                            <td>4,650</td>
+                                            <td>4,650</td>
+                                            <td>4,550</td>
+                                            <td>4,350</td>
+                                            <td>4,350</td>
+                                            <td>3,850</td>
+                                            <td>3,200</td>
+                                            <td>2,600</td>
+                                            <td>1,300</td>
+                                            <td>1,200</td>
+                                            <td>1,200</td>
+                                            <td></td>
+                                        </tr>   
+                                        <tr>
+                                            <td>인천공항2터미널</td>
+                                            <td>5,350</td>
+                                            <td>5,250</td>
+                                            <td>5,250</td>
+                                            <td>5,150</td>
+                                            <td>4,950</td>
+                                            <td>4,950</td>
+                                            <td>4,450</td>
+                                            <td>3,800</td>
+                                            <td>3,200</td>
+                                            <td>1,900</td>
+                                            <td>1,800</td>
+                                            <td>1,200</td>
+                                            <td>1,200</td>
+                                        </tr>                                               
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                            <span class="pubRefer">※ 단위 : 원</span>
+                            <span class="pubRefer">※ 선 후불 교통카드 기준이며, 1회용 교통카드를 구매하시면 일반은 100원이 추가됩니다.</span>
+                            <span class="pubRefer">※ 1회용 교통카드 보증금 : 500원 (도착역에서 환급)</span>
+                            
+                        </div>
+                    </div>
+                    <!--// 일반열차 소개 -->
+
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul class="txtList">
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                        
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+        </div>
+        <!-- //중단영역 -->
+         
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

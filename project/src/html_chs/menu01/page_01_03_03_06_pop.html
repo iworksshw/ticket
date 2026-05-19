@@ -1,0 +1,260 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票预订",
+                    menu01: "车票",
+                    menu02: "车票预订",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+
+<div id="sample01" class="modPopup md on"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">选择优惠</div>
+                    <div class="popCont">
+                        
+
+                        <div class="comDiscount">
+
+                            <div class="ticketInfo">
+                                <div class="frmGroup">
+                                    <select title="내 티켓의 호차와 자리 선택" class="iptSlt frmHalf">
+                                        <option value="">5号车厢 5D</option>
+                                        <option value="">5号车厢 5C</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="comApplicant type02">
+                                <table class="basic">
+                                    <caption>表格： 成人（无优惠）、儿童、敬老、残障人士、国家有功者、兑换码、优惠券（会员）、优惠券、合作卡</caption>
+                                    <colgroup>
+                                        <col style="width:200px;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <tbody>
+                                        
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc01" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc01" class="iptLbl lblBold">成人（无优惠）</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc02" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc02" class="iptLbl lblBold">儿童</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">乘车日当天年满6周岁 - 未满13周岁</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc03" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc03" class="iptLbl lblBold">敬老</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">身份证</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc04" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc04" class="iptLbl lblBold">残障人士</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">市·郡·区厅长签发的福利卡<br/>国家·地方自治政府签发的残疾人登记证 / 残疾人证明</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc05" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc05" class="iptLbl lblBold">国家有功者</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">国家报勋处颁发的有功者证<br/>国家报勋处颁发的5·18民主有功者证</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc06" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc06" class="iptLbl lblBold">兑换码</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="兑换码" placeholder="교환번호 13자리를 입력해 주세요.">
+                                                    <button type="button" class="fncBtn">验证</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc07" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc07" class="iptLbl lblBold">兑换码</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="兑换码" placeholder="교환번호 13자리를 입력해 주세요." value="1234567890123">
+                                                    <button type="button" class="fncBtn">取消</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc08" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc08" class="iptLbl lblBold">优惠券（会员）</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="选择优惠券" class="iptSlt">
+                                                        <option value="">选择优惠券</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                                <div class="frmGroup" style="display:none;">
+                                                    <input type="text" class="iptText" title="兑换码" placeholder="교환번호 8자리를 입력해 주세요.">
+                                                    <button type="button" class="fncBtn">验证</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc09" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc09" class="iptLbl lblBold">优惠券</label>
+                                                </div>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="兑换码" placeholder="교환번호 8자리를 입력해 주세요.">
+                                                    <button type="button" class="fncBtn">验证</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc10" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc10" class="iptLbl lblBold">合作卡</label>
+                                                </div>
+                                                <button type="button" class="affList">合作卡列表</button>
+                                            </th>
+                                            <td class="left">
+                                                
+                                                <div class="frmGroup">
+                                                    <button type="button" class="affCardInfo">输入合作卡信息</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="left">
+                                                <div>
+                                                    <input id="dc11" type="radio" class="iptChk" name="discount">
+                                                    <label for="dc11" class="iptLbl lblBold">合作卡</label>
+                                                </div>
+                                                <button type="button" class="affList">合作卡列表</button>
+                                            </th>
+                                            <td class="left">
+                                                <div class="frmGroup">
+                                                    <input type="text" class="iptText" title="卡号" placeholder="" value="000-****-****-0000 (MM/YY)">
+                                                    <button type="button" class="fncBtn">验证</button>
+                                                </div>
+                                            </td>
+                                        </tr>                                       
+                                    </tbody>
+                                </table>                                                
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                
+                                <button type="button" class="btn blue">确定</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

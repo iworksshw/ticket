@@ -1,0 +1,463 @@
+
+<%- include('../_ejs/top.ejs', {
+    title: "机场铁路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "车票确认",
+                    menu01: "车票",
+                    menu02: "车票确认",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                
+
+                    
+                    <div class="modTab">
+                        <div class="tabSwiper">
+                            <ul class="tabMenu half">
+                                <li class="tabItem"><button type="button" class="tabName on" title="选中的标签菜单">有效车票</button></li> 
+                                <li class="tabItem"><button type="button" class="tabName" title="标签菜单">合作服务</button></li>
+                            </ul>
+                        </div>
+                        <div class="tabContianer">
+                            <div class="tabCont on">
+
+                                
+                                <div class="cptBasicGroup">
+                                    <div class="basicGroupArea">
+                                        <div class="comTicketH3">
+                                            <h3>点击&ldquo;查看车票&rdquo;按钮即可查看车票信息。</h3>
+                                        </div>
+                                        <div class="comTicket">
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo001" type="radio" class="iptRdo lg" name="rdo001"><label for="rdo001" class="iptLbl">2025-10-06</label></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川国际机场第一航站楼</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首尔站</span> <span class="time">(06:07)</span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看详细</span><span class="simple">收起详情</span></button>
+                                                        <button type="button" class="btn dkBlue">查看车票</button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">预订号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">乘车人数</dt>
+                                                                <dd class="desc">成人 3名, 儿童 2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车座位号</dt>
+                                                                <dd class="desc">5号车厢（5D、6A、6B、6C、6D） <br>4号车厢（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">充值5,000韩元交通卡（1件） <br>充值10,000韩元交通卡（1件）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList">
+                                                        <dl class="info">
+                                                            <dt class="tit">车票</dt>
+                                                            <dd class="desc">50,500韩元</dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc">20,000韩元</dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">应付总金额</dt>
+                                                            <dd class="desc"><span class="colorBlue">75,500韩元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo lg" name="rdo001"><label for="rdo002" class="iptLbl">2025-10-06</label></div>
+                                                            </div>
+                                                            <div class="infoPrint">打印完成</div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川国际机场第一航站楼</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首尔站</span> <span class="time">(06:07)</span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看详情</span><span class="simple">收起详情</span></button>
+                                                        <button type="button" class="btn dkBlue">查看车票</button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">预订号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">乘车人数</dt>
+                                                                <dd class="desc">成人 3名, 儿童 2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车座位号</dt>
+                                                                <dd class="desc">5号车厢（5D、6A、6B、6C、6D） <br>4号车厢（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">充值5,000韩元交通卡（1件） <br>充值10,000韩元交通卡（1件）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList">
+                                                        <dl class="info">
+                                                            <dt class="tit">车票</dt>
+                                                            <dd class="desc">50,500韩元</dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc">20,000韩元</dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">应付总金额</dt>
+                                                            <dd class="desc"><span class="colorBlue">75,500韩元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                            
+                                            <div class="ticketInfo list">
+                                                <div class="infoTop">
+                                                    <div class="infoL">
+                                                        <div class="infoRadio">
+                                                            <div class="frmGroup">
+                                                                <div class="frmChoBox"><input id="rdo002" type="radio" class="iptRdo lg" name="rdo001"><label for="rdo002" class="iptLbl">2025-10-06</label></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="stationBox">
+                                                            <div class="station"><span class="name">仁川国际机场第一航站楼</span> <span class="time">05:23</span></div>
+                                                            <div class="station"><span class="name">首尔站</span> <span class="time">(06:07)</span></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoR">
+                                                        <button type="button" class="btn gLine"><span class="more">查看详情</span><span class="simple">收起详情</span></button>
+                                                        <button type="button" class="btn dkBlue">查看车票</button>
+                                                    </div>
+                                                </div>
+                                                <div class="infoCont">
+                                                    <ul class="infoList">
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">预订号</dt>
+                                                                <dd class="desc">2508188599045</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车号</dt>
+                                                                <dd class="desc">A1026</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">乘车人数</dt>
+                                                                <dd class="desc">成人 3名, 儿童 2名</dd>
+                                                            </dl>
+                                                            <dl class="info">
+                                                                <dt class="tit">列车座位号</dt>
+                                                                <dd class="desc">5号车厢（5D、6A、6B、6C、6D） <br>4号车厢（8D、9A）</dd>
+                                                            </dl>
+                                                        </li>
+                                                        <li class="item">
+                                                            <dl class="info">
+                                                                <dt class="tit">商品</dt>
+                                                                <dd class="desc">充值5,000韩元交通卡（1件） <br>充值10,000韩元交通卡（1件）</dd>
+                                                            </dl>
+                                                        </li>
+                                                    </ul>
+
+                                                    
+                                                    <div class="priceList">
+                                                        <dl class="info">
+                                                            <dt class="tit">车票</dt>
+                                                            <dd class="desc">50,500韩元</dd>
+                                                        </dl>
+                                                        <dl class="info">
+                                                            <dt class="tit">商品</dt>
+                                                            <dd class="desc">20,000韩元</dd>
+                                                        </dl>
+                                                        <dl class="info total">
+                                                            <dt class="tit">应付总金额</dt>
+                                                            <dd class="desc"><span class="colorBlue">75,500韩元</span></dd>
+                                                        </dl>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="comBtnGroup">
+                                            <div class="alignC">
+                                                <div class="btnBox cta">
+                                                    <button type="button" class="btn blue lg">重新发行</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                        <div class="comTicketBox">
+                                            <div class="boxArea">
+                                                <div class="boxHeader"><h4>使用指南</h4></div>
+                                                <ul class="boxList">
+                                                    <li class="item">乘坐直达列车须携带<em>打印的车票</em>或<em>手机二维码车票</em>。</li>
+                                                    <li class="item">已打印Home Ticket的乘客，须凭打印的纸质车票乘车。</li>
+                                                    <li class="item">处于&ldquo;Home Ticket打印完成&rdquo;状态的车票， <em><모바일 QR승차권 재발행>可通过&ldquo;重新发行手机二维码车票&rdquo;使用新生成的手机二维码车票。</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<div id="sample01" class="modPopup lg on fullCase"> 
+    <div class="popupDim">遮罩区域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">关闭</button>
+                    <div class="popTitle">查看车票</div>
+                    <div class="popCont">
+                        
+                        <div class="comTicketView"> 
+                            <div class="ticketCov swiper-container">
+                                <div class="ticketWrap swiper-wrapper">
+                                    <div class="ticBox swiper-slide">
+                                        <p class="pageCnt"><span class="current">1</span>/ <span class="total">3</span></p>
+
+                                        <div class="ticPage">
+                                            <div class="ticHead"> 
+                                                <p class="dateInfo">出发日 (Date of Departure) <span>2025-12-12</span></p>
+                                                <p class="title">直达列车车票<br/> <span>(Express Ticket)</span></p>
+                                                <p class="logo"><img src="../../common/images/common/logo_160_arex.svg" alt=""></p>
+                                            </div>
+
+                                            <div class="ticBody">
+                                                <div class="infoTop">
+                                                    <div class="trainInfo">
+                                                        <div class="moInfo"><span>2025-10-05</span> <span>A1026</span></div>
+                                                        <div class="depart"><span class="forMo"><span class="stn">首尔站</span> <span class="stnEng">Seoul Station</span></span> <span class="time">07:30</span></div>
+                                                        <div class="arrow"><span class="blind">箭头</span></div>
+                                                        <div class="destination"><span class="forMo"><span class="stn">仁川国际机场第一航站楼</span> <span class="stnEng">Incheon Int&apos;l Airport Terminal 1</span></span> <span class="time">08:14</span></div>
+                                                    </div>
+                                                    <div class="qrBox">
+                                                        <div class="qrArea"><img src="../../common/images/common/qrSample.png" alt=""><div class="printed"><span>打印完成</span></div>
+                                                        </div><span class="qrNum">910907-251027-00032-91</span></div>
+                                                </div>
+                                                <div class="infoBot">
+                                                    <p class="carNSeat"><span class="hglt">2号车厢</span><span class="space slash">(Car)</span> <span class="hglt">8A</span><span class="space">(Seats)</span></p>
+                                                    <p class="cate"><span class="ctSlash">成人 (Adult)</span> <span>顺向 (Forward)</span></p>
+                                                    <p class="train"><span>列车号(Train No.)</span><span class="carNum">A1010</span></p>
+                                                </div>
+                                            </div>
+                                            <div class="ticPagination">
+                                                <div class="arrBox"><a href="javascript:void(0)" class="btnArrow prev"><span class="blind">上一张幻灯片</span></a><div class="swiper-pagination"></div><a href="javascript:void(0)" class="btnArrow next"><span class="blind">下一张幻灯片</span></a></div>
+                                            </div>
+                                            <div class="ticFoot">
+                                                <p class="text">请务必在列车出发前<span>3分钟</span> <br/>抵达站台。 <span class="eng">Arrive at the platform at least 3 minutes before departure time.</span></p>
+
+                                                <div class="TransCardList">
+                                                    <ul>
+                                                        <li>充值5韩元交通卡/ <span><span>选项1</span>、<span>选项2</span></span> (1件)</li>
+                                                        <li>充值5韩元交通卡/ <span><span>选项1</span>、<span>选项2</span></span> (1件)</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="ticBox swiper-slide">
+                                        <p class="pageCnt"><span class="current">2</span>/ <span class="total">3</span></p>
+
+                                        <div class="ticPage">
+                                            <div class="ticHead"> 
+                                                <p class="dateInfo">出发日 (Date of Departure) <span>2025-12-12</span></p>
+                                                <p class="title">直达列车车票<br/> <span>(Express Ticket)</span></p>
+                                                <p class="logo"><img src="../../common/images/common/logo_160_arex.svg" alt=""></p>
+                                            </div>
+
+                                            <div class="ticBody">
+                                                <div class="infoTop">
+                                                    <div class="trainInfo">
+                                                        <div class="moInfo"><span>2025-10-05</span> <span>A1026</span></div>
+                                                        <div class="depart"><span class="forMo"><span class="stn">首尔站</span> <span class="stnEng">Seoul Station</span></span> <span class="time">07:30</span></div>
+                                                        <div class="arrow"><span class="blind">箭头</span></div>
+                                                        <div class="destination"><span class="forMo"><span class="stn">仁川国际机场第一航站楼</span> <span class="stnEng">Incheon Int&apos;l Airport Terminal 1</span></span> <span class="time">08:14</span></div>
+                                                    </div>
+                                                    <div class="qrBox">
+                                                        <div class="qrArea"><img src="../../common/images/common/qrSample.png" alt=""></div><span class="qrNum">910907-251027-00032-91</span></div>
+                                                </div>
+                                                <div class="infoBot">
+                                                    <p class="carNSeat"><span class="hglt">2号车厢</span><span class="space slash">(Car)</span> <span class="hglt">8A</span><span class="space">(Seats)</span></p>
+                                                    <p class="cate"><span class="ctSlash">成人 (Adult)</span> <span>顺向 (Forward)</span></p>
+                                                    <p class="train"><span>列车号(Train No.)</span><span class="carNum">A1010</span></p>
+                                                </div>
+                                            </div>
+                                            <div class="ticPagination">
+                                                <div class="arrBox"><a href="javascript:void(0)" class="btnArrow prev"><span class="blind">上一张幻灯片</span></a><div class="swiper-pagination"></div><a href="javascript:void(0)" class="btnArrow next"><span class="blind">下一张幻灯片</span></a></div>
+                                            </div>
+                                            <div class="ticFoot">
+                                                <p class="text">请务必在列车出发前<span>3分钟</span> <br/>抵达站台。<span class="eng">Arrive at the platform at least 3 minutes before departure time.</span></p><!-- <div class="TransCardList">
+                                                    <ul>
+                                                        <li>5천원 충전된 교통카드 / <span><span>옵션1</span>,<span>옵션2</span></span> (1개)</li>
+                                                    </ul>
+                                                </div> --></div>
+                                        </div>
+                                    </div>
+                                    <div class="ticBox swiper-slide">
+                                        <p class="pageCnt"><span class="current">3</span>/ <span class="total">3</span></p>
+
+                                        <div class="ticPage">
+                                            <div class="ticHead"> 
+                                                <p class="dateInfo">出发日 (Date of Departure) <span>2025-12-12</span></p>
+                                                <p class="title">直达列车车票<br/> <span>(Express Ticket)</span></p>
+                                                <p class="logo"><img src="../../common/images/common/logo_160_arex.svg" alt=""></p>
+                                            </div>
+
+                                            <div class="ticBody">
+                                                <div class="infoTop">
+                                                    <div class="trainInfo">
+                                                        <div class="moInfo"><span>2025-10-05</span> <span>A1026</span></div>
+                                                        <div class="depart"><span class="forMo"><span class="stn">首尔站</span> <span class="stnEng">Seoul Station</span></span> <span class="time">07:30</span></div>
+                                                        <div class="arrow"><span class="blind">箭头</span></div>
+                                                        <div class="destination"><span class="forMo"><span class="stn">仁川国际机场第一航站楼</span> <span class="stnEng">Incheon Int&apos;l Airport Terminal 1</span></span> <span class="time">08:14</span></div>
+                                                    </div>
+                                                    <div class="qrBox">
+                                                        <div class="qrArea"><img src="../../common/images/common/qrSample.png" alt=""><div class="printed"><span>打印完成</span></div>
+                                                        </div><span class="qrNum">910907-251027-00032-91</span></div>
+                                                </div>
+                                                <div class="infoBot">
+                                                    <p class="carNSeat"><span class="hglt">2号车厢</span><span class="space slash">(Car)</span> <span class="hglt">8A</span><span class="space">(Seats)</span></p>
+                                                    <p class="cate"><span class="ctSlash">成人 (Adult)</span> <span>顺向 (Forward)</span></p>
+                                                    <p class="train"><span>列车号(Train No.)</span><span class="carNum">A1010</span></p>
+                                                </div>
+                                            </div>
+                                            <div class="ticPagination">
+                                                <div class="arrBox"><a href="javascript:void(0)" class="btnArrow prev"><span class="blind">上一张幻灯片</span></a><div class="swiper-pagination"></div><a href="javascript:void(0)" class="btnArrow next"><span class="blind">下一张幻灯片</span></a></div>
+                                            </div>
+                                            <div class="ticFoot">
+                                                <p class="text">请务必在列车出发前<span>3分钟</span> <br/>抵达站台。<span class="eng">Arrive at the platform at least 3 minutes before departure time.</span></p>
+
+                                                <div class="TransCardList">
+                                                    <ul>
+                                                        <li>充值5韩元交通卡/ <span><span>选项1</span>、<span>选项2</span></span> (1件)</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        
+                    </div>
+
+                     
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">关闭</button>
+                                <button type="button" class="btn blue">打印</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    ticketSlide(); 
+</script>
+
+<%- include('../_ejs/bottom.ejs', { }) %>

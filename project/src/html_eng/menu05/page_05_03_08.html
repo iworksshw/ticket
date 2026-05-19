@@ -1,0 +1,199 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "VOC",
+                    menu01: "Customer Center",
+                    menu02: "VOC",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 고객의 소리 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comGroupTop">
+                                <div class="alignR">
+                                    <ul class="opList">
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmBox">
+                                                    <select class="iptSlt" title="검색 분류">
+                                                        <option value="">Title</option>
+                                                        <option value="">제목</option>
+                                                        <option value="">내용</option>
+                                                        <option value="">제목 + 내용</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="item">
+                                            <div class="frmGroup">
+                                                <div class="frmSearch">
+                                                    <input type="text" class="iptText" placeholder="Please enter your search term." title="검색어 입력">
+                                                    <button class="btnSearch">검색</button>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="comBoardList">
+                                <table>
+                                    <caption>게시판 테이블 표</caption>
+                                    <colgroup>
+                                        <col style="width:9%;">
+                                        <col style="width:auto;">
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                        <col style="width:11.7%;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Number</th>
+                                            <th scope="col">Title</th>
+                                            <th scope="col">Writer</th>
+                                            <th scope="col">Date</th>
+                                            <th scope="col">Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>   
+                                        <tr>
+                                            <th class="bdType"><span class="listType">3</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title">
+                                                        <a href="javascript:void(0)">Refund Not Received</a>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="name">E**a</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorOrange">Accepted</span></td>               
+                                        </tr> 
+                                        <tr>
+                                            <th class="bdType"><span class="listType">2</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title">
+                                                        <a href="javascript:void(0)">Lost a black hat</a>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="name">S************n</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorBlue">Processing</span></td>           
+                                        </tr>
+                                        <tr>
+                                            <th class="bdType"><span class="listType">1</span></th>
+                                            <td class="bdTitle">
+                                                <div class="link">
+                                                    <div class="title">
+                                                        <a href="javascript:void(0)">Lost spectacle at Gimpo train station</a>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="name">T***i</td>
+                                            <td class="date">25.08.22</td>
+                                            <td class="view"><span class="colorGray">Completed</span></td>          
+                                        </tr> 
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <!-- 페이징 -->
+                            <div class="comPaging forPc"> <!--for pc verstion-->
+                                <a class="start" href="javascript:void(0)">start</a>
+                                <a class="prev" href="javascript:void(0)">preview</a>
+                                <ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                    <li><a href="javascript:void(0)">6</a></li>
+                                    <li><a href="javascript:void(0)">7</a></li>
+                                    <li><a href="javascript:void(0)">8</a></li>
+                                    <li><a href="javascript:void(0)">9</a></li>
+                                    <li><a href="javascript:void(0)">10</a></li>
+                                </ul>
+                                <a class="next" href="javascript:void(0)">next</a>
+                                <a class="end" href="javascript:void(0)">end</a>
+                            </div>
+
+                            <div class="comPaging forMo"> <!--for mobile verstion-->
+                                <a class="start" href="javascript:void(0)">start</a>
+                                <a class="prev" href="javascript:void(0)">preview</a>
+                                <ul class="numList">
+                                    <li><a href="javascript:void(0)">1</a></li>
+                                    <li class="on"><a href="javascript:void(0)">2</a></li>
+                                    <li><a href="javascript:void(0)">3</a></li>
+                                    <li><a href="javascript:void(0)">4</a></li>
+                                    <li><a href="javascript:void(0)">5</a></li>
+                                </ul>
+                                <a class="next" href="javascript:void(0)">next</a>
+                                <a class="end" href="javascript:void(0)">end</a>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">Writing</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!--// 고객의 소리 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

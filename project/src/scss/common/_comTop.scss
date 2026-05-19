@@ -1,0 +1,33 @@
+.comTop {
+    position: fixed; bottom: 20px; right: 20px; z-index: 9;
+    .topArea {
+        .btnTopOnly {
+            width: 60px; height: 60px; border: none; background: linear-gradient(135deg, #007bff, #0056b3); color: #fff; border-radius: 50%; cursor: pointer; font-size: 14px; font-weight: bold; transition: all 0.3s; display: flex; align-items: center; justify-content: center;
+
+            &:hover {
+                background: linear-gradient(135deg, #0056b3, #004085); transform: scale(1.1);
+            }
+
+            &:focus {
+                outline: none; box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+            }
+
+            &.active {
+                transform: scale(0.95);
+            }
+
+        }
+    }
+}
+
+/* 임시 중간 컨텐츠 영역 */
+.gView:has(.comTop) {
+    .layoutContainer{
+        width: 100%; background: #eee; padding: 20px 0; margin-top: 50px; border-top: 1px solid #dee2e6; height: 2000px;
+    }
+
+    /* 임시 하단 컨텐츠 영역 */
+    .layoutFooter {
+        width: 100%; background: #999; padding: 20px 0; margin-top: 50px; border-top: 1px solid #dee2e6; height: 300px;
+    }
+}

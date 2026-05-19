@@ -1,0 +1,279 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "직통열차 소개",
+                    menu01: "직통열차",
+                    menu02: "직통열차 소개",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 직통열차 소개 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                                
+                            <div class="comSubInfo">
+                                <div class="infoText">
+                                    This premium train provides the safest and fastest nonstop service between Incheon International Airport and Seoul Station, offering specialized services and amenities for airport travelers.
+                                </div>
+                            </div>
+                                
+                            <!-- 20260114 추가 -->
+                            <div class="comImgWrap">
+                                <div class="imgGroup">
+                                    <div class="imgArea noBdr">
+                                        <img src="/common/images/contents/cont_03_05_001_eng.jpg" alt="" aria-describedby="cont_03_05_001">
+                                        <div id="cont_03_05_001" class="blind">
+                                            <dl><dt>직통열차 노선</dt><dd>서울역 > 인천공항1터미널 > 인천공항2터미널</dd></dl>
+                                            <dl>
+                                                <dt>일반열차 노선</dt>
+                                                <dd>
+                                                    서울역 - 환승 : KTX, 1호선, 4호선, 경의선 >
+                                                    공덕 - 환승 : 5호선, 6호선, 경의중앙선 > 
+                                                    홍대입구 - 환승 : 2호선, 경의중앙선 >
+                                                    디지털미디어시티 - 환승 : 6호선, 경의중앙선 > 
+                                                    마곡나루 - 환승 : 9호선 >
+                                                    김포공항 - 환승 : 5호선, 9호선, 김포골드라인, 서해선 > 
+                                                    계양 - 환승 : 인천1호선 > 
+                                                    검암 - 환승 : 인천2호선 > 
+                                                    청라국제도시 > 영종 > 윤서 > 공항화물청사 > 인천공항1터미널 > 인천공항2터미널
+                                                </dd>
+                                            </dl>
+                                        </div>
+                                    </div>                                            
+                                </div>
+                            </div>
+                            <!-- //20260114 추가 -->
+
+                            <div class="comTitH2">
+                                <h2>Express Train</h2>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Journey Time</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Incheon Int’l Airport Terminal 1 ~ Seoul Station : <em>43Minutes</em></li>
+                                    <li class="listItem">Incheon Int’l Airport Terminal 2 ~ Seoul Station : <em>51Minutes</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Fare</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        Adult:KRW 13,000
+                                        <span class="pubRefer">※ Standard fare : KRW 18,100 (Seoul St.~T1 St.), KRW 18,700 (Seoul St.~T2 St.)</span>
+                                    </li>
+                                    <li class="listItem">Child:KRW 9,500</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH4">
+                                <h4>Ticket Purchase and Boarding Areas</h4>
+                            </div>
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">Seoul Station: Express Train Customer Center, B2</li>
+                                    <li class="listItem">Incheon Int'l Airport Terminal 1 Station: Express Train Customer Center, Transportation Center B1</li>
+                                    <li class="listItem">Incheon Int'l Airport Terminal 2 Station: Express Train Customer Center, Transportation Center B1</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>Exclusive Express Train Services</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    Free access to the Seoul Station City Airport Terminal, reserved seating, onboard crew service, electric cart service, free Wi-Fi, and complimentary bottled water upon request.
+                                </p>
+                            </div>
+
+                            <div class="comInfoBox">
+                                <div class="boxArea icon001">
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>Free Wi-Fi Servivce on the Express Train</em></dt>
+                                            <dd class="desc">Passengers travelling on the express train can enjoy convenient Internet access with free, high-speed Wi-Fi<br>
+                                                (How to use: Search for wireless networks with your device > Select AREX Free Wi-Fi > Connect to the Internet)</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comImgWrap col3">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_001.jpg" alt="서울역 도심공항터미널 수화물 신청 이미지">
+                                        <p class="imgTxt">Use City Airport Terminal (Seoul Station)</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_002.jpg" alt="서울역 도심공항터미널 열차 내부 이미지">
+                                        <p class="imgTxt">Reserved Seats​</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_003.jpg" alt="열차 내부 객실 승무원 서비스 받는 이미지">
+                                        <p class="imgTxt">Cabin Crew Service</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_004.jpg" alt="열차 내 화장실 이미지">
+                                        <p class="imgTxt">Onboard Restroom (Car 4) : Wheelchair Accessible​</p>
+                                    </div>
+                                    <!-- <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_005.jpg" alt="열차 내 키즈칸(6호차) 이미지">
+                                        <p class="imgTxt">Kids Zone</p>
+                                    </div> -->
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_006.jpg" alt="인천공항 1터미널 전동카드 서비스​ 이미지">
+                                        <p class="imgTxt">Electric Cart(Incheon Int'l Airport Terminal 1)​</p>
+                                    </div>
+                                    <div class="imgArea">
+                                        <img src="/common/images/contents/cont_02_01_007.jpg" alt="제휴호텔 서틀버스 무료이용​하는 모습">
+                                        <p class="imgTxt">Electric Cart (Incheon Int'l Airport Terminal 1)​</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 20260119 추가 -->
+                            <!-- 20260128 삭제 <div class="comTitH2">
+                                <h2>Ticket Fare</h2>
+                            </div>
+
+                            <div class="comBasicText">
+                                <ul class="bList">
+                                    <li class="listItem">
+                                        Adult:KRW 13,000
+                                        <span class="pubRefer">※ Standard fare : KRW 18,100 (Seoul St.~T1 St.), KRW 18,700 (Seoul St.~T2 St.)</span>
+                                    </li>
+                                    <li class="listItem">Child/Senior/Disabled Person/Person of National Merit: KRW 9,500</li>
+                                </ul>
+                            </div> -->
+
+                            <div class="comTitH2">
+                                <h2>Express Train Discount Information</h2>
+                            </div>
+                            <div class="comDataTable md">
+                                <table class="basic">
+                                    <caption>할인종류, 할인요금, 적용대상, 비고에 관한 표</caption>
+                                    <colgroup>
+                                        <col style="width:25%;">
+                                        <col style="width:25%;">
+                                        <col style="width:25%;">
+                                        <col style="width:auto;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Category</th>
+                                            <th>Discount Fare</th>
+                                            <th>Coverage</th>
+                                            <th>Remark</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- thead 있을때 -->
+                                        <tr>
+                                            <td>Child</td>
+                                            <td>KRW 9,500</td> <!-- 20260128 수정 -->
+                                            <td>Age 6-12</td>
+                                            <td></td>
+                                        </tr>        
+                                        <!-- 20260128 삭제 <tr>
+                                            <td>Senior</td>
+                                            <td>Korean nationals aged 65 or older</td>
+                                            <td>Must present identification</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Disabled Person</td>
+                                            <td>Holders of a disability registration certificate</td>
+                                            <td>Must present proof</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Person of National Merit</td>
+                                            <td>Holders of a national merit certificate</td>
+                                            <td>Must present proof</td>
+                                        </tr> -->
+                                        <tr>
+                                            <td>Alliance Discount</td>
+                                            <td>Fares vary by affiliate</td>
+                                            <td>Users accessing through alliance platforms (website, QR code, etc.)</td>
+                                            <td>Online only</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <span class="pubCaption">Duplicate discounts are not allowed.</span>
+                            <!-- //20260119 추가 -->
+
+                        </div>
+                    </div>
+                    <!--// 직통열차 소개 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

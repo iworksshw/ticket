@@ -1,0 +1,149 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "마이페이지",
+                    menu01: "마이페이지",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 마이페이지 -->
+                    <div class="cptMypage">
+                        <div class="boardingBox">
+                            <!-- 승차권 없을때 이 부분 삭제 처리 -->
+                            <div class="boardingArea">
+                                <p class="tit ticketTit">나의 승차권정보</p>
+                                <div class="comTicket">
+                                    <div class="ticketInfo view noBooking">
+                                        <div class="noTxt">
+                                            예약내역이 없습니다.
+                                        </div> 
+                                    </div>
+                                </div>                                
+                                <div class="ticketList twoTicket">
+                                    <p class="booking"><a href="#">승차권 예약</a></p>
+                                    <p class="check"><a href="#">이용내역·영수증조회</a></p>
+                                </div>
+                            </div>
+                            <!--// 승차권 없을때 이 부분 삭제 처리 -->
+                            <div class="boardingArea">
+                                <p class="tit">
+                                    <span>나의 AREX 이용정보<em>(최근 1년)</em></span>
+                                </p>
+                                <div class="infoCont">
+                                    <div class="box">
+                                        <p class="txt">AREX 직통열차 이용실적</p>
+                                        <p class="count"><span class="num">59</span>건</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">도심공항터미널 이용실적</p>
+                                        <p class="count"><span class="num">2</span>건</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">보유한 할인쿠폰</p>
+                                        <p class="count"><span class="num">+999</span>건</p>
+                                    </div>        
+                                </div>
+                            </div>
+                            <div class="boardingArea">
+                                <p class="tit">나의 신청정보</p>
+                                <div class="myCont">
+                                    <div class="box">
+                                        <p class="txt">체험학습</p>
+                                        <p class="count"><span class="blueTxt">5</span>건 / <span>10</span>건</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">회의실</p>
+                                        <p class="count"><span class="blueTxt">5</span>건 / <span>10</span>건</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">자전거 휴대승차</p>
+                                        <p class="count"><span class="blueTxt">5</span>건 / <span>10</span>건</p>
+                                    </div>
+                                    <div class="box">
+                                        <p class="txt">고객의 소리</p>
+                                        <p class="count"><span class="blueTxt">5</span>건 / <span>10</span>건</p>
+                                    </div>                              
+                                </div>
+                            </div>
+                        </div>
+                        <div class="infoBox">
+                            <div class="infoArea">
+                                <p class="topTit"><span class="infoTxt">나의 기본정보</span><button type="button" class="memberTxt">회원정보</button></p>
+                                <div class="box">
+                                    <p class="subTit">아이디(이메일)</p>
+                                    <p class="desc">idid1234@naver.com</p>
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">SNS 간편로그인</p>
+                                    <p class="desc">
+                                        <span class="naver">Naver</span>
+                                        <span class="google">Google</span>
+                                        <span class="kakao">Kakao</span>
+                                        <span class="apple">Apple</span>
+                                    </p> 
+                                </div>
+                                <div class="box">
+                                    <p class="subTit">국적</p>
+                                    <p class="desc">대한민국</p>
+                                </div>
+                            </div>
+                            <div class="boxArea">
+                                <a href="#">
+                                    <p class="topTit">서울역 도심공항터미널<br>리워드 프로그램</p>
+                                    <p class="baseTit">도심공항터미널 이용실적을 기준으로<br>리워드 할인쿠폰을 드립니다.</p>                                    
+                                </a>
+                            </div>
+                        </div>                        
+                    </div>
+                    <!--// 마이페이지 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

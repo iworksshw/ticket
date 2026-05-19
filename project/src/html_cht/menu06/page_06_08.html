@@ -1,0 +1,103 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        <div class="lytMember">
+            <div class="memberArea">
+
+                
+                <div class="memberContainer" id="container">
+
+                    
+                    <div class="memberSubCont">
+
+                        <div class="cptLogin">
+                            <div class="loginArea">
+                                <div class="loginTop">
+                                    <h1 class="loginHeadline">登入</h1>
+                                </div>
+                                <div class="loginCont">
+                                    <div class="loginIptGroup">
+                                        <div class="frmGroup">
+                                            <div class="frmBox error">
+                                                <input type="text" class="iptText lg" title="輸入ID（電子郵件地址）" placeholder="請輸入ID(電子郵件)。">
+                                                <button class="btnReset">清除輸入</button><span class="errMsg">請輸入ID（電子郵件地址）</span></div>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmBox error">
+                                                <input type="password" class="iptText lg" title="輸入密碼" placeholder="請輸入密碼。">
+                                                <button class="btnReset">清除輸入</button><span class="errMsg">請輸入密碼（10～20字的英文字母、數字組合）</span></div>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk001" type="checkbox" class="iptChk"><label for="chk001" class="iptLbl">儲存ID</label></div>
+                                        </div>
+                                        <div class="loginBtn">
+                                            <button type="button" class="btn dkBlue lg" disabled="">登入</button>
+                                        </div>
+                                        <div class="loginBtmMenu">
+                                            <ul class="btmMenuList">
+                                                <li class="btmItem"><a href="javascript:void(0)">快速會員註冊</a></li>
+                                                <li class="btmItem"><a href="javascript:void(0)">確認是否已註冊</a></li>
+                                                <li class="btmItem"><a href="javascript:void(0)">重設密碼</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="loginSns">
+                                        <dl class="snsGroup">
+                                            <dt class="snsTitle">以社群帳號登入</dt>
+                                            <dd class="snsCont">
+                                                <ul class="snsList">
+                                                    <li class="snsItem naver"><a href="javascript:void(0)" class="link" target="_blank" title="在新視窗開啟">Naver</a></li>
+                                                    <li class="snsItem google"><a href="javascript:void(0)" class="link" target="_blank" title="在新視窗開啟">Google</a></li>
+                                                    <li class="snsItem kakao"><a href="javascript:void(0)" class="link" target="_blank" title="在新視窗開啟">KakaoTalk</a></li>
+                                                    <li class="snsItem apple"><a href="javascript:void(0)" class="link" target="_blank" title="在新視窗開啟">Apple</a></li>
+                                                </ul>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+
+                </div>
+                
+
+                
+                
+
+            </div>
+        </div>
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

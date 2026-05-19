@@ -1,0 +1,252 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "행사신청",
+                    menu01: "고객서비스",
+                    menu02: "행사신청",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <div class="cptApplication">
+                        <div class="comSubInfo">
+                            <div class="infoText">
+                                공항철도는 다양한 문화 프로그램과 사회적 가치를 지향하며, 지역사회와의 상생을 위한 공간을 운영하고 있습니다. <!--  -->
+                            </div>
+                        </div>
+                        <div class="comTitH2">
+                            <h2>행사유치 기준 안내</h2>
+                        </div>
+                        <div class="boxWrap">
+                            <div class="box">
+                                <p class="varTitle3">유치 불가 행사</p>
+                                <div class="comBasicText">
+                                    <ul class="bList">
+                                        <li class="listItem">모금, 영리활동, 서명 및 개인정보 수집​<br>(모델하우스 홍보, 제품판매 및 회원모집 홍보 등)</li>
+                                        <li class="listItem">이용승객에게 불편 및 불쾌감을 주는 이벤트</li>
+                                        <li class="listItem">특정 종교 및 단체 등에 대한 시비의 우려가 있는 행사​</li>
+                                        <li class="listItem">당사의 경영방침 및 운영목적과 어긋나는 행사​
+                                            <span class="pubRefer">※ 공덕역 공연무대 또는 광장에서만 가능하며, 공덕역에서 공연할 경우 ‘해피버스킹’을 통해서만 신청가능</span><!-- 20251208 수정 -->
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 20260128 내용 변경 -->
+                        <div class="comTitH2">
+                            <h2>공공기관 행사 신청 안내</h2>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">공문(직인 포함) 작성 및 스캔 후 담당자 이메일로 접수신청​​​</li>
+                            </ul>
+                        </div>
+                        <span class="pubRefer">※ 담당자 검토 및 협의 후 승인(이메일 : dykim@arex.or.kr)</span>
+                        <div class="comImgWrap col2">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_008.jpg" alt="역 안에 여러 사진들이 놓여있고 현수막에 '수원으로 오십시요 느낌이 다릅니다.'라는 글귀가 있는 이미지">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comTitH2">
+                            <h2>개인 및 단체(동호회) 행사 신청 안내(공덕역)</h2>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">무대위치 : 공항철도 공덕역 환승 통로​</li>
+                                <li class="listItem">운영시간 : 10:00~20:00(공연신청 1일 1회, 최대 2시간 사용가능)​​</li>
+                                <li class="listItem">허용공연 : 어쿠스틱 연주, 클래식,m 오케스트라, 청소년 댄스 등​​</li>
+                                <li class="listItem">신청방법 : QR코드 스캔 → 해피버스킹 앱 설치 및 실행 → 아티스트/공연팀 등록 → 지하철 버스킹존 메뉴 → 공항철도 공덕역 날짜/시간 신청​​</li>
+                                <li class="listItem">주의사항 : 개인앰프 10W 이하 사용 가능, 음반판매 및 모금활동 절대 금지</li>
+                            </ul>
+                        </div>
+                        <span class="pubCaption">고객 민원방지를 위한 연주, 활동 동영상 등록 필수, 담당자 검토 후 최종 승인(개별통보)</span> 
+                        <span class="pubCaption">주의사항 미 준수 시 추후 공덕역 내 공연 불가</span> 
+                        <div class="comImgWrap col2">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_003.jpg" alt="'고객과 함께하는 열린 문화공간, 가장 안전하고 빠른길 공항철도' 현수막이 무대 위에 보여지고 있는 이미지">
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_005.jpg" alt="공항철도 공덕역 공연 신청 방법(해피버스킹)" aria-describedby="cont_04_07_005">
+                                    <p id="cont_04_07_005" class="blind">
+                                        "해피버스킹과 함께하는 공항철도 공덕역, 공연 신청 방법" 1. qr코드 스캔 2. 해피버스킹 앱 설치 및 실행 3. 아티스트/공연팀 등록 4. 지하철 버스킹존 메뉴에서 5. 공항철도 공덕역 날짜/시간 신청
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- //20260128 내용 변경 -->
+
+                        <!-- <div class="comTitH2">
+                            <h2>공덕역 공연무대 사용신청 안내</h2>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem">무대위치 : 공항철도 공덕역 환승 통로​</li>
+                                <li class="listItem">운영시간 : 10:00~20:00(공연신청 1일 1회, 최대 2시간 사용가능)​​</li>
+                                <li class="listItem">허용공연 : 어쿠스틱 연주, 클래식,m 오케스트라, 청소년 댄스 등​​</li>
+                                <li class="listItem">주의사항 : 개인앰프 10W 이하 사용 가능, 음반판매 및 모금활동 절대 금지</li>
+                            </ul>
+                        </div>
+                        <span class="pubCaption">주의사항 미 준수 시 추후 공덕역 내 공연 불가</span> 
+                        <div class="comImgWrap col2">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_003.jpg" alt="'고객과 함께하는 열린 문화공간, 가장 안전하고 빠른길 공항철도' 현수막이 무대 위에 보여지고 있는 이미지">
+                                    <p class="imgTxt">공덕역 무대1</p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_004.jpg" alt="무대 위에 '청춘마이크'팀이 춤을 추고 있는 이미지">
+                                    <p class="imgTxt">공덕역 무대2</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH2">
+                            <h2>해피버스킹과 함께하는 공항철도 공덕역 공연 신청 방법</h2>
+                        </div>
+                        <div class="listCont">
+                            <ul class="listBox">
+                                <li>QR코드 스캔​</li>
+                                <li>해피버스킹 앱 설치 및 실행</li>
+                                <li>아티스트/공연팀 등록</li>
+                                <li>지하철 버스킹존 메뉴에서 </li>
+                                <li>공항철도 공덕역 날짜/시간 신청</li> 
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col2">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_005.jpg" alt="공항철도 공덕역 공연 신청 방법(해피버스킹)" aria-describedby="cont_04_07_005">
+                                    <p id="cont_04_07_005" class="blind">
+                                        "해피버스킹과 함께하는 공항철도 공덕역, 공연 신청 방법" 1. qr코드 스캔 2. 해피버스킹 앱 설치 및 실행 3. 아티스트/공연팀 등록 4. 지하철 버스킹존 메뉴에서 5. 공항철도 공덕역 날짜/시간 신청
+                                    </p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_006.jpg" alt="무대위에 의자와 기타가 놓여져 있는 이미지">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH2">
+                            <h2>역사 및 광장 행사 신청안내</h2>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem"><em>역사(대합실)</em> : 사진전시회, 홍보캠페인 등​​</li>
+                                <li class="listItem"><em>광장(검암역, 운서역)</em> : 공연 등​</li>
+                            </ul>
+                        </div>
+                        <div class="comImgWrap col2">
+                            <div class="imgGroup">
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_007.jpg" alt="역 앞에 다양한 부스와 사람들이 참여하고 있는 행사 이미지">
+                                    <p class="imgTxt">일반행사1</p>
+                                </div>
+                                <div class="imgArea">
+                                    <img src="/common/images/contents/cont_04_07_008.jpg" alt="역 안에 여러 사진들이 놓여있고 현수막에 '수원으로 오십시요 느낌이 다릅니다.'라는 글귀가 있는 이미지">
+                                    <p class="imgTxt">일반행사2</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comTitH2">
+                            <h2>신청방법</h2>
+                        </div>
+                        <div class="comBasicText">
+                            <ul class="bList">
+                                <li class="listItem"><em>공공기관 행사</em> : 공문(직인 포함) 작성 및 스캔 후 담당자 이메일로 접수신청​​​</li>
+                                <li class="listItem"><em>개인 및 단체(동호회) 행사</em> : 신청서(홈페이지 하단) 작성 후 담당자 이메일로 접수신청​</li>
+                            </ul>
+                        </div>
+                        <span class="pubRefer">※ 담당자 검토 및 협의 후 승인(이메일 : dykim@arex.or.kr)</span>
+                        <div class="comGrayBox">
+                            <dl class="boxGroup">
+                                <dt class="boxTitle">
+                                    <em>안내사항</em>
+                                    <span>행사신청</span>
+                                </dt>
+                                <dd class="boxCont">
+                                    <div class="comBasicText">
+                                        <ul class="bList">
+                                            <li class="listItem">각종 음악회, 전시회, 사진전, 의료진단 등 <em>비영리 및 공익성이 있는 문화 이벤트를 계획</em>하고 있는 개인 또는 단체는 행사 신청의 안내사항을 참고하시어​ 공항철도로 문의하여 주시기 바랍니다.​</li>
+                                        </ul>
+                                    </div>
+                                </dd>
+                            </dl>
+                        </div>
+                        <div class="comBtnGroup">
+                            <div class="alignC">
+                                <div class="btnBox cta oneOne">
+                                    <button type="button" class="btn dkLine lg downIcon">행사신청서(개인, 동호회 단체)​</button>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업계획처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

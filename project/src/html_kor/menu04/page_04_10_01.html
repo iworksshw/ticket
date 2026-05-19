@@ -1,0 +1,144 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "마케팅 제휴신청",
+                    menu01: "고객서비스",
+                    menu02: "마케팅 제휴신청",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 회의실 이용안내 -->
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+                            <div class="comTitH3">
+                                <h3>공항철도 마케팅 제휴제안 안내</h3>
+                            </div>
+                            <div class="comBasicText">
+                                <p class="bText">
+                                    공항철도와 함께 할 다양한 마케팅 제안을 기다립니다.​ 신청서에 작성해 주신 제휴 내용에 따라 담당자에게 전달되며, 검토 후 제휴가 진행됩니다.
+                                </p>
+                            </div>
+                            <div class="comInfoBox">
+                                <div class="boxArea icon007"> <!-- 20251222 class 수정 -->
+                                    <div class="infoCont">
+                                        <dl class="infoBox">
+                                            <dt class="tit"><em>마케팅 제휴 제안 내용​</em></dt>
+                                            <dd class="desc">
+                                                <div class="comBasicText">
+                                                    <ul class="bList">
+                                                        <li class="listItem">직통열차 승차권 구매 계약 및 제휴 마케팅(교차광고 등)</li>
+                                                        <li class="listItem">직통열차 및 도심공항터미널 이용 활성화를 위한 프로모션 제휴</li>
+                                                        <li class="listItem">직통열차 및 도심공항터미널 이용객 대상 프리미엄 서비스 제공</li>
+                                                        <li class="listItem">기타 마케팅 활성화 제안 등</li>
+                                                    </ul>
+                                                </div>
+                                            </dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comTitH2">
+                                <h2>공항철도 마케팅 제휴제안 신청 절차</h2>
+                            </div>
+                            <div class="comStepInfo">
+                                <ul class="stepList">
+                                    <li class="stepItem icon001"> <!-- 20251222 class 수정 -->
+                                        <i class="eyebrow">STEP 1</i>
+                                        <em class="tit">제휴신청</em>
+                                        <span class="desc">최소 사항 기재​(제안내용, 담당자 연락처)</span>
+                                    </li>
+                                    <li class="stepItem icon002"> <!-- 20251222 class 수정 -->
+                                        <i class="eyebrow">STEP 2</i>
+                                        <em class="tit">검토</em>
+                                        <span class="desc">마케팅 담당자 검토</span>
+                                    </li>
+                                    <li class="stepItem icon013"> <!-- 20251222 class 수정 -->
+                                        <i class="eyebrow">STEP 3</i>
+                                        <em class="tit">결과 회신</em>
+                                        <span class="desc">제안 진행여부 회신</span>
+                                    </li>
+                                    <li class="stepItem icon014"> <!-- 20251222 class 수정 -->
+                                        <i class="eyebrow">STEP 4</i>
+                                        <em class="tit">제휴신청</em>
+                                        <span class="desc">세부조건, 일정 협의</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta oneTwo">
+                                        <button type="button" class="btn blue lg">제휴신청하기</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// 회의실 이용안내 -->
+                
+                    <!-- 담당자 -->
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>담당부서</dt>
+                                <dd>
+                                    <ul>
+                                        <li>영업개발처</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div> 
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>

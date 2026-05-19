@@ -1,0 +1,137 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "非會員服務",
+                    menu01: "車票",
+                    menu02: "非會員服務",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            
+                            <div class="comTicketH3">
+                                <h3>請輸入電子郵件中的「<em>驗證碼</em>」，並重新設定「<em>車票確認編號</em>」。</h3>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px">
+                                        <col width="*">
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th>電子郵件</th>
+                                            <td>
+                                                <div class="moLabel">電子郵件</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="輸入電子郵件" placeholder="이메일을 입력해주세요." value="id@domain">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>驗證碼</th>
+                                            <td>
+                                                <div class="moLabel">驗證碼</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="輸入驗證碼" placeholder="숫자 6자리, 30분 이내 입력해주세요.">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>車票確認編號</th>
+                                            <td>
+                                                <div class="moLabel">車票確認編號</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="輸入車票確認編號" placeholder="숫자 6자리">
+                                                </div>
+                                            </td>                                         
+                                        </tr>
+                                        <tr>
+                                            <th>再次輸入</th>
+                                            <td>
+                                                <div class="moLabel">再次輸入</div>
+                                                <div class="frmGroup">
+                                                    <div class="frmBox frmMd">
+                                                        <input type="text" class="iptText" title="再次輸入車票確認編號" placeholder="다시 한 번 입력해주세요."><span class="errMsg line">您輸入的確認編號不一致。</span></div>
+                                                </div>
+                                            </td>                                         
+                                        </tr>                                                                                                                        
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn blue lg">確認</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comTicketBox">
+                                <div class="boxArea">
+                                    <div class="boxHeader"><h4>使用指南</h4></div>
+                                    <div class="boxTitle">什麼時候需要使用「車票確認編號」？</div>
+                                    <ul class="boxList">
+                                        <li class="item"><em>(僅限手機APP)</em>若您要將已預訂的車票轉送給他人時，請一併提供轉送車票(URL)與車票確認編號。</li>
+                                        <li class="item"><em>(車站)</em>若您遺失已列印的Home Ticket，可持您的預訂編號與車票確認編號重新補印車票。（請洽詢站務人員，預訂編號會以電子郵件寄送）</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

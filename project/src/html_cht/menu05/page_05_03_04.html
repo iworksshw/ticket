@@ -1,0 +1,274 @@
+
+
+<%- include('../_ejs/top.ejs', {
+    title: "機場鐵路",
+    url: "../../"
+}) %>
+
+
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        
+        <div class="layoutTop">
+            
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+        
+        <div class="layoutContainer" id="container">
+
+            
+            <div class="layoutSubCont">
+
+                
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "顧客意見",
+                    menu01: "客服中心",
+                    menu02: "顧客意見",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+
+                    <div class="cptBasicGroup">
+                        <div class="basicGroupArea">
+
+                            <div class="comSubInfo">
+                                <ul class="descList">
+                                    <li class="descItem"><span class="required">*</span>為必填欄位，請務必填寫。</li>
+                                    <li class="descItem"><em class="blue">為確保能提供正確回覆，請填寫真實姓名、聯絡方式等正確的個人資料。</em></li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH2 tableType">
+                                <h2>填寫顧客意見</h2>
+                                <p><span class="required">*</span>必填欄位</p>
+                            </div>
+
+                            <div class="comApplicant">
+                                <table>
+                                    <colgroup>
+                                        <col width="240px" />
+                                        <col width="*" />
+                                    </colgroup>
+
+                                    <tbody>
+                                        <tr>
+                                            <th><span class="required">*</span>填寫人</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>填寫人</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="輸入填寫人"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>手機號碼</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>手機號碼</div>
+                                                <div class="frmGroup gap04">
+                                                    <div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="手機號碼第一組3位數" />
+                                                    </div><span>-</span><div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="手機號碼第二組3位數或4位數" />
+                                                    </div><span>-</span><div class="frmBox frmTini">
+                                                        <input type="text" class="iptText" title="手機號碼後4位數" />
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>標題</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>標題</div>
+                                                <div class="frmBox">
+                                                    <input type="text" class="iptText" title="輸入標題"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>分類</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>分類</div>
+                                                <select name="" id="" title="選擇分類" class="iptSlt frmMd" title="選擇分類">
+                                                    <option value="">選擇</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>搭乘區間</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>搭乘區間</div>
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="選擇搭乘區間" class="iptSlt tiny" title="選擇搭乘區間">
+                                                        <option value="">選擇</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow"><span class="blind">由左至右的雙箭頭圖示</span></div>
+                                                    <select name="" id="" title="選擇搭乘區間抵達車站" class="iptSlt tiny" title="選擇搭乘區間抵達車站">
+                                                        <option value="">選擇</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>搭乘時間</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>搭乘時間</div>
+                                                <div class="frmGroup">
+                                                    <select name="" id="" title="選擇搭乘時間的出發時間" class="iptSlt tiny" title="選擇搭乘時間的出發時間">
+                                                        <option value="">選擇</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                    <div class="doubleArrow"><span class="blind">由左至右的雙箭頭圖示</span></div>
+                                                    <select name="" id="" title="選擇抵達時間" class="iptSlt tiny" title="選擇抵達時間">
+                                                        <option value="">選擇</option>
+                                                        <option value=""></option>
+                                                    </select>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>電子郵件</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>電子郵件</div>
+                                                <div class="frmBox frmMd">
+                                                    <input type="text" class="iptText" title="輸入電子郵件地址"/>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>內容</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>內容</div>
+                                                <textarea name="" id="" class="iptTextArea" placeholder="내용을 입력해 주세요." title="輸入內容"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th><span class="required">*</span>附件</th>
+                                            <td>
+                                                <div class="moLabel"><span class="required">*</span>附件</div>
+                                                <div class="comFileList">
+                                                    <div class="fileBox">
+                                                        <div class="fileAfter">
+                                                            <div class="textBox"></div>
+                                                            <button type="button" class="fileDel">刪除</button>
+                                                        </div>
+                                                        <div class="fileBefore">
+                                                            <label for="uploadBtn2" class="btn">選擇檔案</label>
+                                                            <input type="file" id="uploadBtn2" class="uploadBtn">
+                                                            <button type="button" class="addBtn">新增附件</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="infoText red">* 容量上限5MB</div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="comAgreement type02">
+                                <div class="agAll">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                                            <label for="agreeAll" class="iptLbl">全部同意</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk401" type="checkbox" class="iptChk sm"><label for="chk401" class="iptLbl">同意個人資料蒐集與使用目的</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">機場鐵路為營運顧客意見服務，將依下列內容蒐集個人資料。<br><br>【個人資料蒐集與使用目的】<br>機場鐵路僅將蒐集的個人資料用於以下目的，不另作其他用途。<br>- 處理顧客意見​<br><br> 【蒐集的個人資料】​<br> - 必須：姓名、電話號碼、電子郵件地址(本人驗證)<br><br> 【個人資料保存期間】​<br> - 1年<br><br> 公司原則上於達成個人資料的蒐集及使用目的後，依內部規定銷毀該資料。但依相關法令規定需保存時，公司將依規定期間保留。<br>- 契約或取消申請相關記錄：5年<br> - 付款及供應商品等相關紀錄：5年<br> - 消費者申訴或爭議處理相關紀錄：3年<br><br> 您可選擇不同意上述個人資料的蒐集與使用。但因上述資料為處理顧客意見時所需資料，不同意時，將無法填寫顧客意見。<br></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk402" type="checkbox" class="iptChk sm"><label for="chk402" class="iptLbl">同意將個人資料用於行銷/宣傳</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">【蒐集目的】<br> 提供其他新服務、新商品或活動資訊，服務使用統計等行銷與廣告用途<br> 【蒐集項目】<br> 姓名、電子郵件、電話號碼<br> 【保存與使用期間】<br> 自蒐集日起1年<br> * 您有權拒絕。是否同意行銷用途，不影響顧客意見的填寫。但將無法提供上述目的提及的服務。</div>
+                                    </div>
+                                </div>
+
+                                <div class="agreeInner">
+                                    <div class="checkArea">
+                                        <div class="frmGroup">
+                                            <div class="frmChoBox"><input id="chk403" type="checkbox" class="iptChk sm"><label for="chk403" class="iptLbl">同意本人年滿14歲。</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="descArea scrType">
+                                        <div class="descBox">依據機場鐵路官網使用條款第8條(服務的使用)，未滿14歲者不得註冊會員或發表內容。<br>本流程視填寫人本人同意自身已年滿14歲；不同意時，將無法填寫顧客意見。</div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+
+                            <div class="comBtnGroup">
+                                <div class="alignC">
+                                    <div class="btnBox cta">
+                                        <button type="button" class="btn gLine lg">取消</button>
+                                        <button type="button" class="btn blue lg">登錄</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div> 
+                    
+                    
+                    <div class="comSubBtm">
+                        <div class="subBtmArea">
+                            <dl class="manager">
+                                <dt>負責單位</dt>
+                                <dd>
+                                    <ul>
+                                        <li>營業開發處</li>
+                                    </ul>
+                                </dd>
+                            </dl>
+                            <ul class="btmList">
+                                <li class="phone">1599-7788</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                
+                </div>
+
+            </div>
+            
+
+        </div>
+        
+
+        
+        <div class="layoutFooter">
+            
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        
+
+    </div>
+</div>
+
+
+<%- include('../_ejs/bottom.ejs', { }) %>

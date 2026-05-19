@@ -1,0 +1,196 @@
+<!-- Header -->
+<%- include('../_ejs/top.ejs', {
+    title: "공항철도",
+    url: "../../"
+}) %>
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            <%- include('../_ejs/gnb.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                <%- include('../_ejs/sub_top.ejs', {
+                    subTitle: "이용내역/영수증조회",
+                    menu01: "승차권",
+                    menu02: "이용내역/영수증조회",
+                    url: "../../",
+                }) %>
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 이용내역/영수증조회 -->
+                    
+                    <!--// 이용내역/영수증조회 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            <%- include('../_ejs/footer.ejs', {
+                url: "../../"
+            }) %>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">Close</button>
+                    <div class="popTitle">Product Return Request</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comReturn">
+                            <div class="txtBox">
+                                <p class="tit">Only products without signs of use can be exchanged/returned.</p>
+                                <p class="subTit">If any problem is found in an inspection of the returned product, we will contact you.</p>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">Select the Product and Quantity to Return</p>
+                                <div class="comTicket">
+                                    <div class="ticketGoods">
+                                        <ul class="goodsList">
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit"><span>T-money Card (Preloaded with KRW 5,000) / </span> <span class="colorBlue">Option1, Option2</span><button type="button" class="btnDel">Delete</button></dt>
+                                                    <dd class="desc">
+                                                        <div class="pubIncDec">
+                                                            <button type="button" class="btnNum minus" disabled="">-1</button>
+                                                            <span class="textNum">0</span>
+                                                            <button type="button" class="btnNum plus">+1</button>
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </li>
+                                            <li class="item">
+                                                <dl class="info">
+                                                    <dt class="tit"><span>T-money Card (Preloaded with KRW 10,000) / </span> <span class="colorBlue">Option1, Option2</span><button type="button" class="btnDel">Delete</button></dt>
+                                                    <dd class="desc">
+                                                        <div class="pubIncDec">
+                                                            <button type="button" class="btnNum minus">-1</button>
+                                                            <span class="textNum">1</span>
+                                                            <button type="button" class="btnNum plus">+1</button>
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">Reason for Return</p>
+                                <div class="comTicket">
+                                    <div class="ticketDiscount">
+                                        <ul class="discountList">
+                                            <li class="discItem">
+                                                <div class="fnChoGroup" aria-labelledby="genderLabel">
+                                                    <div class="frmChoBox">
+                                                        <input id="rdo301" type="radio" class="iptRdo" name="rdo301">
+                                                        <label for="rdo301" class="iptLbl bold">Change of Mind</label>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="discItem">
+                                                <div class="fnChoGroup" aria-labelledby="genderLabel">
+                                                    <div class="frmChoBox">
+                                                        <input id="rdo302" type="radio" class="iptRdo" name="rdo301">
+                                                        <label for="rdo302" class="iptLbl bold">Received a Different Products</label>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="discItem">
+                                                <div class="fnChoGroup" aria-labelledby="genderLabel">
+                                                    <div class="frmChoBox">
+                                                        <input id="rdo303" type="radio" class="iptRdo" name="rdo301">
+                                                        <label for="rdo303" class="iptLbl bold">Product Defect (Malfunction/Damage/Missing Components)</label>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="discItem">
+                                                <div class="fnChoGroup" aria-labelledby="genderLabel">
+                                                    <div class="frmChoBox">
+                                                        <input id="rdo304" type="radio" class="iptRdo" name="rdo301">
+                                                        <label for="rdo304" class="iptLbl bold">Other Reason</label>
+                                                        <div class="etcWrap">
+                                                            <label for="etcReason" class="blind">Other Reason</label>
+                                                            <textarea id="etcReason" class="etcReason" name="etcReason" placeholder="Please enter the reason for the return."></textarea>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>                                                                                        
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contBox">
+                                <p class="topTit">Return Location</p>
+                                <div class="comTicket">
+                                    <div class="ticketDiscount">
+                                        <ul class="discountList">
+                                            <li class="discItem">
+                                                <div class="fnGroup">
+                                                    <div class="labelBox">
+                                                        <label for="returnSlt" class="blind">Select</label>
+                                                    </div>
+                                                    <div class="frmGroup">
+                                                        <select name="returnSlt" id="returnSlt" class="iptSlt md">
+                                                            <option value="">Select</option>
+                                                            <option value="">Select</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </li>                                                                                      
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+                    <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">Close</button>
+                                <button type="button" class="btn blue">Register</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bottom -->
+<%- include('../_ejs/bottom.ejs', { }) %>
