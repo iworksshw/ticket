@@ -1,0 +1,167 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>Airport Railroad</title>
+
+	<link rel="preload" as="style" href="/ticket/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/ticket/common/css/style.css" />
+
+	<link rel="stylesheet" href="/ticket/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/ticket/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/ticket/common/css/swiper.css" />
+	<link rel="stylesheet" href="/ticket/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/ticket/common/js/swiper.js"></script>
+	<script src="/ticket/common/js/common.js"></script>
+	<script src="/ticket/common/js/tui-date-picker.js"></script>
+	<script src="/ticket/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+<div class="wrap eng"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+
+<!-- 레이아웃 -->
+<div class="lytMember">
+    <div class="memberArea">
+
+        <!-- 상단영역 -->
+        <div class="memberTop">
+            <!-- Top -->
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/ticket/common/images/common/ic_142_logo.svg" alt="arex 로고"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">
+                                한국어
+                            </button>
+                            <ul class="dropMenu">
+                                <li><a href="#">영어</a></li>
+                                <li><a href="#">중국어</a></li>
+                                <li><a href="#">일본어</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 20250922 버튼 추가 -->
+                    <button class="closeBtn" type="button">
+                        <span class="blind">close</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="memberContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop">
+                            <h1 class="loginHeadline">Reset Password</h1>
+                            <p class="loginHeadText">Please enter the verification code from the email and your new password</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            <!-- 비밀번호 확인/등록 영역-->
+                            <div class="comLog">
+                                <div class="fnCont">
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="authCode">Verification Code</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="text" class="iptText lg" id="authCode" placeholder="Verification Code (6 digits)" name="authCode">
+                                                <button class="btnReset">delete</button>
+                                                <span class="errMsg" id="passwordCfmError">The verification code is invalid.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="password">Password</label>
+                                        </div>
+                                        <div class="frmGroup">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="password" placeholder="Please enter your password." name="password">
+                                                <button class="btnReset">delete</button>
+                                            </div>
+                                        </div>
+                                        <div class="chkGroup">
+                                            <div class="chkItem chkBlue">10-20 characters</div> <!-- 클래스명 => chkGray : off 기본 / chkBlue : on 상태 -->
+                                            <div class="chkItem chkGray">Letters</div>
+                                            <div class="chkItem chkGray">Numbers</div>
+                                        </div>
+                                    </div>
+                                    <div class="fnGroup">
+                                        <div class="labelBox">
+                                            <label for="passwordCfm">Confirm Password</label>
+                                        </div>
+                                        <div class="frmGroup error">
+                                            <div class="frmBox">
+                                                <input type="password" class="iptText lg" id="passwordCfm" placeholder="Please enter your password." name="passwordCfm" aria-describedby="passwordCfmError">
+                                                <button class="btnReset">delete</button>
+                                                <span class="errMsg" id="passwordCfmError">The password does not match.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg" disabled>Confirm</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 20250922 삭제-->
+        <!-- <div class="memberFooter">
+            <div class="footerArea">
+                <ul class="btmMenuList">
+                    <li class="btmItem"><a href="javascript:void(0)" class="link">여객운송약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li class="btmItem"><a href="javascript:void(0)">개인정보보처리방침</a></li>
+                </ul>
+                <div class="copyright">
+                    Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.
+                </div>
+            </div>
+        </div> -->
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+
+
+<!-- Bottom -->
+
+</div>
+</body>
+</html>

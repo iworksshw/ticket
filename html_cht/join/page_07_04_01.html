@@ -1,0 +1,1130 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>機場鐵路</title>
+
+	<link rel="preload" as="style" href="/ticket/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/ticket/common/css/style.css" />
+
+	<link rel="stylesheet" href="/ticket/common/css/font_tc.css" />
+	<link rel="stylesheet" href="/ticket/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/ticket/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/ticket/common/css/swiper.css" />
+	<link rel="stylesheet" href="/ticket/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/ticket/common/js/swiper.js"></script>
+	<script src="/ticket/common/js/common.js"></script>
+	<script src="/ticket/common/js/tui-date-picker.js"></script>
+	<script src="/ticket/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">跳至主內容</a></div>
+<div class="wrap cht"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+<div class="lytMember">
+    <div class="memberArea">
+
+        
+        <div class="memberTop">
+            
+            <div class="topArea">
+                <div class="logoArea"><a href="javascript:void(0)"><img src="/ticket/common/images/common/ic_142_logo.svg" alt="Arex Logo"></a></div>
+                <div class="langArea">
+                    <div class="comDropdown">
+                        <div class="dropArea">
+                            <button class="btnDrop" type="button">韓文</button>
+                            <ul class="dropMenu">
+                                <li><a href="#">英文</a></li>
+                                <li><a href="#">中文</a></li>
+                                <li><a href="#">日文</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="closeBtn" type="button"><span class="blind">全部選單　關閉</span></button>
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="memberContainer" id="container">
+
+            
+            <div class="memberSubCont">
+
+                <div class="cptLogin">
+                    <div class="loginArea">
+                        <div class="loginTop"><strong class="eyebrow">機場鐵路會員註冊</strong><h1 class="loginHeadline">服務條款同意</h1>
+                            <p class="loginHeadText">請閱讀「使用條款」以完成機場鐵路會員註冊。 <br> 未滿14歲之客戶恕無法註冊會員。</p>
+                        </div>
+                        <div class="loginCont">
+                            
+                            
+                             <div class="comAgreement">
+                                <div class="agAll">
+                                    <div class="frmGroup">
+                                        <div class="frmChoBox">
+                                            <input id="agreeAll" type="checkbox" class="iptChk lg txt">
+                                            <label for="agreeAll" class="iptLbl">全部同意</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="frmInner">
+                                    <ul>
+                                        <li>
+                                            <div class="frmGroup">
+                                                <div class="frmChoBox">
+                                                    <input id="chk01" type="checkbox" class="iptChk tiny">
+                                                    <label for="chk01" class="iptLbl"><span>[必須]</span>同意網站使用條款</label>
+                                                </div>
+                                            </div>
+                                            <div class="showDesc">
+                                                <button type="button" class="btn btnText ico" onclick="openPopup('terms01');">查看內容</button>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="frmGroup">
+                                                <div class="frmChoBox">
+                                                    <input id="chk02" type="checkbox" class="iptChk tiny">
+                                                    <label for="chk02" class="iptLbl"><span>[必須]</span>同意個人資料蒐集/使用</label>
+                                                </div>
+                                            </div>
+                                            <div class="showDesc">
+                                                <button type="button" class="btn btnText ico" onclick="openPopup('terms02');">查看內容</button>
+                                            </div>
+                                        </li>
+                                        
+                                        <li>
+                                            <div class="frmGroup">
+                                                <div class="frmChoBox">
+                                                    <input id="chk03" type="checkbox" class="iptChk tiny">
+                                                    <label for="chk03" class="iptLbl"><span>[選擇]</span>同意個人資料蒐集/使用</label>
+                                                </div>
+                                            </div>
+                                            <div class="showDesc">
+                                                <button type="button" class="btn btnText ico" onclick="openPopup('terms03');">查看內容</button>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="frmGroup">
+                                                <div class="frmChoBox">
+                                                    <input id="chk03" type="checkbox" class="iptChk tiny">
+                                                    <label for="chk03" class="iptLbl"><span>[選擇]</span>同意行銷用途及接收廣告訊息</label>
+                                                </div>
+                                            </div>
+                                            <div class="showDesc">
+                                                <button type="button" class="btn btnText ico" onclick="openPopup('terms04');">查看內容</button>
+                                            </div>
+                                        </li>    
+                                          
+                                    </ul>
+                                </div>
+
+                                <div class="agreeInfo">
+                                    <p>全部同意包含同意必須與選擇項目之資料蒐集，也可選擇個別同意。即使拒絕選擇項目，也不影響必須提供的服務內容。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="btmBtn">
+                                <button type="button" class="btn dkBlue lg">下一個</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+
+        </div>
+        
+
+        
+
+    </div>
+</div>
+
+
+
+<div id="terms01" class="modPopup md"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('terms01');">關閉</button>
+                    <div class="popTitle">【必須】網站使用條款</div>
+                    <div class="popCont">
+                        
+                        <!-- 20260102 번역 -->
+                         <div class="cptAgCover">
+
+                            <div class="titMain">
+                                Chapter 1 General Provisions
+                            </div>
+
+                            <div class="tit02">
+                                Article 1 (Purpose)
+                            </div>
+
+                            <div class="desc">
+                                The purpose of these terms and conditions is to prescribe the conditions and procedures for using all services (hereinafter referred to as “Services”) provided by the Airport Railroad Corporation (hereinafter referred to as the “Company”) for the homepage (including mobile), express train ticket reservations and sales, product purchases, conference rooms, etc., as well as the rights, obligations, responsibilities, and other necessary matters between the User and the Company.
+                            </div>
+
+                            <div class="tit02">
+                                Article 2 (Definitions of Terms)
+                            </div>
+
+                            <div class="desc">
+                                The definitions of the terms used in these terms and conditions are as follows:
+                                <div class="desc02">
+                                    1. “Services” means the services provided by the Company that allow Users to use additional features such as experiential learning, conference room reservation, express train ticket reservation and confirmation, etc., on the airport railroad homepage (www.arex.or.kr), reservation and sales homepage (www.airportrailroad.com), and mobile application (Airport Railroad).
+                                    <br>2. “Product Sales Service” refers to the virtual store set up by the Company to allow transactions of goods or services (hereinafter referred to as “goods, etc.”) using information and communication facilities such as computers, and is also used to refer to a business operator operating an online mall.
+                                    <br>3. “User” means a Member or Non-member who uses the Services in accordance with these terms and conditions.
+                                    <br>4. “Member” means a User who has completed account registration in accordance with the membership registration procedure established by the Company and can use the Services.
+                                    <br>5. “Non-member” means a User who uses the Services without registering as a Member by going through a separate e-mail authentication process.
+
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 3 (Clarification, Effect and Modification of the Terms and Conditions)
+                            </div>
+
+                            <div class="desc">
+                                ① These terms and conditions take effect when posted on the Homepage or when Members are notified of them by other means.
+                                <br>② In the case of any amendment to these terms and conditions, the revised terms and conditions shall be posted on the homepage or sent to the Members by email along with the reasons for the revision at least 7 days prior to the effective date of the revised terms and conditions.
+                                <br>③ If a Member does not express his/her intention to refuse within 7 days from the date of notification, he/she shall be deemed to have agreed to the revised terms and conditions. If a Member does not agree to the revised terms and conditions, he/she may terminate the service contract in accordance with the provisions of Article 10, Paragraph 1.
+                                <br>④ The following are the specifications, explanations, and modifications of the terms and conditions related to the Product Sales Service:
+
+                                <div class="desc02">
+                                    1. The Product Sales Service must post the contents of these terms and conditions, the name and representative of the company, the address of the business location (including the address of the place where consumer complaints are handled), and its telephone number, email address, business registration number, telecommunication sales business registration number, personal information manager, etc., on the initial service screen (front) of the reservation and sales homepage (www.airportrailroad.com) and mobile application so that Users can easily understand them. However, the contents of the terms and conditions can be made available through a connected screen.
+                                    <br>2. The Product Sales Service must provide a separate connection screen or pop-up screen so that Users can understand important details regarding withdrawal of subscription, delivery responsibility, refund conditions, etc., specified in the terms and conditions and confirm them before agreeing to the terms and conditions.
+                                    <br>3. The Product Sales Service can modify these terms and conditions within a scope that does not violate relevant laws such as the Electronic Commerce Act, the Act on Regulation of Standardized Contracts, the Electronic Documents and Transactions Act, the Electronic Financial Transactions Act, the Electronic Signature Act, the Act on Promotion of Information and Communications Network Utilization and Information Protection, Etc., the Door-to-Door Sales Act, and the Consumer Protection Act.
+                                    <br>4. When the terms and conditions related to the Product Sales Service are modified, the revised terms and conditions apply only to contracts concluded after the effective date of the revised terms and conditions, and the terms and conditions before the revision apply to contracts already concluded. However, if a User who has already entered into a contract wishes to apply the revised terms and conditions, the revised terms and conditions will apply if the User sends a message to the online mall within the notice period of the revised terms and conditions specified in Paragraph 2 and receives the consent of the online mall.
+                                    <br>5. Matters not specified in these terms and conditions and the interpretation of these terms and conditions shall be governed by the Electronic Commerce Act, the Act on Regulation of Standardized Contracts, the Guidelines for Consumer Protection in Electronic Commerce, Etc., established by the Fair Trade Commission, and other relevant laws or commercial practices.
+
+                                </div>
+                            </div>
+
+                            <div class="titMain">
+                                Chapter 2 Membership Registration and Management
+                            </div>
+
+                            <div class="tit02">
+                                Article 4 (Membership Registration Procedure)
+                            </div>
+
+                            <div class="desc02">
+                                ① When the User of the Services reads these terms and conditions, selects “I agree to the terms and conditions,” and clicks the “Agree” button, the User is deemed to have agreed to the terms and conditions.
+                                <br>② After the User of the Services agrees as in Paragraph 1, the User completes membership registration by entering the required information including the Member ID in the online membership registration form set by the Company and inputting the authentication number sent by email.
+                            </div>
+
+                            <div class="tit02">
+                                Article 5 (Establishment, Deferral, and Rejection of Membership Registration)
+                            </div>
+
+                            <div class="desc">
+                                ① A User of the Services is granted membership when the Company approves his/her membership application in accordance with the procedure specified in Article 4. When an applicant has completed a membership application by entering the required information in good faith, the Company shall promptly approve it after confirming the necessary matters.
+                                <br>② The Company may defer, reject, or cancel membership approval in the following cases:
+                                <div class="desc02">
+                                    1. When there is no realistic capacity for the equipment to provide the Services
+                                    <br>2. When it is judged that there is a technical problem in providing the Services
+                                    <br>3. When the Company recognizes that it is financially or technically necessary
+                                    <br>4. When details in the application for membership registration are falsely stated
+                                    <br>5. When the Company recognizes that there is a clear concern about the violation of social order or public morals based on relevant laws and regulations
+
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 6 (Responsibility for the Management of Member IDs, etc.)
+                            </div>
+
+                            <div class="desc">
+                                ① Members are responsible for managing their Member ID and password for the use of the Services, and are also responsible for all disadvantages arising from their own actions, whether intentional or through negligence, such as the illegal use of the Member's ID by a third party. However, for disadvantages caused intentionally or through negligence by the Company, the Company is responsible.
+                                <br>② If a Member becomes aware that his or her Member ID, password, or other information has been stolen or is being used by a third party, he or she must immediately take action, such as by modifying his or her password, and immediately notify the Company of the situation and receive guidance from the Company.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 7 (Personal Information Protection)
+                            </div>
+
+                            <div class="desc">
+                                ① The Company strives to protect the personal information of Users in accordance with relevant laws, such as the Information and Communications Network Act and the Personal Information Protection Act, and the personal information processing policy posted on the website.
+                                <br>② The Company's Privacy Policy does not apply to web pages other than the Company's official site, such as linked sites or sites operated by third parties included in the official site. Members are responsible for checking the personal information handling (processing) policy of the relevant site or web page, and the Company is not responsible for this.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 8 (Restrictions on the Collection of Personal Information)
+                            </div>
+
+                            <div class="desc">
+                                ① When collecting personal information for reasons stipulated in relevant laws and these terms and conditions, the Company shall collect the minimum amount of personal information necessary for the purpose. In these cases, the Company is responsible for proving that it is collecting the minimum amount of personal information.
+                                <br>② When collecting personal information with the consent of the information subject, the Company shall collect the personal information after specifically notifying the person that he or she may refuse to consent to the collection of personal information except for the minimum essential information.
+                                <br>③ The Company cannot refuse to provide goods or services to the information subject because the information subject does not consent to the collection of personal information other than the minimum information.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 9 (Change of Member Information)
+                            </div>
+
+                            <div class="desc">
+                                ① Members can view and modify their personal information at any time through the Member management menu. However, to change the email address, which is essential for service management, the User must withdraw and re-register.
+                                <br>② If the information entered at the time of registration changes, the Member must immediately change it in the Member information menu, and the Company is not responsible for any damage caused by the Member's failure to change the Member information.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 10 (Withdrawal and Termination of the Use Agreement)
+                            </div>
+
+                            <div class="desc">
+                                ① Members who wish to withdraw can apply for withdrawal through the Member information page on the relevant service website.
+                                <br>② In cases that fall under Paragraph 1, if there are reserved or issued tickets or products or services purchased through other additional services, it may not be possible to apply for withdrawal. In this case, the User may apply for withdrawal after completing use or receiving a refund.
+                                <br>③ The Company may terminate membership according to the retention period set in the personal information processing policy.
+                                <br>④ If a Member applies for withdrawal, the Company will destroy all Member information after waiting a certain period of time to prevent re-registration, except in cases where Member information is stored in accordance with relevant laws or the Company's personal information processing policy.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 11 (Liability for Damages and Claims for Legal Damages)
+                            </div>
+
+                            <div class="desc">
+                                If the data subject suffers damages due to the Company’s violation of relevant laws or these terms and conditions, the data subject may claim damages from the Company, and the amount of damages claimed shall be in accordance with the Personal Information Protection Act and other relevant laws. In this case, the Company cannot avoid liability unless it proves that there was no intention or negligence.
+                            </div>
+
+                            <div class="titMain">
+                                Chapter 3 Use of the Service
+                            </div>
+
+                            <div class="tit02">
+                                Article 12 (Use of the Service)
+                            </div>
+
+                            <div class="desc">
+                                ① Service usage is possible after the Company approves the use of the Services
+                                <br>② Membership registration is restricted for minors under the age of 14.
+                                <br>③ The service usage time is 24 hours a day, 365 days a year in principle, except for cases where it is impossible due to business or technical reasons of the Company. However, the Company may divide the Services into specific scopes and set separate dates and times for regular inspection of the service equipment.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 13 (Notification of Changes in Service Content, etc.)
+                            </div>
+
+                            <div class="desc">
+                                ① The Services provided by the Company may change or specific items may be terminated depending on the Company's circumstances. In these cases, the Company may notify the Member of the change in Services or termination through the e-mail address registered by the Member.
+                                <br>② If it is necessary to notify an unspecified number of people, a notice may be posted on the notice page.
+                                <br>③ For matters that significantly affect Members and cases where paid services are terminated, Members are notified individually through their registered e-mail addresses.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 14 (Ownership of Rights and Use of Copyrighted Work)
+                            </div>
+
+                            <div class="desc">
+                                ① The copyright of the postings, etc. (hereinafter referred to as "postings, etc.") posted by a User within the Services belongs to the author of the relevant postings.
+                                <br>② Postings, etc., may be exposed through the internet site and mobile application operated by the Company and in search results or related promotions, etc., and may be partially modified, replicated, or edited within the necessary scope for such exposure. In this case, the Company shall comply with the Copyright Act, and the User can take measures such as deletion, exclusion from search results, or non-disclosure of the relevant postings, etc., at any time through the customer center or management function within each service.
+                                <br>③ If the Company intends to use the User's postings, etc., in a manner other than that of Paragraph 2, it shall obtain the User's consent in advance through telephone, fax, e-mail, etc.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 15 (Restriction and Suspension of Service Use)
+                            </div>
+
+                            <div class="desc">
+                                ① The Company may restrict or suspend service use for the User in the case of any of the following subparagraphs.
+                                <div class="desc02">
+                                    <!-- 1. 이용자가 회사 서비스의 운영을 고의·과실로 방해하는 경우 -->
+                                    1. The User intentionally or negligently interferes with the operation of the Company's Services.
+                                    <br>2. The User fails to perform his or her obligations under Article 42.
+                                    <br>3. It is inevitable due to the inspection, repair, or construction of the service equipment
+                                    <br>4. The telecommunications service provider designated by the Telecommunications Business Act has suspended the telecommunications service.
+                                    <br>5. There is an obstacle to service use due to a national emergency, failure of the service equipment, or excessive use of the Services.
+                                    <br>6. The Company recognizes that it is inappropriate to continue providing the Services due to other significant reasons
+
+                                </div>
+                                    ② When the Company restricts or suspends the use of the Services under the provisions of the preceding paragraph, it shall notify the User of the reason and the period of restriction.
+                                    <br>③ If the Company decides to terminate a contract with the Member and withdraw him/her pursuant to Paragraph 1 of Article 18, the Company shall notify the Member of this before processing the withdrawal, and the Member shall have the opportunity to object within 30 days from the date of receipt of the Company's notice.
+                                    <br>④ The following are matters related to the suspension of the Product Sales Service.
+                                <div class="desc02">
+                                    1. In the event that the provision of the Product Sales Service is temporarily suspended due to one of reasons of Paragraph 1, the Company shall compensate for damages incurred by the User or a third party. However, this does not apply for reasons such as the reasons under Paragraph 1 if there is no intention or negligence on the part of the Company.
+                                    <br>2. In the event that the Product Sales Service cannot be provided due to reasons such as the conversion of business items, abandonment of business, or integration between companies, the Product Sales Service shall notify the User in accordance with Article 13 and refund the full amount for any purchase made by the User.
+
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 16 (Payment of Usage Fees)
+                            </div>
+
+                            <div class="desc">
+                                ① When using a paid service among the Services provided by the Company, the User shall pay the usage fee and use the service after paying the usage fee.
+                                <br>② The Company may request additional personal information necessary to process payment, and the User shall provide accurate personal information as requested by the Company.
+                                <br>③ The Company shall not be liable for compensating for any damages incurred by the User due to false or inaccurate personal information provided by the User.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 17 (Refund of and Objection to Usage Fees)
+                            </div>
+
+                            <div class="desc">
+                                Matters related to refunds of and objections to usage fees shall be subject to the terms and conditions of each service.
+                            </div>
+
+                            <div class="tit02">
+                                Article 18 (Termination of Use Agreement)
+                            </div>
+
+                            <div class="desc">
+                                ① If the User violates the provisions of Article 42, the Company may unilaterally terminate this Agreement, and may hold the User liable for civil and criminal damages incurred by the Company as a result the violation.
+                                <br>② Paid service usage agreements may be terminated at the User’s request and with the Company's approval. Termination is effective at the time of Company approval, and if there is an amount to be refunded, it shall be subject to the provisions of Article 17.
+                                <br>③ If this use agreement is terminated, all postings, etc. registered in the User's account are deleted, but postings, etc., registered on a public bulletin board or copied and reposted by another User are not deleted.
+
+                            </div>
+
+                            <div class="titMain">
+                                Chapter 4 Use of the Product Sales Service
+                            </div>
+
+                            <div class="desc">
+                                In providing the Product Sales Service, matters related to contracts between the Company and the User shall be governed by the provisions of Chapter 4 Use of the Product Sales Service, as below.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 19 (Provision and Change of Service)
+                            </div>
+
+                            <div class="desc">
+                                ① The Product Sales Service provides the following services:
+                                <div class="desc02">
+                                    1. Provision of information on goods or services and conclusion of purchase contracts
+                                    <br>2. Delivery of goods or services for which a purchase contract has been concluded
+                                    <br>3. Other business designated by the Product Sales Service
+                                </div>
+                                ② In the event of a shortage of goods or a change in technical specifications, etc., the Product Sales Service may change the contents of goods or services to be provided by contracts to be concluded in the future. In this case, the changes to the goods or services and the date of provision shall be immediately announced in the place where the current details of the goods or services are posted.
+                                <br>③ If the Product Sales Service changes the details of a service that it has contracted with a User to provide due to a shortage of goods or a change in technical specifications, etc., it shall immediately notify the User of the reason for the change.
+                                <br>④ In the case of the preceding paragraph, the Product Sales Service shall compensate the User for any damages incurred thereby. However, this shall not apply if the Product Sales Service proves that there was no intention or negligence.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 20 (Application for Purchase, Consent to the Provision of Personal Information, etc.)
+                            </div>
+
+                            <div class="desc">
+                                ① Users of the Product Sales Service may apply for purchase through the Product Sales Service using the following or similar methods, and the Product Sales Service shall provide the following functionality to the User in an easy-to-understand manner when the User applies for purchase:
+                                <div class="desc02">
+                                    1. Search and selection of goods, etc.
+                                    <br>2. Input of the name, address, telephone number, e-mail address (or mobile phone number), etc., of the recipient
+                                    <br>3. Confirmation of details related to the cost, such as the terms and conditions, services for which the right of withdrawal is restricted, delivery charges, installation fees, etc.
+                                    <br>4. Indication of agreement to these terms and confirmation or refusal of the matters under subparagraph 3
+                                    <br>5. Consent to the purchase of goods, etc., and confirmation thereof or consent to the confirmation of the Product Sales Service
+                                    <br>6. Selection of payment method
+                                </div>
+                                ② In the event that the Product Sales Service needs to provide the buyer's personal information to a third party, the buyer shall be notified of and provide consent for the following:
+                                <div class="desc02">
+                                    1. The person who receives the personal information
+                                    <br>2. The purpose of using the personal information of the person who receives the personal information
+                                    <br>3. The items of personal information to be provided
+                                    <br>4. The period of retention and use of the person who receives the personal information.
+                                    The same shall apply even if the matters agreed upon for consent are changed.
+                                </div>
+                                ③ When the Product Sales Service entrusts the handling of personal information to a third party in order to handle business, the buyer shall be notified of and provide consent for the following:
+                                <div class="desc02">
+                                    1. The person who handles the personal information entrusted
+                                    <br>2. The contents of the business for which the personal information is entrusted.
+                                    The same shall apply even if the matters agreed upon for consent are changed. However, if the provision of the service is necessary for the performance of the contract for and is related to the convenience of the purchaser, the Product Sales Service may notify the purchaser of the personal information handling policy through the method prescribed by the Act on Promotion of Information and Communications Network Utilization and Information Protection, etc., without going through the notification and consent procedures.
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 21 (Establishment of Product Sales Service Contracts)
+                            </div>
+                            <div class="desc">
+                                ① The Product Sales Service may not accept the purchase applications as specified in Article 20 if they fall under any of the following. However, if a minor enters into a contract with the Company, the Company must notify the minor or his or her legal representative that the minor or his or her legal representative may cancel the contract if the legal representative does not provide consent.
+                                <div class="desc02">
+                                    1. In the case of false, missing, or erroneous content in the application
+                                    <br>2. In the case of purchasing goods or services prohibited by the Juvenile Protection Act, such as tobacco and alcohol, by a minor
+                                    <br>3. In case of determining that there is a significant technical obstacle to accepting the purchase application due to reasons of the Product Sales Service, such as the product being out of stock or there being other purchase applications
+                                    <br>4. In the case of violating these terms and conditions or other relevant laws or guidelines of the government
+                                </div>
+                            </div>
+                            ② The contract is deemed to have been concluded at the time when the acceptance of the Product Sales Service reaches the User in the form of a receipt confirmation notice pursuant to Article 23, Paragraph 1.
+                            <br>③ The expression of acceptance of the Product Sales Service must include information on the confirmation of the User's purchase application, the availability of sale, correction and cancellation of the purchase application, and other information related to the purchase application.
+
+
+                            <div class="tit02">
+                                Article 22 (Payment Method)
+                            </div>
+                            <div class="desc">
+                                ① Various credit cards can be used to pay for goods or services purchased through the Product Sales Service. However, the Product Sales Service cannot charge any additional fees according to the User's payment method for the price of goods.
+                                <br>② The User is responsible for the information entered by the User and all related responsibilities in connection with the payment of the purchase price, and if the payment is not made within a reasonable period of time after the subscription for the goods or services, the Company may cancel the order.
+                                <br>③ The Company shall take necessary precautions to protect the User's payment in accordance with relevant laws and regulations.
+                                <br>④ The Company may verify whether the purchaser has a legitimate right to use the payment method and may request the suspension of the transaction or the submission of supporting documents if necessary.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 23 (Receipt Confirmation Notice, Changes and Cancellations of Purchase Applications)
+                            </div>
+                            <div class="desc">
+                                ① When there is a purchase application from a User, the Product Sales Service sends a receipt confirmation notice to the User.
+                                <br>② If there is a discrepancy in the expression of intent, the User who received the receipt confirmation notice may request a change or cancellation of the purchase application immediately after receiving the receipt confirmation notice, and if the User makes the request before delivery, the Product Sales Service must process it without delay. However, if the payment has already been made, it shall be subject to the provisions of Article 26 regarding the withdrawal of subscription, etc.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 24 (Supply of Goods, etc.)
+                            </div>
+                            <div class="desc">
+                                ① Unless otherwise agreed upon separately regarding the timing of the supply of goods or services, the Product Sales Service shall take necessary measures such as order production, packaging, and other necessary measures so that the goods or services can be delivered within 7 days from the date of subscription by the User. However, if the Product Sales Service has already received all or part of the price of the goods, it shall take necessary measures for the supply of the goods or services within 3 business days from the date of receipt of all or part of the price. At this time, the Product Sales Service shall take appropriate measures so that the User can confirm the supply procedure and progress of the goods or services.
+                                <br>② The Product Sales Service specifies the delivery method, the person responsible for the delivery cost for the method, and the delivery period for the method for the goods purchased by the User. If the Product Sales Service exceeds the delivery period intentionally or through negligence, it shall compensate the User for any damages. However, if the Product Sales Service proves that there was no intention or negligence, it shall not be liable.
+                                <br>③ If a public holiday, other holiday, or force majeure event occurs, the corresponding period shall be excluded from the delivery period.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 25 (Refund)
+                            </div>
+                            <div class="desc">
+                                
+                            </div>
+
+                            <div class="tit02">
+                                Article 23 (Receipt Confirmation Notice, Changes and Cancellations of Purchase Applications)
+                            </div>
+                            <div class="desc">
+                                If the Product Sales Service cannot deliver or provide the goods or services requested by the User due to reasons such as being out of stock, it shall promptly notify the User of the reason and, in the case of receiving the price of the goods in advance within three business days from the date of receipt, take necessary measures to refund the price of the goods.
+                            </div>
+
+                            <div class="tit02">
+                                Article 26 (Withdrawal of Subscription, etc.)
+                            </div>
+                            <div class="desc">
+                                ① A User who has entered into a contract for the purchase of goods, etc., related to the Product Sales Service may withdraw the subscription within seven days from the date of receipt of the written contract pursuant to Article 13 (2) of the Act on the Consumer Protection in Electronic Commerce, Etc. (However, if there is a separate provision in the Act on the Consumer Protection in Electronic Commerce, Etc., regarding the withdrawal of subscription, such provision shall be followed.)
+                                <br>② A User who has received the goods, etc., cannot return or exchange them in the following cases.
+                                <div class="desc02">
+                                    1. When the goods, etc., have been lost or damaged due to the User's fault (however, if the packaging, etc., has been damaged to confirm the contents, the subscription can be withdrawn)
+                                    <br>2. When the value of the goods, etc., has significantly decreased due to use or partial consumption by the User
+                                    <br>3. When the value of the goods, etc., has significantly decreased to the extent that resale is difficult due to the passage of time
+                                    <br>4. When the original packaging of goods, etc., that can be replicated with other goods, etc., having the same performance has been damaged by the User
+                                    <br>5. In other cases where the Act on the Consumer Protection in Electronic Commerce, Etc., specifies reasons for restricting the withdrawal of subscription
+                                </div>
+                                ③ The costs of round-trip shipping and other necessary costs for return or exchange shall be borne by the party responsible for the cause, and where the delivery company is that cause, the seller who designated the delivery company shall be liable for compensation for damages incurred by the purchaser due to delivery problems. This applies to all buyers residing in Korea and abroad.
+                                <br>④ If the Product Sales Service has not indicated on the sales screen in advance that there are restrictions on the withdrawal of subscription, etc., or has not taken measures such as providing trial products, the User's withdrawal of subscription, etc., shall not be restricted in cases where the provisions of subparagraphs 2 to 4 of Paragraph (2) do not apply.
+                                <br>⑤ Notwithstanding the provisions of paragraphs (1) and (2), if the goods, etc., are different from the display or advertisement or the performance differs from the contract, the User may withdraw the subscription, etc., within three months from the date of receipt of the goods, etc., or within 30 days from the date when he/she knew or could have known the fact.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 27 (Effects of Withdrawal of Subscription, etc.)
+                            </div>
+                            <div class="desc">
+                                ① When the Product Sales Service receives the goods, etc., from the User, it shall refund the price of the goods, etc., within three business days. In this case, if the Product Sales Service delays the refund for the goods, etc., to the User, it shall pay a delayed interest fee to the User calculated by multiplying the delayed interest rate prescribed by the Enforcement Decree of the Act on the Consumer Protection in Electronic Commerce, etc., with the delay period.
+                                <br>② When the Product Sales Service refunds the above price, if the User has paid the price of the goods, etc., by means of a credit card or electronic currency, the Product Sales Service may request the payment provider (hereinafter referred to as the "payment provider") that provided the payment method to suspend or cancel the claim for the price of the goods, etc. However, if the Product Sales Service has already received the price of the goods, etc., from the payment provider, it shall immediately refund the price to the payment provider and notify the User of the fact.
+                                <br>③ If the Product Sales Service delays a refund corresponding to a subparagraph of Paragraph (2) and causes the User to pay the price, the Product Sales Service shall pay the User delay compensation for the delay period.
+                                <br>④ If the Product Sales Service does not refund the price to the payment provider without justifiable reason, the User may request the payment provider to offset the amount to be refunded from the Product Sales Service against other obligations and the amount to be refunded from the Product Sales Service. In this case, the payment provider may offset other obligations of the Product Sales Service against the Product Sales Service in accordance with Presidential Decree.
+                                <br>⑤ If the payment provider neglects to offset the amount due to the Product Sales Service without justifiable reason, the User may refuse to pay the price to the payment provider. In this case, the Product Sales Service and the payment provider shall not take any action that disadvantages the User, such as treating the User as a person who has not fulfilled a payment obligation by the agreed upon date.
+                                <br>⑥ If the goods, etc., have already been partially used or consumed, the e-commerce operator may claim an amount within the range of the benefit obtained by the User through the partial use or consumption of the goods, etc., or the cost of supplying the goods, etc., as prescribed by Presidential Decree.
+                                <br>⑦ In the case of a withdrawal of subscription, etc., the User shall bear the cost necessary for returning the goods, etc. The Product Sales Service shall not claim a penalty or damages for breach of contract from the User due to the withdrawal of subscription, etc. However, if the goods, etc., are different from the display or advertisement or the performance differs from the contract, the Product Sales Service shall bear the cost necessary for returning the goods, etc.
+                                <br>⑧ If the User paid a shipping fee when receiving the goods, etc., the Product Sales Service shall clearly indicate who bears the cost of the shipping fee when the User withdraws the subscription.
+                                <br>⑨ If the person who received the payment for the Product Sales Service or the goods, etc., and the person who entered into the contract for e-commerce with the consumer are not the same person, they shall be jointly and severally liable for the performance of obligations related to the refund of the price of the goods, etc., in accordance with the regulations on withdrawal of subscription, etc., under these terms and conditions.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 28 (Limitation on Amount of Claims for Damages, etc.)
+                            </div>
+                            <div class="desc">
+                                If a contract for the sale of goods, etc., is terminated for reasons attributable to the User, the amount of damages claimed by the Product Sales Service from the User shall not exceed the amount determined according to the following subparagraphs plus delay compensation for the amount unpaid.
+                                <div class="desc02">
+                                    1. In case of returning supplied goods, etc.: the larger amount of the following items
+                                    <div class="desc02">
+                                        a. The amount corresponding to the usual usage fee of the returned goods, etc., or the profit that can be obtained through the usual use of the returned goods, etc.,
+                                        <br>b. The amount obtained by subtracting the value of the goods, etc., at the time of return from the selling price of the goods, etc.,
+                                    </div>
+                                    2. In case of non-return of the supplied goods, etc.: the amount corresponding to the sale price of the goods, etc.,
+                                </div>
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 29 (Ownership of Copyright and Restrictions on Use)
+                            </div>
+                            <div class="desc">
+                                ① The copyright and other intellectual property rights of works created by the Product Sales Service belong to the Product Sales Service.
+                                <br>② Users shall not reproduce, transmit, publish, distribute, broadcast, or otherwise use for commercial purposes, or allow third parties to use, any information obtained through the use of the Product Sales Service to which intellectual property rights belong to the Product Sales Service, without prior consent from the Product Sales Service.
+                                <br>③ If the Product Sales Service uses copyrighted work belonging to the User according to the agreement, the Product Sales Service must notify the User.
+
+                            </div>
+
+                            <div class="titMain">
+                                Chapter 5 Use of Conference Rooms
+                            </div>
+                            <div class="desc">
+                                When using the conference room, matters related to the contract between the Company and the User shall be governed by the provisions of Chapter 5 Use of Conference Rooms.
+                            </div>
+
+                            <div class="tit02">
+                                Article 30 (Establishment of Service Contracts for the Use of Conference Room)
+                            </div>
+                            <div class="desc">
+                                Contracts are established by the User paying the usage fee online through the AREX homepage online reservation and payment service or on-site.
+                            </div>
+
+                            <div class="tit02">
+                                Article 31 (Contract Object)
+                            </div>
+                            <div class="desc">
+                                
+                            </div>
+
+                            <div class="tit02">
+                                Article 23 (Receipt Confirmation Notice, Changes and Cancellations of Purchase Applications)
+                            </div>
+                            <div class="desc">
+                                Refers to the conference room reserved by the User on the AREX homepage.
+                            </div>
+
+                            <div class="tit02">
+                                Article 32 (Conference Room Usage Time)
+                            </div>
+                            <div class="desc">
+                                Includes the time selected by the User on the homepage when making an online reservation and the time paid for by the User on-site for extensions.
+                            </div>
+
+                            <div class="tit02">
+                                Article 33 (Conference Room Usage Fee)
+                            </div>
+                            <div class="desc">
+                                ① The usage fee (including the use of auxiliary equipment) shall be the amount specified in the guidelines for conference room operation or the conference room usage guide of AREX (www.arex.or.kr).
+                                <br>② If the usage time is exceeded, it can be extended by one hour, and usage can continue after paying the additional usage fee.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 34 (Contract Cancellation and Change Requests)
+                            </div>
+                            <div class="desc">
+                                ① When the User cancels the contract, a cancellation fee is charged according to the following items based on the payment amount.
+                                <div class="desc02">
+                                    1. Up to 7 days before the start of use: 100% refund
+                                    <br>2. From 6 days to 3 days before the start of use: Amount minus 10%
+                                    <br>3. From 2 days before the start of use to the day of use: No refund
+                                </div>
+                                ② When requesting a change of the date of use or the conference room, if there is a conference room available for use, the change can be processed without a cancellation fee until one day before the start of use. However, if the date of use is postponed or the usage time is shortened, the change is subject to a cancellation fee.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 35 (Preservation of Conference Room Facilities and Equipment)
+                            </div>
+                            <div class="desc">
+                                ① The User shall be responsible for the preservation of the conference room facilities and equipment as a good administrator.
+                                <br>② If the User causes property damage to the Company due to his/her fault, he/she shall be liable for compensating for the damage and shall bear all responsibility
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 36 (Restrictions on the Behavior of Conference Room Users)
+                            </div>
+                            <div class="desc">
+                                Users cannot do the following without the permission of the Company.
+                                <div class="desc02">
+                                    1. Install, post, or attach signs, advertisements, or various devices in passageways or on other public facilities or cause discomfort to the public.
+                                    <br>2. Bring in or store explosives, dangerous objects, or items that are harmful to the human body and may cause discomfort.
+                                    <br>3. Bring in or use cooling or heating equipment without permission.
+                                    <br>4. Move, change, or arrange facilities without the Company's consent.
+                                    <br>5. Bring in equipment or heavy objects without the Company's consent.
+                                    <br>6. Enter station facilities other than the location applied for by the User.
+                                    <br>7. Perform acts that contravene public order or decency.
+                                    <br>8. Bring in, sell, or consume alcoholic beverages.
+                                    <br>9. Other acts announced by the Company by telephone or in writing as necessary, in addition to the contents specified in these rules.
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 37 (Termination of Conference Room Use Contracts)
+                            </div>
+                            <div class="desc">
+                                In the following cases under subparagraph 1, contracts may be canceled in whole or in part at any time:
+                                <div class="desc02">
+                                    1. When violating any of the contract conditions related to the use of the conference room
+                                    <br>2. When damaging or destroying the facilities of the Company or the conference room
+                                    <br>3. When violating Article 36
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 38 (Return of the Conference Room Usage Fee)
+                            </div>
+                            <div class="desc">
+                                
+                            </div>
+
+                            <div class="tit02">
+                                Article 23
+                            </div>
+                            <div class="desc">
+                                When the contract is terminated due to a reason under Article 9, paid usage fees shall not be refunded.
+                            </div>
+
+                            <div class="tit02">
+                                Article 39 (Restoration of the Conference Room)
+                            </div>
+                            <div class="desc">
+                                After the usage time has ended, the User shall return the facility and equipment to its original state and received the confirmation of an employee.
+                            </div>
+
+                            <div class="tit02">
+                                Article 40 (Conference Room Disputes)
+                            </div>
+                            <div class="desc">
+                                Disputes arising from the above provisions, doubts, objections, or disputes that cannot be specified shall be resolved through consultation between the parties.
+                            </div>
+
+                            <div class="titMain">
+                                Chapter 6 Miscellaneous
+                            </div>
+
+                            <div class="tit02">
+                                Article 41 (Obligations of the Company)
+                            </div>
+                            <div class="desc">
+                                ① The Company shall maintain, inspect, and recover the equipment related to the provision of the Company's Services and security so that it is suitable for the continuous and stable provision of services.
+                                <br>② The Company shall not send commercial emails, SMS text messages, etc., for the purpose of profit that the User has not agreed to receive.
+                                <br>③ The Company shall not disclose or distribute the personal information of Users obtained in connection with the provision of services to third parties without their consent and shall endeavor to protect it. Other matters related to the protection of the personal information of Users shall be governed by the Company and the Personal Information Management Guidelines separately established by the Information and Communication Network Act.
+                                <br>④ The Product Sales Service shall have a security system to protect the personal information (including credit information) of Users so that Users can use the Internet service safely.
+                                <br>⑤ If the Product Sales Service causes damage to a User by engaging in unfair labeling or advertising practices under Article 3 of the Act on Fair Labeling and Advertising, it shall be liable for compensation.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 42 (User's Obligations)
+                            </div>
+                            <div class="desc">
+                                ① Users shall not engage in any of the following acts:
+                                <div class="desc02">
+                                    1. Registering false information when applying for or modifying membership;
+                                    <br>2. Posting or transmitting false information or infringing on the rights of the Company or a third party, such as intellectual property rights;
+                                    <br>3. Using the ID and password of another Member without authorization to use the Services;
+                                    <br>4. Sending or posting e-mails containing junk mail, spam mail, or chain letters, or that encourage membership in pyramid organizations, or sending or posting information that contravenes public order or decency, such as obscene or violent messages, images, or voice recordings;
+                                    <br>5. Transmitting or posting information (computer programs, etc.) that is prohibited from being transmitted or posted under related laws and regulations such as the Information and Communications Network Act;
+                                    <br>6. Transmitting or posting materials harmful to juveniles as defined in the Juvenile Protection Act;
+                                    <br>7. Disseminating information, sentences, shapes, voice recordings, etc., that contravene public order or decency;
+                                    <br>8. Defaming or insulting another person's honor;
+                                    <br>9. Infringing on the rights of others, such as intellectual property rights;
+                                    <br>10. Posting or sending a message by impersonating an employee of the Company or a service administrator, or by stealing another person's name;
+                                    <br>11. Posting or transmitting data containing computer viruses, other computer code, files, or programs designed to interfere with or destroy the normal operation of computer software, hardware, or electronic communication equipment;
+                                    <br>12. Performing acts that interfere with other Members' use of the Services, such as stalking, cursing, or posting chat messages;
+                                    <br>13. Collecting, storing, or disclosing another Member's personal information without their consent;
+                                    <br>14. Replicating, disassembling, or imitating the Services through reverse engineering, decompiling, disassembling, or any other processing of the homepage or software provided by the Company;
+                                    <br>15. Performing acts that violate current laws, the terms and conditions set forth by the Company for the Services, or other regulations related to the use of the Services.
+                                </div>
+                                ② If a User engages in any of the acts listed in Paragraph 1, the Company may delete or temporarily delete the relevant post, take measures to restrict the use of the Services, or unilaterally terminate this agreement.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 43 (Prohibition of Transfer)
+                            </div>
+                            <div class="desc">
+                                The right of a User to receive the Services cannot be transferred, donated, or provided as collateral.
+                            </div>
+
+                            <div class="tit02">
+                                Article 44 (Disclaimer)
+                            </div>
+                            <div class="desc">
+                                The Company shall not be liable for any damages incurred by the User due to the following reasons when providing the Services:
+                                <div class="desc02">
+                                    1. There is a state of force majeure, such as a natural disaster;
+                                    <br>2. There is a service disruption attributable to the User;
+                                    <br>3. Reasons other than intentional or negligent acts of the Company, except for Paragraphs 1 and 2;
+                                    <br>4. Disputes arising between Users or between Users and third parties through the Services;
+                                    <br>5. The content and quality of products or services advertised by third parties through the screen or linked websites within the Services.
+                                </div>
+                            </div>
+
+                            <div class="tit02">
+                                Article 45 (Dispute Resolution)
+                            </div>
+                            <div class="desc">
+                                ① This Agreement is governed by and construed in accordance with the laws of the Republic of Korea, and any disputes arising between the Company and the User regarding the use of the Services shall be subject to the jurisdiction of the court having jurisdiction over the address of the User under the Civil Procedure Act.
+                                <br>② However, in the case of an e-commerce dispute arising between the Product Sales Service and the User, the User may follow the mediation of the dispute resolution agency commissioned by the Fair Trade Commission or the governor of the province or city where the User resides.
+
+                            </div>
+
+                            <div class="tit02">
+                                Article 46 (Application of Regulations)
+                            </div>
+                            <div class="desc">
+                                Matters not specified in this Agreement shall be governed by relevant laws, and matters not specified in the shall be governed by common practices.
+                            </div>
+
+                            <div class="tit02">
+                                Supplementary Provisions &lt;January 23, 2024&gt;
+                            </div>
+                            <div class="desc">
+                                This Agreement shall be effective from February 1, 2024. However, for new Members who joined before the effective date of this Agreement, this Agreement shall apply from the time of membership registration, regardless of the provisions of the preceding sentence.
+                            </div>
+                        </div>    
+                        <!-- 20260102 번역 -->       
+                        <!-- 
+                        <div class="comTitH4">
+                            <h4>第1條（目的）</h4>
+                        </div>
+                        <div class="agText">本條款旨在規範機場鐵路股份有限公司（以下稱「公司」）於網站（含行動版）、直達列車車票預約與販售、商品購買、會議室等所提供之所有服務（以下稱「服務」）的使用條件、流程，並明定使用者與公司之間的權利、義務、責任事項及其他必要事項。</div>
+                        <div class="comTitH4">
+                            <h4>第2條（用語定義）</h4>
+                        </div>
+                        <div class="agText">本條款中使用之用語定義如下。<br>1.「服務」指公司所提供之服務，使使用者可在機場鐵路網站<a href="https://www.arex.or.kr/main.do" target="_blank" title="在新視窗開啟">（www.arex.or.kr）</a>、預約販售網站<a href="https://www.airportrailroad.com/" target="_blank" title="在新視窗開啟">（www.airportrailroad.com）</a>、手機應用程式（機場鐵路直達列車）上，使用體驗學習、預約會議室、直達列車車票預約與查詢等其他附加功能。<br>2.「商品販售服務」指公司為了向使用者提供商品或服務（以下稱「商品等」），利用電腦等資訊通訊設備，使其能交易商品等而設置的虛擬營業場所，並且亦用作指稱經營線上購物商城之業者的用語。<br>3.「使用者」指依條款使用本服務的會員與非會員。<br>4.「會員」指依公司訂定的會員註冊流程完成帳號註冊後，得以使用服務之使用者。<br>5.「非會員」指未註冊會員，但經由電子郵件驗證流程後使用本服務之使用者。</div>      
+                        <div class="comTitH4">
+                            <h4>第3條（條款的公告、效力與變更）</h4>
+                        </div>  
+                        <div class="agText">① 本條款自公布於網站或以其他方式通知使用者時起生效。<br>② 若本條款有所變更，公司將明示適用日期及修訂理由，並自適用日前七日起至適用日前一日止，連同現行條款一併公告於服務首頁。但若條款內容的變更對使用者不利，公告時應至少保留三十日以上的事前緩衝期間。公司亦會以清楚對照的方式呈現修訂前後的差異，讓使用者能明確理解內容變動。<br>③ 公司依第②項公告後，會員若在公告日起至修訂條款施行日後第七日止未表示反對，視為同意修訂後的條款。若會員不同意修訂內容，可依第10條第1項規定辦理註銷會員。<br>④ 與商品販售服務相關之條款公告、說明及修訂事項如下。<br> 1. 商品販售服務會將本條款內容、商號及代表人姓名、營業所地址（含可處理消費者申訴之地址）、電話、電子郵件地址、事業者登錄號碼、通訊販售業申報號碼、個人資料保護負責人等資訊，公告於預約販售網站<a href="https://www.airportrailroad.com/" target="_blank" title="在新視窗開啟">（www.airportrailroad.com）</a>及手機應用程式首頁，方便使用者查閱。但條款內容也可透過連結畫面提供，讓使用者自行查閱。<br>2.商品販售服務在使用者同意條款之前，應針對條款中所規定的內容中，屬於撤回申請、配送責任、退款條件等重要事項，提供獨立的連結畫面或彈出視窗，讓使用者能理解並予以確認。<br>3.商品販售服務得在不違反「電子商務等消費者保護相關法律」、「條款規範相關法律」、「電子文件與電子交易基本法」、「電子金融交易法」、「電子簽章法」、「資訊通訊網利用促進及資訊保護等相關法律」、「訪問販售等相關法律」、「消費者基本法」等相關法規的範圍內，修訂本條款。<br>4.商品販售服務相關條款若進行修訂，該修訂後的條款僅適用於適用日之後所訂定的契約，在此之前已訂定的契約，仍適用修訂前的條款規定。但若已訂定契約的使用者希望適用修訂後的條款，並在依第2項進行的修訂條款公告期間內，將此意思傳送給線上商城並取得同意時，則可適用修訂後的條款。<br>5.本條款未規定之事項與本條款的解釋皆依「電子商務等消費者保護相關法律」、「條款規範等相關法律」、公平交易委員會所訂定的電子商務等消費者保護方針及相關法令或一般慣例辦理。</div>   
+                        <div class="comTitH4">
+                            <h4>第2章 會員的註冊與管理</h4>
+                        </div>                        
+                        <div class="comTitH4">
+                            <h4>第4條（會員註冊流程）</h4>
+                        </div>  
+                        <div class="agText">① 閱讀本條款後，選擇「我同意使用條款」並點擊「同意」鍵時，即視為同意本條款。<br>② 會員註冊係指服務使用者依第1項同意後，在公司指定的線上會員註冊申請表中輸入包含會員ID在內的必填資料，並輸入以電子郵件寄送的驗證碼完成申請。</div> 
+                        <div class="comTitH4">
+                            <h4>第5條（會員登錄的成立、保留與拒絕）</h4>
+                        </div>  
+                        <div class="agText">① 會員登錄係指服務使用者依第4條所定的流程提出會員註冊申請，並經公司同意後即成立。會員註冊申請人確實填寫必填項目並完成註冊申請時，公司在確認必要事項後，應立即予以同意。<br>② 公司在下列情形得保留、拒絕或取消會員登錄。<br>1.提供服務的設備容量在實際上已無餘裕的情況<br> 2.判斷在技術上無法提供服務的情況<br> 3.經公司認定在財務或技術上有必要的情況<br> 4.於申請表填寫虛假內容的情況<br> 5.公司依相關法令等認定明顯有違反社會秩序或善良風俗之虞的情況</div> 
+                        <div class="comTitH4">
+                            <h4>第6條（會員ID等的管理責任）</h4>
+                        </div>  
+                        <div class="agText">① 會員對用於服務的會員ID與密碼的管理負有責任，並對因會員之故意或過失導致本人ID遭第三人不當使用等情形所產生的所有不利益負起責任。但若因公司之故意或過失所致，則由公司負起相應責任。<br>② 會員若發現會員ID、密碼或其他附加資料遭竊取，或被第三人使用時，應立即變更本人的密碼等採取必要措施，並立即通知公司，依公司指示辦理。</div> 
+                        <div class="comTitH4">
+                            <h4>第7條（個人資料保護）</h4>
+                        </div>  
+                        <div class="agText">① 公司依「資訊通訊網法」、「個人資料保護法」等相關法令，以及公布於網站首頁的隱私權政策，致力於保護使用者的個人資料。<br>② 於公司官方網站以外所連結的其他網站，或官方網站內由第三方營運的網頁，並不適用公司的隱私權政策。會員有責任確認該網站或網頁的隱私權政策，公司對此不負責任。</div>
+                        <div class="comTitH4">
+                            <h4>第8條（個人資料的蒐集限制）</h4>
+                        </div>  
+                        <div class="agText">① 公司因相關法令或本條款所定事由而蒐集個人資料時，僅得蒐集達成該目的所需的最少必要範圍之個人資料。此時，關於是否屬於最少必要範圍之個人資料，其舉證責任由公司負擔。<br>② 公司在取得資料當事人同意蒐集個人資料時，應明確告知資料當事人，其有權不同意提供達成目的所需之最少必要範圍以外的個人資料，並在完成該告知後進行個人資料的蒐集。<br>③ 公司不得因資料當事人不同意提供達成目的所需之最少必要範圍以外的個人資料，而拒絕向其提供商品或服務。</div>
+                        <div class="comTitH4">
+                            <h4>第9條（會員資料的變更）</h4>
+                        </div>  
+                        <div class="agText">① 會員可隨時透過會員管理選單查閱或修改本人的個人資料。但若欲變更為服務管理所必須的電子郵件，則需先註銷會員後再重新註冊。<br>② 會員在註冊時所登錄的資料若有變更，應立即於會員資料選單中進行變更，公司對於會員未變更其會員資料而產生的損害不負責任。</div>
+                        <div class="comTitH4">
+                            <h4>第10條（註銷會員及使用契約的終止）</h4>
+                        </div>  
+                        <div class="agText">① 欲註銷之會員可於該服務網站的會員資料頁面提出註銷申請。<br>② 依第1項欲申請註銷會員時，如尚有已預約或已購買之車票，或經其他附加服務購買的商品或服務，則可能無法申請註銷，在此情況下，須於完成使用或辦理退款後，方得申請註銷會員。<br>③ 公司得依隱私權政策所公布的保存期間，使會員喪失會員資格。<br>④ 會員申請註銷時，除公司依相關法令及公司的隱私權政策得保留會員資料之情形外，為防止重新註冊，會員的所有資料將於一定期間後予以刪除。</div>
+                        <div class="comTitH4">
+                            <h4>第11條（損害賠償責任及法定損害賠償的請求）</h4>
+                        </div>  
+                        <div class="agText">資料當事人因公司違反相關法令或本條款之行為而遭受損害時，得向公司請求損害賠償，賠償金額依個人資料保護法等相關法令規定辦理。此時，公司除非能證明自身無故意或過失，否則不得免除責任。</div>    
+                        <div class="comTitH4">
+                            <h4>第3章 服務的使用</h4>
+                        </div>    
+                        <div class="comTitH4">
+                            <h4>第12條（服務的使用）</h4>
+                        </div>  
+                        <div class="agText">① 服務的使用自公司同意提供服務後始得進行。<br>② 未滿14歲之未成年人不得註冊會員。<br>③ 服務的使用時間除因公司業務或技術上無法提供之情形外，原則上全年無休，每日24小時（00:00-24:00）提供。但因服務設備的定期檢查等事由時，公司得將服務分為特定範圍，並另行指定提供之日期與時間。</div> 
+                        <div class="comTitH4">
+                            <h4>第13條（服務內容變更之通知等）</h4>
+                        </div>  
+                        <div class="agText">① 公司所提供的服務可能因公司之情況而變更內容或終止。服務終止時，公司得透過會員所登錄的電子郵件通知服務內容的變更事項或終止事宜。<br>② 如需向不特定多數人進行通知時，公司得透過公告頁面發布相關通知。<br>③ 對會員造成重大影響之事項，或終止付費服務時，將透過會員登錄的電子郵件進行個別通知。</div> 
+                        <div class="comTitH4">
+                            <h4>第14條（權利的歸屬與著作物的使用）</h4>
+                        </div>  
+                        <div class="agText">① 使用者於服務內張貼之貼文等（以下稱「貼文等」）的著作權歸屬於該貼文的著作人。<br>② 貼文等可能透過公司營運的網站及手機應用程式公開顯示，亦可能出現在搜尋結果或相關推廣內容中。為進行前述公開顯示，在必要範圍內，貼文等得經部分修改、複製或編輯後刊載。此時，公司將遵守著作權法之規定，且使用者可隨時透過客服中心或各項服務內的管理功能，對該貼文等採取刪除、排除於搜尋結果、設為非公開等措施。<br>③ 公司若欲以第2項以外之方式使用會員的貼文等，須事先以電話、傳真或電子郵件等方式取得會員同意。</div> 
+                        <div class="comTitH4">
+                            <h4>第15條（服務使用的限制與中止）</h4>
+                        </div>  
+                        <div class="agText">① 公司在發生下列任一情況時，得限制或中止使用者的服務使用。<br>1.使用者以故意或過失妨礙公司服務運作的情況<br> 2.使用者違反第42條所定義務的情況<br> 3.因服務設備檢查、維修或工程而不得已的情況<br> 4.依電信事業法規定的基礎電信業者中止電信服務的情況<br> 5.因國家緊急狀態、服務設備故障、服務使用量暴增等，使服務使用受阻的情況<br> 6.公司因其他重大事由認為持續提供服務不適當的情況<br> ② 公司依前項規定限制或中止服務使用時，應將其事由及限制期間等事項告知使用者。<br>③ 依第18條第1項，公司決定終止與會員的契約並註銷會員資格時，應於會員被註銷前通知會員，會員自收到公司通知之日起三十日內得提出申辯。<br>④ 與商品販售服務中止相關之事項如下。<br>1.因第1項之事由導致商品販售服務暫時中止，對因此造成使用者或第三人之損害予以賠償。但若屬第1項之事由等公司無故意或過失時，不在此限。<br>2.因事業項目轉換、事業放棄或業者間合併等原因而無法提供服務時，商品販售服務將依第13條規定之方式通知使用者，並對已購買之使用者進行全額退款。</div> 
+                        <div class="comTitH4">
+                            <h4>第16條（使用費用的繳納）</h4>
+                        </div>  
+                        <div class="agText">① 使用者於公司提供之服務中使用付費服務時，原則上應在支付使用費後始得使用該服務。<br>② 公司為執行付款流程，得向使用者追加要求為此所必須的個人資料，且使用者須正確提供公司所要求的個人資料。<br>③ 因使用者提供虛假或不正確的個人資料而使其自身遭受損害時，公司對該損害不負賠償責任。</div> 
+                        <div class="comTitH4">
+                            <h4>第17條（使用費用的退款及異議提出）</h4>
+                        </div>  
+                        <div class="agText">使用費用的退款及異議提出事項，依各內容服務條款之規定辦理。</div>        
+                        <div class="comTitH4">
+                            <h4>第18條（使用契約的終止）</h4>
+                        </div>  
+                        <div class="agText">① 使用者若違反第42條之規定，公司得單方面終止本契約，因而對服務營運造成損害時，公司得向該使用者追究民事與刑事責任。<br>② 付費服務使用契約之終止，係由使用者提出服務終止申請並經公司同意後成立。公司同意之時即產生終止之效力，如有應退款之金額，則依第17條規定辦理。<br>③ 本使用契約終止後，將刪除使用者帳號內所登錄的所有「貼文等」，但已被其他使用者剪貼後張貼，或張貼於公用留言板的「貼文等」則不予刪除。</div>                            
+                        <div class="comTitH4">
+                            <h4>第4章 商品販售服務的使用</h4>
+                        </div>  
+                        <div class="agText">提供商品販售服務時，公司與使用者間契約相關事項依本第4章商品販售服務的使用所規定之內容辦理。</div>
+                        <div class="comTitH4">
+                            <h4>第19條（服務的提供及變更）</h4>
+                        </div>  
+                        <div class="agText">① 商品販售服務提供下列服務。<br>1.提供商品或服務之資訊並訂立購買契約<br> 2.配送已訂立購買契約之商品或服務<br> 3.其他商品販售服務所定之業務<br> ② 商品販售服務於商品或服務缺貨或技術規格變更等情形下，得變更將由未來契約提供之商品或服務內容。此時，應明示變更後的商品或服務內容及提供日期，並立即於刊登現行商品或服務內容之處公告。<br>③ 商品販售服務因商品等缺貨或技術規格變更等事由，而變更其與使用者已訂立契約所應提供之服務內容時，應立即通知使用者該事由。<br>④ 依前項情形，商品販售服務應賠償使用者因此所受之損害。但若商品販售服務能證明無故意或過失時，不在此限。</div>   
+                        <div class="comTitH4">
+                            <h4>第20條（申請購買及同意提供個人資料等）</h4>
+                        </div>  
+                        <div class="agText">① 商品販售服務之使用者應依商品販售服務上所提供的下列方式或與此類似的方法申請購買，商品販售服務應在使用者申請購買時，清楚提供下列各項內容。<br>1.搜尋及選擇商品等<br> 2.輸入收件人的姓名、地址、電話號碼、電子郵件地址（或行動電話號碼）等<br> 3.確認條款內容、撤回申請權受限制之服務、運費及安裝費等費用負擔相關內容<br> 4.表示同意本條款並確認或拒絕前項第3款之事項<br> 5.申請購買商品等及相關確認，或對商品販售服務的確認表示同意<br> 6.選擇付款方式<br> ② 商品販售服務如有必要向第三方提供購買者的個人資料時，<br> 1.接收個人資料之對象<br> 2.該對象使用個人資料之目的<br> 3.提供之個人資料項目<br> 4.該對象之個人資料保存及使用期間 應將上列事項告知購買者並取得其同意，若已取得同意之事項有變更時，亦同。<br>③ 商品販售服務如需委託第三方處理購買者的個人資料時，<br> 1.受委託處理個人資料之對象<br> 2.受委託處理之業務內容 應將上列事項告知購買者並取得其同意。（若已取得同意之事項有變更時，亦同。）但若係為履行與服務提供相關之契約所必要，且與提升購買者之便利相關時，得依「資訊通訊網使用促進及資料保護等相關法律」所定方式，透過隱私權政策告知，無須經過告知流程及取得同意流程。</div>   
+                        <div class="comTitH4">
+                            <h4>第21條（商品販售服務契約的成立）</h4>
+                        </div>  
+                        <div class="agText">① 商品販售服務對依第20條提出的購買申請，如符合下列各款情況時，得不予承諾。但與未成年人訂立契約時，如未取得其法定代理人之同意，則應告知未成年人本人或法定代理人有權取消該契約。<br>1.申請內容有虛假、遺漏或錯誤記載的情況<br> 2.未成年人購買菸酒等「青少年保護法」所禁止之商品或服務的情況<br> 3.因申請購買之商品缺貨，或承諾該申請購買時會對商品販售服務造成顯著技術困難的情況<br> 4.其他違反本條款、相關法令或政府方針的情況<br> ② 商品販售服務的承諾以第23條第1項之收訖確認通知形式送達使用者之時，視為契約成立。<br>③ 商品販售服務之承諾意思表示應包含對使用者購買申請之確認、是否可進行販售、購買申請之更正或取消等相關資訊。</div>   
+                        <div class="comTitH4">
+                            <h4>第22條（付款方式）</h4>
+                        </div>  
+                        <div class="agText">① 於商品販售服務購買的商品或服務可透過各種信用卡付款。但商品販售服務不得就使用者的付款方式，針對商品等價金追加收取任何名義的手續費。<br>② 關於支付購買金額，使用者所輸入的資訊及其相關責任皆由使用者自行負責，若於提出商品或服務的申請後，在合理期間內未完成付款，公司得取消該筆訂單。<br> ③ 公司依相關法令，採取必要流程以保障使用者的付款金額安全。<br>④ 公司得確認購買者是否具有正當使用該付款方式的權限，必要時得要求停止該交易並請求購買者提供佐證資料。</div>   
+                        <div class="comTitH4">
+                            <h4>第23條（收訖確認通知、購買申請的變更及取消）</h4>
+                        </div>  
+                        <div class="agText">① 商品販售服務於收到使用者的購買申請時，應向使用者發送收訖確認通知。<br>② 收到收訖確認通知的使用者，如其意思表示有不一致等情形時，得於收到收訖確認通知後立即請求變更或取消購買申請。在配送前，如有使用者之請求，商品販售服務應立即依該請求辦理。但已完成付款時，則依第26條撤回申請等相關規定辦理。</div>   
+                        <div class="comTitH4">
+                            <h4>第24條（商品等的供應）</h4>
+                        </div>  
+                        <div class="agText">① 商品販售服務除與使用者另有關於商品等供應時期之約定外，應自使用者提出申請之日起七日內，為使商品等得以配送而採取訂製、包裝等必要措施。但若商品販售服務已收取全部或部分商品等價金時，則應自收取該價金之日起三個營業日內，採取供應商品等所需之必要措施。此時，商品販售服務應採取適當措施，使使用者得以確認商品等供應流程及進度。<br>② 商品販售服務應就使用者所購買的商品，明示配送方式、各配送方式的費用負擔者，及各配送方式的配送期間。若因商品販售服務之故意或過失導致超過配送期間時，應賠償使用者因此所受之損害。但若商品販售服務能證明無故意或過失時，不在此限。<br>③ 遇國定假日及其他休假日，或天災等不可抗力事由時，該期間不計入配送所需期間。</div>   
+                        <div class="comTitH4">
+                            <h4>第25條（退款）</h4>
+                        </div>  
+                        <div class="agText">商品販售服務如因商品等缺貨等事由，無法交付或提供使用者所申請購買之商品等時，應立即將該事由通知使用者，若已事先收取商品等之價金，則應自收取價金之日起三個營業日內退款，或採取退款所需之必要措施。</div>   
+                        <div class="comTitH4">
+                            <h4>第26條（撤回申請等）</h4>
+                        </div>  
+                        <div class="agText">① 使用者與商品販售服務訂立商品等購買契約後，於收到依「電子商務等消費者保護法」第13條第2項所定之契約內容書面之日（若商品等係在收到該書面後始供應，則指收到商品等或商品等開始供應之日）起七日內，得撤回申請。但若「電子商務等消費者保護法」另有關於撤回申請之規定時，則依該法規定辦理。<br>② 使用者於收到商品等後，如屬下列情形，不得辦理退貨或換貨。<br>1.因使用者可歸責事由導致商品等滅失或毀損的情況（但為確認商品等內容而拆封包裝時不在此限，可撤回申請）<br> 2.因使用者使用或部分消耗導致商品等價值顯著減少的情況<br> 3.因時間經過導致商品等價值顯著減少而難以再販售的情況<br> 4.商品等具可複製性，且包裝遭毀損的情況<br> 5.其他依「電子商務法」等所定之撤回申請限制事由<br> ③ 辦理退貨或換貨所需之往返運費等必要費用，由可歸責一方負擔，若因配送問題導致購買者受有損害時，其賠償責任由指定該有可歸責事由之配送業者的販售者負擔。此規定適用於居住於國內及海外的購買者。<br>④ 於第2項第2款至第4款所列情況中，如商品販售服務未事先於販售頁面明示撤回申請受限制之事實，或未提供試用商品等措施，則不得限制使用者撤回申請。<br>⑤ 無論第1項及第2項之規定如何，如商品等內容與標示、廣告不符，或與契約內容不同時，使用者得於收到商品等之日起三個月內，或自知悉或可得知該事實之日起三十日內撤回申請。</div>   
+                        <div class="comTitH4">
+                            <h4>第27條（撤回申請等的效力）</h4>
+                        </div>  
+                        <div class="agText">① 商品販售服務自收到使用者返還的商品等後，應於三個營業日內退還已收取的商品等價金。若商品販售服務延遲向使用者退款，應就延遲期間，依「電子商務等消費者保護法施行令」所定之延遲利率計算並支付延遲利息。<br>② 使用者以信用卡或電子貨幣等付款方式支付商品等價金時，商品販售服務在退款時，得立即請求提供該付款方式的業者（以下稱「支付業者」）停止或取消該筆付款之請求。但若商品販售服務已自支付業者收取該商品等價金時，應立即將該金額退還給支付業者，並將此事實告知消費者。<br>③ 如屬第2項但書之情形，延遲退款致使消費者被扣款時，商品販售服務應就其延遲期間向消費者支付延遲賠償金。<br>④ 若無正當理由，商品販售服務未依第3項但書將金額退還給支付業者時，消費者得向支付業者請求，將其對商品販售服務之其他債務與依撤回申請所應退還之金額進行抵銷。此時，支付業者得依總統令之規定，以該金額與商品販售服務之其他債務相互抵銷。此時，支付業者得依總統令之規定，以該金額與商品販售服務之其他債務相互抵銷。<br>⑤ 若支付業者無正當理由怠於依第4項辦理抵銷，消費者得拒絕向支付業者付款。此時，商品販售服務及支付業者不得因消費者拒絕付款，而將其視為未於約定期限履行債務者，或以其他方式對消費者造成不利益。<br>⑥ 若商品等已部分使用或消耗，通訊販售業者得依總統令所定範圍，就因部分使用或部分消耗所產生之消費者利益，或商品等供應所需成本之相當金額向消費者請求。<br>⑦ 於撤回申請的情形下，返還商品等所需的費用由使用者負擔。商品販售服務不得因撤回申請而向使用者請求違約金或損害賠償。但若商品等內容與標示、廣告不符，或與契約內容不一致而撤回申請時，返還商品等所需費用由商品販售服務負擔。<br>⑧ 若使用者於收受商品等時負擔了運費，商品販售服務應於撤回申請時，以使用者易於理解的方式明確標示該費用由何方負擔。<br>⑨ 如商品販售服務、受領商品等價金者，或與消費者訂立通訊販售契約者並非同一人，則此等各方對於依本條款所生之商品等價金退款義務，應負連帶責任。</div>  
+                        <div class="comTitH4">
+                            <h4>第28條（損害賠償請求金額的限制等）</h4>
+                        </div>  
+                        <div class="agText">因可歸責於消費者的事由導致商品等買賣契約被解除時，商品販售服務向消費者請求的損害賠償金額不得超過下列各款所定金額加計因未付款而產生之延遲賠償金的總額。<br>1.已返還所供應商品等的情況：以下各目所列金額中較高金額<br> 甲.返還的商品等通常使用費，或因使用而通常可得之利益相當金額<br> 乙.返還的商品等銷售價格扣除其返還時的價值後所得之金額<br> 2.未返還所供應商品等的情況：相當於該商品等銷售價格的金額</div>   
+                        <div class="comTitH4">
+                            <h4>第29條（著作權的歸屬及使用限制）</h4>
+                        </div>  
+                        <div class="agText">① 由商品販售服務所製作的著作物，其著作權及其他智慧財產權歸屬於商品販售服務。<br>② 使用者不得在未獲商品販售服務事前同意下，以複製、傳輸、出版、散布、廣播或其他方式，以營利為目的使用因利用商品販售服務而取得且智慧財產權屬於商品販售服務的資訊，亦不得交予第三方使用。<br>③ 商品販售服務依契約使用歸屬於使用者的著作權時，應通知該使用者。</div>   
+                        <div class="comTitH4">
+                            <h4>第5章 會議室的使用</h4>
+                        </div>  
+                        <div class="agText">關於使用會議室時公司與使用者間契約相關事項，依本第5章會議室的使用所規定之內容辦理。</div> 
+                        <div class="comTitH4">
+                            <h4>第30條（會議室使用服務契約的成立）</h4>
+                        </div>  
+                        <div class="agText">本契約因使用者於機場鐵路網站進行線上預約並付款，或於現場支付使用費時成立。</div>   
+                        <div class="comTitH4">
+                            <h4>第31條（契約標的物）</h4>
+                        </div>  
+                        <div class="agText">指使用者於機場鐵路網站預約的會議室。</div>   
+                        <div class="comTitH4">
+                            <h4>第32條（會議室使用時間）</h4>
+                        </div>  
+                        <div class="agText">指使用者於線上預約時於網站選擇的時間，以及於現場提出延長申請並完成付款的時間。</div>  
+                        <div class="comTitH4">
+                            <h4>第33條（會議室使用費）</h4>
+                        </div>  
+                        <div class="agText">① 使用費（含附屬設備使用費）依「會議室營運方針」或公司網站（www.arex.or.kr）的會議室使用指南所載金額為準。<br>② 超時使用時，可按1小時為單位申請延長，並於支付追加使用費後使用。</div>   
+                        <div class="comTitH4">
+                            <h4>第34條（契約的取消及變更申請）</h4>
+                        </div>  
+                        <div class="agText">① 使用者取消契約時，依已支付金額為基準，依下列各款收取取消手續費。<br>1.使用開始日前七日以前：全額退費<br> 2.使用開始日前六日至三日：扣除10%後退費<br> 3.使用開始日前二日至當日：不予退費<br> ② 使用者申請變更使用日期或更換會議室時，如有可供使用的會議室，得於使用日前一日以前免手續費變更。但若延期使用日期或縮短使用時間，則依取消手續費標準收取。</div> 
+                        <div class="comTitH4">
+                            <h4>第35條（會議室設備及設施的維護）</h4>
+                        </div>  
+                        <div class="agText">① 使用者應以善良管理人之注意義務負責維護會議室設施及設備。<br>② 因可歸責於使用者的事由導致公司財產受損時，使用者除應負損害賠償責任外，應承擔所有相關責任。</div>   
+                        <div class="comTitH4">
+                            <h4>第36條（會議室使用者的行為限制）</h4>
+                        </div>  
+                        <div class="agText">使用者未經公司許可，不得為下列行為。<br>1.對公眾造成不適，或在通道及其他公用設施處設置、張貼、懸掛看板、宣傳品，或設置各類機器<br> 2.攜入或存放爆裂物、危險物品，或可能對人體有害及令人不適之物品<br> 3.擅自攜入或使用冷氣、暖氣等空調設備<br> 4.未經公司同意擅自移動或變更設施物的配置<br> 5.未經公司同意攜入設備或重物<br> 6.進入使用者申請地點以外的車站設施<br> 7.妨害公共秩序或良好風俗的行為<br> 8.攜入、販售或飲用酒類及含酒精飲料<br> 9.除本規則外，公司因需要以電話或書面通知之行為</div>       
+                        <div class="comTitH4">
+                            <h4>第37條（會議室使用契約的終止）</h4>
+                        </div>  
+                        <div class="agText">符合下列任一情況時，公司得隨時終止全部或部分契約。<br>1.違反與會議室使用相關的各項契約條件<br> 2.破壞或損毀公司或會議室設施<br> 3.違反第36條的行為規範</div> 
+                        <div class="comTitH4">
+                            <h4>第38條（會議室使用費的退還）</h4>
+                        </div>  
+                        <div class="agText">因第9條所列事由而終止契約時，不予退還已支付的使用費。</div> 
+                        <div class="comTitH4">
+                            <h4>第39條（會議室的歸還）</h4>
+                        </div>  
+                        <div class="agText">使用者於使用時間結束後，須在工作人員確認下，將設施及設備恢復原狀並歸還。</div> 
+                        <div class="comTitH4">
+                            <h4>第40條（會議室相關爭議）</h4>
+                        </div>  
+                        <div class="agText">對於前述各條有疑義、爭議或因未明示而造成紛爭，當事人應以協商方式解決。</div> 
+                        <div class="comTitH4">
+                            <h4>第6章 其他</h4>
+                        </div>  
+                        <div class="comTitH4">
+                            <h4>第41條（公司的義務）</h4>
+                        </div>                         
+                        <div class="agText">① 公司應誠實履行維護、檢查或修復等措施，使公司的服務提供及安全相關設備保持於適合持續且穩定提供服務的狀態。<br>② 公司不得向未同意接收者發送以營利為目的的廣告性電子郵件、SMS簡訊等。<br>③ 公司不得在未經本人同意下，將因提供服務而知悉的使用者個人資料洩漏或散布予第三方，並應盡力加以保護。關於使用者個人資料保護的其他事項，依資訊通訊網法及公司另行制定的「個人資料管理方針」辦理。<br>④ 商品販售服務應具備用以保護使用者個人資料（含信用資訊）的安全系統，使使用者得安全使用網路服務。<br>⑤ 若商品販售服務就商品或服務從事「標示‧廣告公正化相關法律」第3條所定之不當標示、廣告行為，致使使用者受損時，應負損害賠償責任。</div>   
+                        <div class="comTitH4">
+                            <h4>第42條（使用者的義務）</h4>
+                        </div>                         
+                        <div class="agText">① 使用者不得從事下列各款行為。<br>1.於註冊或變更會員時登錄虛假內容<br> 2.刊載對公司或第三方的虛假事實，或侵害智慧財產權等，導致侵犯公司或第三方權利的行為<br> 3.盜用其他會員ID及密碼，以不當方式使用服務<br> 4.寄送垃圾郵件（junk mail）、垃圾信（spam mail）、連鎖信（chain letters）、邀請加入直銷的郵件，或寄送含有猥褻、暴力之訊息、影像、語音等的郵件，或公開、張貼其他違反公序良俗的資訊<br> 5.寄送或張貼資訊通訊網法等相關法令所禁止寄送或張貼的資訊（如電腦程式等）<br> 6.寄送或張貼青少年保護法所規定的青少年有害媒體物<br> 7.散布內容違反公共秩序或善良風俗的資訊、文字、圖形、語音等<br> 8.毀損或侮辱他人名譽的行為<br> 9.侵害他人智慧財產權等權利的行為<br> 10.假冒或冒充公司員工或服務管理員，或盜用他人名義張貼文章或寄送郵件<br> 11.張貼或以電子郵件寄送含有旨在妨害或破壞電腦軟體、硬體及電信設備正常運作的軟體病毒或其他電腦代碼、檔案、程式之資料<br> 12.跟蹤(stalking)、辱罵、洗版等妨害其他會員使用服務的行為<br> 13.未經同意蒐集、儲存或公開其他會員個人資料的行為<br> 14.對公司提供的網站、軟體進行逆向工程、解編、反組譯或其他加工行為，以複製、分解、模仿或變更服務的行為<br> 15.違反現行法令、公司服務約款或其他與服務使用相關規定的行為<br> ② 公司得對行為屬第1項的使用者，刪除或暫時刪除其相關貼文等，並得限制其服務使用或單方面終止本契約。</div>    
+                        <div class="comTitH4">
+                            <h4>第43條（禁止讓與）</h4>
+                        </div>                         
+                        <div class="agText">使用者的服務受領權不得轉讓、贈與或作為擔保提供。</div>        
+                        <div class="comTitH4">
+                            <h4>第44條（免責）</h4>
+                        </div>                         
+                        <div class="agText">公司因下列各款情況導致無法提供服務時，對因此產生的使用者損害不負責任。<br>1.天災地變或與此相當的不可抗力情形<br> 2.因可歸責於使用者的事由導致服務使用受阻<br> 3.除第1款與第2款外，因非可歸責於公司之事由所導致的情況<br> 4.使用者與其他使用者，或使用者與第三人間因服務而生的紛爭<br> 5.第三人透過服務畫面或連結網站所宣傳的產品或服務內容及品質</div>
+                        <div class="comTitH4">
+                            <h4>第45條（爭議的解決）</h4>
+                        </div>                         
+                        <div class="agText">① 本條款依大韓民國法令規範並履行，公司與使用者間所產生的服務使用相關紛争，皆以民事訴訟法上地址管轄法院為約定管轄法院。<br>② 關於商品販售服務與使用者間的電子商務爭議，使用者提出損害救濟申請時，得遵循公平交易委員會或市、道知事所委託的爭議調解機關之調解。</div>
+                        <div class="comTitH4">
+                            <h4>第46條（規定之準用）</h4>
+                        </div>                         
+                        <div class="agText">本條款未明定之事項，依相關法令辦理，法令未明定之部分依慣例處理。</div>
+                        <div class="comTitH4">
+                            <h4>附則</h4>
+                        </div>                         
+                        <div class="agText">① 本條款自2024年2月1日起適用。但於本條款公告後、適用日前註冊的新會員，無論前段規定如何，自其完成會員註冊時起，即適用本條款。</div>                                      
+                        -->
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="terms02" class="modPopup md"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('terms02');">關閉</button>
+                    <div class="popTitle">【必須】個人資料蒐集與使用</div>
+                    <div class="popCont">
+                        
+                        <div class="comTitH4">
+                            <h4>網站個人資料蒐集與使用說明</h4>
+                        </div>
+                        <div class="comTitH4">
+                            <h4>【個人資料的蒐集目的及使用】</h4>
+                        </div>
+                        <div class="agText">甲.為提供服務履行契約<br>車票預約與開票、會員管理、公告事項通知、提供內容、金融交易身分驗證及金融服務<br> 乙.會員管理<br>會員服務使用、個人身分識別、處理申訴、服務使用統計</div>    
+                        <div class="comTitH4">
+                            <h4>【個人資料蒐集項目】</h4>
+                        </div>
+                        <div class="agText">甲.註冊會員時<br> -必填項目：電子郵件（帳號）、密碼、車票確認編號<br> -服務使用紀錄、連線紀錄、Cookie、連線IP資訊、付款紀錄</div> 
+                        <div class="comTitH4">
+                            <h4>【個人資料的保存及使用期間】</h4>
+                        </div>
+                        <div class="agText">甲.使用者提供的個人資料於註銷網站會員後即刻銷毀。<br>乙.機場鐵路的個人資料保存期間及銷毀程序依機場鐵路隱私權政策辦理。<br>丙.依電子商務等消費者保護法等相關法令規定必須保存的紀錄，於法定期間保存後銷毀。<br>-契約或撤回申請等相關紀錄（保存期間：5年）：電子商務等消費者保護法<br> -付款及商品等供應相關紀錄（保存期間：5年）：電子商務等消費者保護法<br> -消費者申訴或紛爭處理相關紀錄（保存期間：3年）：電子商務等消費者保護法<br> -網站訪問相關紀錄（保存期間：3個月）：通訊秘密保護法<br> 丁.儘管有前項規定，如依商法、電子商務等消費者保護法等相關法令有保存必要，或為結算費用、訴訟等法律紛爭之準備需持續保存個人資料，且已明示保存目的、期間及保存的個人資料項目時，得予以保存。</div> 
+                        <div class="comTitH4">
+                            <h4>【拒絕同意個人資料蒐集與使用】</h4>
+                        </div>
+                        <div class="agText">您得拒絕同意個人資料的蒐集與使用，但如拒絕提供必填資料，將無法完成會員註冊。</div>                                                                                                             
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="terms03" class="modPopup md"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('terms03');">關閉</button>
+                    <div class="popTitle">【選擇】個人資料蒐集與使用</div>
+                    <div class="popCont">
+                        
+                        <div class="comTitH4">
+                            <h4>網站個人資料蒐集與使用說明</h4>
+                        </div>
+                        <div class="comTitH4">
+                            <h4>【個人資料的蒐集目的及使用】</h4>
+                        </div>
+                        <div class="agText">甲.為提供服務履行契約<br>車票預約與開票、會員管理、公告事項通知、提供內容、金融交易身分驗證及金融服務<br> 乙.會員管理<br>會員服務使用、個人身分識別、處理申訴、服務使用統計</div>    
+                        <div class="comTitH4">
+                            <h4>【個人資料蒐集項目】</h4>
+                        </div>
+                        <div class="agText">甲.註冊會員時<br> -選填項目：國籍、出生年份、性別、電話號碼<br> - （登錄常用卡時）信用卡卡號、有效期限</div> 
+                        <div class="comTitH4">
+                            <h4>【個人資料的保存及使用期間】</h4>
+                        </div>
+                        <div class="agText">- 註銷網站會員後立即銷毀</div> 
+                        <div class="comTitH4">
+                            <h4>【拒絕同意個人資料蒐集與使用】</h4>
+                        </div>
+                        <div class="agText">即使不同意提供選填項目，仍可完成會員註冊，未提供選填資料亦不會影響網站會員身分之權益。</div>                                                                                                             
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="terms04" class="modPopup md"> 
+    <div class="popupDim">遮罩區域</div>
+    <div class="popupArea"> 
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('terms04');">關閉</button>
+                    <div class="popTitle">【選擇】行銷用途及接收廣告訊息</div>
+                    <div class="popCont">
+                        
+                        <div class="agText">不同意亦可完成會員註冊，且可於會員資料管理頁面中撤回同意。</div>                         
+                        <div class="comTitH4">
+                            <h4>【使用目的】</h4>
+                        </div>
+                        <div class="agText">- 提供其他新服務、新商品或活動資訊</div>                        
+                        <div class="comTitH4">
+                            <h4>【蒐集（利用）項目】</h4>
+                        </div>    
+                        <div class="agText">- 電子郵件（帳號）</div> 
+                        <div class="comTitH4">
+                            <h4>【使用期間】</h4>
+                        </div>
+                        <div class="agText">- 註銷網站會員後立即銷毀<br> - 至撤回同意時止</div> 
+                        <div class="comTitH4">
+                            <h4>【拒絕同意個人資料蒐集與使用】</h4>
+                        </div>
+                        <div class="agText">您有權拒絕上述個人資料之目的外的使用。拒絕同意時，將無法接收行銷及廣告訊息。</div>                                                                                                             
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+</body>
+</html>

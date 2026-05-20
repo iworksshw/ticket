@@ -1,0 +1,926 @@
+<!-- Header -->
+
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+	<!-- 캐싱방지 -->
+	<!-- <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+	<META HTTP-EQUIV="EXPIRES" CONTENT="Mon, 22 Jul 2002 11:12:01 GMT"> -->
+	<!-- 모바일 상단,타이틀바,주소창 색변경(안드로이드에서 크롬,파폭,오페라,삼성브라우저만 가능) -->
+	<!-- <meta name="theme-color" content="#4285f4"> -->
+
+	<title>공항철도</title>
+
+	<link rel="preload" as="style" href="/ticket/common/css/swiper.css" />
+	<link rel="preload" as="style" href="/ticket/common/css/style.css" />
+
+	<link rel="stylesheet" href="/ticket/common/css/font_jp.css" />
+	<link rel="stylesheet" href="/ticket/common/css/tui-date-picker.css" />
+	<link rel="stylesheet" href="/ticket/common/css/tui-time-picker.css" />	
+	<link rel="stylesheet" href="/ticket/common/css/swiper.css" />
+	<link rel="stylesheet" href="/ticket/common/css/style.css" />
+	<!-- <link rel="stylesheet" href="../common/css/jquery-ui.min.css" /> -->
+	
+	<script src="/ticket/common/js/swiper.js"></script>
+	<script src="/ticket/common/js/common.js"></script>
+	<script src="/ticket/common/js/tui-date-picker.js"></script>
+	<script src="/ticket/common/js/tui-time-picker.js"></script>
+	
+	
+    
+</head>
+<body>
+<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+<div class="wrap jpn"> <!--2025.11.17 다국어 버전 클래스 추가 영문:eng / 중문(간체):chn / 중문(번체): cht / 일본어:jpn --> 
+
+
+<!-- 레이아웃 -->
+<div class="lytLayout">
+    <div class="layoutArea">
+
+        <!-- 상단영역 -->
+        <div class="layoutTop">
+            <!-- Top -->
+            
+
+
+            <div class="cptGnb">
+                <div class="gnbArea">
+                    <div class="gnbGroup">
+                        <div class="logoBox">
+                            <!-- arex 로고 -->
+                            <div class="logo"><a href="./#"></a></div>
+                            <!-- 협력사 로고 -->
+                            <div class="logoSide"><a href="./#"></a></div>
+                        </div>   
+                        <div class="gnbBox">
+                            <!-- gnb 상단 -->
+                            <div class="gnbTop">
+                                <div class="gnbTopArea">
+                                    <ul class="depth1Group">
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">로그인</a>
+                                        </li>
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">회원가입</a>
+                                        </li>
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name" target="_blank" title="새 창 열림">공항철도 홈페이지</a>
+                                        </li>
+                                        <li class="depth1List">
+                                            <div class="comDropdown">
+                                                <div class="dropArea">
+                                                    <button class="btnDrop" type="button">
+                                                        한국어
+                                                    </button>
+                                                    <ul class="dropMenu">
+                                                        <li><a href="javascript:void(0)">영어</a></li>
+                                                        <li><a href="javascript:void(0)">중국어</a></li>
+                                                        <li><a href="javascript:void(0)">일본어</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="depth1List">
+                                            <div class="comDropdown">
+                                                <div class="dropArea">
+                                                    <button class="btnDrop" type="button">
+                                                        KRW
+                                                    </button>
+                                                    <ul class="dropMenu">
+                                                        <li><a href="javascript:void(0)">엥</a></li>
+                                                        <li><a href="javascript:void(0)">여기에</a></li>
+                                                        <li><a href="javascript:void(0)">뭐넣어요?</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!--// gnb 상단 -->
+                            <!-- gnb 하단 -->
+                            <div class="gnbCont">                          
+                                <!-- 메뉴 -->
+                                <div class="menuArea">
+                                    <ul class="depth1Group">
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">승차권</a>
+                                            <div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">승차권</p>
+                                                        <p class="subTit">승차권을 예매하고 편리하게 이용하세요.</p>
+                                                    </div>
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권 예약</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">예약조회/변경/취소</a></li>
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                      
+                                        </li>
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">직통열차</a>    
+                                            <div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">직통열차</p>
+                                                        <p class="subTit">도심과 공항을 가장 빠르고 쾌적하게 이용해 보세요.</p>
+                                                    </div>                                                    
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 소개</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 시각표</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 운행시각</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권구입 안내</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">도심공항터미널</a></li>
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                                                 
+                                        </li>
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">일반열차</a>     
+                                            <div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">일반열차</p>
+                                                        <p class="subTit">수도권 어디서나 인천공항까지 편하게 이용해 보세요.</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">일반열차 소개</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">일반열차 운임안내</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권구입 안내</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">역 정보</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">역 편의시설</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">실시간 열차정보</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">구글 스트리트뷰</a></li>                                                        
+                                                    </ul>  
+                                                </div>  
+                                            </div>                               
+                                        </li>
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">고객서비스</a>              
+                                            <div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">고객서비스</p>
+                                                        <p class="subTit">고객을 위한 모든 서비스, 지금 바로 이용하세요.</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">체험학습</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">회의실</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">자전거 휴대승차</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">유실물센터</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">간편지연증명서</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">행사신청</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">광고문의</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">AREX 멤버십</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">마케팅 제휴신청</a></li>                                            
+                                                    </ul>  
+                                                </div>  
+                                            </div>                                                                       
+                                        </li>
+                                        <li class="depth1List">
+                                            <a href="javascript:void(0)" class="depth1Name">고객센터</a>       
+                                            <div class="depth2Area">
+                                                <div class="depth2Box">
+                                                    <div class="depth2Tit">
+                                                        <p class="mainTit">고객센터</p>
+                                                        <p class="subTit">더 나은 서비스를 위해 고객님의 목소리에 귀 기울입니다.</p>
+                                                    </div>                                                      
+                                                    <ul class="depth2Group" role="menu">
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">공지사항</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">회의간편민원접수</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">고객의 소리</a></li>
+                                                        <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">자주하는 질문 </a></li>                                          
+                                                    </ul>  
+                                                </div>  
+                                            </div>                     
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- 검색, 장바구니, 개인정보 -->
+                                <div class="quickArea">
+                                    <button class="srchBtn" type="button">
+                                        <img src="/ticket/common/images/common/ic_26_srch.svg" alt="">
+                                        <span class="blind">메뉴검색 열기</span>
+                                    </button>
+                                    <button class="cartBtn" type="button">
+                                        <img src="/ticket/common/images/common/ic_26_cart.svg" alt="">
+                                        <span class="blind">장바구니</span>
+                                    </button>
+                                    <button class="infoBtn" type="button">
+                                        <img src="/ticket/common/images/common/ic_26_info.svg" alt="">
+                                        <span class="blind">개인정보</span>
+                                    </button>
+                                </div>
+                                <!-- 메뉴 검색 -->
+                                <div class="srchArea">
+                                    <div class="srchBox">
+                                        <div class="srchCont" role="search">
+                                            <label for="srchBox" class="blind">메뉴 검색</label>
+                                            <input id="srchBox" class="srchInput" placeholder="메뉴 검색">
+                                            <button class="srchBtn" type="button" aria-label="검색 실행">
+                                                <img src="/ticket/common/images/common/ic_26_srchBtn_b.svg" alt="">
+                                            </button>
+                                        </div>
+                                        <ul class="srchList">
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">일반</span>열차 소개</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">일반</span>열차 운임안내</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">일반</span>열차 승차권구입 안내</a></li>
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">일반</span>열차 역정보</a></li>             
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">일반</span>열차 편의시설</a></li>     
+                                            <li class="item"><a href="javascript:void(0)"><span class="highlight">일반</span>열차 실시간 열차정보</a></li>                           
+                                        </ul>
+                                        <div class="srchClose">
+                                            <button type="button" class="srchCloseBtn">
+                                                <img src="/ticket/common/images/common/ic_44_close_b.svg" alt="">
+                                                <span class="blind">메뉴 검색 닫기</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- 사이트맵 -->
+                                <div class="sitemapArea">
+                                    <button class="openBtn" aria-expanded="false" type="button">
+                                        <img src="/ticket/common/images/common/ic_26_hamburger.svg" alt="pc 전체메뉴 열기">
+                                    </button>
+                                    <button class="moOpenBtn" aria-expanded="false" type="button">
+                                        <img src="/ticket/common/images/common/ic_26_hamburger.svg" alt="모바일 전체메뉴 열기">
+                                    </button>
+                                    <div class="sitemap">
+                                        <div class="sitemapInner">
+                                            <div class="sitemapCont">
+                                                <div class="sitemapHead">
+                                                    <p class="tit">전체메뉴</p>
+                                                </div>
+                                                <nav aria-label="사이트맵 전체 메뉴">
+                                                    <div class="depth1Wrap">
+                                                        <ul class="depth1Group">
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">승차권</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권 예약</a></li>
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">예약조회/변경/취소</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">회원 예약조회</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">비회원 예약조회</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                </ul> 
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">직통열차</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 소개</a></li>
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">직통열차 시각표</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">직통열차 시각표(평일)</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">직통열차 시각표(휴일)</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 운임안내</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 승차권구입 안내</a></li>
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">도심공항터미널</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">도심공항터미널 이용안내</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">도심공항터미널 이용절차</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">항공보안 자율신고제도</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">일반열차</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">일반열차 소개</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">일반열차 운임안내</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">일반열차 승차권구입 안내</a></li>
+                                                                    <li class="depth2List depth2ListInfo">
+                                                                        <a href="javascript:void(0)" class="depth2Name">역 정보</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">서울역</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">공덕</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">홍대입구</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">디지털미디어시티</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">마곡나루</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">김포공항</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">계양</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">검암</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">청라국제도시</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">영종</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">운서</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">공항화물청사</a></li>  
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">인천공항1터미널</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">인천공항2터미널</a></li>                                                         
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">역 편의시설</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">실시간 열차정보</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">구글 스트리트뷰</a></li>                                                        
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">고객서비스</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">체험학습</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">이용안내</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">프로그램</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">예약하기</a></li>
+                                                                        </ul>                                                                    
+                                                                    </li>
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">회의실</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">이용안내</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">위치확인</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">예약하기</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">회의실 FAQ</a></li>
+                                                                        </ul>                                                                         
+                                                                    </li>
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">자전거 휴대승차</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">이용안내</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">예약하기</a></li>
+                                                                        </ul>   
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">유실물센터</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">간편지연증명서</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">행사신청</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">광고문의</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">AREX 멤버십</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">마케팅 제휴신청</a></li>                                            
+                                                                </ul>  
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">고객센터</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">공지사항</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">간편민원접수</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">고객의 소리</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">자주찾는 질문(FAQ)</a></li>                                          
+                                                                </ul>                                                              
+                                                            </li>
+                                                            <li class="depth1List">
+                                                                <div class="depth1Name">마이페이지</div>
+                                                                <ul class="depth2Group" role="menu">
+                                                                    <li class="depth2List">
+                                                                        <a href="javascript:void(0)" class="depth2Name">예약승차권</a>
+                                                                        <ul class="depth3Group" role="menu">
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">승차권 조회</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">승차권 변경</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">승차권 재발행</a></li>
+                                                                            <li class="depth3List"><a href="javascript:void(0)" class="depth3Name">승차권 반환</a></li>                                                         
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권구매내역</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">체험학습 예약내역</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">회의실 예약내역</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">자전거 휴대승차 예약내역</a></li>
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">나의 쿠폰함</a></li>      
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">장바구니</a></li>             
+                                                                    <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">회원정보</a></li>                                                               
+                                                                </ul>  
+                                                            </li>                                                        
+                                                        </ul>
+                                                    </div>
+                                                </nav>
+                                                <div class="sitemapFoot">
+                                                    <button class="closeBtn" type="button">
+                                                        <span class="blind">전체메뉴 닫기</span>
+                                                    </button>
+                                                </div>
+                                            </div>                                       
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- 모바일 메뉴 -->
+                                <div class="moMenuArea">
+                                    <div class="moMenuBox">
+                                        <!-- 상단 -->
+                                        <div class="topBox">
+                                            <button type="button" class="logOutBtn">로그아웃</button>
+                                            <div class="topArea">
+                                                <button class="infoBtn" type="button">
+                                                    <img src="/ticket/common/images/common/ic_32_info_w.svg" alt="">
+                                                    <span class="blind">개인정보</span>
+                                                </button>
+                                                <button class="globalBtn" type="button">
+                                                    <img src="/ticket/common/images/common/ic_32_global.svg" alt="">
+                                                    <span class="blind">언어 설정</span>
+                                                </button>
+                                                <button class="MoCloseBtn" type="button">
+                                                    <img src="/ticket/common/images/common/ic_32_moClose.svg" alt="">
+                                                    <span class="blind">모바일메뉴 닫기</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div class="topMenu" role="menu">
+                                            <div class="topMenuArea">
+                                                <p class="list"><a href="javascript:void(0)"><img src="/ticket/common/images/common/ic_24_ticket_cir.svg" alt="">승차권 예약</a></p>
+                                                <p class="list"><a href="javascript:void(0)"><img src="/ticket/common/images/common/ic_24_myticket_cir.svg" alt="">나의 승차권</a></p>
+                                            </div>
+                                        </div>
+                                        <div class="midBox">
+                                            <div class="srchBox" role="search">
+                                                <label for="srch" class="blind">메뉴 검색</label>
+                                                <input id="srch" class="srchInput" placeholder="메뉴를 검색해보세요.">
+                                                <button class="srchBtn" type="button" aria-label="검색 실행">
+                                                    <img src="/ticket/common/images/common/ic_26_srchBtn_b.svg" alt="">
+                                                </button>
+                                            </div>
+                                            <div class="naviBox" role="navigation">
+                                                <div class="naviArea">
+                                                    <button class="naviItem active" data-target="tickets" aria-pressed="true">승차권</button>
+                                                    <button class="naviItem" data-target="express" aria-pressed="false">직통열차</button>
+                                                    <button class="naviItem" data-target="regular" aria-pressed="false">일반열차</button>
+                                                    <button class="naviItem" data-target="service" aria-pressed="false">고객서비스</button>
+                                                    <button class="naviItem" data-target="center" aria-pressed="false">고객센터</button>
+                                                    <button class="naviItem" data-target="mypage" aria-pressed="false">마이페이지</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- 메인 콘텐츠 -->
+                                        <div class="moMenuBody" role="menu">
+                                            <!-- 승차권 -->
+                                            <section id="tickets" class="section">
+                                                <p class="title">승차권</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">승차권 예약</a></li>
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">예약조회/변경/취소</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">회원 예약조회</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">비회원 예약조회</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                </ul>
+                                            </section>
+                                            <!-- 직통열차 -->
+                                            <section id="express" class="section">
+                                                <p class="title">직통열차</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">직통열차 소개</a></li>
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">직통열차 시간표</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 시간표 (평일)</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">직통열차 시간표 (휴일)</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">직통열차 운임안내</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">직통열차 운임안내</a></li>
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">도심공항터미널</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">도심공항터미널 이용안내</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">도심공항터미널 이용절차</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                </ul>
+                                            </section>
+                                            <!-- 일반열차 섹션 -->
+                                            <section id="regular" class="section">
+                                                <p class="title">일반열차</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">일반열차 소개</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">일반열차 운임안내</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">열차 승차권 구입 안내</a></li>
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">역정보</a>
+                                                        <ul class="depth2Group depth2GroupInfo" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">서울역</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">공덕</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">홍대입구</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">디지털미디어시티</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">마곡나루</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">김포공항</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">계양</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">검암</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">청라국제도시</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">영종</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">운서</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">공항화물청사</a></li>  
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">인천공항1터미널</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">인천공항2터미널</a></li>                                         
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">역 편의시설</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">실시간 열차정보</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">구글 스트리트뷰</a></li>
+                                                </ul>
+                                            </section>
+                                            <!-- 고객서비스 --> 
+                                            <section id="service" class="section">
+                                                <p class="title">고객서비스</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">체험학습</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">이용안내</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">프로그램</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">예약하기</a></li>                                       
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">회의실</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">이용안내</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">위치확인</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">예약하기</a></li>   
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">회의실 FAQ</a></li>                                        
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">자전거 휴대승차</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">이용안내</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">예약하기</a></li>                     
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">유실물센터</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">간편지연증명서</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">행사신청</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">광고문의</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">AREX 멤버쉽</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">마케팅 제휴신청</a></li>
+                                                </ul>
+                                            </section>
+                                            <!-- 고객센터 -->
+                                            <section id="center" class="section">
+                                                <p class="title">고객센터</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">공지사항</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">간편민원접수</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">고객의 소리</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">자주찾는 질문(FAQ)</a></li>
+                                                </ul>
+                                            </section>
+                                            <!-- 마이페이지 -->
+                                            <section id="mypage" class="section">
+                                                <p class="title">마이페이지</p>
+                                                <ul class="depth1Group">
+                                                    <li class="depth1List">
+                                                        <a href="javascript:void(0)" class="depth1Name">예약승차권</a>
+                                                        <ul class="depth2Group" role="menu">
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권 조회</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권 변경</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권 재발행</a></li>
+                                                            <li class="depth2List"><a href="javascript:void(0)" class="depth2Name">승차권 반환</a></li>                                        
+                                                        </ul>  
+                                                    </li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">승차권구매내역</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">체험학습 예약내역</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">회의실 예약내역</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">자전거 휴대승차 예약내역</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">나의 쿠폰함</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">장바구니</a></li>
+                                                    <li class="depth1List"><a href="javascript:void(0)" class="depth1Name">회원정보</a></li>
+                                                </ul>
+                                            </section>
+                                        </div>                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <!--// gnb 하단 -->
+                        </div>                       
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- //상단영역 -->
+
+        <!-- 중단영역 -->
+        <div class="layoutContainer" id="container">
+
+            <!-- 서브 콘텐츠 영역 -->
+            <div class="layoutSubCont">
+
+                <!-- 서브 탑 (타이틀) -->
+                
+
+<div class="cptSubTop">
+    <div class="subTopArea">
+        <div class="comBreadCrumb">
+            <div class="bcArea">
+                <ul class="bcList">
+                    <li class="bcItem"><a href="/ticket/main">홈</a></li>
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">승차권</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">승차권</a></li>
+                                    <li><a href="javascript:void(0)">직통열차</a></li>
+                                    <li><a href="javascript:void(0)">일반열차</a></li>
+                                    <li><a href="javascript:void(0)">고객서비스</a></li>
+                                    <li><a href="javascript:void(0)">고객센터</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="bcItem">
+                        <div class="comDropdown comDropdownLocn">
+                            <div class="dropArea">
+                                <button type="button" class="btnDrop">승차권 예약</button>
+                                <ul class="dropMenu">
+                                    <li><a href="javascript:void(0)">직통열차 소개</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 시간표</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 운임안내</a></li>
+                                    <li><a href="javascript:void(0)">직통열차 승차권구입 안내</a></li>
+                                    <li><a href="javascript:void(0)">도심공항터미널</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    
+                </ul>
+            </div>
+        </div>
+
+        <div class="comSubTitle">
+            <div class="subTitleArea">
+                <h1>승차권 예약</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+                <div class="layoutContArea">
+                <!-- 서브 컨텐츠 내용이 들어오는 영역-->
+
+                    <!-- 승차권 예약 -->
+
+                    <!--// 승차권 예약 -->
+
+                <!-- //서브 컨텐츠 내용이 들어오는 영역-->
+                </div>
+
+            </div>
+            <!-- //서브 콘텐츠 영역 -->
+
+        </div>
+        <!-- //중단영역 -->
+
+        <!-- 하단영역 -->
+        <div class="layoutFooter">
+            <!-- Footer -->
+            
+
+<div class="cptFooter">
+    <div class="footArea">
+        <div class="copyArea">
+            <div class="quickGroup">
+                <ul>
+                    <li class="hglt"><a href="javascript:void(0)">공항철도</a></li>
+                    <li><a href="javascript:void(0)">여객운송약관</a></li>
+                    <li><a href="javascript:void(0)">누리집 이용약관</a></li>
+                    <li><a href="javascript:void(0)">개인정보처리방침</a></li>
+                </ul>
+            </div>
+            <div class="copyGroup">
+                <div class="infoArea">
+                    <ul>
+                        <li class="add">(22694) 인천광역시 서구 검바위로 46 (검암동) 공항철도(주)</li>
+                        <li class="tel">전화 <span>1599-7788</span></li>
+                        <li class="fax">팩스 <span>032-745-8899</span></li>
+                        <li class="name">대표자 : 박대수</li>
+                        <li class="lcn">사업자등록번호 : 101-81-68490</li>
+                    </ul>
+                </div>
+                <div class="copyBox">
+                    <p>Copyright (C) 2025 by AIRPORT RAILROAD Co., Ltd. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+        <div class="markArea">
+            <ul>
+                <li>e-privacy</li>
+                <li>web acc</li>
+            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+        <!-- //하단영역 -->
+
+    </div>
+</div>
+<script>cardList();</script>
+
+<!-- 20260102 번역 -->
+<div id="sample01" class="modPopup md on"> <!-- class - on : 팝업오픈 -->
+    <div class="popupDim">Dim Area</div>
+    <div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+        <div class="popupInMotion">
+            <div class="popupContainer">
+                <div class="popupContArea">
+                    <button type="button" class="btnPopClose" onclick="closePopup('sample01');">Close</button>
+                    <div class="popTitle">ホームページ利用規約</div>
+                    <div class="popCont">
+                        <!-- 팝업 컨텐츠 영역 -->
+                        <div class="comAgreePop">
+                            <div class="modTab">
+                                <div class="tabSwiper swiper-container toMob">
+                                    <ul class="swiper-wrapper tabMenu tab3"><!--5개 탭의 경우 tab5 클래스 사용--><!--그 외 3~4개는 각각 tab3, tab4를 사용한다-->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName on" title="선택 된 탭메뉴">基本約款</button></li> <!-- addClass - on : 메뉴 선택됨 -->
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">個人情報の収集、利用</button></li>
+                                        <li class="tabItem swiper-slide"><button type="button" class="tabName" title="탭메뉴">個人情報の提供、委託</button></li>
+                                    </ul>
+                                </div>
+                                <div class="tabContianer">
+                                    <div class="tabCont on"><!-- addClass - on : 컨텐츠 노출 -->
+
+
+                                    </div>
+                                    <div class="tabCont">
+                                        <div class="comTicketH4">
+                                            <h3>Consent to the Collection and Use of Personal Information</h3>
+                                        </div>
+                                        <div class="agText">
+NICE Payments Co., Ltd. (hereinafter referred to as the "Company") places importance on the user's personal information and complies with the Act on Promotion of Information and Communication Network Utilization and Information Protection, Etc., the Privacy Protection Act and the Act on the Consumer Protection in Electronic Commerce.<br>
+The Company collects and uses the following personal information from the users of the Payment Gateway Service and the Escrow Service (hereinafter referred to as the "Services").<br>
+                                        </div>                                        
+                                        <div class="comTitH4">
+                                            <h4>1. Purpose of Collection and Use of Personal Information​</h4>
+                                        </div>
+                                        <div class="agText">
+The Company uses the collected personal information for:<br>
+- Confirmation of identity and real name verification for the establishment, maintenance and termination of service provision contracts, various membership management activities and the transmission of contract copies;<br>
+- Identification, authentication, real name verification and various announcements/notices during the service provision process;<br>
+- Prevention of illegal and unauthorized use;<br>
+- Confirmation of consent or withdrawal necessary for service provision and related matters (including refund account information for the Escrow Service);<br>
+- Service provision and CRM based on frequency of use and demographic characteristics;<br>
+- Registration of merchant information for each payment instrument for service provision;<br>
+- Transmission of the user's payment information, personal information retention history, etc., to the issuer of the payment instrument of the user (e.g. the credit card company in the case of a credit card), the party that concluded the contract with the user regarding the payment instrument, etc., for the purpose of service provision (authorization, etc.) and related business processing (customer complaints, inspection of personal information management status, etc.);<br>
+- Sending mail provided by the Company to customers in accordance with the Consumer Protection Act;<br>
+- Matters concerning the performance of obligations under statutes (customer identification, specific financial transaction reporting, etc.) and identification under the Act on Reporting, Use, etc. of Specific Financial Transaction Information and the enforcement decree of said act;<br>
+(See below for details on the issuers of payment instruments)<br>
+※ Issuers of Each Payment Instrument<br>
+A. Credit Card: Card Companies (Kookmin, BC, Lotte, Samsung, NH Nonghyup, Hyundai, Shinhan, Hana, Woori, etc.)<br>
+B. Account Transfer: Banks (Kyungnam, Gwangju, Kookmin, IBK, NH, Daegu, Busan, KDB, MG, Suhyup, Shinhan, Shinhyup, Woori, Post Office, Jeonbuk, Jeju, KEB Hana, Citi, SC, NFCF, K Bank, Kakao Bank, etc.), Securities Companies (Yuanta, MiraeAsset Daewoo, Samsung, Shinhan, Korea Investment & Securities, Hanwha, etc.), KFTC (Korea Financial Telecommunications and Clearings Institute), TOSS Payments<br>
+C. Virtual Account: Banks (Kookmin, NH, Woori, Shinhan, Hana, IBK, Post Office, KEB, Busan, Daegu, K Bank etc.), SettleBANK, Coocon<br>
+D. Mobile Phone: SKT, KT, LGU+, KGMobilians, Danal, GalaxiaMoneytree Co., Ltd, MVNO, Payletter Inc.<br>
+E. Issuance of Cash Receipt: NTS (National Tax Service)<br>
+F. Verification of Identity: NICE information Service Co., Ltd, Coocon, SettleBANK, KGMobilians, INBIZNET Co., Ltd.<br>
+G. Simple Payment Service Affiliates: 11Street Co., Ltd, LG CNS, Kakaopay, SSG.COM, NHN Payco, NHN KCP Corp, Samsung Electronics, Lotte Members, Naver Financial, Viva Republica<br>
+H. Gift Certificate: KCPI (Korean Culture Promotion Institute)<br>
+- Other advertising information such as events provided by the Company (in payment notification mails), customized service provision, service provision and advertisements according to statistical characteristics, and marketing activities;<br>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>2. Items of Personal Information Collected and Collection Method</h4>
+                                        </div>
+                                        <div class="agText">
+1) Items of Personal Information Collected<br>
+A. Mandatory Items<br>
+- Name of the user (in the case of a merchant, names of the representative and the person in charge), date of birth, unique identification number (e.g., resident registration number, driver's license number), English name/nationality/foreigner registration number if the representative is a foreigner, mobile phone number (in the case of a merchant, mobile phone numbers of the representative and the person in charge), phone number, email address (in the case of a merchant, email addresses of the representative and the person in charge), trade name, business registration number (corporation number), type and category of business, shopping mall URL, business address (in the case of an individual/sole propriator, address on the resident registration card, in the case of a foreigner, actual residence), main phone number, fax number, transactional payment information (settlement bank, account number, account name), transaction information of goods or services<br>
+- Payment information provided by the "User" to the "service" provided by the "company" to purchase goods and services of the store, including credit card number, credit card validity period, name, account number, mobile phone number, fixed-line telephone number, etc.)<br>
+- Additional information (connection IP/MAC address, cookies, email address, service access date, service use record, bad or abnormal use record, billing history) other than the above-mentioned personal information collection items may be automatically or manually generated and collected during the course of service use or service processing. <br>
+B. Optional Items<br>
+- Information in the contract documents or information provided by the customer (e.g., escrow service refund account information such as bank name, account number, account holder, etc.)<br>
+- Address, fax number, etc.<br>
+2) Personal Information Collection Method <br>
+- The Company collects information that the user presents themselves through the website (NICEPAY new service application e-board), written form, fax, email, the payment window of the electronic financial service provided by the Company, and affiliates who have signed a business partnership agreement with the Company.<br>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>3. Period of Retention and Use of Personal Information</h4>
+                                        </div>
+                                        <div class="agText">
+In principle, the personal information of the user is destroyed without delay when the purpose of collecting and using the personal information is achieved. However, in cases where it is necessary to retain such information under relevant laws such as the Electronic Financial Transactions Act or the Act on the Consumer Protection in Electronic Commerce, personal information will be retained for a certain period determined by the relevant laws and regulations.<br>
+In this case, the Company will only use the information it keeps for the purpose of keeping it, and the retention period is as follows:<br>
+1) Records of withdrawal of contracts or offers: 5 years (Act on the Consumer Protection in Electronic Commerce)<br>
+2) Records of payment and goods supply: 5 years (Act on the Consumer Protection in Electronic Commerce)<br>
+3) Records of electronic financial transactions exceeding KRW 10,000 per incident: 5 years (Electronic Financial Transactions Act)<br>
+4) Records of consumer complaints or disputes: 3 years (Act on the Consumer Protection in Electronic Commerce)<br>
+5) Records of collection/processing and use of credit information: 3 years (Credit Information Use and Protection Act.)<br>
+6) Records of visits: 3 years (Protection of Communications Secrets Act)<br>
+7) Records of electronic financial transactions less than KRW 10,000 per incident: 1 year (Electronic Financial Transactions Act)<br>
+8) Records of identity verification: 6 months (Act on Promotion of Information and Communication Network Utilization and Information Protection)<br>
+9) Records of customer verification: 5 years (Act on Reporting and Using Specified Financial Transaction Information)<br>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>4. Right of the User to Refuse the Collection and Use of Personal Information</h4>
+                                        </div>
+                                        <div class="agText">
+The user may refuse the collection and use of personal information by the Company. However, in this case, payment for services cannot be completed normally.<br>
+※ Matters relating to the processing of personal information are subject to the Company's privacy policy.<br>
+                                        </div>                                                                                
+                                    </div>
+                                    <div class="tabCont">
+                                        <div class="comTicketH4">
+                                            <h3>Consent to the Provision of Personal Information to Third Parties</h3>
+                                        </div>
+                                        <div class="agText">
+NICE Payments Co., Ltd. (referred to as the "Company") places importance on the user's personal information and complies with the Act on Promotion of Information and Communication Network Utilization and Information Protection, the Privacy Protection Act and the Act on the Consumer Protection in Electronic Commerce. The Company provides third parties the following personal information from the users of the Payment Gateway Service and the Escrow Service (referred to as the "Services").<br>
+                                        </div>                                        
+                                        <div class="comTitH4">
+                                            <h4>1. Provision of Personal Information</h4>
+                                        </div>
+                                        <div class="agText">
+The Company shall use the personal information of the user within the scope of the notice stated in the [Purpose of Collection and Use of Personal Information];<br>
+will not use the information beyond the scope without prior consent of the user; and, in principle, will not provide the personal information externally. Provided, however, that this is not the case when:<br>
+- The user has agreed in advance (which means that the user voluntarily agrees to providing his or her personal information to third parties for the purpose of using the service). In this case, the Company shall also notify the user in advance of (1) the person to whom the personal information is to be provided, (2) the purpose of use, (3) the items of personal information to be provided, (4) and the period of retention and use of the personal information, and obtain explicit and individual consent for this. In all of these processes, the Company does not collect additional information against the user's intention or share information with third parties beyond the scope of consent.<br>
+- It is required by the provisions of an act; or there is a request from an investigating agency for the purpose of an investigation in accordance with procedures and methods set forth in applicable laws.<br>
+- The personal information is provided to an affiliated company in an unidentifiable format for the purpose of providing customized advertising services.<br>
+The following cases are where personal information is provided to a third party for the purpose of carrying out the services of the Company:<br>
+1) Purpose of Use: Payment by credit card<br>
+- Receiver of the Information<br>
+A. Card companies: Kookmin, BC, Lotte, Samsung, NHNonghyup, Hyundai, Shinhan, Hana, Woori<br>
+B. Banks: Shinhan, SC Bank Korea, Citi, Hana, Nonghyup, IBK, Kookmin, Suhyup, Shinhyup, Post Office, MG, Daegu, Busan, Kyungnam, Gwangju, Jeonbuk, Jeju<br>
+C. VAN service providers: NICE Information & Telecommunication, KIS Information & Telecommunication, Jtnet, KOCES (Korea Credit-card Electronic-settlement Service), Korea VAN Service<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+2) Purpose of Use: Payment by account transfer<br>
+- Receiver of the Information:<br>
+A. Banks: Kyungnam, Gwangju, Kookmin, IBK, NH, Daegu, Busan, KDB, MG, Suhyup, Shinhan, Shinhyup, KEB, Woori, Post Office, Jeonbuk, Jeju, Hana, Citi, SC Bank Korea<br>
+B. Securities Companies: Dongyang, MiraeAsset, Samsung, Shinhan, Korea Investment & Securities, Hanwha<br>
+C. Others: KFTC (Korea Financial Telecommunications and Clearings Institute), LG U+<br>
+- Item of the Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+3) Purpose of Use: Payment by virtual account<br>
+- Receiver of the Information:<br>
+A. Banks: Kookmin, NH, Woori, Shinhan, Hana, IBK, Post Office, KEB, Busan, Daegu<br>
+B. Others: KIBNET, SettleBANK<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+4) Purpose of Use: Mobile phone payment<br>
+- Receiver of the Information:<br>
+A. Carriers: SKT, KT, LGU+, KG Mobilians<br>
+B. Others: Danal, GalaxiaMoneytree Co., Ltd.<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+5) Purpose of Use: Issuance of cash receipt<br>
+- Receiver of the Information: NTS<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+6) Purpose of Use: Verification of identity<br>
+- Receiver of the Information: KIBNET, SettleBANK, KG Mobilians<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+7) Purpose of Use: Easy payment<br>
+- Receiver of the Information: SK Planet, LG CNS, Kakaopay, SSG.COM, NHN Payco, NHN KCP Corp, Samsung Electronics, Lotte Members<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+8) Purpose of Use: Payment by gift certificate<br>
+- Receiver of Information: KCPI (Korea Culture Promotion Institute)<br>
+- Item of Personal Information: Payment information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+9) Purpose of Use: Customer consultation<br>
+- Receiver of Information: NICE Credit Information Service Co., Ltd., Metanet MCC<br>
+- Items of Personal Information: Customer support, grievance handling, and payment information of complainants<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+10) Purpose of Use: Customer confirmation<br>
+- Receiver of the Information: Korea Financial Intelligence Unit (KOFIU)<br>
+- Items of Personal Information: Real name number, transaction purpose, source of funds, etc.<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+11) Purpose of Use: Consent to account simple payment<br>
+- Receiver of Information: Inbiznet<br>
+- Item of Personal Information: Payment account information<br>
+- Period of Retention and Use: In principle, personal information is destroyed without delay when the purpose of collecting and using the personal information is achieved (provided that where there are special regulations in other laws, such information will be kept in accordance with such laws).<br>
+                                        </div>
+                                        <div class="comTitH4">
+                                            <h4>2. Right of the User to Refuse the Provision of Personal Information to Third Parties</h4>
+                                        </div>
+                                        <div class="agText">
+The user may refuse the provision of the personal information to third parties. However, in this case, payment for services cannot be completed normally.<br>
+※ Matters relating to the processing of personal information are subject to the Company's privacy policy.<br>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- //팝업 컨텐츠 영역 -->
+                    </div>
+
+                     <!-- 팝업 하단 영역 -->
+                    <div class="popBtm division">
+                        <div class="alignC">
+                            <div class="btnBox cta">
+                                <button type="button" class="btn dkLine">キャンセル</button>
+                                <button type="button" class="btn blue">確認</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--// 20260102 번역 -->
+
+<!-- Bottom -->
+
+</div>
+</body>
+</html>

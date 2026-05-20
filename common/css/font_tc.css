@@ -1,0 +1,45 @@
+@charset "UTF-8";
+/* --------------------- Noto Sans TC (번체) --------------------- */
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 100;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-Thin.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 200;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-Light.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 300;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-DemiLight.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 400;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-Regular.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 500;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-Medium.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 600;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-Bold.woff") format("woff");
+}
+@font-face {
+	font-family: "Noto Sans TC";
+	font-style: normal;
+	font-weight: 700;
+	src: url("/ticket/common/webfont/NotoSansCJKtc-Black.woff") format("woff");
+}
+/*# sourceMappingURL=../maps/font_tc.css.map */
